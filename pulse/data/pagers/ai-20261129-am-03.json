@@ -1,0 +1,47 @@
+{
+ "tldr": "Ant Group released LingSante-3.1-flash, a 560B-parameter mixture-of-experts medical model with 25B active parameters and a 1M-token context window, under an MIT licence. Ant claims it tops open-model medical benchmarks.",
+ "context": "The medical AI model landscape has been dominated by proprietary systems from Google (Med-PaLM) and closed-access research models. Open alternatives have lagged in capability, particularly for tasks requiring long-context reasoning over patient records, clinical guidelines, and medical literature simultaneously.\n\nLingSante-3.1-flash uses a mixture-of-experts architecture: while the total model is 560B parameters, only 25B are active for any given input, making inference costs manageable. The 1M-token context window is four to eight times larger than most open medical models, enabling processing of entire patient histories rather than truncated summaries.\n\nAnt Group's healthcare AI division has been expanding aggressively: its consumer app AQ has 150 million users, and AQ for Doctor serves millions of physicians in China. LingSante is the infrastructure layer supporting these products, now being made available to other developers.\n\nThe MIT licence is notably permissive — it allows commercial use, modification, and redistribution without restriction, unlike some competitors' licences that limit medical applications.",
+ "numbers": [
+  {
+   "v": "560B",
+   "k": "Total parameters"
+  },
+  {
+   "v": "25B",
+   "k": "Active parameters per token"
+  },
+  {
+   "v": "1M",
+   "k": "Token context window"
+  },
+  {
+   "v": "MIT",
+   "k": "Licence type"
+  }
+ ],
+ "whyPM": "For health-tech product leaders, LingSante-3.1-flash addresses three constraints simultaneously: capability (560B total parameters), cost (25B active makes self-hosting feasible), and compliance (MIT licence plus self-hosting means no patient data leaves your infrastructure).\n\nThe 1M-token context window is the most practically significant feature. Previous open medical models forced teams to build complex chunking and retrieval systems to handle long patient records. With 1M tokens, a model can process approximately 750,000 words — enough for a complete patient history including lab results, imaging reports, and clinical notes.\n\nThe caveat: Ant's InclusionMed benchmark ranking is self-reported. Independent medical AI benchmarks (like MedQA, PubMedQA) take weeks to run properly. Early adopters should run their own evaluations on domain-specific tasks before committing to production.",
+ "bull": "LingSante becomes the default open medical foundation model, enabling a wave of health-tech startups that can build clinical AI without paying for proprietary API access or navigating restrictive licences.",
+ "bear": "Independent benchmarks reveal LingSante underperforms Ant's claims on Western medical datasets, limiting adoption outside China and reinforcing the gap between open and proprietary medical AI.",
+ "unknowns": [
+  "How does LingSante perform on non-Chinese medical datasets (USMLE, UK clinical)?",
+  "What are the actual inference costs for self-hosting the 25B active parameter configuration?",
+  "Will Ant provide fine-tuning guides for specific medical specialties?"
+ ],
+ "watch": [
+  "Independent benchmark results on MedQA, PubMedQA, and clinical reasoning tasks",
+  "Early adoption reports from health-tech startups",
+  "Competitive response from Google (Med-PaLM) and open-source alternatives"
+ ],
+ "deeper": [
+  {
+   "label": "MarkTechPost coverage",
+   "note": "Technical details on the model architecture",
+   "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
+  },
+  {
+   "label": "Ant Group healthcare AI platform",
+   "note": "Background on Ant's health-tech products",
+   "url": "https://www.businesswire.com/news/home/20250324985498/en/Ant-Group-Unveils-Major-Upgrades-to-Its-Full-Suite-AI-Solutions-in-Healthcare-for-Hospitals-Doctors-and-Users"
+  }
+ ]
+}

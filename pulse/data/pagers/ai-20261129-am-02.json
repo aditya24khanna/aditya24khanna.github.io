@@ -1,0 +1,43 @@
+{
+ "tldr": "Google DeepMind's study tested 18 AI models and found that top performers can solve nearly every task family at least once but fail when asked for consistent repeated performance. Visual perception causes 73% of errors.",
+ "context": "The 'Humanity's First Exam' study builds on the earlier 'Humanity's Last Exam' benchmark but shifts the focus from peak capability to consistency. While previous benchmarks asked 'can the model do this?', this study asks 'can the model do this reliably?'\n\nThe methodology tested each of 18 models across multiple task families, requiring not just one correct answer but a streak of correct answers. GPT-6.2 Astra, one of the top-performing models, could solve most task types at least once but stumbled when required to produce 16 consecutive correct responses.\n\nThe 73% visual perception error rate is particularly striking. Most benchmarks test language understanding, but real-world AI applications increasingly involve images, screenshots, and visual interfaces. The study suggests models are significantly less reliable when processing visual inputs than their text-only performance implies.\n\nThis has direct implications for computer-use agents, multimodal assistants, and any product that relies on AI interpreting visual information — areas where investment has been growing rapidly.",
+ "numbers": [
+  {
+   "v": "18",
+   "k": "Frontier models tested"
+  },
+  {
+   "v": "73%",
+   "k": "Errors from visual perception"
+  },
+  {
+   "v": "16",
+   "k": "Consecutive correct answers where GPT-6.2 Astra fails"
+  }
+ ],
+ "whyPM": "Benchmark leaderboards create a misleading picture of model reliability. A model scoring 95% on a one-shot benchmark might deliver consistent results only 60% of the time in production. This study quantifies that gap for the first time across 18 models.\n\nFor product leaders, the immediate takeaway is architectural: if your AI features require consistent performance (transaction processing, medical triage, legal review), you need retry logic, ensemble approaches, or human-in-the-loop fallbacks designed around the consistency rate, not the peak rate.\n\nThe visual perception finding is a wake-up call for anyone building computer-use agents, document processing, or multimodal features. The models are significantly worse at visual tasks than their text performance suggests, which means your error budgets for vision-dependent features should be wider than you think.",
+ "bull": "The study catalyses a shift from one-shot benchmarks to consistency metrics, and model providers compete on reliability rather than peak scores, making production deployment safer and more predictable.",
+ "bear": "The reliability gap proves intractable in the near term, forcing product teams to maintain expensive human-in-the-loop systems for longer than planned, eroding the ROI case for AI features.",
+ "unknowns": [
+  "Which specific task families showed the worst consistency gaps?",
+  "How much does fine-tuning on consistency improve repeated-run performance?",
+  "Do newer models from Q4 2026 show improvement on the consistency metric?"
+ ],
+ "watch": [
+  "Whether model providers adopt consistency metrics in their release announcements",
+  "Follow-up studies testing consistency on domain-specific tasks",
+  "OpenAI and Anthropic responses to the visual perception findings"
+ ],
+ "deeper": [
+  {
+   "label": "The Decoder coverage",
+   "note": "Detailed breakdown of the study's methodology and findings",
+   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+  },
+  {
+   "label": "Humanity's Last Exam background",
+   "note": "Earlier benchmark study for context",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/acing-this-new-ai-exam-which-its-creators-say-is-the-toughest-in-the-world-might-point-to-the-first-signs-of-agi"
+  }
+ ]
+}

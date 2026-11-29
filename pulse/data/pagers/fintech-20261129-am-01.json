@@ -1,0 +1,52 @@
+{
+ "tldr": "The RBI published seven Master Directions on November 27 covering KYC amendments, money mule account procedures, digital payments card-based transaction security, White Label ATM/UPI integration, and cash withdrawal rules. The biggest single-day regulatory package in months.",
+ "context": "The Reserve Bank of India has been progressively tightening digital payment security throughout 2026. This latest batch of seven directions continues that pattern but at an unprecedented pace — previously, the RBI issued one or two directions per month.\n\nThe most significant are the money mule account directions, which create new standard operating procedures for identifying and freezing accounts suspected of being used as intermediaries in cyber-enabled financial fraud. Indian banks have faced growing pressure from sophisticated mule account networks, and the RBI is now mandating standardised detection and reporting.\n\nThe digital payments card-based transaction directions add new chargeback procedures and cyber resilience requirements. These build on the tokenisation mandates from earlier in 2026 and extend security requirements to cover fraud response, not just fraud prevention.\n\nThe KYC amendments affect payment banks, urban co-operative banks, regional rural banks, local area banks, small finance banks and commercial banks — essentially the entire banking system. The White Label ATM directions integrate UPI-linked transactions into ATM operations, acknowledging the growing convergence of UPI and card-based payment infrastructure.",
+ "numbers": [
+  {
+   "v": "7",
+   "k": "New Master Directions issued"
+  },
+  {
+   "v": "6",
+   "k": "Banking categories affected by KYC changes"
+  },
+  {
+   "v": "Nov 27",
+   "k": "Publication date"
+  },
+  {
+   "v": "13760–13768",
+   "k": "RBI notification ID range"
+  }
+ ],
+ "whyPM": "If you operate in Indian payments, lending, or card issuance, this package creates immediate compliance work across multiple product areas. The money mule directions likely require new account-flagging logic in your transaction monitoring system. The digital payments card directions may need updates to your chargeback workflow and incident response procedures.\n\nThe KYC amendments are the most broadly impactful — they affect every banking category from payment banks to commercial banks. If your product relies on KYC through any of these institutions, you need to verify that your partner bank's updated KYC procedures are compatible with your onboarding flow.\n\nThe UPI-ATM convergence in the White Label ATM directions is a forward signal: the RBI is treating UPI and card rails as parts of the same system, which means regulatory requirements will increasingly apply to both. Plan for this convergence in your product architecture.",
+ "bull": "The standardised money mule procedures significantly reduce fraud rates in Indian digital payments, building consumer trust and enabling product teams to lower friction in their onboarding and transaction flows.",
+ "bear": "The compliance burden of seven simultaneous directions overwhelms smaller fintech players and partner banks, causing integration delays and potentially forcing some to exit the market.",
+ "unknowns": [
+  "What is the compliance deadline for each of the seven directions?",
+  "How will the money mule procedures interact with existing AML reporting?",
+  "Will the RBI issue implementation guidance or FAQs?"
+ ],
+ "watch": [
+  "Bank and fintech compliance timelines for each direction",
+  "Whether the RBI issues follow-up circulars with implementation details",
+  "Impact on account-opening friction and false-positive rates in mule detection"
+ ],
+ "deeper": [
+  {
+   "label": "RBI Master Directions portal",
+   "note": "Full text of all seven directions",
+   "url": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13014"
+  },
+  {
+   "label": "India Fintech Risk Atlas alert",
+   "note": "Automated detection of the new publications with links",
+   "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/29"
+  },
+  {
+   "label": "RBI money mule SOP guidance",
+   "note": "Earlier framework for mule account handling",
+   "url": "https://www.cashfree.com/blog/rbi-mule-account-rules/"
+  }
+ ]
+}

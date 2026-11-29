@@ -1,0 +1,48 @@
+{
+ "tldr": "OpenAI filed a countersuit against Apple in California court, alleging Apple stole trade secrets through a former employee and coerced shared suppliers. The case escalates a legal battle that began when Apple sued OpenAI in July over its hardware push.",
+ "context": "Apple sued OpenAI in July 2026, alleging that former Apple employees brought trade secrets when they joined OpenAI's hardware division. OpenAI responded publicly in August by publishing internal communications it said showed Apple's claims were baseless.\n\nThe countersuit filed on November 27 goes further: OpenAI alleges that Apple took trade secrets from an OpenAI employee who was later hired by Apple, and that Apple pressured suppliers who work with both companies to favour Apple's interests. The supplier coercion allegation is a new dimension — it suggests the dispute extends beyond individual employees to the broader supply chain.\n\nThe case is being watched closely because both companies are investing heavily in AI hardware: OpenAI is developing custom chips and consumer devices, while Apple is building out its on-device AI capabilities. The outcome could set precedents for employee mobility and supplier relationships across the AI industry.\n\nThe Information reported the filing date as Friday November 27, with broader coverage on November 28.",
+ "numbers": [
+  {
+   "v": "Jul 2026",
+   "k": "Apple's original lawsuit filed"
+  },
+  {
+   "v": "Nov 27",
+   "k": "OpenAI countersuit filed"
+  },
+  {
+   "v": "2",
+   "k": "Cross-claims now active in the case"
+  }
+ ],
+ "whyPM": "This case is a proxy war over the AI hardware layer, and the outcome will affect how the entire industry manages talent and supplier relationships. If your product depends on Apple's ecosystem (iOS, App Store, Apple Silicon) or OpenAI's APIs, an escalating legal battle between them creates strategic risk.\n\nThe supplier coercion allegation is the most consequential for product leaders. If courts find that Apple pressured suppliers to cut ties with OpenAI, it could trigger a broader reckoning about exclusivity practices in the AI supply chain. Companies relying on shared suppliers — chip fabricators, component manufacturers, cloud infrastructure — could face pressure to choose sides.\n\nFor now, the practical impact is uncertainty: partnership terms with either company could change as the case progresses. Product teams should avoid deep lock-in with either platform until the legal landscape clarifies.",
+ "bull": "The case settles quickly with both sides agreeing to clear boundaries on employee mobility and supplier relationships, creating industry-standard practices that reduce legal risk for everyone building in AI.",
+ "bear": "The litigation drags on for years, creating a chilling effect on talent mobility between major AI companies and forcing startups to avoid hiring from either Apple or OpenAI to stay out of the crossfire.",
+ "unknowns": [
+  "Which specific trade secrets does each side allege were stolen?",
+  "Which shared suppliers does OpenAI allege Apple pressured?",
+  "Could this case lead to antitrust scrutiny of either company's supplier practices?"
+ ],
+ "watch": [
+  "Court rulings on preliminary motions in Q1 2027",
+  "Whether other AI companies file amicus briefs",
+  "Impact on hiring patterns between Apple and OpenAI"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch: OpenAI's countersuit details",
+   "note": "Coverage of the countersuit filing and allegations",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+   "label": "The Decoder coverage",
+   "note": "Analysis of both sides' claims",
+   "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+  },
+  {
+   "label": "Original Apple lawsuit (July 2026)",
+   "note": "Background on the initial trade secret claims",
+   "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/"
+  }
+ ]
+}
