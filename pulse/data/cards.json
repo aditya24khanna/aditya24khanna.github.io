@@ -1,5 +1,301 @@
 [
  {
+  "id": "ai-20261129-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261129-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "adobe-black-friday-2026-ai-traffic-doubles-13b-record",
+  "headline": "Black Friday 2026: AI-referred shopping traffic doubles, hits $13.1B",
+  "what": "Adobe Analytics reports US online spending hit a record $13.1 billion on Black Friday 2026, up 11.1% year-over-year. AI-referred traffic to retail sites doubled compared to last year, and AI-referred visits converted 68% better than non-AI traffic, up from a 38% gap in 2025.",
+  "why": "Agent-driven commerce is no longer theoretical. A 68% conversion premium means AI shopping agents are matching intent to product better than organic browsing. Product leaders building in e-commerce need to optimise for agent-readable catalogues and machine-friendly checkout flows, or risk losing this high-converting channel to competitors.",
+  "tryThis": {
+   "text": "Audit your checkout and product-detail pages for agent readability: structured data, clean pricing APIs, and Web Bot Auth headers."
+  },
+  "trend": {
+   "id": "agent-commerce",
+   "label": "AgentCommerce"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Adobe Analytics data",
+   "reason": "Adobe Analytics tracks over 1 trillion visits to US retail sites; this is first-party measurement data released publicly."
+  },
+  "sources": [
+   {
+    "title": "AI News Nov 29 2026 - AI Infrastructure and Model Efficiency",
+    "outlet": "Rio Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+   },
+   {
+    "title": "Agentic AI turned a corner on Black Friday",
+    "outlet": "PaymentsJournal",
+    "url": "https://www.paymentsjournal.com/agentic-ai-turned-a-corner-on-black-friday/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261129-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261129-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "us-anti-distillation-zhipuai-glm55-moonshot-delayed-nov-2026",
+  "headline": "Anti-distillation crackdown delays ZhipuAI and Moonshot’s next frontier models",
+  "what": "Reuters reports ZhipuAI has postponed its ~3-trillion-parameter GLM-5.5 past its November target, partly because of stronger anti-distillation safeguards. Moonshot AI’s Kimi K4 could slip to mid-2027. A US Commerce rule effective Nov 19 now requires licences for Chinese firms using large amounts of advanced US-chip computing in overseas data centres.",
+  "why": "If the two largest independent Chinese AI labs are slowing releases, it widens the window for Western frontier models in regulated markets. Product leaders in global businesses should factor in that Chinese model alternatives may lag, while also watching for supply-chain effects on chip availability and cloud pricing.",
+  "tryThis": {
+   "text": "Review your model supply chain: if any fallback or cost-optimised model comes from a Chinese lab, check whether its next version timeline has shifted."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AIExportControls"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Reuters sources",
+   "reason": "Reuters cites unnamed sources close to both labs; neither ZhipuAI nor Moonshot confirmed or denied the delays."
+  },
+  "sources": [
+   {
+    "title": "AI Brief - November 29, 2026",
+    "outlet": "Sam on AI",
+    "url": "https://samonai.substack.com/p/ai-brief-november-29-2026"
+   },
+   {
+    "title": "China taps US AI models to train homegrown rivals as chip curbs bite",
+    "outlet": "Khaleejtimes / Reuters",
+    "url": "https://www.khaleejtimes.com/business/china-taps-us-ai-models-to-train-homegrown-rivals-as-chip-curbs-bite"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261129-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261129-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "german-courts-ai-lawsuits-filing-fee-proposal-nov-2026",
+  "headline": "German courts drowning in AI-generated filings; Hesse proposes €15 fee",
+  "what": "Berlin’s state social court reports a 28% rise in cases this year, with judges identifying AI-generated filings by tone and length. Potsdam received an 800-page AI complaint. North Rhine-Westphalia’s urgent proceedings jumped from 1,400 to 3,600. Hesse’s justice minister has proposed a €15 filing fee for urgent complaints to stem the tide.",
+  "why": "AI-generated legal filings are the first real-world stress test of AI agents interacting with government systems at scale. For product leaders, this is a preview of what happens when agents flood any intake system—customer support, regulatory submissions, procurement portals. Designing rate limits, authentication, and quality gates now matters more than ever.",
+  "tryThis": {
+   "text": "If your product has any public intake form or API, model what happens when submission volume jumps 3x overnight from AI-generated inputs, and design throttling accordingly."
+  },
+  "trend": {
+   "id": "ai-legal-friction",
+   "label": "AILegalFriction"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · DW reporting, court data",
+   "reason": "DW (Deutsche Welle) report with named courts, specific figures from court presidents, and a named minister proposing legislation."
+  },
+  "sources": [
+   {
+    "title": "AI News - Nov 29, 2026",
+    "outlet": "Rio Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+   },
+   {
+    "title": "AI-Generated Legal Advice Overwhelms Bavarian Social Courts",
+    "outlet": "OECD AI Incidents",
+    "url": "https://oecd.ai/en/incidents/2026-08-06-fd26"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261129-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261129-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "ant-group-lingsante-31-flash-medical-ai-open-source-nov-2026",
+  "headline": "Ant Group open-sources LingSante-3.1-flash: 560B-param medical AI under MIT",
+  "what": "Ant Group released LingSante-3.1-flash, a 560-billion-parameter mixture-of-experts medical AI model with 25 billion active parameters per token, 512 routed experts, and a 1-million-token context window under the MIT licence. It reportedly leads open models on the InclusionMed evaluation and scores 65.72 on HealthBench Professional.",
+  "why": "An MIT-licensed medical model at this scale lowers the barrier for health-tech startups and hospitals to build clinical-reasoning tools without relying on closed APIs. Product leaders in regulated health-tech should evaluate whether this model’s long context and tool-use capabilities fit their compliance and accuracy requirements.",
+  "tryThis": {
+   "text": "If you’re building a health-AI feature, download LingSante-3.1-flash and benchmark it against your internal clinical-reasoning test suite before your next planning cycle."
+  },
+  "trend": {
+   "id": "open-weight-medical-ai",
+   "label": "OpenWeightMedicalAI"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · model card claims",
+   "reason": "Scores are from the model card as reported by MarketTech Post; independent benchmarking has not yet been published."
+  },
+  "sources": [
+   {
+    "title": "AI News - Nov 29, 2026",
+    "outlet": "Rio Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+   },
+   {
+    "title": "Ling Sante healthcare model",
+    "outlet": "MindStudio",
+    "url": "https://www.mindstudio.ai/blog/ling-sante-healthcare-model/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261129-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261129-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "payhawk-280m-series-c-2b-valuation-goldman-nov-2026",
+  "headline": "Payhawk raises $280M Series C at $2B, doubles its 2022 valuation",
+  "what": "Bulgarian expense-management fintech Payhawk closed a $280 million Series C led by Goldman Sachs, reaching a $2 billion valuation—double its 2022 unicorn price. The company is positioning itself as a finance-operations platform for the AI era. Co-founder and CFO Konstantin Dzhengozov plans to depart.",
+  "why": "A 2x valuation jump in a category most VCs wrote off as crowded signals that spend-management platforms are becoming the data layer for AI-driven finance operations. The CFO exit is worth watching—leadership transitions during growth rounds can slow execution.",
+  "tryThis": {
+   "text": "If you compete with or integrate into expense platforms, study how Payhawk is framing AI-era finance OS—their pitch deck narrative may preview where enterprise buyers are headed."
+  },
+  "trend": {
+   "id": "fintech-megarounds",
+   "label": "FintechMegarounds"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · company announcement",
+   "reason": "Payhawk published the round on its blog with the valuation, investor names, and amount confirmed."
+  },
+  "sources": [
+   {
+    "title": "Payhawk raises $280M at a $2B valuation",
+    "outlet": "Payhawk Blog",
+    "url": "https://payhawk.com/blog/payhawk-series-c-280m-funding"
+   },
+   {
+    "title": "Month in FinTech November 2026",
+    "outlet": "Shattered",
+    "url": "https://shattered.io/month-in-fintech-november-payhawk-2-billion-roojai-35-million-chatgpt-wallet-nov-29/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261129-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261129-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "india-weekly-funding-104m-finnable-44m-series-c-nov-2026",
+  "headline": "India startups raise $104M in a week, up 47%—Finnable leads at $44M",
+  "what": "Indian startups raised $104.4 million across 10 equity rounds in the week ending Nov 26, a 47% jump over the prior week. Finnable, a Bengaluru-based personal-loans platform, led with a $43.8 million Series C from BharatValueFund and TVS Capital. Other notable rounds: SatSure ($17.7M Series B, satellite analytics), Green Aero Propulsion ($14M Series A, defence turbines), and Vegapay ($10M Series A, B2B fintech).",
+  "why": "Early-stage deals dominated at 51% of the total, suggesting capital is flowing into new ventures rather than propping up late-stage valuations. Finnable’s raise shows lender-tech in India still attracts growth capital despite tightening RBI scrutiny. The mix of deep-tech (satellite, defence) alongside fintech signals a broadening of India’s startup base.",
+  "tryThis": {
+   "text": "Track India’s weekly funding data for three consecutive up-weeks before concluding the funding winter is over—one week’s jump can be noisy."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Entrepreneur India tracker",
+   "reason": "Entrepreneur India weekly tracker with named companies, amounts, and investor details cross-checked against Entrackr and Moneycontrol."
+  },
+  "sources": [
+   {
+    "title": "Weekly Funding Roundup: Indian Startups Raise USD 104 Mn",
+    "outlet": "Entrepreneur India",
+    "url": "https://india.entrepreneur.com/business-news/weekly-funding-roundup-indian-startups-raise-usd-104-mn-as-funding-jumps-46-85"
+   },
+   {
+    "title": "Funding and acquisitions in Indian startup this week Nov 24-29",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/report/weekly-funding-report/funding-and-acquisitions-in-indian-startup-this-week-nov-24-nov-29-10822632"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261129-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261129-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "openai-chatgpt-wallet-amex-visa-mastercard-agent-payments-nov-2026",
+  "headline": "ChatGPT Wallet goes live: agents pay with tokenised cards, no details shared",
+  "what": "OpenAI launched ChatGPT Wallet, letting AI agents make purchases on behalf of users. Users add a card once and approve each purchase with biometric checks (Face ID or fingerprint). Payment networks issue a token—the agent and merchant never see the real card number. Built with American Express, Chase, Mastercard, and Visa, plus risk partners Forter, Riskified, Sardine, and Signifyd. Currently limited to US-based Pro subscribers.",
+  "why": "This is the first production-grade agent payment rail from a major AI lab. Card tokenisation solves the trust problem—agents transact without holding credentials. For fintech product leaders, the architecture (per-purchase biometric approval, token-based rails, Web Bot Auth for merchant acceptance) sets a template every agent-commerce product will be measured against.",
+  "tryThis": {
+   "text": "Read OpenAI’s Commerce Partner Playbook at developers.openai.com/commerce and assess whether your payment acceptance stack supports Web Bot Auth and agent-initiated token payments."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · OpenAI official launch",
+   "reason": "Published on openai.com with named payment-network partners and live rollout to Pro subscribers."
+  },
+  "sources": [
+   {
+    "title": "Introducing ChatGPT Wallet",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+   },
+   {
+    "title": "OpenAI debuts ChatGPT Wallet for agentic commerce",
+    "outlet": "FinTech Futures",
+    "url": "https://www.fintechfutures.com/digital-payments/openai-chatgpt-wallet-launch"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261129-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261129-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-11-29T12:47:47Z",
+  "dedupeKey": "fca-agentic-ai-guidance-authorisation-nov-2026",
+  "headline": "UK FCA: tech firms running financial AI agents may need authorisation",
+  "what": "The UK Financial Conduct Authority updated its guidance to address agentic AI in financial services. Banks must prepare for AI agents acting on behalf of customers, whether or not they build their own. Tech firms that give financial advice, promote products, or initiate payments through agents may need FCA authorisation—a significant expansion of the regulatory perimeter.",
+  "why": "This is the first major regulator to explicitly say that non-bank tech firms operating financial AI agents could fall under licensing requirements. For fintech product leaders, it means agent features that touch advice, promotion, or payment initiation in the UK may trigger compliance obligations that weren’t there for traditional chatbots.",
+  "tryThis": {
+   "text": "Map every AI-agent feature in your UK-facing product against the FCA’s three triggers—advice, promotion, payment initiation—and flag any that could require authorisation."
+  },
+  "trend": {
+   "id": "agent-regulation",
+   "label": "AgentRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · FCA guidance",
+   "reason": "Based on published FCA guidance and analysis by Freshfields, Pinsent Masons, and Linklaters, with named regulatory references."
+  },
+  "sources": [
+   {
+    "title": "The Week in Review - Behind Fintech",
+    "outlet": "Panagiotis Kriaris / Substack",
+    "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-767"
+   },
+   {
+    "title": "FCA publishes AI good and poor practice for financial firms",
+    "outlet": "The Paypers",
+    "url": "https://thepaypers.com/regulations/news/fca-publishes-ai-good-and-poor-practice-for-financial-firms"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261128-am-01",
   "topic": "ai",
   "batch": "ai-20261128-am",

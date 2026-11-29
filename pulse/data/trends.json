@@ -128,17 +128,18 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-11-28T12:49:49Z",
-  "summary": "AI agents making payments on behalf of consumers, with payment processors and regulators building the rails",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "AI agents entering payment rails with tokenised card infrastructure",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
    "fintech-20261127-am-02",
    "fintech-20261127-pm-02",
    "startups-20261128-pm-01",
-   "fintech-20261128-pm-01"
+   "fintech-20261128-pm-01",
+   "fintech-20261129-pm-01"
   ]
  },
  {
@@ -267,27 +268,29 @@
   "topic": "ai",
   "label": "Agent commerce",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "AI agents are starting to shop on behalf of users, and platforms are split on whether to welcome or block them. Amazon vs Meta's Muse and retailer openness vs walled gardens define the early battle lines.",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "AI shopping agents driving measurable e-commerce conversion premiums",
   "cardIds": [
    "ai-20261126-pm-02",
-   "startups-20261128-am-01"
+   "startups-20261128-am-01",
+   "ai-20261129-pm-01"
   ]
  },
  {
   "id": "ai-export-controls",
   "topic": "ai",
   "label": "AI export controls",
-  "status": "new",
-  "mentions": 2,
+  "status": "rising",
+  "mentions": 3,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "US chip export rules are freezing data centre financing in Southeast Asia. Banks are walking away from loans, and the AI infrastructure buildout in the region is stalling.",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "US chip export and anti-distillation rules slowing Chinese AI model development",
   "cardIds": [
    "ai-20261126-pm-03",
-   "ai-20261127-pm-03"
+   "ai-20261127-pm-03",
+   "ai-20261129-pm-02"
   ]
  },
  {
@@ -464,13 +467,14 @@
   "id": "india-startup-ecosystem",
   "topic": "startups",
   "label": "India startup ecosystem",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "Indian startups are testing alternative models — zero-commission marketplaces, open-source protocols — while navigating a funding environment that favours AI and global scale over domestic plays.",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "Indian startup funding and ecosystem developments across sectors",
   "cardIds": [
-   "startups-20261128-am-02"
+   "startups-20261128-am-02",
+   "startups-20261129-pm-02"
   ]
  },
  {
@@ -552,13 +556,14 @@
   "id": "open-weight-medical-ai",
   "topic": "ai",
   "label": "OpenWeightMedicalAI",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-11-29T02:50:00Z",
-  "summary": "Open-weight medical AI models are reaching clinical capability thresholds. Ant Group's 560B MoE model with MIT licence and 1M-token context could make self-hosted medical AI viable for health-tech startups.",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "Open-weight medical AI models gaining scale and permissive licensing",
   "cardIds": [
-   "ai-20261129-am-03"
+   "ai-20261129-am-03",
+   "ai-20261129-pm-04"
   ]
  },
  {
@@ -586,5 +591,41 @@
   "cardIds": [
    "fintech-20261129-am-02"
   ]
+ },
+ {
+  "id": "ai-legal-friction",
+  "label": "AILegalFriction",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "cardIds": [
+   "ai-20261129-pm-03"
+  ],
+  "summary": "AI-generated content overwhelming legal and government intake systems"
+ },
+ {
+  "id": "fintech-megarounds",
+  "label": "FintechMegarounds",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "cardIds": [
+   "startups-20261129-pm-01"
+  ],
+  "summary": "Large late-stage fintech rounds signalling renewed investor confidence"
+ },
+ {
+  "id": "agent-regulation",
+  "label": "AgentRegulation",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "cardIds": [
+   "fintech-20261129-pm-02"
+  ],
+  "summary": "Financial regulators creating frameworks specifically for AI agents"
  }
 ]

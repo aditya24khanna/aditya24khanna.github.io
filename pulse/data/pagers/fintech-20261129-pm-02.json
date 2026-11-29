@@ -1,0 +1,39 @@
+{
+ "tldr": "The UK FCA updated its guidance to cover agentic AI in financial services. Tech firms giving financial advice, promoting products, or initiating payments through AI agents may need FCA authorisation—a significant regulatory-perimeter expansion.",
+ "context": "The Financial Conduct Authority’s updated guidance, analysed by multiple law firms including Freshfields, Pinsent Masons, and Linklaters, represents the first major regulatory framework explicitly addressing AI agents in financial services.\n\nThe guidance identifies three triggers for potential FCA authorisation: giving financial advice through agents, promoting financial products through agents, and initiating payments through agents. Any tech firm whose AI agent performs these functions—even if the firm itself is not a bank or financial institution—may fall within the FCA’s regulatory perimeter.\n\nThis is a significant expansion. Traditional chatbots that answer FAQs or route customers to human advisors were generally outside the perimeter. AI agents that compare products, recommend actions, or execute payments cross the line.\n\nThe FCA’s approach also requires banks to prepare for agents acting on behalf of their customers, whether or not the bank built the agent. This means banks need policies for authenticating agent-initiated requests, managing liability for agent errors, and monitoring agent behaviour on their platforms.\n\nThe UK’s CMA and ICO separately secured commitments from Meta regarding its Muse shopping agent before its UK launch, showing that existing consumer, privacy, and competition authorities are already being applied to AI agents.\n\nFreshfields noted that the FCA’s guidance builds on the Mills Review, which examined AI in retail financial services and recommended that the FCA take an active role in governing agentic finance.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "FCA authorisation triggers (advice, promotion, payment)"
+  },
+  {
+   "v": "3",
+   "k": "UK regulators acting on agents (FCA, CMA, ICO)"
+  }
+ ],
+ "whyPM": "This is the regulatory template other jurisdictions will study. For fintech PMs with UK-facing products, the three triggers—advice, promotion, payment initiation—are specific enough to audit against. If your AI agent compares loan rates and recommends one, that’s advice. If it surfaces a credit card offer, that’s promotion. If it initiates a payment, that’s payment initiation.\n\nThe requirement for banks to prepare for third-party agents is equally important. It means banks can’t just ignore external AI agents—they need authentication, liability, and monitoring frameworks. PMs at banks should start designing agent-acceptance policies now.\n\nThe Meta Muse precedent shows the CMA and ICO won’t wait for new legislation—they’ll use existing consumer and privacy powers. That means agent features could face regulatory scrutiny faster than many teams expect.",
+ "bull": "Clear regulatory guidelines accelerate responsible adoption. Fintechs that secure FCA authorisation early for agent features build a competitive moat. The UK becomes the reference market for agentic financial regulation globally.",
+ "bear": "Authorisation requirements slow innovation as fintechs face months-long approval processes. Tech firms route agent features through non-UK markets to avoid FCA scrutiny. Banks use the guidance to block third-party agents from their platforms entirely.",
+ "unknowns": [
+  "What is the FCA’s expected timeline for formal rulemaking vs current guidance?",
+  "Will the FCA create a new authorisation category or extend existing ones?",
+  "How will cross-border enforcement work for agents operating across jurisdictions?"
+ ],
+ "watch": [
+  "FCA formal consultation on agentic AI rules (expected 2027)",
+  "Other regulators (MAS, BaFin, US OCC) issuing similar guidance",
+  "First FCA enforcement action against an unauthorised financial AI agent"
+ ],
+ "deeper": [
+  {
+   "label": "Freshfields: AI in financial services—FCA guidance and agentic finance",
+   "note": "Legal analysis of the FCA’s approach",
+   "url": "https://www.freshfields.com/our-thinking/briefings/2026/10/ai-in-financial-services-fca-good-and-poor-practice-and-the-road-to-agentic-finance"
+  },
+  {
+   "label": "Pinsent Masons: What new rules for agentic AI payments look like",
+   "note": "Detailed regulatory walkthrough",
+   "url": "https://www.pinsentmasons.com/en-gb/out-law/analysis/what-new-rules-agentic-ai-payments-look-like"
+  }
+ ]
+}

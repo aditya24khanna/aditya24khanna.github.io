@@ -1,0 +1,51 @@
+{
+ "tldr": "Adobe Analytics reports Black Friday 2026 hit $13.1 billion in US online spending, up 11.1% YoY. AI-referred traffic doubled year-over-year and converted 68% better than non-AI traffic, up from a 38% gap last year.",
+ "context": "Adobe Analytics tracks over a trillion visits to US retail sites annually, making it the most comprehensive real-time measure of e-commerce activity. Black Friday 2026 set a new single-day spending record.\n\nThe AI shopping traffic data builds on a trend Adobe first highlighted in late 2025, when AI-referred visits were growing but still a tiny share of total traffic. The doubling in one year suggests AI shopping agents—from ChatGPT, Meta Muse, Google Shopping, and others—are reaching mainstream consumer adoption.\n\nThe 68% conversion premium is the most commercially significant number. It suggests AI agents are not just driving traffic but driving qualified, high-intent traffic. This aligns with how agents work: they compare options before clicking through, so by the time a user lands on a retailer’s site via an agent, the purchase decision is largely made.\n\nThe total holiday season is forecast to reach $275.1 billion, up 6.7% YoY. If AI-referred traffic continues doubling, it could represent a material share of holiday e-commerce within two years.\n\nRetailers who optimised for agent readability—structured product data, clean pricing APIs, and Web Bot Auth headers—likely captured a disproportionate share of this high-converting channel.",
+ "numbers": [
+  {
+   "v": "$13.1B",
+   "k": "Black Friday 2026 online spend"
+  },
+  {
+   "v": "11.1%",
+   "k": "YoY spending growth"
+  },
+  {
+   "v": "2x",
+   "k": "AI-referred traffic growth YoY"
+  },
+  {
+   "v": "68%",
+   "k": "AI conversion premium vs non-AI"
+  },
+  {
+   "v": "$275.1B",
+   "k": "Adobe’s full holiday season forecast"
+  }
+ ],
+ "whyPM": "For product leaders in e-commerce and consumer tech, this data settles the debate about whether AI shopping agents matter commercially. A 68% conversion premium is enormous—it means every dollar spent acquiring AI-referred traffic is worth nearly $1.68 compared to organic.\n\nThe implication is clear: product catalogues need to be agent-readable. That means structured data (schema.org markup), machine-friendly pricing APIs, and accepting Web Bot Auth headers so legitimate agents aren’t blocked by bot-detection systems. If your checkout funnel breaks for headless agents, you’re leaving money on the table.\n\nThis also signals a shift in acquisition channels. If AI agents become a top-five traffic source, marketing teams will need to optimise for LLM training data and agent tool integrations, not just SEO and paid ads.",
+ "bull": "AI-referred traffic triples again next year, becoming a top-three e-commerce acquisition channel. Retailers who build agent-first checkout capture disproportionate share and reduce customer acquisition costs by 30-40%.",
+ "bear": "Conversion premium declines as AI agents drive more casual browsing traffic alongside high-intent purchases. Retailers invest heavily in agent optimisation but find ROI harder to measure than traditional paid channels.",
+ "unknowns": [
+  "What share of total traffic is AI-referred (Adobe gave the growth rate but not the absolute percentage)?",
+  "Which AI agents are driving the most traffic—ChatGPT, Google, Meta Muse, or others?",
+  "How does the conversion premium vary by product category?"
+ ],
+ "watch": [
+  "Adobe’s Cyber Monday and full holiday season data for sustained AI traffic trends",
+  "Retailer earnings calls mentioning AI-referred traffic as a KPI",
+  "OpenAI Commerce Partner adoption numbers post-ChatGPT Wallet launch"
+ ],
+ "deeper": [
+  {
+   "label": "Adobe 2026 Holiday Shopping Forecast",
+   "note": "Full season forecast and methodology",
+   "url": "https://business.adobe.com/resources/holiday-shopping-report"
+  },
+  {
+   "label": "PaymentsJournal: Agentic AI turned a corner on Black Friday",
+   "note": "Analysis of agent commerce trends",
+   "url": "https://www.paymentsjournal.com/agentic-ai-turned-a-corner-on-black-friday/"
+  }
+ ]
+}

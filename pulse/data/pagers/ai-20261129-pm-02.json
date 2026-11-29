@@ -1,0 +1,47 @@
+{
+ "tldr": "ZhipuAI’s ~3-trillion-parameter GLM-5.5 missed its November launch target, partly due to stronger anti-distillation safeguards. Moonshot AI’s Kimi K4 could slip to mid-2027. A US Commerce rule effective Nov 19 requires licences for Chinese firms using overseas data centres with advanced US chips.",
+ "context": "Reuters reports, citing unnamed sources, that two of China’s largest independent AI labs are facing delays to their next frontier models. ZhipuAI (also known as Z.AI or Zhipu AI) had planned to release GLM-5.5—estimated at around 3 trillion parameters—in November 2026.\n\nThe delays are attributed to two reinforcing pressures. First, US AI labs including Anthropic have deployed stronger anti-distillation safeguards. Anthropic disclosed in September that it detected nearly 200 million API exchanges linked to suspected distillation activity. These safeguards make it harder for Chinese labs to train on outputs from Western frontier models.\n\nSecond, a US Commerce Department rule that took effect November 19 now requires licences for Chinese companies using large amounts of advanced US-chip computing capacity in overseas data centres. This closes a loophole where Chinese labs could rent GPU capacity in Southeast Asia or the Middle East to circumvent direct chip-export restrictions.\n\nNeither ZhipuAI nor Moonshot AI responded to Reuters’ requests for comment. The combined effect could widen the capability gap between Western and Chinese frontier models in 2027.\n\nThis builds on earlier export controls that restricted direct chip sales to China, but extends the enforcement to computing services, making it harder to work around the hardware restrictions.",
+ "numbers": [
+  {
+   "v": "~3T",
+   "k": "GLM-5.5 estimated parameters"
+  },
+  {
+   "v": "200M",
+   "k": "Suspected distillation exchanges (Anthropic, Sept)"
+  },
+  {
+   "v": "Nov 19",
+   "k": "US Commerce overseas DC rule effective date"
+  },
+  {
+   "v": "Mid-2027",
+   "k": "Possible Kimi K4 launch (slipped)"
+  }
+ ],
+ "whyPM": "For product leaders evaluating model supply chains, this matters in two ways. First, if your fallback or cost-optimised model comes from a Chinese lab, its next-version timeline may have shifted materially. Plan accordingly.\n\nSecond, the anti-distillation crackdown signals that Western AI labs are treating their model outputs as proprietary assets more aggressively. This could eventually affect how any company—not just Chinese labs—uses model outputs for training or fine-tuning. Product teams should ensure their model-training pipelines have clear provenance documentation.",
+ "bull": "Chinese labs find alternative training approaches that don’t rely on distillation, but the delays give Western frontier models 6-12 months of additional lead time in regulated markets like healthcare and finance.",
+ "bear": "Export controls push Chinese AI development underground, making it harder to monitor capabilities and safety practices. Labs route through third countries, creating a fragmented and less transparent global AI ecosystem.",
+ "unknowns": [
+  "How much of ZhipuAI’s training relied on distillation vs original data?",
+  "Will the Commerce rule be enforced consistently across jurisdictions?",
+  "Are other Chinese labs (Baidu, ByteDance) similarly affected?"
+ ],
+ "watch": [
+  "ZhipuAI and Moonshot official release announcements or revised timelines",
+  "US Commerce Department enforcement actions under the new overseas DC rule",
+  "Anthropic, OpenAI, and Google reports on distillation detection volumes"
+ ],
+ "deeper": [
+  {
+   "label": "Reuters: China taps US AI models as chip curbs bite",
+   "note": "Original Reuters reporting on the delays",
+   "url": "https://www.khaleejtimes.com/business/china-taps-us-ai-models-to-train-homegrown-rivals-as-chip-curbs-bite"
+  },
+  {
+   "label": "Sam on AI Brief - November 29, 2026",
+   "note": "Newsletter summary with additional context",
+   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026"
+  }
+ ]
+}

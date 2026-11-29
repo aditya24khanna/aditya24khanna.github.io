@@ -1,0 +1,51 @@
+{
+ "tldr": "OpenAI launched ChatGPT Wallet, letting AI agents make purchases with tokenised cards. Users approve each purchase with biometric checks. Built with Amex, Chase, Mastercard, and Visa. Currently US-only for Pro subscribers.",
+ "context": "ChatGPT Wallet, launched November 13 and rolling out through OpenAI’s dots agent platform, is the first production agent-payment system from a major AI lab. The architecture is built around card tokenisation: when a user approves a purchase, the payment network issues a token that substitutes for the real card number, security code, and expiry date. Neither the AI agent nor the merchant sees the actual card details.\n\nThe approval flow requires biometric authentication (Face ID or fingerprint) for every purchase. Users add a card once, then review items, total, and selected card before each transaction. Each approval creates an authorisation record.\n\nPayment network partners include American Express, Chase, Mastercard, and Visa. Risk and fraud detection is handled by Forter, Riskified, Sardine, and Signifyd. Payment processing goes through Adyen, Checkout.com, and Stripe.\n\nFor merchants, OpenAI published a Commerce Partner Playbook. Key steps: claim the business in ChatGPT, configure Web Bot Auth (so agent traffic isn’t blocked by bot detection), and work with payment/risk providers to reduce false declines.\n\nOpenAI says a future version will support delegated purchases with spending caps, category limits, and time-period restrictions—essentially giving agents a managed budget.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "Payment network partners"
+  },
+  {
+   "v": "4",
+   "k": "Risk/fraud detection partners"
+  },
+  {
+   "v": "3",
+   "k": "Payment processors (Adyen, Checkout.com, Stripe)"
+  },
+  {
+   "v": "US-only",
+   "k": "Current availability"
+  },
+  {
+   "v": "Pro",
+   "k": "Subscriber tier required"
+  }
+ ],
+ "whyPM": "This sets the reference architecture for agent payments. Every fintech product leader building agent commerce will be measured against this design: per-purchase biometric approval, tokenised rails, and Web Bot Auth for merchant acceptance.\n\nThe risk-partner stack (Forter, Riskified, Sardine, Signifyd) suggests OpenAI expects agent transactions to trigger existing fraud-detection systems at higher rates than human transactions. If your fraud model wasn’t trained on agent-initiated payments, false-decline rates could spike.\n\nThe delegated-purchase roadmap (spending caps, categories, time limits) previews a world where consumers give agents a budget and step away. That’s a fundamentally different UX from today’s per-click approval, and it will require new compliance frameworks.",
+ "bull": "Merchants adopt Web Bot Auth quickly, agent-initiated payments become 5-10% of e-commerce within 18 months, and the per-purchase approval model builds consumer trust faster than expected.",
+ "bear": "Consumer adoption stays niche because per-purchase biometric approval is too much friction for everyday purchases. Merchants hesitate on Web Bot Auth due to fraud concerns. Regulators in the EU and UK block the model pending agentic-payment-specific rules.",
+ "unknowns": [
+  "What is the per-transaction cost structure for merchants?",
+  "When will it expand beyond US Pro subscribers?",
+  "How will chargebacks and disputes work for agent-initiated purchases?"
+ ],
+ "watch": [
+  "Merchant adoption of Web Bot Auth and Commerce Partner Playbook",
+  "OpenAI’s delegated-purchase feature launch timeline",
+  "Google and Anthropic’s competitive responses in agent payments"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI: Introducing ChatGPT Wallet",
+   "note": "Official launch post with full architecture details",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+  },
+  {
+   "label": "FinTech Futures: OpenAI debuts ChatGPT Wallet",
+   "note": "Industry analysis of the launch",
+   "url": "https://www.fintechfutures.com/digital-payments/openai-chatgpt-wallet-launch"
+  }
+ ]
+}

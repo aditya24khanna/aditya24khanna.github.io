@@ -1,0 +1,51 @@
+{
+ "tldr": "Ant Group released LingSante-3.1-flash, a 560-billion-parameter mixture-of-experts medical AI model with 25B active parameters per token, 1M-token context, and an MIT licence. It reportedly leads open models on InclusionMed and scores 65.72 on HealthBench Professional.",
+ "context": "Ant Group, the fintech arm of Alibaba, has open-sourced what it calls the largest open-weight medical AI model. LingSante-3.1-flash uses a mixture-of-experts architecture with 512 routed experts, activating 25 billion parameters per token from a total of 560 billion.\n\nThe model’s 1-million-token context window is designed for clinical reasoning over long patient records. The MIT licence means any company or institution can use, modify, and commercialise it without restrictions.\n\nAnt Group previously released LingSante 3.0 and the financial variant Ling 3.0 flash Fin (open-sourced in September 2026). The healthcare app AQ, built on this model family, reportedly reached 150 million users.\n\nThe InclusionMed benchmark tests clinical knowledge across specialities, while HealthBench Professional evaluates diagnostic reasoning. The reported scores are from the model card and have not been independently verified by third parties.\n\nThis release competes with Google’s Med-PaLM lineage and Microsoft’s healthcare models, but its open-weight nature and permissive licence give it a different market position: institutions can run it on-premise with full data sovereignty.",
+ "numbers": [
+  {
+   "v": "560B",
+   "k": "Total parameters"
+  },
+  {
+   "v": "25B",
+   "k": "Active parameters per token"
+  },
+  {
+   "v": "512",
+   "k": "Routed experts (MoE)"
+  },
+  {
+   "v": "1M",
+   "k": "Context window (tokens)"
+  },
+  {
+   "v": "65.72",
+   "k": "HealthBench Professional score"
+  }
+ ],
+ "whyPM": "For product leaders in health-tech, this model’s MIT licence and on-premise capability solve a key barrier: data sovereignty. Healthcare data can’t always leave a hospital’s network, and closed API models create compliance headaches in many jurisdictions.\n\nThe MoE architecture is also commercially interesting—25B active parameters means inference costs are closer to a 25B model than a 560B one, making it potentially affordable for mid-sized health-tech companies to deploy.",
+ "bull": "Independent benchmarks confirm the model card’s claims, and health-tech startups adopt it widely for clinical-reasoning features, creating an open-source standard for medical AI.",
+ "bear": "The model underperforms in real-world clinical settings despite strong benchmark scores. Regulatory bodies require additional validation that slows adoption, and hospitals stick with closed models from Google and Microsoft that come with enterprise support.",
+ "unknowns": [
+  "How does it perform on non-Chinese clinical data and medical terminology?",
+  "What compute is required for on-premise deployment?",
+  "Will Ant Group provide enterprise support or is it community-only?"
+ ],
+ "watch": [
+  "Independent benchmark results from academic medical centres",
+  "Adoption by health-tech startups outside China",
+  "Regulatory guidance on open-weight medical AI models"
+ ],
+ "deeper": [
+  {
+   "label": "MindStudio: Ling Sante healthcare model",
+   "note": "Overview and technical details",
+   "url": "https://www.mindstudio.ai/blog/ling-sante-healthcare-model/"
+  },
+  {
+   "label": "Ant Group AQ Health App reaches 150M users",
+   "note": "Context on Ant’s health AI ecosystem",
+   "url": "https://secure.businesswire.com/news/home/20260910921103/en/Ant-Groups-AI-Health-App-AQ-Reaches-150-Million-Users-as-It-Expands-AI-powered-Day-to-day-Health-Use-Cases"
+  }
+ ]
+}
