@@ -1,0 +1,47 @@
+{
+ "tldr": "Bengaluru-based FinBox won the GXS Bank challenge at the MAS Global FinTech Hackcelerator 2026 with its Sentinel AI platform that unifies credit and fraud scoring into a single decision. Selected from 195 applications across 52 countries, the win signals growing APAC traction for India's fintech infrastructure companies.",
+ "context": "FinBox's win was announced at the Singapore Fintech Festival by MAS and the Singapore FinTech Association. The challenge, sponsored by GXS Bank, asked for an adaptive risk modelling system that unifies credit and fraud assessment into a continuously learning framework.\n\nFinBox's Sentinel AI platform combines two existing products: DeviceConnect (which captures behavioural signals from the user's device with consent) and bureau data into a single risk decision. The system explains each scoring outcome so the bank's risk team can see which rules and signals drove the result. Post-disbursement, it learns from repayment data and recommends policy updates, testing each one on historical applications before going live.\n\nThe platform includes seven AI agents for tasks like strategy drafting, fraud investigation and early-warning triage, while keeping approval and rejection authority with human risk officers.\n\nFinBox says it already works with lenders in Vietnam, the Philippines and Indonesia, and is expanding into Asia-Pacific, the Middle East, Africa and the US. The prize was INR 57 lakhs per winner, from a field of 16 finalists. Judges included representatives from Citi, JPMorganChase, BNP Paribas, Finastra and 1982 Ventures.",
+ "numbers": [
+  {
+   "v": "195",
+   "k": "Applications across 52 countries"
+  },
+  {
+   "v": "16",
+   "k": "Finalists who pitched at Demo Day"
+  },
+  {
+   "v": "7",
+   "k": "AI risk agents in the platform"
+  },
+  {
+   "v": "INR 57L",
+   "k": "Prize per winner"
+  }
+ ],
+ "whyPM": "The core insight is that running credit and fraud as separate systems creates a blind spot: applications that clear credit checks but are fraudulent slip through, and vice versa. FinBox's unified approach \u2014 scoring both in one pass and explaining the decision \u2014 is what regulators increasingly expect and what modern lending products need.\n\nFor fintech product leaders, the MAS recognition gives FinBox credibility as a vendor in the APAC regulated market. The seven-agent architecture (with human-in-the-loop on decisions) is a template for how agentic AI should work in regulated finance: agents do the analysis, humans approve the action.",
+ "bull": "Unified credit-fraud scoring could significantly reduce false negatives in lending. MAS recognition opens doors across APAC's regulated markets. India's fintech infra companies are becoming global platforms.",
+ "bear": "MAS Hackcelerator winners don't always achieve commercial traction. Device-signal-based risk scoring faces privacy regulation headwinds in some markets. The INR 57L prize is symbolic, not material.",
+ "unknowns": [
+  "Whether GXS Bank will deploy FinBox's platform commercially",
+  "How device-signal collection handles privacy regulations across different APAC markets",
+  "Whether the unified model performs better than separate best-of-breed credit and fraud systems"
+ ],
+ "watch": [
+  "GXS Bank and other SFF-connected banks for FinBox deployment announcements",
+  "RBI's stance on device-signal-based risk scoring for Indian lenders",
+  "Other Hackcelerator winners (Julius Baer and Zurich Insurance challenges) for competing approaches"
+ ],
+ "deeper": [
+  {
+   "label": "FinBox wins MAS Hackcelerator",
+   "note": "Full advertorial with platform details and judge panel",
+   "url": "https://www.tribuneindia.com/news/advertiser-disclaimer/finbox-wins-the-monetary-authority-of-singapores-global-fintech-hackcelerator-2026"
+  },
+  {
+   "label": "MAS FinTech Award Winners",
+   "note": "Official MAS announcement of all winners at SFF 2026",
+   "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-sfa-announce-fintech-award-winners-at-singapore-fintech-festival-2026"
+  }
+ ]
+}

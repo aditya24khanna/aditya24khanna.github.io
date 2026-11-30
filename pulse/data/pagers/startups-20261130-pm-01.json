@@ -1,0 +1,46 @@
+{
+ "tldr": "Stripe completed its acquisition of OpenRouter, the AI model marketplace routing 10T+ tokens/day across 400+ models. The NYT reported the deal at approximately $7.5B, with $1.5B for founders. OpenRouter had raised $113M at $1.3B valuation from Alphabet just months before.",
+ "context": "Stripe announced the deal in August 2026 and confirmed its close on November 10. OpenRouter, founded in 2023, grew into the dominant AI model marketplace by letting developers route queries to hundreds of models \u2014 including open-weight alternatives from DeepSeek and Z.ai \u2014 through a single API.\n\nThe acquisition extends Stripe's year-long push into AI infrastructure. Last year, Stripe acquired Bridge, a stablecoin payments platform, for $1.1B. Stripe itself was valued at close to $160B earlier in 2026.\n\nThe strategic logic is clear: as AI becomes a primary computing paradigm, tokens are replacing API calls as the billable unit. Stripe CEO Patrick Collison said the company is 'building the economic infrastructure for AI' and that together with OpenRouter they'll help businesses 'route their requests intelligently and spend their tokens efficiently.'\n\nThe 5.8\u00d7 markup from OpenRouter's last valuation ($1.3B) to the acquisition price ($7.5B) in under three months underscores how aggressively incumbents are paying for AI infrastructure with real usage.",
+ "numbers": [
+  {
+   "v": "~$7.5B",
+   "k": "Reported deal value"
+  },
+  {
+   "v": "$1.5B",
+   "k": "Founder payout (NYT)"
+  },
+  {
+   "v": "400+",
+   "k": "AI models routed"
+  },
+  {
+   "v": "10T+",
+   "k": "Tokens processed daily"
+  },
+  {
+   "v": "5.8\u00d7",
+   "k": "Markup from last round to acquisition"
+  }
+ ],
+ "whyPM": "This deal reframes what 'payments infrastructure' means in the AI era. Stripe is positioning itself as the settlement layer for AI compute, not just credit card transactions. If you're a product leader using OpenRouter, your routing provider is now also the company processing your customers' payments \u2014 which creates both synergies (unified billing) and concentration risk.\n\nThe broader signal: the middleware layer of AI \u2014 routing, metering, billing \u2014 is where the new platform battles are happening. Azure AI Gateway (also just went GA) is competing for the same layer.",
+ "bull": "Stripe's distribution and billing infrastructure could make OpenRouter the default on-ramp for AI model access, creating a network effect that benefits all developers on the platform.",
+ "bear": "Routing neutrality may erode under Stripe ownership. OpenRouter's popularity among developers using cheap, open-weight models could clash with Stripe's commercial partnerships with frontier labs.",
+ "unknowns": [
+  "Whether Stripe will maintain OpenRouter's model-neutral routing or favor certain providers",
+  "How Stripe will integrate token billing with its existing payment products",
+  "Whether the deal triggers competitive responses from other payment-infrastructure companies"
+ ],
+ "watch": [
+  "OpenRouter ToS changes post-acquisition",
+  "Stripe product announcements around AI billing and token metering",
+  "Whether Stripe bundles OpenRouter access with Stripe Atlas or Stripe Connect"
+ ],
+ "deeper": [
+  {
+   "label": "Stripe-OpenRouter Acquisition Details",
+   "note": "Deal timeline, value and strategic context",
+   "url": "https://dealroom.co/news/145922-stripe-agrees-to-acquire-openrouter/"
+  }
+ ]
+}

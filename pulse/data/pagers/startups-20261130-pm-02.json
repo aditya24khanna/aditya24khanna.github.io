@@ -1,0 +1,46 @@
+{
+ "tldr": "In the first 11 days of November 2026, 13 AI-related acquisitions were announced totaling over $125B in disclosed value. Marvell's $115B Lumentum deal dominates, but the signal is in the breadth: OpenAI, Meta, Salesforce, CrowdStrike and Dropbox all bought AI companies.",
+ "context": "The November M&A wave spans six buyer categories: frontier labs (OpenAI bought Pierre Computer and Odessia), platform companies (Meta bought multi-agent coding app Conductor), enterprise software (Salesforce bought customer-AI firm Cresta for a reported $2.7B; Five9 bought Level AI for $325M), security (CrowdStrike bought Fiddler for ~$400M and Dreadnode for ~$95M), cloud/infrastructure (Dropbox bought Tigris Data for a reported $350M), and hardware (Marvell's $115B all-stock deal for Lumentum; Shield AI bought Echodyne for $5.3B).\n\nNotably, OpenAI and Meta disclosed no prices for their deals. Salesforce also didn't confirm The Information's $2.7B report on Cresta. This opacity is typical of talent-and-product acquisitions where the value is strategic, not financial.\n\nThe health/wearable space is also active: Oura bought Counsel Health for $625M. At the smaller end, Omen AI bought Aquatic Labs for $16M in the data center cooling space.\n\nExcluded from the 13 but noteworthy: Stripe-OpenRouter (closed Nov 10, no price disclosed); Palo Alto Networks reportedly in talks to buy Clutch Security for $500M.",
+ "numbers": [
+  {
+   "v": "13",
+   "k": "AI deals in first 11 days of Nov"
+  },
+  {
+   "v": "$125B+",
+   "k": "Total disclosed deal value"
+  },
+  {
+   "v": "$2.7B",
+   "k": "Salesforce-Cresta (reported)"
+  },
+  {
+   "v": "3",
+   "k": "Deals with no price disclosed"
+  },
+  {
+   "v": "5",
+   "k": "Software and security buyers"
+  }
+ ],
+ "whyPM": "The velocity of AI M&A tells product leaders two things. First, build-vs-buy has tipped toward buy for most large companies \u2014 if you're building an AI feature that an incumbent wants, expect inbound. Second, the competitive landscape is reshaping weekly: Salesforce plus Cresta means every CRM-adjacent AI startup faces a new built-in competitor; CrowdStrike plus Fiddler and Dreadnode means AI security is consolidating fast.\n\nFor startups, the exit window is exceptionally wide. For product leaders at larger companies, the question is which of these acquisitions will produce integrated features that change your market within two quarters.",
+ "bull": "Consolidation brings capital and distribution to promising AI products. Acquirers are paying premium multiples, validating the market. Integration could accelerate AI adoption across enterprise.",
+ "bear": "Acquired products often stall during integration. Some of these deals may be defensive (buying to prevent competitors from getting the team). The $125B headline is dominated by one hardware deal that isn't pure AI.",
+ "unknowns": [
+  "How quickly acquirers will integrate these products vs. run them standalone",
+  "Whether the M&A pace sustains into December or was a pre-holiday rush",
+  "Which of the undisclosed-price deals were primarily talent acquisitions"
+ ],
+ "watch": [
+  "Product announcements from Salesforce+Cresta and CrowdStrike+Fiddler in the next quarter",
+  "Whether OpenAI makes more acquisitions \u2014 Pierre and Odessia suggest a shopping spree",
+  "Palo Alto Networks-Clutch Security talks for another security-AI deal"
+ ],
+ "deeper": [
+  {
+   "label": "13 AI Deals in November",
+   "note": "Deal-by-deal breakdown with disclosed and reported values",
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/"
+  }
+ ]
+}

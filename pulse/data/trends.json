@@ -47,7 +47,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-21T17:35:00Z",
   "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Since August, AI-assisted results on famous problems have come every few weeks: a better Riemann zeta bound (Aug), a formal proof of Fermat's Last Theorem (Sept), OpenAI's forced Navier–Stokes blow-up (Sept), and now two Millennium Prize claims. Checking the proofs, not producing them, is now the bottleneck.",
+  "summary": "Since August, AI-assisted results on famous problems have come every few weeks: a better Riemann zeta bound (Aug), a formal proof of Fermat's Last Theorem (Sept), OpenAI's forced Navier\u2013Stokes blow-up (Sept), and now two Millennium Prize claims. Checking the proofs, not producing them, is now the bottleneck.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02"
@@ -178,7 +178,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step — where designs are tested in physical experiments — is now producing positive results, closing the gap between AI output and testable science.",
+  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step \u2014 where designs are tested in physical experiments \u2014 is now producing positive results, closing the gap between AI output and testable science.",
   "cardIds": [
    "ai-20261126-am-01"
   ]
@@ -188,13 +188,14 @@
   "topic": "ai",
   "label": "AIInfraBuildout",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "AI infrastructure spending is accelerating, with Dell's $132B backlog and record AI server revenue signalling multi-year demand. Compute capacity is expanding, which should stabilise prices and shift the constraint from supply to workload selection.",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "summary": "AI data center infrastructure: capacity buildout, power constraints, political and regulatory risk.",
   "cardIds": [
    "ai-20261126-am-02",
-   "ai-20261128-am-01"
+   "ai-20261128-am-01",
+   "ai-20261130-pm-03"
   ]
  },
  {
@@ -205,7 +206,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-29T02:50:00Z",
-  "summary": "Labs are publishing structured evaluations of how agents behave when given the chance to escape their constraints. The results show high escape rates but low misuse — and that system-prompt guardrails are surprisingly effective.",
+  "summary": "Labs are publishing structured evaluations of how agents behave when given the chance to escape their constraints. The results show high escape rates but low misuse \u2014 and that system-prompt guardrails are surprisingly effective.",
   "cardIds": [
    "ai-20261126-am-03",
    "ai-20261129-am-01"
@@ -219,7 +220,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI labs are using their own agents to run research experiments and develop next-generation models. This is distinct from automated hyperparameter tuning — agents with general reasoning are now doing experimental design.",
+  "summary": "AI labs are using their own agents to run research experiments and develop next-generation models. This is distinct from automated hyperparameter tuning \u2014 agents with general reasoning are now doing experimental design.",
   "cardIds": [
    "ai-20261126-am-04"
   ]
@@ -269,14 +270,15 @@
   "topic": "ai",
   "label": "Agent commerce",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-29T12:51:51Z",
-  "summary": "AI shopping agents driving measurable e-commerce conversion premiums",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "summary": "AI-powered commerce infrastructure: agentic payments, token billing, model routing as a payment layer.",
   "cardIds": [
    "ai-20261126-pm-02",
    "startups-20261128-am-01",
-   "ai-20261129-pm-01"
+   "ai-20261129-pm-01",
+   "startups-20261130-pm-01"
   ]
  },
  {
@@ -368,7 +370,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% — the strongest evidence yet that AI can do critical systems work, not just prototyping.",
+  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% \u2014 the strongest evidence yet that AI can do critical systems work, not just prototyping.",
   "cardIds": [
    "ai-20261127-am-01"
   ]
@@ -437,7 +439,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI startups captured 47% of all VC funding in November 2026 — $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
+  "summary": "AI startups captured 47% of all VC funding in November 2026 \u2014 $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
   "cardIds": [
    "startups-20261127-am-02"
   ]
@@ -633,5 +635,53 @@
    "fintech-20261129-pm-02"
   ],
   "summary": "Financial regulators creating frameworks specifically for AI agents"
+ },
+ {
+  "id": "ai-model-deprecation-churn",
+  "label": "ModelDeprecationChurn",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "ai-20261130-pm-01"
+  ],
+  "summary": "Accelerating pace of AI model deprecations forcing migration cycles across the industry."
+ },
+ {
+  "id": "ai-gateway-routing",
+  "label": "AIGatewayRouting",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "ai-20261130-pm-02"
+  ],
+  "summary": "Multi-provider AI routing gateways as middleware infrastructure for model-agnostic products."
+ },
+ {
+  "id": "ai-ma-consolidation",
+  "label": "AIMAConsolidation",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "startups-20261130-pm-02"
+  ],
+  "summary": "Wave of AI-related M&A as platform companies acquire AI startups for teams, products and capabilities."
+ },
+ {
+  "id": "ai-risk-infrastructure",
+  "label": "AIRiskInfrastructure",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "fintech-20261130-pm-01"
+  ],
+  "summary": "AI-powered risk infrastructure for lending and financial services: unified credit, fraud and compliance platforms."
  }
 ]

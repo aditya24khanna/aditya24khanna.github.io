@@ -1,0 +1,42 @@
+{
+ "tldr": "Microsoft made Azure AI Gateway generally available as a standalone service routing requests across six providers including OpenAI, Anthropic, AWS Bedrock and Google Vertex AI, with token-level cost controls and a free tier of 10,000 requests per month.",
+ "context": "Azure AI Gateway now works as a standalone service, separate from Azure API Management. It supports managed identity forwarding and can route requests to Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic, Amazon Bedrock and Google Vertex AI through a single endpoint.\n\nThe gateway enforces token limits and cost controls at the routing layer, meaning product teams can set per-consumer budgets, rate limits and fallback chains without building custom middleware. Clients can use an OpenAI-compatible API or the Anthropic Messages API.\n\nThe free tier \u2014 10,000 requests per month per gateway \u2014 is generous enough for prototyping. The paid tier starts January 1, 2027 at $500/month for up to 10 million requests. Private Link and VNet integration remain in preview.\n\nThis launch comes at a moment when multi-model architectures are becoming the norm. With GPT-5/o3 shutting down on Dec 11, Gemini 4 Carbon prices doubling tomorrow, and Claude Sonnet 4.5 retiring today, the value of a provider-agnostic routing layer has never been more concrete.",
+ "numbers": [
+  {
+   "v": "6",
+   "k": "AI providers supported"
+  },
+  {
+   "v": "10K",
+   "k": "Free requests per month"
+  },
+  {
+   "v": "$500/mo",
+   "k": "Paid tier (up to 10M requests)"
+  },
+  {
+   "v": "Jan 1, 2027",
+   "k": "Paid billing starts"
+  }
+ ],
+ "whyPM": "If your AI product calls more than one model provider \u2014 and given this week's wave of model retirements and price changes, most soon will \u2014 a managed gateway that handles routing, metering and fallback is infrastructure you'd otherwise build yourself.\n\nThe timing is strategic: Microsoft is positioning Azure as the neutral control plane for AI, not just an Azure OpenAI host. For product leaders evaluating multi-model strategies, this reduces the build-vs-buy decision to a configuration exercise.",
+ "bull": "A single pane of glass for multi-provider AI with built-in cost controls. Reduces vendor lock-in risk and simplifies the kind of model migrations happening right now.",
+ "bear": "Routing through Azure adds a dependency and a potential latency hop. The $500/month paid tier is affordable until you scale past 10M requests. Private Link is still preview, so security-sensitive workloads may need to wait.",
+ "unknowns": [
+  "Whether the gateway supports streaming responses across all six providers equally",
+  "How latency overhead compares to direct API calls at scale",
+  "Whether Azure plans to add routing-level caching or semantic deduplication"
+ ],
+ "watch": [
+  "Azure AI Gateway pricing changes after Jan 1, 2027 launch",
+  "Private Link GA timeline for production deployment",
+  "Competitor responses from AWS and GCP for multi-provider gateways"
+ ],
+ "deeper": [
+  {
+   "label": "AI News Nov 29 Roundup",
+   "note": "Infrastructure and model efficiency coverage including Azure AI Gateway",
+   "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+  }
+ ]
+}

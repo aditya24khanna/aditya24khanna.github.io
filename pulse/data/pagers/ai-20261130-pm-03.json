@@ -1,0 +1,46 @@
+{
+ "tldr": "At least 25 AI data center projects have been canceled amid local opposition over electricity costs, water use and pollution. US voters in 10 states restricted data centers in 41 ballot measures on Nov 3. Google and Amazon are among seven firms that signed a White House-backed Ratepayer Protection Pledge.",
+ "context": "The AI infrastructure buildout hit a wall of local resistance in November 2026. Twenty-five planned data center projects were shelved following pushback from communities worried about rising electricity bills, water consumption and environmental impact.\n\nOn November 3, voters in 10 US states decided 41 local data center ballot measures. All but one went toward restricting data centers \u2014 requiring environmental impact assessments, capping water use, or imposing noise and emissions limits.\n\nIn response, the Trump administration brokered the Ratepayer Protection Pledge, signed by seven firms including Google and Amazon. Signatories commit to building new power generation capacity, upgrading grid infrastructure, negotiating state-level rate structures with utilities, and hiring locally.\n\nGartner projects AI-optimized servers will consume 31% of data center power by 2026, with total data center electricity use growing 26% year-over-year. Modern AI campuses now require gigawatts of power, up from roughly 300,000 square feet of capacity for pre-AI facilities.\n\nThe shift from NIMBY to ballot-box opposition represents a structural change. Permitting timelines, once a paperwork exercise, are now a political variable.",
+ "numbers": [
+  {
+   "v": "25",
+   "k": "Data center projects canceled"
+  },
+  {
+   "v": "41",
+   "k": "Ballot measures in 10 states"
+  },
+  {
+   "v": "7",
+   "k": "Firms signed Ratepayer Pledge"
+  },
+  {
+   "v": "31%",
+   "k": "Data center power from AI servers (Gartner)"
+  },
+  {
+   "v": "26%",
+   "k": "YoY data center electricity growth"
+  }
+ ],
+ "whyPM": "If you're building AI features that depend on GPU compute, your cloud provider's capacity roadmap now includes political risk. This matters for two reasons: (1) capacity constraints could mean longer wait times for GPU instances in certain regions, and (2) the cost of power \u2014 which flows through to compute pricing \u2014 now has a regulatory premium.\n\nThe Ratepayer Protection Pledge is an attempt to get ahead of the backlash, but it also signals that the era of cheap, fast data center deployment is over. Product leaders should diversify their compute geography and start factoring power risk into capacity planning.",
+ "bull": "The Pledge and the political attention accelerate the move to renewable-powered AI, which could be a long-term cost advantage. Firms that build responsibly now will face fewer obstacles later.",
+ "bear": "Canceled projects mean tighter GPU supply in affected regions. Power costs get passed to customers. Regulatory fragmentation across states creates compliance overhead for multi-region deployments.",
+ "unknowns": [
+  "Which specific regions are most affected by the 25 cancellations",
+  "Whether the Ratepayer Protection Pledge has enforcement mechanisms",
+  "How cloud providers will allocate capacity between regions as political risk diverges"
+ ],
+ "watch": [
+  "Cloud provider earnings calls for commentary on capacity buildout challenges",
+  "State-level data center legislation in 2027 sessions",
+  "GPU instance availability and pricing in affected regions"
+ ],
+ "deeper": [
+  {
+   "label": "AI News Nov 29 Roundup",
+   "note": "Coverage of data center cancellations and Ratepayer Pledge",
+   "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+  }
+ ]
+}
