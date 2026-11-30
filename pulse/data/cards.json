@@ -1,5 +1,207 @@
 [
  {
+  "id": "ai-20261130-am-01",
+  "topic": "ai",
+  "batch": "ai-20261130-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "nvidia-huang-senate-testimony-chip-export-controls-nov-2026",
+  "headline": "Jensen Huang heads to Capitol Hill as Senate probes AI chip export rules",
+  "what": "NVIDIA CEO Jensen Huang is set to testify before the Senate Banking Committee this week on AI chip export controls. Lawmakers want answers on whether current restrictions are slowing US allies more than China, and whether NVIDIA's sales to Chinese intermediaries undercut the curbs. The hearing comes as the Commerce Department prepares a new round of controls and the US chip lobby pushes back on tighter rules.",
+  "why": "Export controls shape the global supply and pricing of AI compute. If the Senate tightens restrictions further, cloud GPU availability outside the US could get squeezed, raising inference costs for teams running workloads in non-US regions. If it loosens them, expect more competition from Chinese model labs within a year.",
+  "tryThis": {
+   "text": "Map your inference spend by region. If more than 20% runs outside the US, model the cost impact of a 15–30% GPU price increase in those regions."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AI export controls"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Senate hearing scheduled",
+   "reason": "Multiple outlets (Axios, IEEE Spectrum) confirm the hearing. Specific testimony details are forthcoming."
+  },
+  "sources": [
+   {
+    "title": "Jensen Huang to testify before Senate Banking Committee on AI chip exports",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/11/29/jensen-huang-nvidia-senate-testimony-ai-chips"
+   },
+   {
+    "title": "Nvidia CEO Goes to Washington",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/nvidia-jensen-huang-senate-testimony"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261130-am-02",
+  "topic": "ai",
+  "batch": "ai-20261130-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "samsung-humanoid-robot-ces-2027-galaxy-hinge-tech-nov-2026",
+  "headline": "Samsung to unveil its first humanoid robot at CES 2027, plans all-AI factories by 2030",
+  "what": "Samsung Electronics will debut two humanoid robots at CES 2027 in January — one for manufacturing and logistics, one for research and entertainment. The robots use precision hinge technology from the Galaxy Flip line. Samsung has set up a dedicated RX Business office reporting to the CEO, is building a data factory and pilot production line in Gumi, South Korea, and aims to convert all plants globally into AI autonomous factories by 2030.",
+  "why": "Samsung joining the humanoid race alongside Tesla, Figure and AEON signals that consumer electronics giants see factory humanoids as a strategic bet, not a research curiosity. For product leaders, the near-term implication is that factory automation timelines are compressing: if Samsung is targeting 2030 for full deployment, supplier lead times and manufacturing costs for hardware products could shift materially.",
+  "tryThis": {
+   "text": "If you source components from Samsung or its supply chain, ask your procurement lead what 'AI autonomous factory' means for their pricing and lead-time commitments post-2028."
+  },
+  "trend": {
+   "id": "humanoid-factory-deployment",
+   "label": "Humanoid factory deployment"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Seoul Economic Daily, Korea Times",
+   "reason": "Korean business press reporting with specific details (Gumi facility, RX office), but no official Samsung press release or CES confirmation yet."
+  },
+  "sources": [
+   {
+    "title": "Samsung to Deploy Humanoid Robots in Factories by 2030",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/economy/2026/11/30/samsung-to-deploy-humanoid-robots-in-factories-by-2030"
+   },
+   {
+    "title": "Samsung to unveil humanoid robot at CES 2027",
+    "outlet": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/www/tech/2026/11/samsung-humanoid-ces-2027.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261130-am-03",
+  "topic": "ai",
+  "batch": "ai-20261130-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "gemini-4-carbon-argon-price-double-dec-1-2026",
+  "headline": "Gemini 4 Carbon API prices double tomorrow — now more expensive per task than Opus 5.5",
+  "what": "Google's introductory pricing for Gemini 4 Carbon ends on 1 December 2026. Input token cost rises from $2 to $4 per million, output from $10 to $20 per million — matching Claude Opus 5.5's rates. On Artificial Analysis's cost-per-task benchmark, Carbon goes from $5.48 (45% cheaper than Opus 5.5) to $10.96 (9% more expensive). Gemini 4 Argon and Hydrogen prices are unchanged.",
+  "why": "If you locked in Carbon during the promo window, your inference costs just doubled overnight. At $10.96 per task versus Opus 5.5's $10.04, the cost advantage flips. Product teams running multi-model stacks need to re-evaluate routing logic: Carbon is still strong on benchmarks (index score 60 vs Opus 5.5's 59), but the price-performance calculation now favours Anthropic for cost-sensitive workloads.",
+  "tryThis": {
+   "text": "Run your heaviest prompt through both Carbon (at new pricing) and Opus 5.5 today. Compare cost, latency and quality — routing decisions made on promo pricing may now be wrong."
+  },
+  "trend": {
+   "id": "model-lifecycle-compression",
+   "label": "Model lifecycle compression"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Google pricing page",
+   "reason": "Google's own API pricing page states the December 1 price change. Artificial Analysis benchmark scores are public."
+  },
+  "sources": [
+   {
+    "title": "AI Gemini 4 Carbon Doubles to $10.96 a Task, Above Opus 5.5",
+    "outlet": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-gemini-4-carbon-doubles-to-10-96-a-task-above-opus-5-5/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261130-am-04",
+  "topic": "ai",
+  "batch": "ai-20261130-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "claude-sonnet-45-retirement-nov-30-2026",
+  "headline": "Claude Sonnet 4.5 retires today after 61 days' notice",
+  "what": "Anthropic is retiring Claude Sonnet 4.5 on 30 November 2026, 61 days after announcing the deprecation. Teams using the model must migrate to Sonnet 5.5 or later. The deprecation follows Anthropic's standard notice period and was listed on the platform's deprecation page since late September.",
+  "why": "Another data point in the accelerating model lifecycle trend: even workhorse mid-tier models now have shelf lives measured in months. If your product pins to a specific model version for consistency or compliance reasons, build migration playbooks before the deprecation notice lands, not after.",
+  "tryThis": {
+   "text": "Check whether any of your production prompts still reference claude-sonnet-4.5. Run your eval suite against Sonnet 5.5 this week if you haven't already."
+  },
+  "trend": {
+   "id": "model-lifecycle-compression",
+   "label": "Model lifecycle compression"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Anthropic deprecation page",
+   "reason": "Published on Anthropic's official platform deprecation schedule."
+  },
+  "sources": [
+   {
+    "title": "Claude Sonnet 4.5 Deprecation Notice",
+    "outlet": "Anthropic",
+    "url": "https://platform.claude.com/docs/deprecations"
+   }
+  ],
+  "hasPager": false
+ },
+ {
+  "id": "startups-20261130-am-01",
+  "topic": "startups",
+  "batch": "startups-20261130-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "rocket-new-dhiwise-50m-fundraise-collapse-ey-audit-nov-2026",
+  "headline": "Rocket.new's $50M raise collapses after EY flags single-digit-million ARR against $60M claims",
+  "what": "Indian vibe-coding startup Rocket.new (formerly DhiWise) saw its $40–50M fundraise at a ~$500M valuation fall through after EY's due diligence reportedly found actual ARR in the single-digit millions, against the ~$60M claimed to investors 360 ONE Asset and Avataar. Auditors also flagged inconsistencies in marketing spend and vendor payments. The company disputes the findings, citing co-founder Vishal Virani's health situation as the reason for postponement. A complete shutdown is reportedly among the options being evaluated.",
+  "why": "This is the first high-profile due diligence blow-up in the Indian AI startup wave. If you're a founder, expect investors to verify ARR claims more aggressively — especially for AI-native products where usage metrics can look inflated. If you're evaluating AI dev tools, the Rocket.new episode is a reminder that fast-growing user counts don't always translate to real revenue.",
+  "tryThis": {
+   "text": "If you're using Rocket.new or similar AI app-builders in your stack, check their financial health before deepening the integration. A shutdown would leave you migrating under pressure."
+  },
+  "trend": {
+   "id": "india-funding-winter",
+   "label": "India's funding winter"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Moneycontrol via Lapaas Voice",
+   "reason": "Based on Moneycontrol reporting. The company disputes the findings. No published EY report or official shutdown announcement."
+  },
+  "sources": [
+   {
+    "title": "Indian vibe-coding startup Rocket's $50M fundraise collapses after due diligence",
+    "outlet": "Lapaas Voice",
+    "url": "https://lapaasvoice.com/indian-vibe-coding-startup-rockets-50-million-fundraise-collapses-after-due-diligence/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261130-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261130-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-11-30T02:50:00Z",
+  "dedupeKey": "rbi-kyc-money-mule-amendment-directions-six-bank-types-nov-27-2026",
+  "headline": "RBI issues KYC money-mule amendments across all six bank types in one sweep",
+  "what": "The Reserve Bank of India issued ten regulatory publications on 27 November, including KYC amendment directions targeting suspected money mule accounts across payment banks, urban co-operative banks, regional rural banks, local area banks, small finance banks, and commercial banks simultaneously. Additional directions cover white-label ATMs, ATM/POS cash withdrawals, and digital card-based transactions with new chargeback and cyber-resilience requirements.",
+  "why": "The RBI is now pushing anti-fraud KYC rules across every bank category at once, rather than one at a time. If your fintech product relies on bank partnerships for KYC, every partner — regardless of their charter type — will need to implement the same money-mule screening. This creates compliance work but also standardises the playing field: the same KYC logic should work across partner banks.",
+  "tryThis": {
+   "text": "Pull the six KYC amendment directions (Ids 13763–13768 on rbi.org.in) and diff them against your current KYC flow. The money-mule screening requirements are likely additive to what you already do."
+  },
+  "trend": {
+   "id": "india-payments-regulation",
+   "label": "India payments regulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI official directions",
+   "reason": "Published as formal RBI directions and press release on rbi.org.in. Ids 13760–13768 and prid 64062."
+  },
+  "sources": [
+   {
+    "title": "[REGULATORY ALERT] New regulatory publication detected (2026-11-29)",
+    "outlet": "India Fintech Risk Atlas (GitHub)",
+    "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/30"
+   }
+  ],
+  "hasPager": false
+ },
+ {
   "id": "ai-20261129-pm-01",
   "topic": "ai",
   "batch": "ai-20261129-pm",

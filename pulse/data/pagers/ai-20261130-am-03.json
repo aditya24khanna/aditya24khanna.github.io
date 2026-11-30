@@ -1,0 +1,25 @@
+{
+ "tldr": "Google's Gemini 4 Carbon API doubles in price on December 1 — from $2/$10 to $4/$20 per million tokens — matching Opus 5.5 on price while remaining slightly ahead on benchmarks. The cost-per-task advantage over Anthropic flips from 45% cheaper to 9% more expensive.",
+ "context": "Carbon launched with 21-day introductory pricing on 10 November. At promo rates, it was the best price-performance option on the Artificial Analysis leaderboard (index 60, $5.48/task). After the increase, that becomes $10.96/task versus Opus 5.5's $10.04/task (index 59). Batch, caching and enterprise discounts change the effective rate, but list-price comparisons drive initial routing decisions for most teams. Gemini 4 Hydrogen ($1.50/$7.50) and Argon are unchanged.",
+ "numbers": [
+  "$5.48 → $10.96 — Carbon's cost per Artificial Analysis task, before and after Dec 1",
+  "$10.04 — Opus 5.5's cost per task on the same benchmark",
+  "60 vs 59 — Carbon vs Opus 5.5 index scores (Carbon still leads on quality)",
+  "2× — price multiplier across input, output, batch and priority tiers"
+ ],
+ "whyPM": "Any product team that chose Carbon for its price-performance edge during the promo window now needs to re-evaluate. At $10.96/task, Opus 5.5 is 8% cheaper for comparable quality. The decision framework shifts to: Carbon for marginal quality gains on hard tasks, Opus 5.5 for cost-sensitive production workloads, Hydrogen for high-volume low-complexity calls.",
+ "bull": "Google may extend promos or introduce enterprise tiers that restore the gap. Carbon's benchmark lead could widen with updates.",
+ "bear": "The price doubles with no quality improvement, teams that built on promo pricing face immediate margin pressure, and the 21-day window looks like a bait-and-switch.",
+ "unknowns": [
+  "Whether Artificial Analysis will re-benchmark at new prices (the $10.96 figure assumes same token usage)",
+  "Enterprise and committed-use discounts that may soften the increase",
+  "Whether Google will adjust Argon or Hydrogen pricing in sympathy"
+ ],
+ "watch": "Google's Gemini API pricing page on Dec 1 for final rates. Also: Artificial Analysis leaderboard update post-price-change.",
+ "deeper": [
+  {
+   "title": "Gemini 4 Carbon Doubles to $10.96 a Task",
+   "url": "https://fourweekmba.com/ai-gemini-4-carbon-doubles-to-10-96-a-task-above-opus-5-5/"
+  }
+ ]
+}

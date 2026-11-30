@@ -1,0 +1,24 @@
+{
+ "tldr": "NVIDIA CEO Jensen Huang testifies before the Senate Banking Committee on AI chip export controls. The hearing will shape whether the US tightens or loosens restrictions that affect global GPU availability and pricing.",
+ "context": "The US has imposed escalating export controls on AI chips since 2022, with each round attempting to close loopholes while maintaining allied access. NVIDIA has navigated these by designing China-specific chips (H20) that comply with current limits, but Huang has publicly pushed back on controls he considers too broad. The Senate hearing comes as Commerce prepares another round of restrictions and amid reports that NVIDIA distributors have independently cut off neoclouds suspected of renting to Chinese customers.",
+ "numbers": [
+  "$26B — NVIDIA's Q3 data-centre revenue, the segment most affected by export rules",
+  "~30% — estimated share of NVIDIA's historical China revenue now restricted",
+  "$44B — CrowdStrike's Zscaler deal, partly motivated by AI-related security threats that benefit from more compute"
+ ],
+ "whyPM": "Export controls directly affect where you can run inference and at what cost. Tighter rules could raise GPU prices 15–30% outside the US within 6 months, hitting teams with international inference deployments. Looser rules would accelerate Chinese model labs, increasing competition in open-weight models within a year. Either outcome changes your cost model or your competitive landscape.",
+ "bull": "Senate pressure leads to more targeted, ally-friendly controls that maintain US tech leadership while keeping GPU supply stable for Western companies.",
+ "bear": "Broad new restrictions trigger retaliatory measures, fragmenting the global AI supply chain and raising costs for everyone outside the US-China axis.",
+ "unknowns": [
+  "What specific proposals Commerce will put forward in the next 90 days",
+  "Whether NVIDIA will commit to voluntary export limits to forestall legislation",
+  "How allies (Japan, Netherlands, Korea) will align their own controls"
+ ],
+ "watch": "Commerce Department's next export control update, expected Q1 2027. Also: NVIDIA's Q4 earnings call for guidance on China revenue impact.",
+ "deeper": [
+  {
+   "title": "Senate Banking Committee AI Hearing",
+   "url": "https://www.banking.senate.gov/hearings"
+  }
+ ]
+}
