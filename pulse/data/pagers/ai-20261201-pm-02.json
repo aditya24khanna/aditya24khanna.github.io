@@ -1,0 +1,47 @@
+{
+ "tldr": "AWS re:Invent 2026 opened with agentic AI and custom silicon at centre stage. CEO Matt Garman's keynote features Sam Altman as co-speaker, and Bloomberg reports AWS plans to sell Trainium chips externally by late 2027.",
+ "context": "AWS re:Invent is the cloud giant's annual mega-conference, running Nov 30 to Dec 4 in Las Vegas with 2,200+ sessions and 450+ partner companies. This year's edition is dominated by two themes: agentic AI platforms and Amazon's custom silicon strategy.\n\nThe most eye-catching signal is Sam Altman on stage with AWS CEO Matt Garman. OpenAI holds a 2 GW compute deal with AWS based on Trainium3 and the upcoming Trainium4 chips. This is a dramatic reversal from 2023-24 when OpenAI was synonymous with Azure. Amazon has also committed to investing $50 billion in AI infrastructure.\n\nBloomberg reported on Nov 29 that Amazon plans to sell Trainium chips directly to outside customers starting late 2027 \u2014 a move that would pit them directly against Nvidia in the data-centre chip market. Currently Trainium is only available through AWS cloud services.\n\nThe agentic AI track features dedicated keynotes on agent platforms, permission controls, and performance measurement \u2014 moving past proof-of-concept demos to production deployment. AWS VP Swami Sivasubramanian will cover data access and permission controls for agents, while Ruba Borno will present new revenue models for the agent era.\n\nPhysical AI \u2014 robots, self-driving, edge computing \u2014 also has a prominent presence, with Korean startups ROAI and RLWRLD exhibiting alongside FuriosaAI's chip demonstrations.",
+ "numbers": [
+  {
+   "v": "2,200+",
+   "k": "Sessions at re:Invent"
+  },
+  {
+   "v": "2 GW",
+   "k": "OpenAI compute deal on Trainium"
+  },
+  {
+   "v": "$50B",
+   "k": "Amazon AI infrastructure commitment"
+  },
+  {
+   "v": "Late 2027",
+   "k": "Planned external Trainium sales"
+  }
+ ],
+ "whyPM": "For product leaders building on AWS, re:Invent 2026 signals a fundamental shift in how Amazon sees its role: not just as infrastructure, but as a full-stack AI platform from chips to agent orchestration.\n\nThe Trainium external sales plan is strategically significant. If Amazon can offer competitive chips at lower cost than Nvidia, it creates a third option for inference workloads alongside Nvidia GPUs and Google TPUs. Product teams should model whether Trainium-backed Bedrock endpoints could reduce their inference costs.\n\nThe agent-focused keynotes suggest AWS is building the primitives \u2014 permission controls, measurement, data access \u2014 that enterprise agent deployments need. If you're building agents on AWS, pay close attention to what ships this week: these platform capabilities will determine what's possible vs. what requires custom engineering.",
+ "bull": "Trainium becomes a viable Nvidia alternative, AWS Bedrock becomes the default agent platform, and Amazon's AI-infrastructure spend pays off in market share gains.",
+ "bear": "Trainium performance disappoints compared to Nvidia's next-gen GPUs, the agent platform is too early for production, and enterprise customers stay with proven stacks.",
+ "unknowns": [
+  "Actual Garman keynote announcements (this is pre-keynote)",
+  "Trainium4 development status and specs",
+  "Whether Bedrock gets native agent-orchestration features this week"
+ ],
+ "watch": [
+  "Matt Garman's keynote (Dec 1 Pacific time) for specific product launches",
+  "Swami Sivasubramanian's Dec 2 keynote for agent platform details",
+  "Post-event pricing and availability for any new Bedrock features"
+ ],
+ "deeper": [
+  {
+   "label": "Seoul Economic Daily: AWS AI strategy",
+   "note": "Pre-keynote overview of themes and speakers",
+   "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
+  },
+  {
+   "label": "Sam Altman at re:Invent with OpenAI cloud deal",
+   "note": "Context on the $38B cloud deal",
+   "url": "https://chipdispatch.com/articles/sam-altman-takes-the-aws-re-invent-stage-as-openai-s-38b-cloud-deal-looms"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "tldr": "AWS released Amplify Gen 3, redesigning its web deployment platform to work natively with AI coding agents. Developers can deploy without an AWS account, and the platform now supports 18 frameworks with flat-rate pricing.",
+ "context": "AWS Amplify started in 2017 as a JavaScript library for building cloud-connected mobile and web apps. It has gone through several iterations, with critics (including DuckBill Group's Corey Quinn) calling it one of several failed attempts to simplify the AWS console.\n\nGen 3 represents a fundamental rethink. Rather than making AWS simpler, it makes AWS invisible: developers can sign in with Apple or Google, deploy without an AWS account, and let AI coding agents handle infrastructure decisions. The platform supports agents like Kiro, Claude and Codex through an LLM 'skill' that guides them on AWS infrastructure best practices.\n\nThe framework support has expanded from early React/Angular focus to 18 frameworks including Nuxt, Astro and SvelteKit \u2014 covering the modern web stack that most AI-generated code targets.\n\nThe pricing model is a direct response to cloud-bill anxiety: flat-rate plans with hard spending limits that stop serving traffic when hit. This is unusual for AWS, which has traditionally priced everything on consumption. It suggests AWS sees agent-driven deployments \u2014 which could spin up unpredictable resources \u2014 as a scenario that needs cost guardrails.\n\nSecurity is built in: a WAF is included by default, addressing the risk of AI-generated code being deployed without basic protections.",
+ "numbers": [
+  {
+   "v": "18",
+   "k": "Frameworks supported"
+  },
+  {
+   "v": "0",
+   "k": "AWS account required (Apple/Google sign-in)"
+  },
+  {
+   "v": "Flat-rate",
+   "k": "Pricing model"
+  },
+  {
+   "v": "Built-in",
+   "k": "WAF included"
+  }
+ ],
+ "whyPM": "Amplify Gen 3 is a bet that the future of web deployment is agent-driven. If your team uses AI coding agents \u2014 and increasingly most do \u2014 the question is where that code lands. Amplify's zero-friction deployment path (no AWS account, flat pricing, agent-native) makes AWS the path of least resistance.\n\nThe hard spending limits are the most interesting product decision. They acknowledge that agent-driven infrastructure creates unpredictable cost profiles, and solve it by capping rather than metering. Product leaders should evaluate whether this model works for their scale.\n\nThe built-in WAF default is a signal that AWS expects security to be a first-order concern in agent-deployed applications, where code may ship without traditional review processes.",
+ "bull": "Amplify Gen 3 becomes the default deployment target for AI coding agents, capturing the next generation of web developers who never learn to manage infrastructure.",
+ "bear": "Flat-rate pricing limits scalability, the agent-skill abstraction proves too opinionated, and developers prefer Vercel/Netlify's more established agent integrations.",
+ "unknowns": [
+  "Actual plan pricing (not disclosed)",
+  "How the agent 'skill' works technically",
+  "Enterprise plan availability timeline"
+ ],
+ "watch": [
+  "Developer community adoption and sentiment on Hacker News and Reddit",
+  "Whether competing platforms (Vercel, Netlify, Cloudflare) respond with agent-native features",
+  "Enterprise plan launch and pricing details"
+ ],
+ "deeper": [
+  {
+   "label": "Dataconomy: AWS Amplify Gen 3 launch",
+   "note": "Coverage of the announcement and features",
+   "url": "https://dataconomy.com/2026/12/01/aws-launches-amplify-gen-3-with-ai-agent-support/"
+  }
+ ]
+}

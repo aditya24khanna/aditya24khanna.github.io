@@ -1,0 +1,47 @@
+{
+ "tldr": "Cisco launched Splunk SecOps on AWS in beta at re:Invent, using LLM-based agents on Bedrock to automate threat detection and investigation. A Cisco survey found 24% of security leaders experienced unauthorized AI-agent access incidents.",
+ "context": "Cisco's acquisition of Splunk closed in March 2024 for $28 billion, and the integration has been slow. Splunk SecOps on AWS is one of the first major products to combine Cisco's security expertise with Splunk's data platform on a third-party cloud.\n\nThe product uses AI agents built on Amazon Bedrock to automate three core SOC functions: triaging alerts, correlating activity across sources, and gathering evidence for investigation. Crucially, humans retain decision authority \u2014 the agents do the grunt work but don't take action.\n\nThe integration with AWS-native services \u2014 GuardDuty, Security Hub, CloudWatch \u2014 is tight, using the Open Cybersecurity Schema Framework (OCSF) for data normalisation. This is significant because it means the agents can work across cloud-native and third-party security data without custom ETL.\n\nThe federated search capability lets analytics run against distributed data without moving it \u2014 a nod to the data-residency and sovereignty concerns that large enterprises face.\n\nThe timing is deliberate. Cisco's own survey found that 24% of 1,380 security leaders experienced unauthorized AI-agent access incidents in the past year. As enterprises deploy more agents, security operations teams need tools specifically designed for the agent era.",
+ "numbers": [
+  {
+   "v": "24%",
+   "k": "Leaders hit by unauthorized agent access"
+  },
+  {
+   "v": "1,380",
+   "k": "Security leaders surveyed"
+  },
+  {
+   "v": "2027",
+   "k": "Planned GA"
+  },
+  {
+   "v": "Beta",
+   "k": "Current status"
+  }
+ ],
+ "whyPM": "Security operations is becoming the proving ground for enterprise agentic AI. Cisco and AWS are betting that SOC analysts \u2014 overwhelmed by alert volume and facing a talent shortage \u2014 are the ideal users for AI agents: high-volume, pattern-matching work where human oversight is non-negotiable.\n\nThe 24% unauthorized-access stat is a product signal, not just a marketing number. As product teams deploy more AI agents in their own products, the security surface area expands. Products that handle agent authentication, permissioning and audit trails will be essential.\n\nFor product leaders in security or compliance: watch whether Splunk SecOps on AWS sets the standard for how agentic security tools are built. The OCSF integration, federated search, and human-in-the-loop design are likely to become table stakes.",
+ "bull": "Splunk SecOps on AWS becomes the standard for AI-augmented security operations, Cisco captures the agentic security market, and the OCSF standard becomes universal.",
+ "bear": "Beta performance disappoints, enterprise adoption is slow due to Bedrock dependency, and point solutions from CrowdStrike and Palo Alto Networks capture the market first.",
+ "unknowns": [
+  "Pricing and packaging",
+  "Beta access criteria",
+  "Agent accuracy and false-positive rates in production"
+ ],
+ "watch": [
+  "Beta customer testimonials and case studies",
+  "Competitive responses from CrowdStrike, Palo Alto Networks, and Microsoft Sentinel",
+  "OCSF adoption by other security vendors"
+ ],
+ "deeper": [
+  {
+   "label": "Dataconomy: Cisco Splunk SecOps on AWS",
+   "note": "Full feature overview and executive quotes",
+   "url": "https://dataconomy.com/2026/12/01/cisco-launches-splunk-secops-on-aws-with-ai-security-agents/"
+  },
+  {
+   "label": "Cisco AI Defense integration with AWS",
+   "note": "Earlier announcement on agent governance",
+   "url": "https://securitymea.com/2026/12/01/cisco-launches-splunk-secops-solution-with-aws-for-the-agentic-era/"
+  }
+ ]
+}

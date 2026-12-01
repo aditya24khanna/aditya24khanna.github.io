@@ -1,0 +1,47 @@
+{
+ "tldr": "IRDAI will enforce a mandatory four-layer motor insurance structure from December 15, requiring separate coverage for third-party liability, occupant liability, personal accident and own-damage. A Customer Option Form becomes mandatory.",
+ "context": "India's motor insurance market has traditionally bundled multiple coverage types into opaque comprehensive policies. Most vehicle owners don't know exactly what they're covered for, and insurers have used the bundling to cross-subsidise unprofitable third-party liability with profitable own-damage components.\n\nIRDAI's new structure unbundles motor insurance into four distinct layers: third-party liability (mandatory under the Motor Vehicles Act), legal liability to occupants and pillion riders, personal accident cover for the owner-driver, and own-damage protection. Each layer can be purchased separately or in combination.\n\nThe Customer Option Form is the most significant consumer-facing change. Before selling a policy, insurers must explain each layer and have the customer actively choose what they want. This mandated transparency is a direct response to misselling complaints and claim rejections based on coverage gaps customers didn't understand.\n\nThe reform aligns with IRDAI's broader push toward 'Insurance for All by 2047' \u2014 the regulator's vision of universal insurance coverage. By making individual layers affordable and transparent, IRDAI hopes to increase the share of vehicles with appropriate coverage, particularly in the two-wheeler segment where comprehensive policies are often seen as too expensive.\n\nThe December 15 enforcement date gives insurers two weeks to update their systems, train agents, and redesign policy issuance workflows. Insurtech companies with digital-first distribution have an advantage: they can implement the layered structure in their product flows faster than traditional insurers with branch-based sales.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "Insurance layers defined"
+  },
+  {
+   "v": "Dec 15",
+   "k": "Enforcement date"
+  },
+  {
+   "v": "Mandatory",
+   "k": "Customer Option Form"
+  },
+  {
+   "v": "All vehicles",
+   "k": "Scope (cars + two-wheelers)"
+  }
+ ],
+ "whyPM": "The four-layer structure creates genuine product design opportunities for insurtech companies. Instead of competing on price for bundled comprehensive policies, digital insurers can now build modular products that let customers choose exactly what they need \u2014 with real-time pricing for each layer.\n\nEmbedded insurance flows \u2014 in ride-hailing apps, vehicle financing platforms, and car marketplaces \u2014 will need to adapt. A ride-hailing app that currently offers blanket comprehensive coverage will need to present layered options, which is both a UX challenge and a differentiation opportunity.\n\nThe mandatory Customer Option Form is essentially a forced transparency mechanism. Insurtech companies that can make this form feel like a helpful advisor rather than a compliance checkbox will win the trust game. Think of it as regulated UX: the form is mandatory, but how you present it is your competitive advantage.\n\nFor fintech products that cross-sell insurance (neobanks, payment apps, lending platforms), this is a moment to rethink the insurance integration. Layered products are easier to embed than comprehensive ones, but they require more sophisticated product logic.",
+ "bull": "Layered motor insurance increases overall coverage penetration, insurtech companies capture share from traditional insurers with better UX, and embedded insurance becomes a standard feature in vehicle-related apps.",
+ "bear": "Consumer confusion increases with more choices, traditional agents use the complexity to upsell unnecessarily, and the two-week implementation timeline causes widespread policy issuance delays.",
+ "unknowns": [
+  "How insurers will price individual layers vs. bundled products",
+  "Whether the Customer Option Form creates friction that reduces conversion",
+  "Impact on claim processing workflows"
+ ],
+ "watch": [
+  "Insurer readiness for December 15 deadline",
+  "IRDAI guidance on digital implementation of the Customer Option Form",
+  "Early data on layer-wise purchase patterns after launch"
+ ],
+ "deeper": [
+  {
+   "label": "Moneylife: 4-layer structure details",
+   "note": "Mandatory Customer Option Form requirements",
+   "url": "https://www.moneylife.in/article/4layer-motor-insurance-structure-from-15th-december-irdai-makes-customer-option-form-mandatory/82117.html"
+  },
+  {
+   "label": "GKToday: IRDAI four-tier mandate",
+   "note": "Layer definitions and regulatory context",
+   "url": "https://www.gktoday.in/irdai-mandates-four-tier-motor-insurance-structure/"
+  }
+ ]
+}
