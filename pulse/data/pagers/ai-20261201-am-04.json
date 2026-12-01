@@ -1,0 +1,25 @@
+{
+ "tldr": "NVIDIA launched Fleet Intelligence for post-sale GPU location tracking and created its first Chief Compliance Officer role, days before CEO Jensen Huang's Senate testimony on AI chip export controls.",
+ "context": "US export controls restrict NVIDIA's most advanced AI chips (H100, H200, B100, B200) from being sold to China and certain other countries. Enforcement has been difficult because chips can be re-routed through intermediaries. NVIDIA has faced scrutiny for sales to entities in Southeast Asia and the Middle East that may have forwarded chips. Fleet Intelligence is NVIDIA's answer: a system that tracks where GPUs physically are after sale, using embedded telemetry.",
+ "numbers": [
+  "Huang testifying Dec 1–3 before Senate Banking Committee",
+  "New Chief Compliance Officer position created",
+  "New board-level oversight committee for export compliance",
+  "Fleet Intelligence covers all advanced AI GPUs sold going forward"
+ ],
+ "whyPM": "GPU vendors now have eyes on where your chips run. If you operate multi-region inference with NVIDIA hardware, Fleet Intelligence means your GPU locations are tracked. This is a data sovereignty and competitive intelligence consideration: does your GPU vendor know which regions your AI products serve? Cloud customers are likely exempt (the cloud provider owns the hardware), but on-prem and colo deployments should review.",
+ "bull": "Proactive compliance reduces the risk of blanket restrictions. If NVIDIA can prove its chips aren't reaching China, Congress is less likely to impose sweeping bans that hurt US cloud customers. The board-level oversight signals this isn't performative.",
+ "bear": "Post-sale tracking raises privacy and commercial sensitivity concerns. The compliance apparatus adds cost that NVIDIA will pass to customers. If the Senate still tightens rules despite NVIDIA's compliance push, the investment was wasted.",
+ "unknowns": [
+  "Technical details of Fleet Intelligence — how location is verified, what data NVIDIA collects",
+  "Whether cloud providers (AWS, Azure, GCP) are subject to tracking for their NVIDIA GPUs",
+  "What Senate testimony reveals about enforcement gaps"
+ ],
+ "watch": "Watch Huang's testimony Dec 1–3 for signals on new export control rounds. If the Senate appears satisfied with Fleet Intelligence, it buys time; if not, expect tighter rules by Q1 2027.",
+ "deeper": [
+  {
+   "title": "NVIDIA Fleet Intelligence Export Compliance Program",
+   "url": "https://nvidianews.nvidia.com/news/fleet-intelligence-export-compliance"
+  }
+ ]
+}

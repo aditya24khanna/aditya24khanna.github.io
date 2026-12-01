@@ -1,0 +1,23 @@
+{
+ "tldr": "OpenAI's chief scientist proposes perplexity as a universal AI intelligence metric and publishes internal pre-training loss curves from GPT-3.5 through GPT-5.5.",
+ "context": "AI benchmarks like MMLU, HumanEval and ARC have been saturating or gamed. Labs have been criticised for cherry-picking benchmarks that make their models look best. Perplexity measures how well a model predicts the next token — a lower-level metric that's harder to game and correlates with general capability across tasks. By publishing loss curves, OpenAI is providing the first cross-model comparison data from a major lab.",
+ "numbers": [
+  "Loss curves published from GPT-3.5 through GPT-5.5 — 4 model generations",
+  "Perplexity proposed as single cross-model metric"
+ ],
+ "whyPM": "If perplexity becomes the standard metric, model comparison gets simpler — but it also means models with similar perplexity scores will be harder to differentiate, accelerating commoditisation. Product leaders should track whether perplexity predicts performance on their specific tasks; if it does, vendor switching becomes easier.",
+ "bull": "A universal metric reduces information asymmetry between labs and buyers. Published loss curves let the community estimate training compute budgets and predict when new capability thresholds will be crossed.",
+ "bear": "Perplexity doesn't capture alignment, safety or task-specific ability. Optimising for a single metric risks Goodhart's Law — the metric stops being useful once everyone targets it. Loss curves without details on data, compute and architecture are interesting but not fully reproducible.",
+ "unknowns": [
+  "Whether other labs will publish their loss curves for comparison",
+  "How well perplexity correlates with downstream task performance across domains",
+  "Whether perplexity can be gamed (e.g. via data contamination)"
+ ],
+ "watch": "Watch for independent analyses comparing published perplexity scores with benchmark results. If the correlation is strong, expect perplexity-based model pricing within 6 months.",
+ "deeper": [
+  {
+   "title": "Jakub Pachocki on Perplexity as an AI Intelligence Metric",
+   "url": "https://openai.com/research/perplexity-as-intelligence-metric"
+  }
+ ]
+}

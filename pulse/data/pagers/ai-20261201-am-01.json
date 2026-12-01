@@ -1,0 +1,27 @@
+{
+ "tldr": "Anthropic is voluntarily delaying its next frontier model for safety and proposing an industry-wide 60–90 day waiting period between training completion and deployment.",
+ "context": "This follows Anthropic's 'Pace the Frontier' essay series. Part 1 (September 2026) argued that labs need a shared framework; Part 2 is the concrete proposal. No other lab has proposed a mandatory waiting period. Google and OpenAI have voluntary internal review periods but no published timelines. The move comes as the EU AI Act's transparency obligations take effect and the US Senate holds chip-export hearings.",
+ "numbers": [
+  "100+ staff moved to safety work from other teams",
+  "18,000+ security issues found and fixed in internal red-teaming",
+  "60–90 day proposed industry-wide wait between pre-training completion and deployment",
+  "14-day internal cooling period before any model assessment begins",
+  "~7% stock price increase on announcement"
+ ],
+ "whyPM": "If a mandatory waiting period becomes regulation, every lab's release calendar extends by 2–3 months. Product teams building on frontier APIs would need to plan for longer gaps between model generations. On the upside, more safety review time means fewer post-launch safety incidents that force emergency model downgrades — a real cost today.",
+ "bull": "Sets a standard that slows reckless competitors. More safety investment now prevents catastrophic incidents that could trigger a regulatory overreaction. Anthropic's stock rose, suggesting the market rewards responsible behaviour.",
+ "bear": "Unilateral pauses just hand market share to labs that don't pause. 60–90 days is long enough for a competitor to ship, capture enterprise contracts and build switching costs. The proposal has no enforcement mechanism without regulation.",
+ "unknowns": [
+  "Whether any other lab will commit to a similar waiting period",
+  "Whether the 60–90 day proposal will be incorporated into US or EU regulation",
+  "What specifically was found in the 18,000+ security issues — severity distribution unknown",
+  "Whether the delay applies to fine-tuned variants or only base pre-training"
+ ],
+ "watch": "Watch for responses from OpenAI, Google DeepMind and Meta within the next 2 weeks. If even one major lab commits, it becomes an industry norm; if none do, it remains a unilateral disadvantage.",
+ "deeper": [
+  {
+   "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
+   "url": "https://www.anthropic.com/research/pace-the-frontier-part-2"
+  }
+ ]
+}

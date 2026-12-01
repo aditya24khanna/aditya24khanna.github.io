@@ -1,0 +1,27 @@
+{
+ "tldr": "The EU AI Act Article 50(2) grace period for watermarking AI-generated content ends December 2 — affecting every fintech that uses generative AI for customer-facing outputs in the EU.",
+ "context": "The EU AI Act's transparency provisions have been rolling out in phases. Articles 50(1), 50(3) and 50(4) — covering chatbot disclosure, emotion-recognition notice and deepfake labelling — have been in force since August 2, 2026. The grace period was for Article 50(2): machine-readable marking of synthetic outputs from systems already on the market. Text watermarking remains technically challenging; the regulation allows a documented 'good-faith feasibility assessment' where marking isn't feasible. A second deadline follows February 2, 2027, when EU Transparency Code signatories must have interoperable watermark detection.",
+ "numbers": [
+  "Grace period ends: December 2, 2026",
+  "Penalty: up to €15M or 3% of worldwide annual turnover",
+  "~190 signatories to the EU Transparency Code of Practice",
+  "February 2, 2027: interoperable watermark detection deadline for Code signatories",
+  "California AI Transparency Act and Connecticut CART Act also now in force (parallel US obligations)"
+ ],
+ "whyPM": "If your fintech product generates any customer-facing content with AI — loan disclosures, marketing emails, chat responses, PDF statements, synthetic test data — it needs machine-readable marking by tomorrow or a documented assessment of why marking isn't feasible. The penalty is real money. For lending and insurance products, the risk is highest because generated documents may be treated as official records.",
+ "bull": "Clear regulation removes ambiguity. Companies that implement watermarking early get competitive advantage in regulated markets. The feasibility assessment provides a reasonable off-ramp for text outputs where watermarking isn't technically mature.",
+ "bear": "Text watermarking technology is immature — there's no industry-standard approach. The feasibility assessment is untested legally. Companies operating across EU and non-EU markets face divergent requirements. Compliance cost falls disproportionately on smaller fintechs.",
+ "unknowns": [
+  "How regulators will enforce the deadline in practice — audits, complaints-driven, or both",
+  "Whether the 'good-faith feasibility assessment' for text will satisfy regulators",
+  "Which watermarking standards will gain traction before the February 2027 interoperability deadline",
+  "How the obligation interacts with California and Connecticut's parallel requirements"
+ ],
+ "watch": "Watch for the first enforcement actions after December 2. Early targets are likely high-profile AI companies, not fintechs — but the precedent will set the bar for everyone.",
+ "deeper": [
+  {
+   "title": "CSA Labs: EU AI Act Article 50 Watermarking Deadline",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/"
+  }
+ ]
+}

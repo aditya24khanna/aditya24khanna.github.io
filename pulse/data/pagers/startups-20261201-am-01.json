@@ -1,0 +1,25 @@
+{
+ "tldr": "Nuvacore, founded by ex-Apple chip architects, raised $200M+ at $2.2B+ to build CPUs optimised for agentic AI workloads, with Arm as a strategic investor.",
+ "context": "The AI hardware stack has been almost entirely GPU-focused. But AI agents spend significant time on CPU-bound tasks: orchestrating tool calls, managing context windows, routing between models, and memory lookups. General-purpose CPUs (Intel, AMD) weren't designed for these patterns. Nuvacore's founders built Apple's M-series chip architecture at Nuvia before Apple acquired it; they're now applying that expertise to agent-specific silicon.",
+ "numbers": [
+  "$200M+ Series A",
+  "$2.2B+ valuation",
+  "Led by Coatue, Arm strategic investor, Sequoia from seed",
+  "First chips expected late 2027 on Arm architecture"
+ ],
+ "whyPM": "If your AI products run agents, your cost structure is split between GPU inference and CPU orchestration. Today, CPU costs are hidden inside cloud instance pricing. A chip designed specifically for agent orchestration could cut the non-GPU portion of your inference bill — but only if the ecosystem (compilers, libraries, cloud support) follows. Worth tracking, not betting on yet.",
+ "bull": "The team has shipped world-class silicon before (Apple M-series). Arm's investment signals architecture support. Agent workloads are genuinely CPU-bottlenecked in ways that general-purpose chips handle poorly.",
+ "bear": "Custom silicon takes years and billions to bring to market. Existing CPUs will improve. Cloud providers may build their own agent-optimised chips (Amazon already has Graviton). The agent workload pattern may change before Nuvacore ships.",
+ "unknowns": [
+  "What specifically the chip optimises for — cache hierarchy, memory bandwidth, instruction set",
+  "Whether major cloud providers will offer Nuvacore instances",
+  "How the team will attract developers when CUDA and x86 have massive ecosystems"
+ ],
+ "watch": "Watch for cloud provider partnerships announced in 2027. If AWS, Azure or GCP commits to offering Nuvacore instances, the chip becomes commercially relevant; without cloud distribution, it's a niche play.",
+ "deeper": [
+  {
+   "title": "Nuvacore raises $200M to build AI-optimised CPUs",
+   "url": "https://www.reuters.com/technology/nuvacore-raises-200m-ai-cpu-2026-11-30/"
+  }
+ ]
+}
