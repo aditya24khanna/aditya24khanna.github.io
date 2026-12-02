@@ -1,0 +1,47 @@
+{
+ "tldr": "Eon raised $250M Series E at a $7B valuation led by Georgian, with Sequoia, Lightspeed and Elad Gil. The company provides cloud data protection and backup with a focus on AI agent session protection — a new category driven by agents operating on live production data.",
+ "context": "Eon started as a cloud backup and data protection company but has pivoted its positioning toward the AI-era data protection stack. The company's pitch: as AI agents increasingly operate on production databases, modify files, make API calls and chain actions autonomously, the blast radius of a single agent error is much larger than a human mistake. Traditional backup solutions weren't designed for the velocity and complexity of agent-initiated changes.\n\nThe $250M Series E, announced December 1 and led by Georgian, values Eon at $7B post-money. Other investors include Sequoia Capital, Lightspeed Venture Partners, Swish Ventures and Elad Gil. The round was confirmed by both Crosswalk (citing SiliconAngle) and AI Lounge.\n\nThe data protection market for cloud workloads was estimated at $12B in 2025, growing at roughly 15% annually. But the AI agent protection layer — session-level rollback, action-by-action audit trails, and real-time anomaly detection for agent behaviour — is a newer category that didn't exist two years ago.\n\nComparable companies in adjacent spaces include Rubrik (public, $45B market cap), Cohesity (merged with Veritas in 2025), and newer entrants like Hardshell ($5M seed for AI data-control layers, also raised December 1).",
+ "numbers": [
+  {
+   "v": "$250M",
+   "k": "Series E raised"
+  },
+  {
+   "v": "$7B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "Georgian",
+   "k": "Lead investor"
+  },
+  {
+   "v": "Sequoia, Lightspeed",
+   "k": "Notable co-investors"
+  }
+ ],
+ "whyPM": "If your product deploys AI agents that touch production data — and an increasing number do — you have a new class of data protection problem. When a human makes a mistake in a database, the blast radius is usually a few records. When an agent makes a mistake, it can cascade across thousands of records before anyone notices.\n\nEon's $7B valuation signals that investors see this as a large, urgent category. Product leaders should ask: if my agent corrupts data at 3 AM, how quickly can I roll back to a known-good state? If the answer is 'we'd restore from last night's backup and lose hours of data,' you have the problem Eon is solving.\n\nThe broader signal is that agent infrastructure is becoming a layered stack — compute, orchestration, safety, and now data protection — with venture-scale companies at each layer.",
+ "bull": "AI agent deployments accelerate, making agent-aware data protection mandatory. Eon captures the category and becomes the Rubrik of the agent era. The $7B valuation looks cheap in hindsight.",
+ "bear": "Established backup vendors (Rubrik, Veeam) add agent session protection as a feature, commoditising Eon's differentiation. The agent deployment wave slows, reducing urgency for specialised protection.",
+ "unknowns": [
+  "What is Eon's current ARR and growth rate?",
+  "How does their agent session protection work technically — is it model-agnostic?",
+  "Will cloud providers (AWS, Azure, GCP) build native agent backup features?"
+ ],
+ "watch": [
+  "Eon product announcements post-fundraise",
+  "Whether other data protection companies pivot to agent-aware offerings",
+  "Cloud provider announcements on native agent data protection"
+ ],
+ "deeper": [
+  {
+   "label": "Crosswalk deal listing",
+   "note": "Full December 1 funding rounds",
+   "url": "https://crosswalk.to/crosswalk/deals/2026-12-01"
+  },
+  {
+   "label": "AI Lounge December deals",
+   "note": "AI-focused deal tracker",
+   "url": "https://ai.lounge.ai/deals/month/2026-12"
+  }
+ ]
+}

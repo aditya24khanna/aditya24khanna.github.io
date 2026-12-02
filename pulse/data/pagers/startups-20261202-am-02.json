@@ -1,0 +1,43 @@
+{
+ "tldr": "Kernel raised $60M Series B at $600M led by Lightspeed to build browser infrastructure for AI agents. The company provides authentication, session management and navigation tools purpose-built for agents operating on the open web.",
+ "context": "AI agents that need to interact with websites — filling forms, navigating flows, reading dynamic content, making purchases — currently rely on brittle browser automation tools like Selenium, Playwright or custom scraping scripts. These break frequently when websites update their layouts, authentication flows or anti-bot measures.\n\nKernel, founded in San Francisco, is building purpose-built browser infrastructure for AI agents. Rather than automating a human browser, Kernel provides agent-native primitives: persistent authenticated sessions across websites, structured page understanding, and reliable action execution. Notable angel investors include Stephen Haney, Jeff Wang, Calvin French-Owen and Lenny Rachitsky.\n\nThe $60M Series B, led by Lightspeed Venture Partners at a $600M valuation, was confirmed by both Crosswalk (citing Axios) and AI Lounge. This follows the broader trend of agent infrastructure becoming a layered stack, with companies raising significant capital at each layer.\n\nCompetitors and adjacent companies include Browserbase (developer browser infrastructure), Apify (web scraping and automation), and the browser-use features built into major AI platforms (Anthropic's computer use, Google's Project Mariner).",
+ "numbers": [
+  {
+   "v": "$60M",
+   "k": "Series B raised"
+  },
+  {
+   "v": "$600M",
+   "k": "Valuation"
+  },
+  {
+   "v": "Lightspeed",
+   "k": "Lead investor"
+  }
+ ],
+ "whyPM": "Every product leader building agentic workflows has hit the browser automation wall. Your agent needs to log into a supplier portal, check inventory, fill an order form and confirm — and the whole pipeline breaks when the portal changes a CSS class or adds a CAPTCHA.\n\nKernel's bet is that agents need their own browser stack, not a human browser being puppeteered. If they're right, this becomes middleware that every agent deployment plugs into, similar to how Twilio became the default for communications or Stripe for payments.\n\nAt $600M on $60M raised, the valuation reflects high expectations. Product leaders should evaluate whether Kernel's approach actually reduces the maintenance burden of their browser-dependent workflows — and whether the abstraction layer adds latency or failure modes of its own.",
+ "bull": "Agent web interaction becomes as reliable as API calls. Kernel captures the middleware layer and builds a defensible platform. Website operators embrace agent-friendly standards that make the infrastructure even more valuable.",
+ "bear": "Major AI platforms (Anthropic, Google, OpenAI) build browser interaction directly into their models, reducing the need for separate infrastructure. Website anti-bot measures evolve faster than Kernel can adapt. The $600M valuation proves too rich for the current market size.",
+ "unknowns": [
+  "How does Kernel handle websites that actively block non-human browsers?",
+  "What is the latency overhead compared to direct browser automation?",
+  "Will Kernel offer vertical-specific solutions (e-commerce, healthcare, finance) or stay horizontal?"
+ ],
+ "watch": [
+  "Kernel product updates and developer adoption metrics",
+  "AI lab announcements on built-in browser capabilities",
+  "Whether website operators create agent-friendly access tiers"
+ ],
+ "deeper": [
+  {
+   "label": "Crosswalk deal listing",
+   "note": "Full December 1 funding rounds",
+   "url": "https://crosswalk.to/crosswalk/deals/2026-12-01"
+  },
+  {
+   "label": "AI Lounge December deals",
+   "note": "AI-focused deal tracker with valuation",
+   "url": "https://ai.lounge.ai/deals/month/2026-12"
+  }
+ ]
+}

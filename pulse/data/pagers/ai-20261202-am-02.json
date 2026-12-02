@@ -1,0 +1,38 @@
+{
+ "tldr": "Google will let users keep personalised search while opting out of their data being used to train future generative AI models. The move follows pressure from consumer groups and a legal investigation, and sets a precedent for unbundling data use from product features.",
+ "context": "Google's data practices for AI training have been contentious since it began using search, YouTube and other product data to train its Gemini family of models. The company's previous opt-out mechanism required users to turn off web and app activity entirely — losing personalised search results, recommendations and other features that depend on that data.\n\nOn December 1, Google announced it will add a separate control that preserves search personalisation while letting users opt out of AI training specifically. The reversal came after sustained criticism from consumer advocacy groups who argued the all-or-nothing approach was coercive. A law firm had also opened an investigation into whether Google's data practices violated consumer protection standards.\n\nThe change aligns with the EU AI Act's requirements for transparency about training data in general-purpose AI models, which went into full enforcement in August 2026. Under Article 53, providers must publish sufficiently detailed summaries of training data, and individuals have certain rights regarding their data's use in AI training.\n\nGoogle has not yet published the specific UI changes or a timeline for rollout. The company joins Apple, which has maintained a stricter separation between product features and AI training data since its Apple Intelligence launch.",
+ "numbers": [
+  {
+   "v": "2+",
+   "k": "Separate data-use controls (search vs AI training)"
+  },
+  {
+   "v": "Aug 2026",
+   "k": "EU AI Act general-purpose model rules took effect"
+  },
+  {
+   "v": "1",
+   "k": "Law firm investigation triggered the reversal"
+  }
+ ],
+ "whyPM": "This is a product design precedent, not just a privacy policy update. If the world's largest search engine is unbundling 'your data improves your experience' from 'your data trains our AI,' every product that uses customer data for model training will face the same expectation.\n\nFor product leaders in regulated consumer businesses, the action item is clear: audit where your product ties AI training consent to feature access. If users can't opt out of training without losing functionality, you're building the same coercive pattern that forced Google's hand. Build the separation now, before advocacy groups or regulators target your product next.\n\nThe compliance angle is equally sharp. The EU AI Act already requires training-data transparency for general-purpose models. India's DPDPA has similar consent granularity requirements. Building separate controls is not just good practice — it's becoming a legal requirement across your key markets.",
+ "bull": "Google ships the controls quickly and other platforms follow. Users get genuine choice, trust in AI products rises, and opt-in training data becomes higher quality because it comes from consenting, engaged users.",
+ "bear": "Google implements the controls superficially — dark patterns nudge users toward opting in, and the 'separate' control is buried in settings. Other platforms use Google's move as cover to claim they already offer 'choice' without substantive changes.",
+ "unknowns": [
+  "What specific UI will Google use — will it be a prominent toggle or a buried setting?",
+  "Will the opt-out apply retroactively to data already used for training?",
+  "How will this affect Gemini model quality if large numbers of users opt out?"
+ ],
+ "watch": [
+  "Google's UI implementation timeline and design",
+  "Whether Meta, Microsoft and Amazon follow with similar unbundling",
+  "Regulatory response from EU, UK and Indian data protection authorities"
+ ],
+ "deeper": [
+  {
+   "label": "The Neuron digest",
+   "note": "Covers the reversal alongside other December 1 AI news",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+  }
+ ]
+}

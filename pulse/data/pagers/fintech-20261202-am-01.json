@@ -1,0 +1,47 @@
+{
+ "tldr": "SEBI's digital KYC framework for NRIs and OCI cardholders takes effect December 3. Non-resident investors in FATF-compliant countries can now complete securities KYC entirely online via video verification with liveness checks, without visiting India.",
+ "context": "India's non-resident investor KYC process has historically required either physical presence in India or complex document attestation through Indian consulates abroad. This friction has kept billions in diaspora wealth out of Indian capital markets despite strong demand.\n\nSEBI issued a circular on November 4, 2026, establishing a digital KYC framework for NRIs, OCI cardholders and individual non-resident investors resident in FATF-compliant countries. The framework takes effect December 3.\n\nKey features: Video in-person verification replaces physical presence, with geo-tagging and liveness checks for identity assurance. Documents required include PAN card, passport, OCI card (where applicable), plus standard identity and address proof — with the overseas address accepted as the current address. KYC Registration Agencies (KRAs) must receive the verified data within three working days of completion.\n\nThe framework applies to individual investors only — institutional investors (FPIs) have a separate regime. SEBI separately extended the periodic KYC review interval for some FPI categories to eight years, also effective December 1.\n\nThe move aligns with RBI's broader push toward digital financial inclusion and India's interest in channelling diaspora remittances (roughly $125B annually) into domestic capital markets alongside consumption.",
+ "numbers": [
+  {
+   "v": "Dec 3",
+   "k": "Effective date"
+  },
+  {
+   "v": "3 days",
+   "k": "KRA submission window"
+  },
+  {
+   "v": "$125B",
+   "k": "Annual India diaspora remittances"
+  },
+  {
+   "v": "FATF",
+   "k": "Country compliance required"
+  }
+ ],
+ "whyPM": "This removes the single biggest friction point in the NRI investment journey. Product leaders at wealth management platforms, mutual fund distributors and investment apps serving NRIs should treat this as a competitive window: the platforms that ship a seamless 'KYC from your couch' experience first will capture a diaspora segment that's been structurally locked out.\n\nThe three-day KRA submission window is tight. Your onboarding pipeline needs to go from video verification to KRA upload in under 72 hours, with error handling for document rejections. The liveness and geo-tagging requirements mean you need a video-KYC vendor that meets SEBI's specifications — not a generic video call tool.\n\nFor lending and insurance fintechs, the same infrastructure can likely be adapted for other KYC requirements, making this a one-time investment with multi-product payoff.",
+ "bull": "Digital KYC unlocks a flood of NRI investment into Indian markets. Fintech platforms serving the diaspora see a step-change in onboarding conversion. SEBI extends the framework to include more investor categories and use cases.",
+ "bear": "Implementation is uneven — only a few KRAs and intermediaries are ready by December 3. Video verification fraud concerns lead to tighter requirements that slow adoption. The liveness check technology fails for older or less tech-savvy investors.",
+ "unknowns": [
+  "Which KRAs and intermediaries are ready to accept digital NRI KYC on December 3?",
+  "What specific video verification technology standards has SEBI approved?",
+  "Will the framework extend to NRI demat account opening or just KYC?"
+ ],
+ "watch": [
+  "First platforms to launch NRI digital KYC flows",
+  "KRA readiness and integration timelines",
+  "SEBI feedback on the framework after the first month"
+ ],
+ "deeper": [
+  {
+   "label": "Upstox coverage",
+   "note": "10 financial changes in December 2026",
+   "url": "https://upstox.com/news/personal-finance/latest-updates/10-financial-changes-in-december-2026-new-bank-charges-sebi-rules-nps-and-income-tax-deadlines/article-204154/"
+  },
+  {
+   "label": "Arthzo detailed breakdown",
+   "note": "Full regulatory analysis",
+   "url": "https://arthzo.com/financial-changes-december-2026/"
+  }
+ ]
+}

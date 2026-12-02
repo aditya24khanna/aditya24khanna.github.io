@@ -1,0 +1,38 @@
+{
+ "tldr": "Amazon launched AI-native productivity tools — Quick Docs, Quick Sheets, Quick Slides — at re:Invent 2026, directly challenging Google Workspace and Microsoft 365 from inside the AWS cloud where enterprise data already lives. Quick Docs previews in December; Sheets and Slides follow in January 2027.",
+ "context": "AWS re:Invent 2026 opened on December 1 with a wave of announcements centred on agentic AI and developer productivity. Among them, Amazon introduced Quick Docs, Quick Sheets and Quick Slides — AI-powered productivity tools built natively on AWS.\n\nUnlike Google Workspace or Microsoft 365, which sit outside the cloud infrastructure stack, AWS's tools are designed to operate where enterprise data already resides — in S3 buckets, RDS databases, Redshift warehouses and Bedrock-powered AI pipelines. The pitch is zero data movement: analyse data, create documents and build presentations without exporting to a third-party tool.\n\nQuick Docs enters developer preview in December 2026, with Sheets and Slides following in January 2027. Amazon has not yet published pricing, but the tools are expected to be bundled into AWS enterprise agreements.\n\nThis follows AWS's pattern of building vertical tools on its own infrastructure: Amazon Q (the AI coding assistant), Amazon Connect (contact centre), and AWS HealthLake (healthcare data). Each started as an internal tool and expanded to compete with established incumbents.\n\nThe re:Invent keynote also featured OpenAI CEO Sam Altman on stage — a notable shift from previous years when AWS positioned its own models (Titan) as the primary offering. AWS now positions itself as the neutral AI platform that runs any model, with its own tools built on top.",
+ "numbers": [
+  {
+   "v": "Dec 2026",
+   "k": "Quick Docs preview launch"
+  },
+  {
+   "v": "Jan 2027",
+   "k": "Quick Sheets and Slides follow"
+  },
+  {
+   "v": "3",
+   "k": "New productivity tools launched"
+  }
+ ],
+ "whyPM": "AWS is making a strategic bet that AI-native productivity tools co-located with enterprise data will beat productivity tools that require data to travel across platforms. For product leaders already on AWS, this is attractive: no data exports, no API connectors, no third-party data-processing agreements.\n\nThe competitive dynamics matter too. Google Workspace has owned the 'cloud-native productivity' space for a decade. Microsoft 365 has owned the enterprise bundle. AWS entering the fight with tools that live inside the infrastructure stack — not alongside it — changes the calculus for CIOs who've been treating productivity and cloud as separate purchase decisions.\n\nFor product leaders building internal tools, the question is whether Quick Sheets and Quick Slides are good enough to replace purpose-built internal dashboards and reporting tools. If they are, the build-vs-buy equation shifts significantly.",
+ "bull": "Quick Docs/Sheets/Slides become the default for AWS-native companies. Data-proximity advantages drive adoption. Google and Microsoft respond with deeper cloud integrations, lifting all boats.",
+ "bear": "The tools launch half-baked and underpowered compared to mature Google/Microsoft offerings. Enterprise adoption stalls because IT teams don't want another productivity suite to manage. AWS bundles aggressively, raising antitrust scrutiny.",
+ "unknowns": [
+  "What will pricing look like — per-seat, usage-based, or bundled?",
+  "How deep is the integration with Bedrock models and S3 data?",
+  "Will third-party models (OpenAI, Anthropic) be available within the tools?"
+ ],
+ "watch": [
+  "Quick Docs preview feedback from early adopters",
+  "Google and Microsoft competitive responses",
+  "Enterprise IT procurement decisions for 2027 budgets"
+ ],
+ "deeper": [
+  {
+   "label": "The Neuron re:Invent roundup",
+   "note": "Covers AWS December 1 announcements",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+  }
+ ]
+}

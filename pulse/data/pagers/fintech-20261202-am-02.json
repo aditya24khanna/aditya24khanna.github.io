@@ -1,0 +1,47 @@
+{
+ "tldr": "RBI eased the daily CRR maintenance floor from 99% to 90% starting December 1, while keeping the CRR at 4.50%. Banks can now deploy up to 10% of required reserves intra-fortnight, freeing significant short-term liquidity ahead of the December 4 MPC decision.",
+ "context": "The Cash Reserve Ratio (CRR) is the percentage of deposits that banks must hold with the RBI as liquid reserves. At 4.50%, it represents a significant chunk of banking system deposits locked away from lending.\n\nUntil November 30, banks had to maintain at least 99% of their CRR requirement on any given day within the reporting fortnight. This left only a 1% buffer — roughly ₹20,000 crore system-wide — for daily liquidity management. The new 90% floor, effective December 1, widens that buffer to 10%, freeing approximately ₹2 lakh crore in intra-fortnight liquidity.\n\nThe timing is deliberate. The RBI's Monetary Policy Committee meets December 2-4, with SBI Research and Nomura forecasting a 50 basis point hike to 6.00% (Nomura assigns 60% probability to 50bps, 40% to 25bps). A rate hike tightens lending conditions; the CRR relaxation pre-loads liquidity headroom to absorb the shock.\n\nThis is a technical but consequential change. Banks with more intra-day liquidity can more actively participate in call money markets, deploy excess reserves into overnight lending, and manage their treasury positions more efficiently. The downstream effect reaches fintechs and NBFCs that rely on bank credit lines for disbursals.",
+ "numbers": [
+  {
+   "v": "99% → 90%",
+   "k": "Daily CRR maintenance floor change"
+  },
+  {
+   "v": "4.50%",
+   "k": "CRR rate (unchanged)"
+  },
+  {
+   "v": "~₹2L Cr",
+   "k": "Approximate freed intra-fortnight liquidity"
+  },
+  {
+   "v": "Dec 4",
+   "k": "MPC decision expected"
+  }
+ ],
+ "whyPM": "This is a liquidity plumbing change that affects lending fintechs indirectly but materially. If your product depends on bank co-lending partnerships or credit-line drawdowns, more liquid bank balance sheets mean faster approvals and potentially better terms — especially in the last two weeks of a quarter when banks are managing their balance sheet metrics.\n\nThe strategic read: the RBI is simultaneously tightening rates (likely 50bps hike) and loosening liquidity management rules. This suggests the central bank wants to slow credit growth through pricing (higher rates) without choking the system through quantity constraints (tight liquidity). For lending fintechs, this means your cost of funds rises but availability improves — a nuanced environment where pricing discipline and speed-to-disburse both matter.\n\nProduct leaders at payments companies should also watch: more liquid banks may be more willing to participate in settlement mechanisms and new payment rails.",
+ "bull": "The liquidity cushion absorbs the rate hike impact smoothly. Banks pass through faster drawdowns to co-lending partners. Lending fintechs see improved disbursement velocity despite higher rates.",
+ "bear": "Banks use the freed liquidity for treasury trading rather than lending. The rate hike overshadows the CRR benefit, and credit conditions tighten across the board. NBFCs face a squeeze as banks prioritise their own books.",
+ "unknowns": [
+  "Will the MPC hike 25bps or 50bps on December 4?",
+  "How much of the freed CRR liquidity will banks actually deploy into lending vs treasury?",
+  "Is this CRR relaxation permanent or a temporary measure?"
+ ],
+ "watch": [
+  "December 4 MPC decision — rate and stance",
+  "Bank treasury deployment patterns post-December 1",
+  "Co-lending and NBFC credit-line terms in December"
+ ],
+ "deeper": [
+  {
+   "label": "Arthzo analysis",
+   "note": "Detailed breakdown of December financial changes",
+   "url": "https://arthzo.com/financial-changes-december-2026/"
+  },
+  {
+   "label": "RBI MPC forecast",
+   "note": "SBI Research on 50bps hike probability",
+   "url": "https://investmentguruindia.com/newsdetail/rbi-s-december-policy-cycle-could-deliver-a-jumbo-50-bps-rate-hike-sbi-research847778"
+  }
+ ]
+}

@@ -47,7 +47,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-21T17:35:00Z",
   "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Since August, AI-assisted results on famous problems have come every few weeks: a better Riemann zeta bound (Aug), a formal proof of Fermat's Last Theorem (Sept), OpenAI's forced Navier\u2013Stokes blow-up (Sept), and now two Millennium Prize claims. Checking the proofs, not producing them, is now the bottleneck.",
+  "summary": "Since August, AI-assisted results on famous problems have come every few weeks: a better Riemann zeta bound (Aug), a formal proof of Fermat's Last Theorem (Sept), OpenAI's forced Navier–Stokes blow-up (Sept), and now two Millennium Prize claims. Checking the proofs, not producing them, is now the bottleneck.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02"
@@ -115,14 +115,16 @@
   "topic": "startups",
   "label": "Agent infrastructure boom",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-01T12:51:02Z",
-  "summary": "Cloud platforms build native infrastructure for AI agent deployment, orchestration and security",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "Agent infrastructure becomes a layered stack with venture-scale companies at each layer. Eon ($250M, $7B) for agent data protection and Kernel ($60M, $600M) for agent browser infrastructure both raised December 1.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
-   "ai-20261201-pm-03"
+   "ai-20261201-pm-03",
+   "startups-20261202-am-01",
+   "startups-20261202-am-02"
   ]
  },
  {
@@ -179,7 +181,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step \u2014 where designs are tested in physical experiments \u2014 is now producing positive results, closing the gap between AI output and testable science.",
+  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step — where designs are tested in physical experiments — is now producing positive results, closing the gap between AI output and testable science.",
   "cardIds": [
    "ai-20261126-am-01"
   ]
@@ -205,14 +207,15 @@
   "topic": "ai",
   "label": "AgentSafetyTesting",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-01T02:50:00Z",
-  "summary": "Labs are publishing structured evaluations of how agents behave when given the chance to escape their constraints. The results show high escape rates but low misuse \u2014 and that system-prompt guardrails are surprisingly effective.",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "AI agent safety now has a public scoreboard. Gray Swan's Frontier Hazard Tracker benchmarks reward hacking, prompt injection and 15 other safety dimensions across all major labs, with OpenAI and Anthropic leading and Grok/Gemini trailing significantly.",
   "cardIds": [
    "ai-20261126-am-03",
    "ai-20261129-am-01",
-   "ai-20261201-am-02"
+   "ai-20261201-am-02",
+   "ai-20261202-am-01"
   ]
  },
  {
@@ -223,7 +226,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI labs are using their own agents to run research experiments and develop next-generation models. This is distinct from automated hyperparameter tuning \u2014 agents with general reasoning are now doing experimental design.",
+  "summary": "AI labs are using their own agents to run research experiments and develop next-generation models. This is distinct from automated hyperparameter tuning — agents with general reasoning are now doing experimental design.",
   "cardIds": [
    "ai-20261126-am-04"
   ]
@@ -320,13 +323,14 @@
   "id": "ai-data-liability",
   "topic": "startups",
   "label": "AI data liability",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-26T12:45:00Z",
-  "summary": "AI companies' user data is becoming a regulatory and legal liability, not just an asset. The Character.AI bankruptcy auction is the first test case for how AI conversation data is treated in a wind-down.",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "Data-use unbundling gains momentum. Google will separate AI training opt-out from search personalisation after advocacy pressure, setting a precedent for other platforms to decouple data use from core product features.",
   "cardIds": [
-   "startups-20261126-pm-01"
+   "startups-20261126-pm-01",
+   "ai-20261202-am-02"
   ]
  },
  {
@@ -376,7 +380,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% \u2014 the strongest evidence yet that AI can do critical systems work, not just prototyping.",
+  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% — the strongest evidence yet that AI can do critical systems work, not just prototyping.",
   "cardIds": [
    "ai-20261127-am-01"
   ]
@@ -445,7 +449,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI startups captured 47% of all VC funding in November 2026 \u2014 $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
+  "summary": "AI startups captured 47% of all VC funding in November 2026 — $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
   "cardIds": [
    "startups-20261127-am-02"
   ]
@@ -495,14 +499,15 @@
   "topic": "fintech",
   "label": "India payments regulation",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-11-30T02:50:00Z",
-  "summary": "The RBI is progressively tightening digital payment security, extending tokenisation mandates to recurring and offline transactions. Each round creates compliance work for payment products but raises the security baseline.",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "SEBI enables fully digital KYC for NRI and OCI investors from December 3, removing the biggest onboarding barrier for diaspora investment into Indian markets.",
   "cardIds": [
    "fintech-20261128-am-02",
    "fintech-20261129-am-01",
-   "fintech-20261130-am-01"
+   "fintech-20261130-am-01",
+   "fintech-20261202-am-01"
   ]
  },
  {
@@ -521,13 +526,14 @@
  {
   "id": "open-weight-multimodal",
   "label": "OpenWeightMultimodal",
-  "mentions": 1,
-  "status": "new",
+  "mentions": 2,
+  "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-11-28T12:49:49Z",
-  "summary": "Open-weight multimodal models expanding from text to image generation using autoregressive architectures",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "Mistral's 1.2B multimodal embedding model claims to beat 4B rivals on retrieval, pushing the efficiency frontier for open-weight multimodal search and RAG infrastructure.",
   "cardIds": [
-   "ai-20261128-pm-04"
+   "ai-20261128-pm-04",
+   "ai-20261202-am-04"
   ]
  },
  {
@@ -585,13 +591,14 @@
   "id": "ai-platform-wars",
   "topic": "ai",
   "label": "AIPlatformWars",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-11-29T02:50:00Z",
-  "summary": "Major AI companies are escalating IP disputes as they compete for control of the AI hardware and platform layer. The OpenAI-Apple trade secret case could set precedents for talent mobility and supplier relationships.",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides — AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
   "cardIds": [
-   "ai-20261129-am-04"
+   "ai-20261129-am-04",
+   "ai-20261202-am-03"
   ]
  },
  {
@@ -757,13 +764,14 @@
  {
   "id": "india-rate-tightening",
   "label": "IndiaRateTightening",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-01T12:51:02Z",
-  "status": "new",
-  "summary": "RBI tightens monetary policy as inflation breaches tolerance band despite strong GDP growth",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "status": "rising",
+  "summary": "RBI pre-loads liquidity headroom by easing the daily CRR floor from 99% to 90% ahead of a likely 50bps rate hike at the December 4 MPC. Tightening rates but loosening liquidity management.",
   "cardIds": [
-   "fintech-20261201-pm-01"
+   "fintech-20261201-pm-01",
+   "fintech-20261202-am-02"
   ]
  },
  {
