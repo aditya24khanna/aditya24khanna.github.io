@@ -1,0 +1,26 @@
+{
+ "tldr": "PSD3's December 14 vote sets the clock on the biggest rewrite of European payment rules in a decade — fraud liability sharing, consent dashboards, and IBAN-name checks are all in.",
+ "context": "PSD2 launched in 2018 and created open banking in Europe. PSD3 is a full rewrite, splitting the directive into PSD3 (requires national transposition) and PSR (applies directly). The key shift is from 'access to accounts' to 'consent management' — giving consumers a dashboard to see and revoke all third-party access. The fraud liability sharing provision is the most contested: banks lobbied hard against sharing losses on authorised push payment (APP) fraud.",
+ "numbers": [
+  "Dec 14, 2026 — Scheduled plenary vote",
+  "18 months — Transposition deadline after passage",
+  "Mid-2028 — PSR direct application date",
+  "10 seconds — New SCA timeout for screen-scraping fallbacks"
+ ],
+ "whyPM": "Every payment product in Europe needs three things: a consent dashboard (new UX surface), IBAN-name verification (new API integration), and fraud liability modelling (new risk engine). The 18-month clock is tight for infrastructure changes. Start gap analysis now even if the vote slips — these provisions have broad support.",
+ "bull": "Consent dashboards create a new surface for fintech apps to differentiate on UX. Fraud liability sharing pushes banks toward better real-time fraud detection, which benefits the whole ecosystem.",
+ "bear": "IBAN-name verification adds friction to payments. The 10-second SCA timeout may break screen-scraping-dependent open banking providers, forcing them to migrate to APIs they don't control.",
+ "unknowns": [
+  "Whether the December 14 vote will proceed or slip to January",
+  "How member states will interpret the consent dashboard requirements",
+  "Whether the fraud liability formula will change in final negotiations"
+ ],
+ "watch": "The December 14 plenary vote. If passed, watch the European Banking Authority's technical standards timeline — that's where the implementation details land.",
+ "deeper": [
+  {
+   "title": "PSD3 and PSR: what fintechs need to know",
+   "outlet": "FinTech Weekly",
+   "url": "https://fintechweekly.com/2026/12/02/eu-psd3-psr-plenary-vote-december-14"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "tldr": "The Fed just made FedNow a cross-border rail by letting intermediary banks join, setting up a direct challenge to SWIFT for dollar-denominated real-time payments.",
+ "context": "FedNow launched in July 2023 as a domestic instant payment system. By Q3 2026, it processed $370.9B in volume — growing but still small versus SWIFT's $150T+ annual cross-border flow. The Regulation J amendment was proposed in June 2026 and drew 180+ public comments. Intermediary banks are essential for cross-border because most foreign banks don't hold Fed accounts directly.",
+ "numbers": [
+  "$370.9B — FedNow Q3 2026 volume",
+  "20 seconds — Required cross-border settlement time",
+  "March 1, 2027 — Rule effective date",
+  "180+ — Public comments received on the proposed rule"
+ ],
+ "whyPM": "This creates a new product corridor. Any fintech that connects non-US banks to FedNow through an intermediary relationship gets real-time dollar settlement — something that currently requires correspondent banking relationships that take months to set up. The 20-second SLA for cross-border is the technical constraint to design around.",
+ "bull": "FedNow as a cross-border rail could disintermediate SWIFT for smaller dollar payments, creating opportunities for fintechs that build the middleware layer.",
+ "bear": "SWIFT GPI already does same-day for most corridors. FedNow's 20-second requirement may be too aggressive for intermediary banks to meet with full AML compliance, leading to low adoption.",
+ "unknowns": [
+  "How many intermediary banks will join by March 2027",
+  "Whether the Fed will extend FedNow to non-dollar currencies",
+  "How fraud liability works when three banks are in the chain"
+ ],
+ "watch": "Which banks apply for intermediary status in January 2027. Early movers will define the cross-border corridor map.",
+ "deeper": [
+  {
+   "title": "Fed finalises Regulation J for FedNow cross-border",
+   "outlet": "American Banker",
+   "url": "https://www.americanbanker.com/news/fed-finalizes-regulation-j-fednow-cross-border-intermediary-banks"
+  }
+ ]
+}

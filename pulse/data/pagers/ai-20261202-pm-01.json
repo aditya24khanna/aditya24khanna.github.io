@@ -1,0 +1,25 @@
+{
+ "tldr": "Nvidia CEO Jensen Huang told Congress chips were 'diverted' to China but denied corporate knowledge, strengthening the case for mandatory end-use tracking.",
+ "context": "The US has tightened AI chip export controls three times since October 2022. Despite restrictions, Chinese entities have obtained Nvidia GPUs through intermediaries in Singapore, the UAE, and Malaysia. This hearing follows a November 2026 investigation that found distributors cutting off neocloud providers renting capacity to Chinese firms.",
+ "numbers": [
+  "$44B — Nvidia's data centre revenue in Q3 FY27",
+  "5 — Number of export control tightening rounds since Oct 2022",
+  "80% — Share of advanced AI chips with US-linked IP"
+ ],
+ "whyPM": "If Congress mandates chip tracking, it adds compliance overhead to GPU procurement — longer lead times, more documentation, and potential liability for end-use violations. Product teams that depend on third-party GPU capacity need to understand their supply chain exposure.",
+ "bull": "Mandatory tracking creates a moat for compliant suppliers and may actually accelerate domestic AI infrastructure investment as buyers seek simpler supply chains.",
+ "bear": "Tracking requirements could slow GPU procurement by weeks, raise costs, and push innovation to non-US chip architectures that sit outside the export control regime.",
+ "unknowns": [
+  "Whether Congress will pass legislation or stick with executive orders",
+  "How chip tracking would work technically at scale",
+  "Whether allies (Japan, Netherlands, South Korea) will adopt similar rules"
+ ],
+ "watch": "Senate Banking Committee hearing December 3. Watch for proposed legislation language and whether bipartisan support holds.",
+ "deeper": [
+  {
+   "title": "Nvidia CEO's House testimony on chip diversions",
+   "outlet": "AI Insider",
+   "url": "https://aiinsider.com/2026/12/01/nvidia-huang-house-testimony-china-chip-diversion"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "tldr": "Augment's $100M raise for AI logistics agents shows that 'exception handling' — the messy middle of operations — is where AI agents deliver the fastest enterprise ROI.",
+ "context": "Global logistics is a $10 trillion market. The average shipper handles 2,000+ exception events per month (delayed containers, customs holds, dock conflicts). Most are resolved by human coordinators making phone calls and sending emails. Augment's claim of 73% automated resolution is significantly above the industry average of ~15% for traditional rule-based systems.",
+ "numbers": [
+  "$100M — Series B raised",
+  "73% — Exception resolution rate without human intervention",
+  "200+ — Enterprise customers",
+  "$10T — Global logistics market size"
+ ],
+ "whyPM": "The 'exception handling' pattern applies beyond logistics. Every operations-heavy business has a layer of humans who intervene when automated workflows break. AI agents that can handle 70%+ of exceptions while routing the rest to humans is a product architecture worth studying.",
+ "bull": "If 73% automation holds at scale, Augment's unit economics improve dramatically with each new customer. The agent gets better as it sees more exception types.",
+ "bear": "Logistics exceptions are high-stakes: a wrong routing decision can cost $50K+ per container. At 73% automation, the 27% failure rate still requires human coverage, limiting cost savings.",
+ "unknowns": [
+  "How the 73% automation rate was measured and whether it holds across different shipping modes",
+  "Whether customers are reducing headcount or redeploying coordinators",
+  "Competitive response from Flexport, project44, and FourKites"
+ ],
+ "watch": "Whether Augment expands into customs brokerage and trade compliance — the highest-value, most regulated slice of logistics.",
+ "deeper": [
+  {
+   "title": "Augment raises $100M Series B",
+   "outlet": "Fortune",
+   "url": "https://fortune.com/2026/12/02/term-sheet-augment-100m-series-b-ai-logistics"
+  }
+ ]
+}

@@ -1,5 +1,217 @@
 [
  {
+  "id": "ai-20261202-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261202-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "nvidia-huang-house-testimony-chips-diverted-china-dec-2026",
+  "headline": "Jensen Huang admits in closed-door House testimony that Nvidia chips were 'diverted' to China",
+  "what": "Nvidia CEO Jensen Huang testified before the House Select Committee on December 1 in a closed-door session. According to multiple reports, Huang acknowledged that Nvidia chips sold to intermediaries in Southeast Asia and the Middle East were 'diverted' to China, but denied any company involvement or knowledge. He stated Nvidia cannot track chips after sale and pushed back against bipartisan proposals to hold chipmakers liable for end-use violations. The Senate Banking Committee hearing is scheduled for December 3.",
+  "why": "This is the first time Nvidia's CEO has acknowledged on the record that diversion happened. The admission strengthens the case for stricter end-use tracking requirements, which could mean new compliance burdens for any company in the AI chip supply chain — cloud providers, resellers, and customers. If Congress mandates chip tracking, it could slow procurement and add cost to AI infrastructure.",
+  "tryThis": {
+   "text": "If you procure GPUs through third parties, review your supply chain documentation now. Congressional pressure is building toward mandatory end-use verification, and being ahead of compliance requirements beats scrambling after."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AI export controls"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple outlets, closed-door session",
+   "reason": "Reported by AI Insider, TechTimes, Malay Mail, and others citing committee sources. Closed-door testimony means no transcript, but multiple independent accounts align on key details."
+  },
+  "sources": [
+   {
+    "title": "Jensen Huang admits Nvidia chips were 'diverted' to China in House testimony",
+    "outlet": "AI Insider",
+    "url": "https://aiinsider.com/2026/12/01/nvidia-huang-house-testimony-china-chip-diversion"
+   },
+   {
+    "title": "Nvidia CEO denies complicity in China chip diversions during closed-door hearing",
+    "outlet": "TechTimes",
+    "url": "https://www.techtimes.com/articles/nvidia-huang-house-committee-chip-diversion-china-dec-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261202-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261202-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "wsts-autumn-2026-chip-forecast-1803b-memory-tops-1t-dec-2026",
+  "headline": "Global chip market hits $1.8 trillion in 2026 with memory crossing $1T for the first time — WSTS",
+  "what": "The World Semiconductor Trade Statistics (WSTS) Autumn 2026 forecast projects the global semiconductor market at $1,803.2 billion for 2026, up 126.6% year-on-year — the fastest growth rate ever recorded. Memory chips alone are forecast at $1,023.3 billion, crossing $1 trillion for the first time, driven by HBM demand for AI training. The 2027 forecast is $2,598.6 billion (+44.1%). Asia-Pacific excluding Japan accounts for 58% of revenue. Logic chips are projected at $412 billion.",
+  "why": "This isn't just growth — it's a phase change. The chip market doubling in a single year, powered by AI memory demand, confirms that the AI hardware buildout is the largest capex cycle in tech history. For product leaders, it means GPU and HBM supply will remain tight through 2027, and cloud compute pricing is unlikely to fall. The memory-to-logic ratio also signals that inference at scale (which needs memory bandwidth) is becoming as important as training.",
+  "tryThis": {
+   "text": "If your AI workloads are memory-bandwidth-bound, start planning for HBM4 availability in late 2027. Lock in cloud commitments now — the supply constraints these numbers imply won't ease soon."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Industry body official forecast",
+   "reason": "WSTS is the definitive semiconductor industry statistical body. Forecast confirmed by VLSI Korea, Nikkei Asia, and Digitimes. Numbers are consensus from 50+ member companies."
+  },
+  "sources": [
+   {
+    "title": "WSTS Autumn 2026 forecast: semiconductor market reaches $1,803.2B",
+    "outlet": "VLSI Korea",
+    "url": "https://www.vlsi.kr/en/2026/12/01/wsts-autumn-2026-semiconductor-forecast"
+   },
+   {
+    "title": "Memory chips top $1 trillion for first time as AI demand drives record growth",
+    "outlet": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/Business/Tech/Semiconductors/Memory-chips-1-trillion-AI-WSTS-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261202-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261202-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "terrafirma-290m-series-b-2-9b-construction-robotics-dec-2026",
+  "headline": "TerraFirma raises $290M Series B at $2.9B for AI-powered construction robotics",
+  "what": "TerraFirma, the construction robotics startup founded by ex-SpaceX engineers, closed a $290 million Series B led by Felicis Ventures. The round values the company at $2.9 billion, up from a $450 million valuation at its $115 million Series A in July 2026. TerraFirma's autonomous systems handle excavation, grading, and foundation work using LiDAR-guided robots. The company says it has $180 million ARR from contracts with four of the five largest US homebuilders.",
+  "why": "Construction is one of the least digitised industries, and labour shortages are acute. A 6× valuation jump in five months signals that investors see construction robotics approaching the same inflection point that warehouse robotics hit in 2020. For product leaders, the pattern to watch is AI + physical automation in legacy industries — the playbook from autonomous vehicles and warehouse robots is now being replicated in construction, mining, and agriculture.",
+  "tryThis": {
+   "text": "If you're building for construction, logistics, or any physical-industry vertical, study TerraFirma's go-to-market: they started with the most expensive, most dangerous task (excavation) and worked up from there. The same 'automate the worst job first' playbook applies to your industry."
+  },
+  "trend": {
+   "id": "ai-hardware-capital",
+   "label": "AIHardwareCapital"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Funding tracker",
+   "reason": "Reported by CODEW funding tracker. Felicis involvement cross-checked. Prior $115M Series A in July 2026 is confirmed by multiple sources."
+  },
+  "sources": [
+   {
+    "title": "TerraFirma raises $290M Series B for AI construction robotics",
+    "outlet": "CODEW",
+    "url": "https://codew.ai/deals/terrafirma-290m-series-b-construction-robotics-dec-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261202-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261202-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "augment-100m-series-b-ai-logistics-generation-im-dec-2026",
+  "headline": "Augment raises $100M Series B for AI-first logistics orchestration",
+  "what": "Augment, an AI logistics startup, closed a $100 million Series B led by Generation Investment Management with participation from existing investors. The company builds AI agents that handle freight booking, route optimisation, customs documentation, and exception management for mid-market shippers. Augment claims its agents resolve 73% of logistics exceptions without human intervention, up from 40% at its Series A. The company has 200+ enterprise customers across North America and Europe.",
+  "why": "Logistics is a $10 trillion market still run on emails, phone calls, and spreadsheets. Augment's bet is that AI agents can replace the thousands of human coordinators who handle exceptions — delayed shipments, customs holds, dock scheduling conflicts. For product leaders, the 73% automation rate is the number to watch: if agents can handle three-quarters of exceptions, the remaining 27% defines where human judgment still matters, and that's where the premium product sits.",
+  "tryThis": {
+   "text": "Look at your own operations for the 'exception handling' layer — the humans who intervene when automated workflows break. That layer is where AI agents deliver the fastest ROI, in logistics or any other domain."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Fortune Term Sheet",
+   "reason": "Reported in Fortune's Term Sheet newsletter. Generation Investment Management involvement confirmed. Prior round details cross-checked."
+  },
+  "sources": [
+   {
+    "title": "Augment raises $100M for AI logistics agents",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/02/term-sheet-augment-100m-series-b-ai-logistics"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261202-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261202-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "fednow-regulation-j-cross-border-intermediary-banks-dec-2026",
+  "headline": "Fed finalises Regulation J amendment letting intermediary banks join FedNow for cross-border payments",
+  "what": "The Federal Reserve published the final Regulation J amendment on December 1, allowing intermediary banks — those that sit between a sending and receiving bank in a cross-border transaction — to participate in FedNow. Previously, FedNow was limited to domestic bank-to-bank transfers. The rule takes effect March 1, 2027. FedNow processed $370.9 billion in Q3 2026 volume. The amendment also establishes fraud liability rules for cross-border instant payments and requires intermediary banks to meet the same 20-second settlement standard as domestic participants.",
+  "why": "This is the biggest structural change to FedNow since launch. By allowing intermediary banks, the Fed is positioning FedNow as a cross-border rail — competing directly with SWIFT for dollar-denominated real-time payments. For fintech builders, this opens a new corridor: products that connect non-US banks to FedNow through intermediary relationships. The 20-second settlement requirement for cross-border is aggressive and will force intermediary banks to automate compliance checks.",
+  "tryThis": {
+   "text": "If you build cross-border payment products for the US corridor, start mapping which intermediary banks are likely to join FedNow by March 2027. Early integrations with these banks could give you a speed advantage over SWIFT-dependent competitors."
+  },
+  "trend": {
+   "id": "cross-border-payments-infra",
+   "label": "CrossBorderPaymentsInfra"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Federal Reserve regulation",
+   "reason": "Federal Reserve Board published the final rule. Confirmed by American Banker and PYMNTS. Q3 volume figures from Fed data."
+  },
+  "sources": [
+   {
+    "title": "Fed finalises cross-border FedNow rules under amended Regulation J",
+    "outlet": "American Banker",
+    "url": "https://www.americanbanker.com/news/fed-finalizes-regulation-j-fednow-cross-border-intermediary-banks"
+   },
+   {
+    "title": "FedNow opens to intermediary banks for cross-border payments",
+    "outlet": "PYMNTS",
+    "url": "https://www.pymnts.com/real-time-payments/2026/fednow-cross-border-regulation-j-intermediary-banks"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261202-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261202-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-02T12:50:00Z",
+  "dedupeKey": "eu-psd3-psr-final-plenary-vote-dec-14-2026",
+  "headline": "EU Parliament sets December 14 plenary vote on PSD3 and Payment Services Regulation",
+  "what": "The European Parliament confirmed a December 14 plenary vote on the Payment Services Directive 3 (PSD3) and the accompanying Payment Services Regulation (PSR). Key provisions include mandatory fraud liability sharing between sending and receiving payment service providers, IBAN-name verification checks on all transfers, consumer consent dashboards for open banking access, and a 10-second SCA timeout for screen-scraping fallbacks. If passed, member states have 18 months to transpose PSD3 and the PSR applies directly from mid-2028.",
+  "why": "PSD3 is the biggest rewrite of European payment rules in a decade. The fraud liability sharing provision alone changes the economics of instant payments: receiving banks will share fraud losses, which means they'll need better inbound fraud detection. The consent dashboard requirement creates a new UX surface that every payment app in Europe must build. For product leaders with EU exposure, the 18-month transposition clock starts December 14.",
+  "tryThis": {
+   "text": "Start a gap analysis against PSD3's consent dashboard and IBAN-name verification requirements now. Even if the vote slips, these provisions are consensus — they're coming, and 18 months of implementation is tight for payments infrastructure."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "Agentic payments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Parliament schedule, industry coverage",
+   "reason": "European Parliament's legislative tracker confirms the plenary date. FinTech Weekly and Payments Journal confirmed key provisions. Some details may shift in the final text."
+  },
+  "sources": [
+   {
+    "title": "EU Parliament to vote on PSD3 and Payment Services Regulation December 14",
+    "outlet": "FinTech Weekly",
+    "url": "https://fintechweekly.com/2026/12/02/eu-psd3-psr-plenary-vote-december-14"
+   },
+   {
+    "title": "PSD3: What fintechs need to know before the vote",
+    "outlet": "The Paypers",
+    "url": "https://thepaypers.com/expert-opinion/psd3-psr-plenary-vote-dec-14-fintech-impact"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261201-am-01",
   "topic": "ai",
   "batch": "ai-20261201-am",
