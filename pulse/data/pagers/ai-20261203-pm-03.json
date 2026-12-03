@@ -1,0 +1,31 @@
+{
+ "tldr": "AWS announced enterprise customers can run Anthropic's Claude models inside their own data centres through AWS AI Factories and Amazon Bedrock. Targets financial services, healthcare, government and defence customers with strict data-location requirements.",
+ "context": "Until now, using frontier AI models like Claude required sending data to Anthropic's or AWS's cloud infrastructure. For regulated industries — banking (GLBA, PCI), healthcare (HIPAA), government (FedRAMP, ITAR) — this has been a hard blocker. AWS AI Factories are purpose-built AI infrastructure appliances designed for on-premises deployment.",
+ "numbers": [
+  "Targets: financial services, healthcare, government, defence",
+  "Fully managed service within customer's physical infrastructure",
+  "Pricing and eligible model versions not yet public",
+  "Announced December 1, 2026 at AWS re:Invent"
+ ],
+ "whyPM": "Data residency has been the single biggest reason regulated enterprises couldn't deploy frontier AI. This announcement removes that blocker for the AWS ecosystem. If you're building AI products for regulated industries, you can now offer frontier-class capabilities to customers who previously had to settle for smaller on-prem models.",
+ "bull": "Regulated industries represent trillions in potential AI spend that has been locked out. On-prem Claude could unlock healthcare clinical decision support, government document processing and financial risk analysis at frontier quality. First movers in these verticals will have a significant head start.",
+ "bear": "On-prem AI Factories will be significantly more expensive than cloud Bedrock. Smaller regulated companies may not justify the infrastructure cost. The managed service model means you're still dependent on AWS for maintenance and updates — it's on-prem but not fully self-hosted.",
+ "unknowns": [
+  "Pricing relative to cloud Bedrock",
+  "Which Claude model versions will be available on-prem",
+  "Latency and throughput compared to cloud deployment",
+  "Whether Anthropic will offer similar on-prem options through other cloud providers"
+ ],
+ "watch": [
+  "AWS pricing announcement and customer case studies",
+  "Google Cloud and Azure responses for on-prem frontier AI",
+  "FedRAMP certification timeline for the on-prem offering",
+  "First production deployments in banking and healthcare"
+ ],
+ "deeper": [
+  {
+   "title": "TechCrunch — AWS re:Invent 2026 coverage",
+   "url": "https://techcrunch.com/"
+  }
+ ]
+}

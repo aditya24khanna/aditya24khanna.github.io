@@ -1,0 +1,31 @@
+{
+ "tldr": "Anthropic launched Claude on Apple Watch. Users can start or resume voice conversations and approve connected-tool actions from the wrist. Available on free and paid plans, requires watchOS 26, works over Wi-Fi or cellular independently.",
+ "context": "Claude already runs on web, desktop and mobile. The watch extends it to a surface where interactions are measured in seconds, not minutes. Apple Watch has an installed base of over 100 million units globally, making it the largest wearable platform for AI assistants to target.",
+ "numbers": [
+  "Available on free and paid Claude plans",
+  "Requires watchOS 26 or later",
+  "Works over Wi-Fi or cellular independently",
+  "iPhone re-auth needed approximately every 2 weeks",
+  "Enterprise: admins must enable separately"
+ ],
+ "whyPM": "Every new AI surface changes delegation patterns. Voice-on-wrist suits quick approvals, status checks and brief Q&A — moments that are too small for pulling out a phone. If your product generates notifications or requires lightweight approvals, this surface exists now and users will expect agent access on it.",
+ "bull": "Wrist-based AI makes delegation frictionless enough to become habitual. Approval workflows, quick lookups and voice-first interactions could shift from phone to watch for many users. This is a platform play: Anthropic is building presence on every Apple surface.",
+ "bear": "Watch interactions are constrained by screen size, battery and social context — talking to your wrist in a meeting is awkward. Adoption may be limited to specific use cases rather than becoming a primary AI surface. The 2-week re-auth requirement adds friction.",
+ "unknowns": [
+  "Whether Anthropic will expand to Wear OS or other wearable platforms",
+  "Usage patterns: what tasks people actually delegate from the watch",
+  "Battery impact of running voice AI on the watch",
+  "Whether enterprise adoption will be meaningful given the admin toggle"
+ ],
+ "watch": [
+  "Anthropic usage data on watch-specific interaction patterns",
+  "Competitor responses: OpenAI Dots on Apple Watch, Google Gemini on Wear OS",
+  "Developer API for third-party watch integrations with Claude"
+ ],
+ "deeper": [
+  {
+   "title": "The Neuron — Everything that happened in AI today",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+  }
+ ]
+}

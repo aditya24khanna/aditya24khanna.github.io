@@ -1,0 +1,31 @@
+{
+ "tldr": "Berkeley's FrontierCS 2 benchmark tests whether AI agents can improve published CS research code, not just write new code. Claude Opus 5.5 passed 58% of 48 challenges, each requiring the agent to beat the original paper's implementation on all measurements within 5 hours.",
+ "context": "Previous AI coding benchmarks (SWE-bench, HumanEval) tested whether models could fix bugs or write functions. FrontierCS 2 raises the bar: agents must improve real research implementations, and improvements must hold on unseen test workloads. The benchmark spans 13 CS fields including systems, ML, NLP, security and databases.",
+ "numbers": [
+  "48 papers across 13 CS fields tested",
+  "Claude Opus 5.5: 28/48 passed (58%)",
+  "Gemini 4 Carbon: 26/48, Gemini 4 Argon: 26/48",
+  "5-hour time limit per challenge",
+  "Solutions must beat originals on every required measurement"
+ ],
+ "whyPM": "If AI agents can reproducibly improve published research code, the same capability applies to production codebases. Teams with agent-augmented engineering will iterate faster. The benchmark also reveals gaps: agents still struggle with certain CS subfields, so know where to trust and where to verify.",
+ "bull": "AI engineering tools are crossing from 'write boilerplate' to 'improve expert code.' Early-adopting teams will compound a productivity advantage that grows with each agent generation. This is the beginning of AI as a genuine research collaborator.",
+ "bear": "58% pass rate means 42% failure, and failures on safety-critical or infrastructure code could be costly. The benchmark is controlled — real codebases have dependencies, legacy constraints and institutional knowledge that research papers don't. Lab results may not transfer.",
+ "unknowns": [
+  "How the 12-agent evaluation cap affects reported scores",
+  "Whether improvements generalise beyond the benchmark's test workloads",
+  "Cost per challenge — 5 hours of frontier model compute is not cheap",
+  "Reproducibility across different agent harness configurations"
+ ],
+ "watch": [
+  "Whether the FrontierCS authors release a leaderboard with more models",
+  "Industry adoption of FrontierCS as a hiring or tooling benchmark",
+  "Follow-on research measuring improvement durability in production settings"
+ ],
+ "deeper": [
+  {
+   "title": "Berkeley BAIR Blog",
+   "url": "https://bair.berkeley.edu/blog/"
+  }
+ ]
+}

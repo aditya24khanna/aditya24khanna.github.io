@@ -1,5 +1,175 @@
 [
  {
+  "id": "ai-20261203-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261203-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T12:52:09Z",
+  "dedupeKey": "berkeley-frontiercs-2-ai-improves-published-cs-research-dec-2026",
+  "headline": "FrontierCS 2: Claude Opus 5.5 passes 58% of challenges to improve real CS research code",
+  "what": "Berkeley researchers released FrontierCS 2, a benchmark testing whether AI agents can improve published computer science research — not just solve toy problems. Across 48 papers spanning 13 CS fields, the key implementation was removed and agents had 5 hours to build something better. A solution passed only if it beat the original on every measurement plus unseen test workloads. Claude Opus 5.5 running in Claude Code passed 28 of 48 (58%), followed by Gemini 4 Carbon and Argon at 26 each.",
+  "why": "This is a step change from benchmarks that test whether AI can write code to benchmarks that test whether AI can advance science. If agents can reproducibly improve published implementations, the competitive timeline for any software product shortens: a team with agent-augmented engineering can iterate faster than one relying on human effort alone. For product leaders, AI coding tools are ready for harder tasks than boilerplate — and the gap between teams that use them well and those that don't is widening.",
+  "tryThis": {
+   "text": "Pick one performance-critical module in your codebase and run your best coding agent against it with a 5-hour budget. If the agent finds a measurable improvement, that's your case for investing in AI-augmented engineering."
+  },
+  "trend": {
+   "id": "ai-benchmarking-shift",
+   "label": "AIBenchmarkingShift"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Research paper",
+   "reason": "Published by Berkeley BAIR on December 2, 2026 with open methodology. Results for Claude, Gemini 4 Carbon and Argon confirmed by The Neuron digest."
+  },
+  "sources": [
+   {
+    "title": "FrontierCS 2: Can AI agents improve real CS research?",
+    "outlet": "Berkeley BAIR",
+    "url": "https://bair.berkeley.edu/blog/"
+   },
+   {
+    "title": "Everything that happened in AI today — December 3, 2026",
+    "outlet": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261203-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261203-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-03T12:52:09Z",
+  "dedupeKey": "anthropic-claude-apple-watch-voice-tool-approvals-dec-2026",
+  "headline": "Claude arrives on Apple Watch — voice conversations and tool approvals from your wrist",
+  "what": "Anthropic launched Claude on Apple Watch, letting users start or resume voice conversations and approve connected-tool actions directly from the watch. The app is available on free and paid plans, requires watchOS 26 or later, and works over Wi-Fi or cellular independently — though the paired iPhone must be nearby about every two weeks for re-authentication. Enterprise admins must enable it separately.",
+  "why": "AI on the wrist changes the interaction model from 'open app, type or tap' to 'raise wrist, speak, approve.' For product leaders, this matters because AI assistants are colonising every surface — desktop, phone, watch — and each surface changes what tasks users delegate. If your product's key workflows can be triggered or approved from a watch, you need to design for that surface. If they can't, a competitor's agent that does will capture those moments.",
+  "tryThis": {
+   "text": "Map your product's most common approval or status-check workflows. If any can be reduced to a yes/no decision or a 10-second voice exchange, design a wrist-compatible flow — Claude just validated this interaction model."
+  },
+  "trend": {
+   "id": "on-device-ai",
+   "label": "OnDeviceAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company launch",
+   "reason": "Reported by The Neuron citing Anthropic support documentation. Available on the App Store. Enterprise admin toggle and watchOS 26 requirement confirmed."
+  },
+  "sources": [
+   {
+    "title": "Everything that happened in AI today — December 3, 2026",
+    "outlet": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261203-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261203-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-03T12:52:09Z",
+  "dedupeKey": "aws-anthropic-claude-on-premises-ai-factories-bedrock-dec-2026",
+  "headline": "AWS brings Anthropic's Claude on-premises through AI Factories and Bedrock",
+  "what": "AWS announced that enterprise customers can run Anthropic's Claude models inside their own data centres through AWS AI Factories and Amazon Bedrock. The offering targets customers with strict data-location requirements — financial services, healthcare, government and defence. Unlike standard Bedrock, the on-premises deployment keeps data within the customer's physical infrastructure rather than shared cloud environments.",
+  "why": "Data residency has been the biggest blocker for deploying frontier AI in regulated industries. If you're a bank, insurer or government agency that couldn't use Claude because data had to stay on-prem, that barrier just fell. Enterprises that previously defaulted to smaller on-prem models because they were the only option can now run frontier-class models locally. For product leaders in regulated verticals, re-evaluate which workflows were 'too sensitive for cloud AI' — the trade-off has shifted.",
+  "tryThis": {
+   "text": "List the workflows your compliance team has blocked from cloud AI and re-score them against an on-premises Claude deployment. The cost will be higher than cloud Bedrock, but the value of unlocking regulated use cases usually dwarfs the infrastructure premium."
+  },
+  "trend": {
+   "id": "ai-enterprise-privacy",
+   "label": "AIEnterprisePrivacy"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Partner announcement",
+   "reason": "Reported by TechCrunch (December 1, 2026) and The Neuron digest. Pricing, availability timeline and eligible model versions not yet confirmed in public documentation."
+  },
+  "sources": [
+   {
+    "title": "AWS bringing Claude on-premises through AI Factories",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/"
+   },
+   {
+    "title": "Everything that happened in AI today — December 3, 2026",
+    "outlet": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261203-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261203-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T12:52:09Z",
+  "dedupeKey": "stoke-space-1-13b-series-e-reusable-rocket-nova-dec-2026",
+  "headline": "Stoke Space raises $1.13B Series E to build Nova, a fully reusable two-stage rocket",
+  "what": "Stoke Space, the Kent, Washington-based aerospace startup, raised approximately $1.13 billion in a Series E round per SEC filings. The company is building Nova, a fully reusable two-stage rocket with the first launch planned for early 2027. Unlike SpaceX's Falcon 9, which recovers only the first stage, Stoke aims for rapid turnaround of both stages. The round is one of the largest private space-tech raises to date.",
+  "why": "A $1.13B raise for a pre-launch rocket company signals that investors expect the addressable market for space launch to grow dramatically — driven by satellite constellations, space-based compute and defence. For product leaders and founders, Stoke illustrates a pattern: deep-tech hardware companies that once raised in tens of millions are now raising in billions, compressing timelines but raising the stakes. If you're building anything that depends on launch costs — satellite services, Earth observation, IoT connectivity — track Nova's first flight closely.",
+  "tryThis": {
+   "text": "If your product roadmap depends on satellite connectivity or space-based infrastructure, map your cost assumptions against a world where fully reusable launch drops per-kg costs by another 5-10x. That's the bet investors are making with this round."
+  },
+  "trend": {
+   "id": "ai-hardware-capital",
+   "label": "AIHardwareCapital"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · SEC filing",
+   "reason": "Round size confirmed via SEC Form D filing. First launch target and vehicle details from company announcements and GeekWire reporting. Lead investor not publicly disclosed."
+  },
+  "sources": [
+   {
+    "title": "Stoke Space $1.13B, TerraFirma $290M: Startup funding rounds announced, December 1, 2026",
+    "outlet": "Crosswalk",
+    "url": "https://crosswalk.to/crosswalk/deals/2026-12-01"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261203-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261203-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T12:52:09Z",
+  "dedupeKey": "flyer-financial-45m-wealth-management-trading-infra-dec-2026",
+  "headline": "Flyer Financial raises $45M to rewire trading infrastructure for independent wealth managers",
+  "what": "Flyer Financial Technologies, a New York-based trading and connectivity infrastructure provider, raised $45 million led by Primus Capital. The company builds order management, execution and market-data systems for registered investment advisors (RIAs) and independent wealth managers — the middleware layer that connects wealth platforms to trading venues and custodians.",
+  "why": "Wealth management is in the middle of a generational platform shift: advisors are leaving wirehouses for independent RIA platforms, but those platforms often lack the trading infrastructure wirehouses built over decades. Flyer is betting that this infrastructure layer — order routing, execution quality, market data — is the bottleneck. For fintech product leaders, the lesson is that the fastest-growing financial channels often have the weakest plumbing, and the companies that fix the plumbing capture durable revenue.",
+  "tryThis": {
+   "text": "If you're building for RIAs or independent wealth managers, audit which parts of your trading workflow still depend on legacy connections or manual reconciliation. The infra gap is where Flyer and competitors will compete, and where your platform's reliability will be judged."
+  },
+  "trend": {
+   "id": "fintech-bank-partnerships",
+   "label": "FintechBankPartnerships"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Funding tracker",
+   "reason": "Reported by Crosswalk on December 1, 2026 based on SEC filing data and press releases. Lead investor Primus Capital confirmed. Round stage not specified."
+  },
+  "sources": [
+   {
+    "title": "Startup funding rounds announced December 1, 2026",
+    "outlet": "Crosswalk",
+    "url": "https://crosswalk.to/crosswalk/deals/2026-12-01"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261203-am-01",
   "topic": "ai",
   "batch": "ai-20261203-am",
