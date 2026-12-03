@@ -1,5 +1,264 @@
 [
  {
+  "id": "ai-20261203-am-01",
+  "topic": "ai",
+  "batch": "ai-20261203-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "discovery-loop-jeff-dean-1-2b-seed-recursive-self-improvement-dec-2026",
+  "headline": "Jeff Dean's Discovery Loop closes $1.2B seed to build recursive self-improving AI",
+  "what": "Discovery Loop, the public benefit corporation co-founded by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le after leaving Google, closed a $1.2 billion seed round co-led by Radical Ventures and Khosla Ventures. Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated. The 43-person team says it has run more than 5,000 automated improvement loops and built its own version control system, distributed file system, cluster scheduler and coding harness within days of launching.",
+  "why": "This is the largest seed round in history and signals that recursive self-improvement — AI that builds better AI — is now investable, not just theoretical. For product leaders, the implication is that the pace of model improvement could accelerate nonlinearly. If Discovery Loop's approach works, the gap between frontier labs and everyone else will widen further, and the shelf life of any model-dependent product strategy will shrink.",
+  "tryThis": {
+   "text": "Audit your product's model dependency. If your competitive advantage rests on being good at prompting one model family, recursive self-improvement makes that a wasting asset. Build for model-agnostic orchestration now."
+  },
+  "trend": {
+   "id": "ai-self-improvement",
+   "label": "AISelfImprovement"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple outlets",
+   "reason": "Reported by TechCrunch, Reuters via Yahoo Finance, and dev.to digest citing Discovery Loop directly. FT sources reportedly disputed a $50B valuation figure but not the round itself."
+  },
+  "sources": [
+   {
+    "title": "Jeff Dean and other top AI researchers are leaving Google to launch their own startup",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/?p=3150299"
+   },
+   {
+    "title": "Jeff Dean Discusses $1 Billion Discovery Loop Round",
+    "outlet": "Let's Data Science",
+    "url": "https://letsdatascience.com/news/jeff-dean-discusses-1-billion-discovery-loop-round-6740ad0c"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261203-am-02",
+  "topic": "ai",
+  "batch": "ai-20261203-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "amazon-ergo-open-weight-agentic-model-trainium3sr-reinvent-dec-2026",
+  "headline": "Amazon debuts Ergo, an open-weight agentic reasoning model, and Trainium 3SR chip at re:Invent",
+  "what": "Amazon launched Ergo, its first open-weight frontier model built for agentic and software engineering workflows, at re:Invent 2026. Ergo runs at 400 tokens/sec on Trainium 3 at $1 per million input tokens and $3 per million output tokens. A Turbo mode on the new Trainium 3SR chip pushes throughput to 2,200 tokens/sec. Amazon claims Ergo beats every open-weight model and approaches closed-weight frontier models. Ergo is available on Bedrock and reportedly on Hugging Face for self-hosting.",
+  "why": "Amazon entering the open-weight frontier race with an agentic-first model at aggressive pricing changes the economics of agent deployment. At $1/$3 per million tokens with 400 tok/sec throughput, Ergo undercuts most closed API providers by 5-10x. For product leaders, this means the cost floor for agentic workflows just dropped sharply, and the case for building on proprietary APIs gets harder to justify unless you need capabilities Ergo lacks.",
+  "tryThis": {
+   "text": "Benchmark Ergo against your current model for agent workflows. At $1/M input tokens, even a 10% quality gap may be worth it for high-volume agentic tasks where you're paying per step."
+  },
+  "trend": {
+   "id": "open-weight-enterprise-ai",
+   "label": "OpenWeightEnterpriseAI"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Partner blog recap",
+   "reason": "Reported by Logicata (AWS partner) and Inside AI based on re:Invent keynote. Sources disagree on whether Ergo is on Hugging Face. AWS primary documentation not yet verified."
+  },
+  "sources": [
+   {
+    "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+    "outlet": "Logicata",
+    "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/"
+   },
+   {
+    "title": "AWS re:Invent 2026: Ergo Model, Trainium3SR Chip, Greenlight Agent Controls",
+    "outlet": "Inside AI",
+    "url": "https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261203-am-03",
+  "topic": "ai",
+  "batch": "ai-20261203-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "chatgpt-dots-global-launch-plus-20-proactive-agents-dec-2026",
+  "headline": "ChatGPT Dots goes global at $20/month — OpenAI's proactive agents reach Plus tier",
+  "what": "OpenAI rolled out Dots, its always-on proactive personal agent, to ChatGPT Plus subscribers worldwide at $20/month, down from the $100 Pro plan where it originally launched. Dots is now available in the EU, EEA, UK and Switzerland. New features include an Activity View for task timelines across ChatGPT, Slack and text, saved login integration with 1Password, and checkout through ChatGPT Wallet. Enterprise workspaces get Dots free through January 13, 2027.",
+  "why": "Moving Dots from $100/month Pro to $20/month Plus is OpenAI's clearest bet that proactive agents are the next consumer platform, not a premium experiment. At 5x lower price with global availability, Dots will generate real usage data on what consumers actually delegate to AI agents. For product leaders, this is the moment to understand how your product surfaces show up — or don't — when an agent is browsing and acting on behalf of a user.",
+  "tryThis": {
+   "text": "Test how your product's key flows work when accessed by a ChatGPT Dot instead of a human. If your sign-up, checkout or support flows break under agent interaction, you're losing a growing channel."
+  },
+  "trend": {
+   "id": "agent-commerce",
+   "label": "AgentCommerce"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Reported by Engadget, TechCrunch and dev.to digest citing OpenAI directly. Enterprise pricing and EU availability confirmed by multiple outlets."
+  },
+  "sources": [
+   {
+    "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
+    "outlet": "Engadget",
+    "url": "https://engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier"
+   },
+   {
+    "title": "OpenAI launches dots, always-on AI agents with their own cloud computers",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261203-am-04",
+  "topic": "ai",
+  "batch": "ai-20261203-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "hugging-face-fall-2026-open-source-report-2-5-month-gap-dec-2026",
+  "headline": "Hugging Face report: open models trail frontier by just 2-5 months at one-tenth the price",
+  "what": "Hugging Face's Fall 2026 open-source report finds that open models now trail the frontier by roughly 2-5 months at about one-tenth the cost. The Hub hosts over 3 million public models and 1 million datasets. Open models handle about one-third of agent-harness requests on OpenRouter and are used 3x more than closed models in NeurIPS, ICLR and ICML papers. Coding is nearly closed, but science tasks show a wide gap: 13% for open vs 63% for closed on terminal-bench-science.",
+  "why": "The 2-5 month lag at 10x lower cost means open models are now viable defaults for most production workloads, not just experimentation. The science gap — 13% vs 63% — reveals where proprietary models still earn their premium. For product leaders, this reshapes the build-vs-buy equation: use open models for the 80% of tasks where they're good enough, and reserve API spend for the frontier-dependent 20%.",
+  "tryThis": {
+   "text": "Map your model spend by task type. Any task where you're paying frontier API prices for work that open models handle at 90%+ quality is margin you can recover immediately."
+  },
+  "trend": {
+   "id": "open-weight-enterprise-ai",
+   "label": "OpenWeightEnterpriseAI"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Industry body report",
+   "reason": "Hugging Face's own research with data from 3M+ models on the Hub, OpenRouter traffic data, and academic conference submissions. Methodology is documented in the blog post."
+  },
+  "sources": [
+   {
+    "title": "Hugging Face Fall 2026 Open Source AI Report",
+    "outlet": "Hugging Face",
+    "url": "https://huggingface.co/blog"
+   },
+   {
+    "title": "AI Daily Digest December 3, 2026",
+    "outlet": "Dev.to",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-3-2026-openai-ships-gpt-62-cyber-nvidia-sends-compute-to-orbit-jeff-22gi"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261203-am-01",
+  "topic": "startups",
+  "batch": "startups-20261203-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "farmart-35m-series-c-agritech-b2b-supply-dec-2026",
+  "headline": "FarMart raises $35M Series C for B2B agri-supply platform",
+  "what": "FarMart, the B2B agrifood services platform, raised $35 million in a Series C round. The company connects farmers and food processors through a technology-driven supply chain covering procurement, quality assurance and logistics. FarMart had previously raised about $10 million through equity and debt funding. The company operates across India's agricultural supply chain, targeting the gap between farm-gate produce and food processing units.",
+  "why": "India's agritech sector has struggled to find sustainable unit economics, but B2B supply-chain platforms like FarMart that sit between farmers and processors have clearer monetisation paths than farmer-facing consumer apps. A $35M Series C signals that investors see the B2B model working. For product leaders watching India's startup ecosystem, agritech B2B is one of the few non-AI verticals still attracting growth capital.",
+  "tryThis": {
+   "text": "If you're building in India's food or agriculture supply chain, study FarMart's B2B playbook. Owning the quality assurance and logistics layer between farmers and processors is a defensible wedge that consumer-facing agritech apps have struggled to build."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Funding tracker",
+   "reason": "Reported by Entrackr on December 3, 2026. Investors and detailed valuation not disclosed in the initial report. Prior funding confirmed by Crunchbase and Inc42."
+  },
+  "sources": [
+   {
+    "title": "FarMart raises $35 Mn Series C",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/"
+   },
+   {
+    "title": "FarMart funding history",
+    "outlet": "Crunchbase",
+    "url": "https://www.crunchbase.com/organization/farmart"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261203-am-02",
+  "topic": "startups",
+  "batch": "startups-20261203-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "narrative-30m-stealth-ai-bank-compliance-threshold-dec-2026",
+  "headline": "Narrative emerges from stealth with $30M to build AI agents for bank compliance reviews",
+  "what": "Narrative, a startup building AI agents that help banks with compliance reviews, came out of stealth with $30 million in total funding, including a $25 million Series A led by Threshold. The company automates regulatory compliance review processes that banks currently handle with large teams of analysts. Narrative was first reported by Axios's Ryan Lawler via Techmeme.",
+  "why": "Bank compliance is one of the highest-cost, most labour-intensive back-office functions, and regulators are only adding requirements. AI agents that can review regulatory filings, flag issues and draft responses address a pain point that every bank from regionals to globals shares. For product leaders in fintech, Narrative's raise validates the thesis that AI agents will eat compliance ops before they eat customer-facing banking.",
+  "tryThis": {
+   "text": "If you're building compliance tooling for financial institutions, watch how Narrative positions against incumbents like Hummingbird and Alloy. The 'agent that does the analyst's job' pitch is different from 'platform that organises the analyst's work' — and banks will pay very differently for each."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "AgentInfraBoom"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Reporter sourced",
+   "reason": "Reported by Axios (Ryan Lawler) via Techmeme. Rclabs picked up the story on December 3. Threshold as lead investor cross-checked but full investor list not disclosed."
+  },
+  "sources": [
+   {
+    "title": "Narrative raises $30M for AI bank compliance agents",
+    "outlet": "Techmeme / Axios",
+    "url": "https://daily.rclabs.in/day/2026-12-03"
+   },
+   {
+    "title": "AI news for December 3, 2026",
+    "outlet": "RC Labs Daily",
+    "url": "https://daily.rclabs.in/day/2026-12-03"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261203-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261203-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-03T02:52:09Z",
+  "dedupeKey": "irdai-expert-committee-distribution-reforms-indu-bhushan-dec-31-deadline-dec-2026",
+  "headline": "IRDAI forms expert committee on insurance distribution reforms — recommendations due Dec 31",
+  "what": "IRDAI formed an expert committee chaired by Dr Indu Bhushan (former Ayushman Bharat CEO) to review its September 2026 consultation paper on insurance distribution reforms. The paper received 2.18 lakh responses from over 13,000 people. The committee must deliver recommendations by December 31, 2026. Key review areas include: whether reforms could hurt agent/distributor income, a framework for commission limits on smaller-premium policies, phased implementation for smaller insurers, and coverage for rural and underserved segments.",
+  "why": "This is the most consequential insurance regulatory move in India since the FDI cap was raised. The September paper proposed reintroducing prescriptive commission caps, banning compulsory loan-insurance bundling, and routing motor insurance through Bima Sugam — any of which could reshape unit economics for Policybazaar, Turtlemint and every insurance distributor. PB Fintech's CEO estimated revenue could fall 30-40% under the proposed caps. The Dec 31 deadline means the final framework could arrive as early as January 2027.",
+  "tryThis": {
+   "text": "If you distribute insurance in India, model your revenue under three scenarios: full commission caps as proposed, a phased glide path, and status quo. The committee's December 31 deadline means you have less than a month to prepare for the worst case."
+  },
+  "trend": {
+   "id": "india-insurance-reform",
+   "label": "IndiaInsuranceReform"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Regulator order",
+   "reason": "Reported by MediaNama citing IRDAI order dated November 23, 2026. Committee formation confirmed. PB Fintech and Turtlemint statements from analyst calls cross-referenced."
+  },
+  "sources": [
+   {
+    "title": "IRDAI forms expert panel to review insurance distribution reforms",
+    "outlet": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-irdai-expert-committee-insurance-reforms/"
+   },
+   {
+    "title": "IRDAI sets up committee to look into agents' concerns",
+    "outlet": "CafeMutual",
+    "url": "https://cafemutual.com/news/insurance/39377-irdai-sets-up-committee-to-look-into-agents-concerns-on-the-proposed-commission-caps"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261202-pm-01",
   "topic": "ai",
   "batch": "ai-20261202-pm",

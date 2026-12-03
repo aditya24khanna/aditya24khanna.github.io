@@ -1,0 +1,58 @@
+{
+ "tldr": "Jeff Dean's Discovery Loop closed a $1.2 billion seed round — the largest ever — to build AI that improves itself recursively. Co-founded by four of Google's most accomplished AI researchers, the company has 43 people, 5,000 automated improvement loops, and Alphabet as its initial compute partner.",
+ "context": "Discovery Loop was founded in August 2026 by Jeff Dean (Google's 30th employee and head of AI), Sanjay Ghemawat (Google senior fellow who co-designed MapReduce and Bigtable), Quoc Le (founding member of Google Brain) and Oriol Vinyals (senior research scientist at DeepMind). Dean left Google after 27 years.\n\nThe company is structured as a public benefit corporation, signalling that its mission — using AI to automate scientific research and AI development itself — is at least partly non-commercial. Alphabet is the initial, non-exclusive compute partner.\n\nThe $1.2B seed was co-led by Radical Ventures (which also backed Geoffrey Hinton's ventures) and Khosla Ventures. Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet participated, alongside more than 200 individual investors including Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li and Vint Cerf.\n\nThe company claims its 43-person team has 10x the per-person productivity the founders experienced elsewhere, citing the construction of its own development infrastructure within days. Early results are being shared with a small group of companies.\n\nFT sources disputed reports of a $50B valuation as 'wildly off,' though the actual valuation has not been confirmed. The round follows a pattern of AI mega-raises in 2026: Isomorphic Labs ($5B), Sierra ($17.5B Series F), and others.",
+ "numbers": [
+  {
+   "v": "$1.2B",
+   "k": "Seed round size (record)"
+  },
+  {
+   "v": "43",
+   "k": "Team size"
+  },
+  {
+   "v": "5,000+",
+   "k": "Automated improvement loops run"
+  },
+  {
+   "v": "200+",
+   "k": "Individual investors"
+  },
+  {
+   "v": "27 years",
+   "k": "Jeff Dean's tenure at Google"
+  }
+ ],
+ "whyPM": "Recursive self-improvement is the concept that matters most here. If AI can meaningfully accelerate its own development, the pace of capability improvement shifts from linear (dependent on human researchers) to exponential (dependent on compute). This changes the planning horizon for every AI product leader.\n\nToday, you can roughly predict what models will be capable of 6-12 months out based on training compute trends. If Discovery Loop's approach works, that predictability breaks. Models could leap capabilities in weeks, not months, and competitive moats built on being early to integrate a specific model's capabilities become temporary advantages.\n\nThe practical implication: invest in model-agnostic architecture. Build orchestration layers that can swap models without product changes. Treat any single model's capabilities as a temporary input, not a permanent foundation. The teams that survive this shift will be the ones whose value comes from data, workflows and user relationships — not from being good at calling one API.",
+ "bull": "Discovery Loop's recursive approach works, compressing years of model improvement into months. Open-weight models from their research cascade through the ecosystem, democratising capabilities that only frontier labs had. The scientific research mission generates breakthroughs that justify the valuation.",
+ "bear": "Recursive self-improvement hits diminishing returns quickly — the easy gains are found fast, but fundamental research requires human insight that AI can't replicate. The company burns through $1.2B in compute costs within two years without producing commercially valuable outputs, becoming another cautionary tale of founder-worship investing.",
+ "unknowns": [
+  "What is the actual valuation? FT sources said $50B is 'wildly off' but didn't give a figure.",
+  "How does Discovery Loop define 'recursive self-improvement' in practice vs theory?",
+  "What are the 'early results' being shared with partner companies?",
+  "How does Alphabet's compute partnership work if Discovery Loop competes with Google's AI efforts?"
+ ],
+ "watch": [
+  "Any published results or benchmarks from Discovery Loop's automated loops",
+  "Whether Alphabet increases its investment or restricts compute access as the company scales",
+  "Dario Amodei's public statements on regulating recursive self-improvement",
+  "Whether other frontier labs launch similar recursive programs in response"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch profile",
+   "note": "Original reporting on founders and mission",
+   "url": "https://techcrunch.com/?p=3150299"
+  },
+  {
+   "label": "Jeff Dean interview",
+   "note": "Dean discusses the round and vision",
+   "url": "https://letsdatascience.com/news/jeff-dean-discusses-1-billion-discovery-loop-round-6740ad0c"
+  },
+  {
+   "label": "Radical Ventures blog",
+   "note": "Lead investor perspective",
+   "url": "https://radical.vc/?p=3841"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "tldr": "Narrative emerged from stealth with $30M in total funding ($25M Series A led by Threshold) to build AI agents that automate bank compliance reviews — one of the most labour-intensive functions in financial services.",
+ "context": "Narrative builds AI agents specifically designed for bank compliance review workflows. The company targets the process by which banks review regulatory filings, internal controls and risk assessments — work currently done by large teams of compliance analysts.\n\nThe $30M total funding includes a $25 million Series A led by Threshold. The company came out of stealth on December 3, 2026, first reported by Axios's Ryan Lawler via Techmeme.\n\nThe compliance automation market is heating up. Recent raises include Hadrius ($27M for agentic compliance infrastructure), Comp AI ($34M for open-source compliance automation), and Notch ($30M for regulated AI platform). The common thesis: compliance is a high-cost, rule-based process that agents can handle better than humans, but the regulatory bar for accuracy is extremely high.\n\nBank compliance spending continues to grow. According to various estimates, large banks spend $1-5 billion annually on compliance, with headcount dedicated to regulatory functions growing even as other back-office roles shrink.",
+ "numbers": [
+  {
+   "v": "$30M",
+   "k": "Total funding"
+  },
+  {
+   "v": "$25M",
+   "k": "Series A (led by Threshold)"
+  },
+  {
+   "v": "$1-5B",
+   "k": "Annual compliance spend (large banks)"
+  }
+ ],
+ "whyPM": "Bank compliance is the perfect AI agent use case: high volume, rule-based, expensive, and accuracy-critical. The regulatory environment only gets more complex — every new rule (like IRDAI's distribution reforms or the EU's AI Act) adds review burden.\n\nWhat makes Narrative interesting is the positioning. It's building agents that do the analyst's job, not platforms that organise the analyst's work. That's a fundamentally different value proposition from incumbents like Hummingbird, Alloy or even traditional GRC platforms. If the agent can accurately review a regulatory filing and flag issues, the bank doesn't need the analyst at all — that's headcount reduction, not productivity improvement.\n\nFor product leaders in fintech and financial services, the implication is that compliance-as-a-service will increasingly be delivered by agents, not SaaS platforms. The pricing model shifts from per-seat to per-review or per-outcome.",
+ "bull": "Narrative's agents prove accurate enough for bank compliance teams to cut analyst headcount by 30-50%. The company lands contracts with two or three top-20 US banks within a year, triggering an industry-wide shift to agent-based compliance.",
+ "bear": "Regulators push back on AI-generated compliance reviews, requiring human sign-off on every output. Banks' risk committees refuse to trust agent-driven processes for high-stakes regulatory filings. Narrative's accuracy falls short on edge cases that matter most.",
+ "unknowns": [
+  "What specific compliance workflows does Narrative automate?",
+  "What is the accuracy rate on regulatory review tasks vs human analysts?",
+  "Which banks are early customers or pilots?",
+  "How does Narrative handle the liability question — who is responsible when an agent misses a compliance issue?"
+ ],
+ "watch": [
+  "Narrative's first named customer announcements",
+  "Regulatory guidance on AI-generated compliance reviews (OCC, Fed, FDIC)",
+  "Competing raises in the compliance AI space",
+  "Whether large banks build vs buy compliance agents"
+ ],
+ "deeper": [
+  {
+   "label": "RC Labs Daily",
+   "note": "Story coverage with source links",
+   "url": "https://daily.rclabs.in/day/2026-12-03"
+  }
+ ]
+}

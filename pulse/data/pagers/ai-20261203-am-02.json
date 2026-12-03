@@ -1,0 +1,58 @@
+{
+ "tldr": "Amazon launched Ergo, its first open-weight frontier model optimised for agentic workflows, alongside the Trainium 3SR chip that pushes inference to 2,200 tokens/sec. At $1/$3 per million input/output tokens, Ergo undercuts most competitors by 5-10x.",
+ "context": "Ergo was announced at AWS re:Invent 2026 during the CEO keynote by Matt Garman. It is built by Amazon's Annapurna Labs team and is designed primarily for agentic and software engineering workflows — not general-purpose chat.\n\nThe model runs at 400 tokens/sec on Trainium 3 in standard mode. The new Trainium 3SR chip uses SRAM-based architecture to accelerate the decode (token generation) phase, pushing throughput to 2,200 tokens/sec in Turbo mode — more than 5x the standard rate.\n\nPricing is $1 per million input tokens and $3 per million output tokens, which Amazon claims makes it 10x cheaper than comparable closed models. Amazon claims Ergo beats every open-weight model tested and approaches the latest closed-weight frontier models on internal evals.\n\nLogicata reported that Ergo is available on Hugging Face for self-hosting with vLLM and SGLang containers, and on SageMaker for customisation. Inside AI did not confirm the Hugging Face availability. The model is also available on Bedrock.\n\nAlongside Ergo, Amazon announced AWS Greenlight (automated reasoning guardrails for agents), Bedrock Gateway (identity and cost management), and IAM for agents (cryptographic agent identity). Bedrock now has over 300,000 customers.",
+ "numbers": [
+  {
+   "v": "$1/$3",
+   "k": "Per million input/output tokens"
+  },
+  {
+   "v": "400",
+   "k": "Tokens/sec (standard)"
+  },
+  {
+   "v": "2,200",
+   "k": "Tokens/sec (Turbo on 3SR)"
+  },
+  {
+   "v": "300K+",
+   "k": "Bedrock customers"
+  },
+  {
+   "v": "5x",
+   "k": "Turbo mode speedup"
+  }
+ ],
+ "whyPM": "Amazon's entry into open-weight frontier models with an agentic-first design philosophy matters because it resets the price-performance floor for agent deployments. Most production agent systems today run on GPT-4-class or Claude-class APIs costing $10-30 per million output tokens. At $3/M output, Ergo makes agent workflows that were too expensive at scale suddenly viable.\n\nThe Trainium 3SR chip is equally important. At 2,200 tokens/sec, the latency for multi-step agent workflows drops dramatically. An agent that needs to make 20 tool calls, each generating 500 tokens, could complete a task in seconds rather than minutes.\n\nFor product leaders, the strategic question is whether Amazon's model quality matches its pricing. If Ergo is genuinely frontier-competitive, it creates pricing pressure across the entire model API market. If it falls short on quality, the pricing is irrelevant for high-stakes use cases but still valuable for high-volume, lower-stakes agent tasks like data extraction and form filling.",
+ "bull": "Ergo delivers frontier quality at 10x lower cost, triggering a price war that makes sophisticated agent workflows viable for mid-market companies. Amazon's integrated stack (model + chip + guardrails + identity) becomes the default for enterprise agent deployment.",
+ "bear": "Ergo's quality falls short of Opus/GPT-6 class for complex reasoning, making the low price irrelevant for the highest-value use cases. The Hugging Face availability claim is premature, limiting self-hosting options. Amazon's model development lags behind Google and Anthropic's research capabilities.",
+ "unknowns": [
+  "Is Ergo actually on Hugging Face? Sources disagree.",
+  "What are the specific benchmark results vs Claude Opus 5.5 and GPT-6.2?",
+  "When does Trainium 3SR move from limited preview to general availability?",
+  "How does Greenlight's automated reasoning compare to Anthropic's constitutional AI approach?"
+ ],
+ "watch": [
+  "Independent benchmarks of Ergo on agentic tasks (SWE-bench, WebArena, etc.)",
+  "Ergo adoption numbers in Bedrock over the next quarter",
+  "Pricing responses from Anthropic, OpenAI and Google",
+  "Trainium 3SR availability timeline and customer adoption"
+ ],
+ "deeper": [
+  {
+   "label": "Logicata keynote recap",
+   "note": "31 announcements from re:Invent 2026",
+   "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/"
+  },
+  {
+   "label": "Inside AI coverage",
+   "note": "Independent analysis of announcements",
+   "url": "https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/"
+  },
+  {
+   "label": "AWS official blog",
+   "note": "Amazon's perspective on agent infrastructure",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+  }
+ ]
+}

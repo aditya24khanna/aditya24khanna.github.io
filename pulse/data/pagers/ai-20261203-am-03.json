@@ -1,0 +1,54 @@
+{
+ "tldr": "OpenAI expanded ChatGPT Dots — its proactive, always-on personal agent — from the $100 Pro plan to the $20 Plus tier globally, including the EU. Enterprise workspaces get it free through mid-January 2027.",
+ "context": "Dots was first announced at OpenAI's DevDay in September 2026 as part of the ChatGPT Pro plan at $100/month. Each Dot is a persistent agent with its own cloud computer that can browse the web, run code, manage files and take actions on the user's behalf — proactively, without being asked.\n\nThe global expansion brings Dots to ChatGPT Plus subscribers at $20/month, available on Pro, Business, and default-on Enterprise workspaces. It's now live in the EU, EEA, UK and Switzerland.\n\nNew features in this expansion include an Activity View showing task timelines across ChatGPT, Slack and text channels, with the ability to take over or hand back the cloud browser. Saved logins from 1Password or ChatGPT Password Manager can be filled with approval. US Plus and Pro users can check out through ChatGPT Wallet, which hides card details from the agent and merchant.\n\nEnterprise workspaces receive Dots free through January 13, 2027. After that, pricing moves to flat-rate billing per work type. OpenAI temporarily raised the daily work limit for Plus and Pro.\n\nCompetitor context: Meta started selling its $299 Muse Charm pocket device this week. Bloomberg's review found it cannot make calls, struggles on weak networks, and does little the phone app cannot.",
+ "numbers": [
+  {
+   "v": "$20/mo",
+   "k": "Plus tier price (down from $100)"
+  },
+  {
+   "v": "5x",
+   "k": "Price reduction for Dots access"
+  },
+  {
+   "v": "Jan 13",
+   "k": "Enterprise free period ends"
+  },
+  {
+   "v": "$299",
+   "k": "Meta Muse Charm (competitor device)"
+  }
+ ],
+ "whyPM": "This is OpenAI's clearest signal yet that proactive agents — not chatbots — are the product. Moving Dots from $100 to $20 isn't a price cut; it's a category bet. At $20/month with hundreds of millions of potential users, OpenAI is building the distribution channel for agent-mediated commerce.\n\nThe ChatGPT Wallet integration is the tell. When an agent can browse, evaluate options, and check out with stored payment credentials — with the merchant never seeing the card number — it creates a new commerce layer. Products that are optimised for human browsing (visual merchandising, impulse-buy placement, loyalty programs) may underperform in an agent-mediated world where the agent optimises on price, reviews and specifications.\n\nFor product leaders, the immediate question is: does your product work when a Dot is the user? If your onboarding flow requires a CAPTCHA, your checkout assumes a human, or your content is behind a login wall that agents can't navigate, you're invisible to this channel.",
+ "bull": "Dots at $20/month drives mass adoption. Agent-mediated commerce grows from novelty to 10%+ of e-commerce traffic within 18 months. OpenAI captures a payment-processing margin on every agent-initiated transaction.",
+ "bear": "Users at $20/month don't have enough high-value tasks to justify Dots. The proactive agent paradigm feels invasive rather than helpful. Enterprise adoption stalls when security teams block agent browser access to internal tools.",
+ "unknowns": [
+  "What's the actual daily work limit for Plus users?",
+  "How does ChatGPT Wallet's payment processing work — does OpenAI take a transaction fee?",
+  "What percentage of Plus subscribers activate Dots vs ignore the feature?",
+  "How do Dots handle authentication for enterprise SaaS products?"
+ ],
+ "watch": [
+  "Agent-generated traffic share on major e-commerce and SaaS platforms",
+  "Enterprise conversion after the free period ends January 13",
+  "OpenAI's next pricing move — does Dots come to the free tier?",
+  "Whether Google and Anthropic match with proactive agents at similar price points"
+ ],
+ "deeper": [
+  {
+   "label": "Engadget coverage",
+   "note": "Details on Plus tier expansion",
+   "url": "https://engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier"
+  },
+  {
+   "label": "The Next Web",
+   "note": "Technical architecture of Dots",
+   "url": "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"
+  },
+  {
+   "label": "OpenAI Dots announcement",
+   "note": "Official product page",
+   "url": "https://openai.com/index/introducing-dots/"
+  }
+ ]
+}

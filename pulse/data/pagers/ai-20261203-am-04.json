@@ -1,0 +1,53 @@
+{
+ "tldr": "Hugging Face's Fall 2026 report quantifies the open-source AI gap: open models now trail frontier by 2-5 months at about one-tenth the cost. Coding is nearly closed; science tasks show a wide gap (13% vs 63%).",
+ "context": "The report draws on data from the Hugging Face Hub, which now hosts over 3 million public models, 1 million datasets and 1.5 million Spaces. It includes traffic data from OpenRouter and publication statistics from NeurIPS, ICLR and ICML.\n\nKey findings on the capability gap: open models match frontier performance on most coding benchmarks but trail significantly on scientific reasoning tasks (13% vs 63% on terminal-bench-science). The 2-5 month lag is a central finding — meaning whatever a closed model can do today, an open model can do at similar quality within 2-5 months, at roughly one-tenth the API cost.\n\nOpen model usage is growing across the ecosystem. They handle about one-third of agent-harness requests on OpenRouter. Academic papers at top conferences use open models alone about 3x as often as closed models alone. Independent developers' share of Hub downloads rose from 17% (pre-2022) to 39% (2025).\n\nNotable releases mentioned: UltraTerminal, a verified RL environment for terminal agent tasks, improved Qwen3.8-27B's Terminal-Bench 2.1 pass@1 from 39% to 55%. TRL added agent-oriented on-policy distillation.\n\nThe Qwen ecosystem dominance is striking: more than 170,000 Qwen derivatives exist on the Hub.",
+ "numbers": [
+  {
+   "v": "2-5 months",
+   "k": "Open model lag behind frontier"
+  },
+  {
+   "v": "~10x",
+   "k": "Cost advantage of open models"
+  },
+  {
+   "v": "3M+",
+   "k": "Public models on Hub"
+  },
+  {
+   "v": "13% vs 63%",
+   "k": "Open vs closed on science tasks"
+  },
+  {
+   "v": "170K+",
+   "k": "Qwen model derivatives"
+  }
+ ],
+ "whyPM": "This report gives product leaders the data to make the open-vs-closed decision rationally instead of on vibes. For most product workloads — coding, content generation, data extraction, customer support — open models are now genuinely competitive at a fraction of the cost.\n\nThe science gap (13% vs 63%) is the most important finding for teams building knowledge-intensive products. If your product requires deep scientific reasoning, medical diagnosis or complex multi-step analysis, closed models still justify their premium. For everything else, the economic case for open models is now overwhelming.\n\nThe agent-harness data point — open models handling one-third of requests — suggests that the agent economy is already partially built on open infrastructure. As agent workloads grow (see the Dots and Ergo stories), the cost advantage of open models at scale becomes a competitive moat for companies that can self-host.",
+ "bull": "The 2-5 month gap continues to shrink. By mid-2027, open models match frontier on science tasks too, and the entire model API market faces pricing pressure. Self-hosted open models become the default for enterprise AI deployment.",
+ "bear": "The gap stabilises or widens as frontier labs invest in capabilities that require proprietary data and infrastructure open projects can't match. Open models plateau on the hardest reasoning tasks. The Hub's model count growth is mostly derivatives with little original capability.",
+ "unknowns": [
+  "How does the 2-5 month lag vary by specific task category beyond coding and science?",
+  "What percentage of the 3M models on Hub are actually used in production?",
+  "Does the cost advantage hold when you factor in self-hosting infrastructure costs?",
+  "How much of the open model improvement comes from distillation of closed models?"
+ ],
+ "watch": [
+  "Whether the science gap narrows in the next quarterly report",
+  "Open model share of OpenRouter traffic — currently one-third, trending up",
+  "Enterprise adoption metrics for self-hosted open models",
+  "Whether frontier labs respond with more restrictive licensing"
+ ],
+ "deeper": [
+  {
+   "label": "Hugging Face blog",
+   "note": "Full report with methodology",
+   "url": "https://huggingface.co/blog"
+  },
+  {
+   "label": "AI Daily Digest",
+   "note": "Summary and analysis",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-3-2026-openai-ships-gpt-62-cyber-nvidia-sends-compute-to-orbit-jeff-22gi"
+  }
+ ]
+}
