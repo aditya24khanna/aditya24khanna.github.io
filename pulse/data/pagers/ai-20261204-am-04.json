@@ -1,0 +1,44 @@
+{
+ "tldr": "Pangram raised $50M Series A from a16z to detect AI-generated text, images and video. Customers include Substack and NewsGuard, with claimed detection accuracy above 95% across frontier models.",
+ "context": "AI content detection has been a cat-and-mouse game since ChatGPT's launch. Early detectors had high false positive rates and were unreliable on shorter texts. Pangram claims a new approach using model-specific fingerprinting rather than statistical analysis. The EU AI Act requires labelling of AI-generated content in certain contexts, creating regulatory demand for detection tools. The market includes competitors like GPTZero, Originality.AI and Copyleaks, but Pangram is the first to raise at this scale with enterprise-grade customers.",
+ "numbers": [
+  {
+   "value": "$50M",
+   "unit": "",
+   "label": "Series A round size"
+  },
+  {
+   "value": ">95%",
+   "unit": "",
+   "label": "Claimed detection accuracy"
+  },
+  {
+   "value": "3",
+   "unit": "modalities",
+   "label": "Text, image and video detection"
+  }
+ ],
+ "whyPM": "If your product deals with user-generated content, AI content detection is shifting from optional to required. The EU AI Act and emerging regulations create compliance requirements. The question for product leaders is build vs. buy: Pangram's API-first approach suggests buying is now viable, but detection accuracy claims need independent verification against your specific content mix.",
+ "bull": "Regulatory tailwinds from the EU AI Act and similar legislation will make AI content detection a compliance requirement across content platforms, creating a large and growing market.",
+ "bear": "Detection is fundamentally an arms race. As generation models improve, detection accuracy may degrade. A 95% accuracy rate still means 5% false positives or negatives, which at scale creates significant operational burden.",
+ "unknowns": [
+  "Independent benchmarks for detection accuracy across different models and content types",
+  "How detection accuracy holds as models evolve",
+  "Whether platform-level detection (by OpenAI, Google) will commoditise third-party tools"
+ ],
+ "watch": [
+  "EU AI Act enforcement timeline for content labelling requirements",
+  "Independent benchmarks comparing Pangram to competitors",
+  "Whether major platforms adopt Pangram or build in-house"
+ ],
+ "deeper": [
+  {
+   "title": "EU AI Act Transparency Requirements",
+   "url": "https://artificialintelligenceact.eu/"
+  },
+  {
+   "title": "AI Content Detection Landscape",
+   "url": "https://techcrunch.com/"
+  }
+ ]
+}

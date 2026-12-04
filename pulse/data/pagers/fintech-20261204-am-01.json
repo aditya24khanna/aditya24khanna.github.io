@@ -1,0 +1,44 @@
+{
+ "tldr": "Visa completed its $2.4B acquisition of BioCatch, bringing behavioural biometrics — detection based on how users type, swipe and move their mouse — into the payment network as a standard fraud signal for all Visa issuers.",
+ "context": "BioCatch was founded in 2011 and is used by over 170 banks and fintechs. The company analyses behavioural patterns to distinguish real users from bots and fraudsters. Visa announced the acquisition in October 2026 and closed on December 2. The deal is Visa's largest acquisition since the failed Plaid deal ($5.3B, blocked by DOJ in 2021). By embedding BioCatch at the network level, every Visa issuer gets behavioural biometrics without a separate vendor integration.",
+ "numbers": [
+  {
+   "value": "$2.4B",
+   "unit": "",
+   "label": "Acquisition price"
+  },
+  {
+   "value": "170+",
+   "unit": "clients",
+   "label": "BioCatch bank and fintech customers"
+  },
+  {
+   "value": "2",
+   "unit": "months",
+   "label": "Time from announcement to close"
+  }
+ ],
+ "whyPM": "This commoditises behavioural biometrics for Visa issuers. If you're a Visa issuer, you'll get this signal for free (or near-free) as a network feature. If you sell behavioural biometrics, Visa just became your competitor at zero marginal cost. If you're a Mastercard issuer, watch for a competing acquisition. The broader signal: payment networks are absorbing fraud prevention infrastructure that was previously a separate vendor category.",
+ "bull": "Network-level behavioural biometrics dramatically reduces fraud across all Visa transactions, making the payment network more secure and reducing issuer fraud losses.",
+ "bear": "Behavioural biometrics raises privacy concerns — continuous monitoring of how users interact with devices. Regulatory scrutiny on biometric data collection is increasing in the EU and several US states.",
+ "unknowns": [
+  "How quickly Visa integrates BioCatch signals into network-level scoring",
+  "Whether Mastercard makes a competing acquisition",
+  "Privacy regulatory response to network-level behavioural monitoring"
+ ],
+ "watch": [
+  "Visa integration timeline for BioCatch signals",
+  "Mastercard fraud prevention acquisitions",
+  "Privacy regulation on behavioural biometrics"
+ ],
+ "deeper": [
+  {
+   "title": "Visa Acquisition Announcement",
+   "url": "https://usa.visa.com/about-visa/newsroom.html"
+  },
+  {
+   "title": "BioCatch Technology",
+   "url": "https://www.biocatch.com/"
+  }
+ ]
+}

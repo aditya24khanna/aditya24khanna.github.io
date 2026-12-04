@@ -1,15 +1,29 @@
 [
  {
+  "id": "post-quantum-migration",
+  "topic": "ai",
+  "label": "Post-quantum migration",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-04T02:52:00Z",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "NSA, CISA and White House issue joint post-quantum cryptography migration advisory with hard 2030/2031 deadlines under EO 14412. Eight tech companies endorse. Anthropic publishes lattice cryptography research.",
+  "cardIds": [
+   "ai-20261204-am-01"
+  ]
+ },
+ {
   "id": "ai-security-consolidation",
   "topic": "ai",
   "label": "AI security consolidation",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Cybersecurity is consolidating around AI-driven threats. CrowdStrike's $44B Zscaler acquisition is the largest deal ever in the sector, driven by the thesis that AI threats need unified endpoint + network + cloud defence.",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Visa's $2.4B BioCatch acquisition brings behavioural biometrics into the payment network as a standard fraud signal, extending security consolidation from endpoint and cloud into financial infrastructure.",
   "cardIds": [
-   "ai-20261127-pm-01"
+   "ai-20261127-pm-01",
+   "fintech-20261204-am-01"
   ]
  },
  {
@@ -45,13 +59,14 @@
   "topic": "ai",
   "label": "AI does frontier maths",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Since August, AI-assisted results on famous problems have come every few weeks: a better Riemann zeta bound (Aug), a formal proof of Fermat's Last Theorem (Sept), OpenAI's forced Navier–Stokes blow-up (Sept), and now two Millennium Prize claims. Checking the proofs, not producing them, is now the bottleneck.",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "DeepMind's Cogentic agent swarm claims proof of the 1984 Cohen-Lenstra heuristics (260+ pages, no peer review yet). AI-assisted mathematics results have come every few weeks since August 2026.",
   "cardIds": [
    "ai-20261121-pm-01",
-   "ai-20261127-pm-02"
+   "ai-20261127-pm-02",
+   "ai-20261204-am-02"
   ]
  },
  {
@@ -116,10 +131,10 @@
   "topic": "startups",
   "label": "Agent infrastructure boom",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 9,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "Narrative's $30M raise for bank compliance AI agents adds regulated financial services to the agent infrastructure stack alongside data protection, logistics and browser infrastructure.",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Agent infrastructure expands into financial modelling (Model ML $250M) and web access (Ora $75M), adding to the growing stack of agent-enabling middleware alongside compliance, logistics and browser infrastructure.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
@@ -127,7 +142,9 @@
    "startups-20261202-am-01",
    "startups-20261202-am-02",
    "startups-20261202-pm-02",
-   "startups-20261203-am-02"
+   "startups-20261203-am-02",
+   "startups-20261204-am-01",
+   "startups-20261204-am-02"
   ]
  },
  {
@@ -135,10 +152,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 8,
+  "mentions": 9,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-02T12:50:00Z",
-  "summary": "EU PSD3/PSR plenary vote Dec 14 brings consent dashboards, IBAN-name checks, and fraud liability sharing that reshape the payment surface for agents and open banking.",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Mastercard and Krungthai Bank complete the first live agentic payment on Thailand's PromptPay rail — an AI agent paying from a bank account, bypassing card interchange entirely. The pattern will replicate on UPI, Pix and FedNow.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -147,7 +164,8 @@
    "startups-20261128-pm-01",
    "fintech-20261128-pm-01",
    "fintech-20261129-pm-01",
-   "fintech-20261202-pm-02"
+   "fintech-20261202-pm-02",
+   "fintech-20261204-am-02"
   ]
  },
  {
@@ -195,16 +213,17 @@
   "topic": "ai",
   "label": "AIInfraBuildout",
   "status": "rising",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-02T12:50:00Z",
-  "summary": "WSTS projects global chip market at $1.8T in 2026 (+126.6%), with memory crossing $1T for first time on AI-driven HBM demand.",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Baseten's $3B Series G at $30B valuation is the largest pure-play AI inference raise, confirming inference infrastructure as a standalone category. NVIDIA participation and 400%+ NDR signal production-scale demand.",
   "cardIds": [
    "ai-20261126-am-02",
    "ai-20261128-am-01",
    "ai-20261130-pm-03",
    "ai-20261201-pm-02",
-   "ai-20261202-pm-02"
+   "ai-20261202-pm-02",
+   "ai-20261204-am-03"
   ]
  },
  {
@@ -526,14 +545,15 @@
  {
   "id": "ai-transparency-compliance",
   "label": "AITransparencyCompliance",
-  "mentions": 2,
+  "mentions": 3,
   "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-01T02:50:00Z",
-  "summary": "AI labs implementing always-on content watermarking to comply with EU AI Act transparency requirements",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Pangram's $50M Series A from a16z for AI content detection (text, image, video) with Substack and NewsGuard as customers brings detection infrastructure to production scale, alongside EU AI Act transparency requirements.",
   "cardIds": [
    "ai-20261128-pm-03",
-   "fintech-20261201-am-01"
+   "fintech-20261201-am-01",
+   "ai-20261204-am-04"
   ]
  },
  {

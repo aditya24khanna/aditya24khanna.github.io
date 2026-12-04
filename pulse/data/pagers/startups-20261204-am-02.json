@@ -1,0 +1,39 @@
+{
+ "tldr": "Ora raised $75M at $435M valuation to build infrastructure that makes existing websites navigable by AI agents, handling authentication, anti-bot systems and dynamic content without requiring site owners to build APIs.",
+ "context": "AI agents can browse the web but hit friction at login screens, CAPTCHAs, JavaScript-heavy sites and anti-bot systems. Ora's approach is to build a middleware layer that handles these obstacles, making any website agent-accessible. The parallel is to mobile-responsive design: websites that didn't adapt to mobile lost traffic. Ora bets that sites that don't adapt to agents will lose agent-driven traffic and transactions.",
+ "numbers": [
+  {
+   "value": "$75M",
+   "unit": "",
+   "label": "Total funding (seed + Series A)"
+  },
+  {
+   "value": "$435M",
+   "unit": "",
+   "label": "Post-money valuation"
+  }
+ ],
+ "whyPM": "If you're building AI agents, web access is your biggest integration bottleneck. If you run a website, agents are a new traffic channel you're probably blocking unintentionally. Ora's thesis is that the web needs an agent-accessible layer, and the question for product leaders is whether to build it yourself (agent-friendly APIs), use middleware (like Ora), or ignore it and lose the agent-driven traffic.",
+ "bull": "Agent traffic will be a meaningful share of web interactions within 2-3 years. First-mover middleware that becomes the standard layer captures recurring revenue from every agent-to-website interaction.",
+ "bear": "Major platforms (Google, OpenAI) may build their own web access layers, commoditising middleware. Website owners may prefer to build agent APIs directly rather than route through a third party.",
+ "unknowns": [
+  "How quickly agent traffic becomes material for average websites",
+  "Whether major platforms build competing access layers",
+  "Legal implications of automated website access"
+ ],
+ "watch": [
+  "Agent traffic share in web analytics",
+  "Google and OpenAI web access tooling",
+  "Legal precedents on automated browsing"
+ ],
+ "deeper": [
+  {
+   "title": "AI Agent Web Access",
+   "url": "https://techcrunch.com/"
+  },
+  {
+   "title": "Bessemer Venture Partners Blog",
+   "url": "https://www.bvp.com/atlas/"
+  }
+ ]
+}

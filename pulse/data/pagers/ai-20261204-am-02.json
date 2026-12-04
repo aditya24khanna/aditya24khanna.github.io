@@ -1,0 +1,44 @@
+{
+ "tldr": "DeepMind's Cogentic system — a multi-agent swarm using the Aletheia 2 model — claims to have proved the 1984 Cohen-Lenstra heuristics, a 40-year-old conjecture about the distribution of class groups in algebraic number theory. The 260+ page proof has not been peer-reviewed and the claimed Lean 4 formalisation has not been published.",
+ "context": "The Cohen-Lenstra heuristics, proposed in 1984, predict how often class groups of quadratic number fields have particular structures. They are foundational to algebraic number theory and have resisted proof for four decades. DeepMind's Discovery Strike initiative, launched in mid-2026, deploys agent swarms on open mathematical problems. Previous AI-assisted mathematical results include a Riemann zeta bound improvement (Aug 2026), a formal proof of Fermat's Last Theorem (Sept 2026) and OpenAI's Navier-Stokes blow-up claim (Sept 2026).",
+ "numbers": [
+  {
+   "value": "260+",
+   "unit": "pages",
+   "label": "Length of claimed proof"
+  },
+  {
+   "value": "40",
+   "unit": "years",
+   "label": "Age of the conjecture (1984)"
+  },
+  {
+   "value": "0",
+   "unit": "",
+   "label": "Independent peer reviews completed"
+  }
+ ],
+ "whyPM": "The multi-agent architecture is what matters for product leaders. If a swarm of specialised agents can collaborate on a problem this complex, the same architecture can tackle multi-step business problems — financial modelling, legal analysis, engineering design — that are too large for a single agent. The pattern to watch is 'agent coordination protocol', not 'mathematical proof'.",
+ "bull": "AI-assisted mathematics is accelerating. If the proof verifies, it validates agent swarms as a research tool and opens the door to tackling other long-standing conjectures systematically.",
+ "bear": "Extraordinary claims require extraordinary evidence. No Lean 4 code, no peer review. Previous AI mathematical claims have been partially retracted or required significant human correction. The 260-page length makes manual verification slow.",
+ "unknowns": [
+  "Whether the Lean 4 formalisation will be completed and published",
+  "Timeline for independent peer review",
+  "Whether the agent-swarm approach generalises beyond mathematics"
+ ],
+ "watch": [
+  "Publication of the Lean 4 formalisation code",
+  "Independent mathematician reviews of the proof",
+  "DeepMind Discovery Strike results on other conjectures"
+ ],
+ "deeper": [
+  {
+   "title": "Cohen-Lenstra heuristics (original paper)",
+   "url": "https://link.springer.com/chapter/10.1007/BFb0099440"
+  },
+  {
+   "title": "DeepMind Discovery Strike initiative",
+   "url": "https://deepmind.google/discover/blog/"
+  }
+ ]
+}

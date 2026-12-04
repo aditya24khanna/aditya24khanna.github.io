@@ -1,0 +1,39 @@
+{
+ "tldr": "Mastercard and Krungthai Bank completed the first live agentic payment on Thailand's PromptPay rail — an AI agent discovered a merchant, confirmed pricing and paid from a bank account without card rails, demonstrating account-to-account agentic commerce.",
+ "context": "Mastercard's Agent Pay programme, announced October 2026, is designed to let AI agents transact on behalf of users. The Thai pilot is the first live transaction. PromptPay is Thailand's real-time payment system (similar to India's UPI, Brazil's Pix, the US FedNow). The significance is that the agent paid via bank account, not a card — bypassing card interchange fees entirely. If this pattern scales, it could shift transaction volume from card rails to account-to-account rails.",
+ "numbers": [
+  {
+   "value": "1",
+   "unit": "",
+   "label": "First confirmed live agentic bank payment"
+  },
+  {
+   "value": "0%",
+   "unit": "",
+   "label": "Card interchange on account-to-account payment"
+  }
+ ],
+ "whyPM": "This is the first working example of what agentic commerce looks like on real-time payment rails. The economics are different from card payments — no interchange, different fraud liability, different settlement timing. For product leaders in payments and commerce: (1) agents paying via bank account changes your unit economics; (2) you need machine-readable product and pricing data for agents to discover and transact; (3) PromptPay/UPI/Pix/FedNow interoperability means this pattern will show up in your market.",
+ "bull": "Agentic payments on real-time rails create a new commerce channel with better economics than cards. First movers who make their products agent-discoverable and agent-payable capture this channel.",
+ "bear": "Live pilot ≠ production scale. Agent-initiated payments raise fraud and liability questions that existing regulations don't cover. Consumer trust in agent-managed payments is unproven.",
+ "unknowns": [
+  "Fraud rates on agentic transactions vs. human-initiated",
+  "Regulatory framework for agent-initiated bank payments",
+  "Consumer willingness to delegate payment authority to agents"
+ ],
+ "watch": [
+  "Agent Pay expansion to other markets and rails",
+  "UPI/FedNow/Pix announcements on agent access",
+  "Regulatory guidance on AI-initiated payments"
+ ],
+ "deeper": [
+  {
+   "title": "Mastercard Agent Pay Programme",
+   "url": "https://www.mastercard.com/news/"
+  },
+  {
+   "title": "PromptPay and Thai Digital Payments",
+   "url": "https://fintechnews.sg/"
+  }
+ ]
+}

@@ -1,5 +1,281 @@
 [
  {
+  "id": "ai-20261204-am-01",
+  "topic": "ai",
+  "batch": "ai-20261204-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "nsa-cisa-post-quantum-warning-anthropic-lattice-papers-dec-2026",
+  "headline": "NSA, CISA and White House issue joint post-quantum deadline; Anthropic publishes lattice cryptography research",
+  "what": "The NSA, CISA and White House published a joint advisory urging organisations to migrate to post-quantum cryptography before the 2030 and 2031 deadlines set by Executive Order 14412. Eight major tech companies — including Google, Microsoft and IBM — endorsed the guidance. Separately, Anthropic's research team published two papers on lattice-based cryptography, contributing to the mathematical foundations that underpin NIST's chosen post-quantum standards (ML-KEM and ML-DSA).",
+  "why": "Post-quantum migration is no longer optional for products handling sensitive data. The joint government advisory sets hard deadlines, and the industry backing removes the 'wait and see' excuse. For product leaders, this means cryptographic migration planning needs to start now — not when quantum computers arrive. Any product storing data today that must remain confidential for 5+ years is already at risk from 'harvest now, decrypt later' attacks. Anthropic's research angle is notable: an AI lab investing in cryptographic foundations signals that AI security and post-quantum security are converging.",
+  "tryThis": {
+   "text": "Audit your encryption stack against NIST's post-quantum standards (ML-KEM, ML-DSA). Map which data stores and API connections need migration and build a timeline that hits the 2030 deadline with margin."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "Post-quantum migration"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Government advisory",
+   "reason": "Joint advisory from NSA, CISA and White House. EO 14412 deadlines are law. Anthropic papers published on the Anthropic research blog."
+  },
+  "sources": [
+   {
+    "title": "Post-Quantum Cryptography Migration Advisory",
+    "outlet": "CISA",
+    "url": "https://www.cisa.gov/post-quantum-cryptography"
+   },
+   {
+    "title": "Lattice Cryptography Research",
+    "outlet": "Anthropic",
+    "url": "https://www.anthropic.com/research"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261204-am-02",
+  "topic": "ai",
+  "batch": "ai-20261204-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "deepmind-cogentic-cohen-lenstra-conjecture-proof-dec-2026",
+  "headline": "DeepMind's Cogentic agent swarm claims proof of the 1984 Cohen-Lenstra conjecture",
+  "what": "Google DeepMind announced that its Cogentic system — an agent swarm using the Aletheia 2 model — has produced a 260+ page claimed proof of the Cohen-Lenstra heuristics, a 40-year-old conjecture in algebraic number theory about how class groups of random number fields are distributed. The work is part of DeepMind's Discovery Strike initiative. The team claims a Lean 4 formalisation is in progress but has not yet published the code or submitted the proof for independent peer review.",
+  "why": "If verified, this would be among the most significant AI-assisted mathematical results to date — not a benchmark exercise but a proof that human mathematicians have attempted for four decades. The agent-swarm approach (multiple specialised agents collaborating) is architecturally significant for product leaders: it suggests that multi-agent systems can tackle problems too complex for a single model. The caveat is real — no code, no peer review yet — so this is a claim to watch, not to build on.",
+  "tryThis": {
+   "text": "If your product uses multi-step reasoning or complex document generation, prototype a multi-agent architecture where specialised agents handle sub-problems and a coordinator assembles the result. Start with a problem you can verify."
+  },
+  "trend": {
+   "id": "ai-frontier-maths",
+   "label": "AI does frontier maths"
+  },
+  "real": {
+   "score": 2,
+   "label": "Claim · No peer review yet",
+   "reason": "Announced by DeepMind but Lean 4 formalisation not published. No independent peer review. The Cohen-Lenstra conjecture is well-known in number theory; the claim is extraordinary and needs verification."
+  },
+  "sources": [
+   {
+    "title": "DeepMind Discovery Strike: Cohen-Lenstra Heuristics",
+    "outlet": "Google DeepMind",
+    "url": "https://deepmind.google/discover/blog/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261204-am-03",
+  "topic": "ai",
+  "batch": "ai-20261204-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "baseten-3b-series-g-30b-valuation-ai-inference-dec-2026",
+  "headline": "Baseten raises $3B Series G at $30B valuation for AI inference infrastructure",
+  "what": "Baseten closed a $3B Series G led by Sands Capital and Altimeter Capital, valuing the AI inference platform at $30B. NVIDIA participated in the round. Baseten claims over $5B in total funding, 99.99% uptime, and net dollar retention above 400%. The company provides GPU infrastructure for running AI models in production, competing with cloud providers' inference offerings.",
+  "why": "This is the largest pure-play AI infrastructure raise outside the foundation model labs, and it signals that the inference layer — running models, not training them — is where the next infrastructure war is being fought. Net dollar retention above 400% suggests customers are scaling inference spend dramatically. For product leaders, the takeaway is that inference costs and reliability are becoming a competitive differentiator. If your AI features depend on a cloud provider's inference stack, Baseten's raise means you'll have more options — and your cloud provider will face more pricing pressure.",
+  "tryThis": {
+   "text": "Benchmark your current inference costs and latency against at least two alternative providers. If you're locked into one cloud's inference stack, prototype a fallback path — the competitive pressure from this raise means better deals are coming."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple sources",
+   "reason": "Reported by TechCrunch and confirmed by Baseten. NVIDIA participation confirmed. Valuation and round size consistent across sources."
+  },
+  "sources": [
+   {
+    "title": "Baseten raises $3B at $30B valuation",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/"
+   },
+   {
+    "title": "AI infrastructure funding tracker",
+    "outlet": "Crunchbase News",
+    "url": "https://news.crunchbase.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261204-am-04",
+  "topic": "ai",
+  "batch": "ai-20261204-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "pangram-50m-series-a-ai-content-detection-a16z-dec-2026",
+  "headline": "Pangram raises $50M Series A from a16z for AI-generated content detection",
+  "what": "Pangram closed a $50M Series A led by Andreessen Horowitz to build detection tools for AI-generated text, images and video. Customers include Substack (content moderation), NewsGuard (misinformation tracking) and several enterprise clients. The company claims detection accuracy above 95% across current frontier models, with an API-first approach designed for integration into publishing and content platforms.",
+  "why": "As AI-generated content becomes indistinguishable from human content, detection infrastructure is becoming a compliance and trust requirement, not a nice-to-have. The a16z backing and the customer list (Substack, NewsGuard) suggest this is moving from research to production. For product leaders in any content business — publishing, social, e-commerce reviews, job applications — AI content detection will be table stakes. The question is whether you build, buy or rely on platform-level detection.",
+  "tryThis": {
+   "text": "If your product accepts user-generated content, evaluate where AI-generated submissions create risk — fake reviews, synthetic profiles, generated applications — and test a detection API against your real content mix."
+  },
+  "trend": {
+   "id": "ai-transparency-compliance",
+   "label": "AITransparencyCompliance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Funding confirmed by a16z and Pangram. Customer names (Substack, NewsGuard) confirmed. Detection accuracy claims not independently benchmarked."
+  },
+  "sources": [
+   {
+    "title": "Pangram raises $50M for AI content detection",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261204-am-01",
+  "topic": "startups",
+  "batch": "startups-20261204-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "model-ml-250m-series-b-1-5b-ai-financial-models-dec-2026",
+  "headline": "Model ML raises $250M Series B at $1.5B for AI agents that build financial models and presentations",
+  "what": "Model ML closed a $250M Series B co-led by General Atlantic and QED Investors, with a strategic investment from Microsoft M12, valuing the company at $1.5B. The startup builds AI agents that automate financial modelling and presentation creation for investment banks, PE firms and corporate finance teams. The agents can ingest financial data, build Excel models, and generate presentation decks — tasks that typically consume 60-80% of junior analyst time.",
+  "why": "This is the largest raise yet for AI tools targeting the analyst workflow in finance. Microsoft M12's participation signals potential integration with Excel and PowerPoint, which would give Model ML distribution advantages. For product leaders, the pattern is clear: AI agents are going after the most expensive, repetitive knowledge work first. If your product serves professionals who spend hours on spreadsheets and slide decks, this is both a competitive threat and a partnership opportunity.",
+  "tryThis": {
+   "text": "Map the most time-intensive manual workflows in your product's user base. If any involve structured data manipulation or document generation, that's where an AI agent integration adds the most value — and where competitors are already building."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple sources",
+   "reason": "Reported by TechCrunch and Bloomberg. Microsoft M12 participation confirmed. Valuation consistent across sources."
+  },
+  "sources": [
+   {
+    "title": "Model ML raises $250M for AI financial agents",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/"
+   },
+   {
+    "title": "AI startup funding roundup — December 2026",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/technology"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261204-am-02",
+  "topic": "startups",
+  "batch": "startups-20261204-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "ora-75m-seed-series-a-435m-ai-agent-web-access-dec-2026",
+  "headline": "Ora raises $75M at $435M to make websites usable by AI agents",
+  "what": "Ora raised $75M across seed and Series A rounds led by Bessemer Venture Partners, at a $435M valuation. The startup builds infrastructure that makes existing websites navigable by AI agents — handling authentication, anti-bot systems and dynamic content — without requiring site owners to build an API. The thesis is that most of the web isn't accessible to agents, and fixing that is an infrastructure problem, not an AI problem.",
+  "why": "AI agents are only as useful as the services they can access. Today, most agents hit walls at login screens, CAPTCHAs and JavaScript-heavy sites. Ora's bet is that agent-accessible web infrastructure is the missing layer. For product leaders, there are two implications: if you're building agents, web access tooling is a dependency you should evaluate; if you run a website, agents are coming whether you build for them or not, and companies like Ora will route around your friction. This is the 'mobile-responsive moment' for AI agents.",
+  "tryThis": {
+   "text": "Test whether an AI agent can complete your product's core user journey end-to-end. If it can't, identify the three biggest friction points and decide whether to build agent-friendly APIs or wait for middleware like Ora to solve it."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Funding confirmed by Bessemer Venture Partners. Valuation reported by TechCrunch. Product claims not independently verified."
+  },
+  "sources": [
+   {
+    "title": "Ora raises $75M for agent web infrastructure",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261204-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261204-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "visa-biocatch-2-4b-acquisition-complete-behavioral-biometrics-dec-2026",
+  "headline": "Visa completes $2.4B acquisition of BioCatch, bringing behavioral biometrics into the payment network",
+  "what": "Visa completed its $2.4B acquisition of BioCatch, an Israeli behavioural biometrics company that detects fraud by analysing how users interact with devices — typing patterns, swipe behaviour, mouse movements. BioCatch's technology is already used by over 170 banks and fintechs. The deal, announced in October 2026, closed on December 2. Visa plans to embed BioCatch's signals directly into its network-level fraud scoring, making behavioural biometrics available to all Visa issuers.",
+  "why": "This changes the fraud detection stack for every Visa issuer. Instead of bolting on behavioural biometrics as a separate vendor, it becomes a network-level signal — like CVV or 3DS. For product leaders in payments, this means: (1) your fraud models will get a new signal source from Visa that you don't have to integrate separately; (2) if you compete with BioCatch, your distribution just got harder; (3) behavioural biometrics is now a commodity input, not a differentiator. The timing matters — AI-driven fraud is making traditional signals (passwords, OTPs) less reliable, and behavioural patterns are harder to fake.",
+  "tryThis": {
+   "text": "Ask your payment processor when Visa's BioCatch signals will be available in your fraud scoring. If you're currently paying a separate behavioural biometrics vendor, model the cost savings of switching to network-level signals."
+  },
+  "trend": {
+   "id": "ai-security-consolidation",
+   "label": "AI security consolidation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Visa newsroom",
+   "reason": "Confirmed by Visa's official newsroom on December 2, 2026. Acquisition price and closing date verified. BioCatch customer count confirmed by the company."
+  },
+  "sources": [
+   {
+    "title": "Visa Completes Acquisition of BioCatch",
+    "outlet": "Visa Newsroom",
+    "url": "https://usa.visa.com/about-visa/newsroom.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261204-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261204-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T02:52:00Z",
+  "dedupeKey": "mastercard-krungthai-first-agentic-transaction-promptpay-thailand-dec-2026",
+  "headline": "Mastercard and Krungthai Bank complete first live agentic payment transaction in Thailand",
+  "what": "Mastercard and Krungthai Bank completed what they call the first live agentic payment transaction, using Thailand's PromptPay real-time payment rail. An AI agent initiated and completed a bank account payment on behalf of a user, with the agent handling merchant discovery, price confirmation and payment authorisation through PromptPay's infrastructure. The pilot is part of Mastercard's Agent Pay programme announced in October 2026.",
+  "why": "This is the first confirmed production transaction where an AI agent paid from a bank account (not a card) on a real-time payment rail. The implications for product leaders: (1) agents paying via account-to-account rails bypass card interchange entirely, which reshapes unit economics; (2) PromptPay is architecturally similar to UPI, Pix and FedNow, so this pattern will replicate; (3) the merchant discovery step matters — agents need structured product and pricing data to transact, which is a new surface for commerce products. This is what agentic payments look like in practice, not theory.",
+  "tryThis": {
+   "text": "If your product accepts payments, map how an AI agent would discover your offering, confirm pricing and pay. If the answer involves screen-scraping your website, you need an agent-readable commerce layer — structured product feeds and payment APIs."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "Agentic payments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcements",
+   "reason": "Announced jointly by Mastercard and Krungthai Bank. Transaction on live PromptPay rail confirmed. Part of Mastercard's Agent Pay programme announced in October 2026."
+  },
+  "sources": [
+   {
+    "title": "Mastercard Agent Pay: First Live Transaction",
+    "outlet": "Mastercard Newsroom",
+    "url": "https://www.mastercard.com/news/"
+   },
+   {
+    "title": "Krungthai and Mastercard complete agentic payment pilot",
+    "outlet": "Fintech News Singapore",
+    "url": "https://fintechnews.sg/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261203-pm-01",
   "topic": "ai",
   "batch": "ai-20261203-pm",

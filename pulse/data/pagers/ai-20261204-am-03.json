@@ -1,0 +1,54 @@
+{
+ "tldr": "Baseten closed a $3B Series G at $30B valuation for AI inference infrastructure, with NVIDIA participating. The company claims 99.99% uptime and net dollar retention above 400%, positioning it as the leading independent alternative to cloud providers for running AI models in production.",
+ "context": "AI inference — running trained models on live data — is becoming the dominant cost in AI deployments, overtaking training. Cloud providers (AWS, GCP, Azure) bundle inference with their broader platforms, but companies like Baseten, Together AI, Fireworks AI and Groq offer specialised inference with better price-performance. The $3B raise is the largest for any pure inference company and suggests the market believes inference will be a standalone infrastructure category, not a feature of cloud platforms.",
+ "numbers": [
+  {
+   "value": "$3B",
+   "unit": "",
+   "label": "Series G round size"
+  },
+  {
+   "value": "$30B",
+   "unit": "",
+   "label": "Post-money valuation"
+  },
+  {
+   "value": ">$5B",
+   "unit": "",
+   "label": "Total funding raised"
+  },
+  {
+   "value": "99.99%",
+   "unit": "",
+   "label": "Claimed uptime SLA"
+  },
+  {
+   "value": ">400%",
+   "unit": "",
+   "label": "Net dollar retention"
+  }
+ ],
+ "whyPM": "If you're running AI features in production, inference cost and reliability directly affect your margins and user experience. Baseten's raise means more competitive pressure on cloud inference pricing. The 400%+ net dollar retention tells you that companies are scaling inference spend fast — your AI costs will likely follow the same curve. Multi-provider inference strategies are becoming essential.",
+ "bull": "Inference is the new compute. As AI moves from experimentation to production, inference spend will dwarf training spend, and specialised providers with better price-performance will capture a significant share from cloud bundlers.",
+ "bear": "Cloud providers have massive distribution and bundling advantages. Baseten's valuation (60x+ implied revenue multiple) requires inference to become a standalone category, not a feature war within cloud. NVIDIA's participation may be strategic positioning rather than conviction in Baseten specifically.",
+ "unknowns": [
+  "Baseten's actual revenue and growth rate",
+  "Whether cloud providers will match specialised inference pricing",
+  "How inference cost curves change as models get more efficient"
+ ],
+ "watch": [
+  "Inference pricing moves from AWS, GCP and Azure",
+  "Baseten's customer announcements and use cases",
+  "Whether other inference startups raise at comparable valuations"
+ ],
+ "deeper": [
+  {
+   "title": "AI Inference Market Analysis",
+   "url": "https://news.crunchbase.com/"
+  },
+  {
+   "title": "Baseten Company Blog",
+   "url": "https://www.baseten.co/blog/"
+  }
+ ]
+}

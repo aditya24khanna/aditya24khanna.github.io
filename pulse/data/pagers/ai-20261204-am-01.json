@@ -1,0 +1,49 @@
+{
+ "tldr": "The US government set hard deadlines (2030/2031) for post-quantum cryptography migration, backed by NSA, CISA and the White House. Eight major tech companies endorsed the guidance. Anthropic published lattice cryptography research contributing to the mathematical foundations of NIST's post-quantum standards.",
+ "context": "Executive Order 14412 mandates that federal agencies and their contractors migrate to post-quantum cryptographic standards by 2030 for most systems and 2031 for legacy systems. The 'harvest now, decrypt later' threat — adversaries collecting encrypted data today to decrypt once quantum computers are available — makes this urgent even though fault-tolerant quantum computers are likely 5-10 years away. NIST finalised its first post-quantum standards (ML-KEM, ML-DSA) in 2024.",
+ "numbers": [
+  {
+   "value": "2030",
+   "unit": "",
+   "label": "Federal migration deadline for most systems"
+  },
+  {
+   "value": "2031",
+   "unit": "",
+   "label": "Deadline for legacy systems"
+  },
+  {
+   "value": "8",
+   "unit": "companies",
+   "label": "Major tech firms endorsing the guidance"
+  },
+  {
+   "value": "2",
+   "unit": "papers",
+   "label": "Anthropic lattice cryptography publications"
+  }
+ ],
+ "whyPM": "Any product storing sensitive data with a secrecy horizon beyond 2030 needs to start migration planning now. The government deadlines create procurement requirements that ripple into the private sector — if your customers are federal agencies or regulated industries, post-quantum compliance is a feature requirement, not a security nice-to-have.",
+ "bull": "Post-quantum migration creates a multi-year infrastructure upgrade cycle worth tens of billions. Early movers on compliant products gain a procurement advantage in government and regulated industries.",
+ "bear": "Fault-tolerant quantum computers may remain 10+ years away, making the 2030 deadline feel premature. Migration is expensive and may be deferred by organisations that judge the near-term risk as low.",
+ "unknowns": [
+  "How quickly commercial products (cloud providers, SaaS platforms) will adopt NIST standards",
+  "Whether Anthropic's research leads to improved lattice parameters or remains theoretical",
+  "Migration cost estimates for large enterprise systems"
+ ],
+ "watch": [
+  "NIST post-quantum standard adoption timelines by major cloud providers",
+  "Federal procurement requirements referencing EO 14412 compliance",
+  "Anthropic's follow-up research on lattice cryptography"
+ ],
+ "deeper": [
+  {
+   "title": "NIST Post-Quantum Cryptography Standards",
+   "url": "https://www.nist.gov/pqcrypto"
+  },
+  {
+   "title": "CISA Post-Quantum Cryptography Resources",
+   "url": "https://www.cisa.gov/post-quantum-cryptography"
+  }
+ ]
+}
