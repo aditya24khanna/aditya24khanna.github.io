@@ -1,0 +1,60 @@
+{
+ "tldr": "Cognition closed $3B+ at a $78B valuation, tripling its value in seven months. Devin's revenue run rate now tops $1.4B, with Devin Bots — agents that maintain entire software domains — as the fastest-growing product.",
+ "context": "Cognition's funding trajectory: $175M Series A in March 2024 at $2B, $1B at $26B in May 2026, $2B at $48B in September 2026, and now $3B+ at $78B in December 2026. That's $6B+ raised in seven months with a 3x valuation increase — unprecedented in enterprise software.\n\nThe revenue story is equally striking: from ~$492M ARR in May to ~$900M in September to over $1.4B now. The 56x revenue multiple is high but not outlandish for a company growing this fast.\n\nThe product evolution tells the strategic story. Devin started as a one-shot coding agent (take a ticket, write code). Devin Bots, launched after the September round, represent a shift to continuous autonomous maintenance: a Bot owns a software domain (keeping Android at parity with iOS, maintaining test coverage, holding P99 latency under thresholds). This moves from productivity tool to autonomous team member.\n\nDevin Security 2.0, also post-September, now accounts for 20% of sessions with security scan volume growing 5x in two months. Major customers include Citi (14,000 engineers using Devin as primary agentic coding tool), NVIDIA, GE Aerospace, Mercedes-Benz, Goldman Sachs, NASA, and the US Navy.\n\nThe cost trajectory is also notable: a September efficiency update reported 30-40% lower costs in standard modes and up to 70% in Devin Review.",
+ "numbers": [
+  {
+   "v": "$3B+",
+   "k": "Round size"
+  },
+  {
+   "v": "$78B",
+   "k": "Valuation"
+  },
+  {
+   "v": "$1.4B+",
+   "k": "Revenue run rate"
+  },
+  {
+   "v": "14,000",
+   "k": "Citi engineers using Devin"
+  },
+  {
+   "v": "20%",
+   "k": "Sessions involving security"
+  },
+  {
+   "v": "5x",
+   "k": "Security scan growth in 2 months"
+  }
+ ],
+ "whyPM": "Cognition at $78B is now valued more than many public software companies. The signal for product leaders: AI coding agents have moved from 'interesting experiment' to 'core enterprise infrastructure' in under a year. The Devin Bots model — where an agent owns a domain rather than taking tickets — is the pattern that will replicate across product management, QA, and operations.\n\nThe Citi deployment (14,000 engineers) and the customer list (NVIDIA, Goldman, NASA) mean that AI coding agents have cleared enterprise procurement, security review, and compliance hurdles. If your competitors aren't using them yet, they will be.\n\nThe cost reduction trajectory (30-70% drops in a few months) means the ROI case gets easier with every quarter. Watch the 56x revenue multiple — if it compresses, that's the market questioning growth durability.",
+ "bull": "Devin Bots become the standard for autonomous software maintenance, and Cognition captures a significant share of enterprise engineering budgets. The security expansion opens a second major revenue line. The company reaches profitability on the back of falling compute costs.",
+ "bear": "Competition from GitHub Copilot Agent, Amazon CodeWhisperer Agent, and open-source alternatives compresses margins. The 56x revenue multiple proves unsustainable as growth decelerates from hyper-growth rates. Enterprise adoption plateaus as organisations hit limits of what they'll delegate to AI.",
+ "unknowns": [
+  "How much of the $1.4B run rate is from Bots versus traditional Devin sessions?",
+  "What is Cognition's path to profitability given the compute intensity?",
+  "Will the security expansion cannibalise dedicated security-tools spend or expand the market?"
+ ],
+ "watch": [
+  "Whether Cognition files for IPO in 2027 — the valuation and revenue support it",
+  "GitHub and Amazon response with competing autonomous-maintenance products",
+  "Enterprise retention rates as Devin Bots move from pilot to production"
+ ],
+ "deeper": [
+  {
+   "label": "Unite.AI coverage",
+   "note": "Detailed analysis of the round and product evolution",
+   "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+  },
+  {
+   "label": "i10x revenue analysis",
+   "note": "Revenue multiple and growth trajectory breakdown",
+   "url": "https://i10x.ai/news/cognition-raises-3-billion-78-billion-valuation-devin-revenue"
+  },
+  {
+   "label": "CellCog deep dive",
+   "note": "Devin Bots and Security 2.0 product analysis",
+   "url": "https://cellcog.ai/blog/cognition-78b-valuation/"
+  }
+ ]
+}

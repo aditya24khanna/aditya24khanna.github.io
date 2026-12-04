@@ -1,5 +1,227 @@
 [
  {
+  "id": "ai-20261204-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261204-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "salesforce-agent-identity-agent-memory-enterprise-dec-2026",
+  "headline": "Salesforce ships Agent Identity and Agent Memory for enterprise AI fleets",
+  "what": "Salesforce announced Agent Identity and Agent Memory, two platform capabilities for enterprises running large numbers of AI agents. Agent Identity gives each agent a distinct, scoped identity with granular access controls, while Agent Memory provides shared business and customer context across agents and human workers. General availability is set for December 8.",
+  "why": "This is the first major platform to treat agent identity as a first-class enterprise primitive — not just API keys, but scoped identities with audit trails. For product leaders, it signals that the agent middleware stack is crystallising: identity, memory, and orchestration are becoming platform features, not custom code. If you're building multi-agent workflows, Salesforce just set the expectation for what 'enterprise-grade' means.",
+  "tryThis": {
+   "text": "Audit how your AI agents authenticate and share context today. Map whether your current approach would survive a compliance review if each agent were treated as a distinct actor — that's where the industry is heading."
+  },
+  "trend": {
+   "id": "agent-enterprise-platform",
+   "label": "AgentEnterprisePlatform"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Announced by Salesforce with GA date of December 8. Product documentation published."
+  },
+  "sources": [
+   {
+    "title": "Salesforce Agent Identity and Memory Announcement",
+    "outlet": "Salesforce",
+    "url": "https://www.salesforce.com/news/stories/agent-identity-memory/"
+   },
+   {
+    "title": "AI Agent Daily News — December 4, 2026",
+    "outlet": "AI Agent Store",
+    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-04"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261204-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261204-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "oecd-december-2026-outlook-ai-equity-correction-07pp-gdp-risk",
+  "headline": "OECD December outlook flags AI equity correction as systemic risk to 2027 growth",
+  "what": "The OECD's December 2026 Economic Outlook, released December 4, raised near-term growth forecasts slightly but warned that an AI equity bubble burst, combined with an energy price shock from Middle East tensions, could shave 0.7 percentage points off 2027 global GDP. The report explicitly named AI stock valuations as a downside risk alongside geopolitical energy disruptions.",
+  "why": "The OECD putting AI valuations alongside energy shocks as a systemic risk is a step-change in how policymakers frame the AI investment cycle. For product leaders, this matters because a correction would tighten capital for AI infrastructure, raise the bar for AI spending justification, and accelerate the shift from 'build everything with AI' to 'prove the ROI.' If you're making multi-year AI platform bets, stress-test your business case against a funding winter scenario.",
+  "tryThis": {
+   "text": "Run a scenario analysis on your AI roadmap: what happens to your vendor pricing, hiring plans, and infrastructure costs if AI investment contracts 20-30%? Build a Plan B that doesn't depend on cheap AI capital."
+  },
+  "trend": {
+   "id": "ai-capex-bubble",
+   "label": "AI bubble fears"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · OECD report",
+   "reason": "OECD Economic Outlook published December 4. The 0.7pp figure reported by Reuters and Bloomberg but full report not yet independently reviewed."
+  },
+  "sources": [
+   {
+    "title": "OECD Economic Outlook, December 2026",
+    "outlet": "OECD",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2.html"
+   },
+   {
+    "title": "OECD warns AI stock crash could cut 2027 GDP",
+    "outlet": "Reuters",
+    "url": "https://www.reuters.com/economy/oecd-economic-outlook-december-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261204-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261204-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "cognition-3b-78b-valuation-devin-bots-security-dec-2026",
+  "headline": "Cognition raises $3B+ at $78B as Devin's revenue run rate tops $1.4B",
+  "what": "Cognition, maker of the Devin AI coding agent, closed a $3B+ round at a $78B valuation — up from $48B in September. Revenue run rate has grown from ~$900M to over $1.4B. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led. Devin Bots, which maintain entire software areas autonomously, are the fastest-growing product, and security work now accounts for 20% of sessions.",
+  "why": "Three funding rounds in seven months ($1B → $2B → $3B) and a valuation that tripled from $26B to $78B in the same period — this is the fastest value creation in enterprise software history. For product leaders, the signal is that AI coding agents have crossed from experiment to core infrastructure: 14,000 engineers at Citi use Devin as their primary agentic coding tool. The 'Devin Bots' model — agents that own a software domain, not just take tickets — is the pattern to watch.",
+  "tryThis": {
+   "text": "Evaluate Devin Bots for a contained domain in your codebase — test coverage, dependency updates, or parity between platforms. Measure whether autonomous maintenance frees your team for higher-leverage work."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company blog",
+   "reason": "Announced on Cognition's blog December 3. Revenue figures cited by multiple outlets. Citi usage confirmed in October earnings call."
+  },
+  "sources": [
+   {
+    "title": "Cognition Raises Over $3B at $78B Valuation to Scale AI Agents",
+    "outlet": "Unite.AI",
+    "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+   },
+   {
+    "title": "Cognition Raises $3B at $78B: Devin's Revenue Multiple Holds at About 56x",
+    "outlet": "i10x",
+    "url": "https://i10x.ai/news/cognition-raises-3-billion-78-billion-valuation-devin-revenue"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261204-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261204-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "india-startups-133m-week-dec-1-5-ultraviolette-furlenco-2026",
+  "headline": "Indian startups raise $133M in Dec 1-5 week, led by Ultraviolette and Furlenco",
+  "what": "Indian startups raised approximately $133M in the first week of December 2026, down slightly from $147M the previous week. EV maker Ultraviolette ($85M for global EV platforms from Yali Capital and TDK Ventures) and furniture rental firm Furlenco were among the top deals. Apraava Energy and logistics firm Ripplr also featured.",
+  "why": "India's weekly funding has stabilised in the $130-150M range after the sharp drops earlier in the cycle — not a recovery, but a floor. The pattern is consistent: capital goes to companies with either deep-tech IP (Ultraviolette's EV powertrain) or proven unit economics (Furlenco's subscription model). For founders, the message is that the funding winter isn't deepening, but the bar for what gets funded hasn't lowered either.",
+  "tryThis": {
+   "text": "Track India's weekly funding numbers alongside your own pipeline and hiring timelines. If you're raising in Q1 2027, the floor suggests deals are possible — but only with clear revenue traction or technical moats."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "India startup ecosystem"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Aggregated data",
+   "reason": "Inc42 and Entrepreneur India weekly funding trackers. Individual round details sourced from company announcements."
+  },
+  "sources": [
+   {
+    "title": "From Ultraviolette To Furlenco — Indian Startups Raised $133 Mn This Week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/from-ultraviolette-to-furlenco-indian-startups-raised-133-mn-this-week/"
+   },
+   {
+    "title": "Apraava Energy, Ripplr, Ultraviolette Lead This Week's Startup Funding Activity",
+    "outlet": "Entrepreneur India",
+    "url": "https://india.entrepreneur.com/news-and-trends/apraava-energy-ripplr-ultraviolette-lead-this-weeks/500507"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261204-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261204-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "rbi-mpc-dec-4-hikes-50bps-6pct-silent-killer-fpi-measures-2026",
+  "headline": "RBI hikes repo rate 50bps to 6%, calls inflation a 'silent killer' and rolls out FPI reforms",
+  "what": "The RBI's Monetary Policy Committee hiked the repo rate by 50 basis points to 6.0% on December 4, the largest single hike in this tightening cycle. Governor Sanjay Malhotra called inflation a 'silent killer' threatening growth. Alongside the hike, the RBI announced a 'red carpet' for Foreign Portfolio Investors with eased investment rules, and revised growth and inflation projections.",
+  "why": "The 50bps hike — double the October move — signals the RBI is prioritising INR stability and inflation control over near-term growth. For fintech product leaders, three things change immediately: (1) EMI costs rise across lending products, compressing demand and margins; (2) the FPI easing opens a channel for more foreign capital into Indian equities and debt, creating opportunities for cross-border investment products; (3) the 'extended pause' guidance after this hike means rate uncertainty should decrease, which helps fixed-rate product pricing.",
+  "tryThis": {
+   "text": "Reprice your lending products for the new 6% repo rate and model the EMI impact on customer segments. If you serve FPIs or cross-border flows, map the new eased rules to product features you can ship in Q1."
+  },
+  "trend": {
+   "id": "india-rate-tightening",
+   "label": "IndiaRateTightening"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI press release",
+   "reason": "RBI MPC decision announced December 4. Press release published on rbi.org.in. 50bps hike confirmed by multiple outlets."
+  },
+  "sources": [
+   {
+    "title": "RBI MPC Decision — December 4, 2026",
+    "outlet": "RBI",
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+   },
+   {
+    "title": "RBI MPC hikes repo rate by 50 bps to 6%",
+    "outlet": "Deccan Herald",
+    "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-50-basis-points-to-6-pct"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261204-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261204-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-04T12:51:43Z",
+  "dedupeKey": "eu-econ-committee-approves-psd3-psr-dec-plenary-vote-2026",
+  "headline": "EU ECON committee clears PSD3 and PSR, sending payment overhaul to December 14 plenary",
+  "what": "The European Parliament's ECON committee voted to approve the PSD3 directive and Payment Services Regulation (PSR) package, clearing the final committee hurdle before the full Parliament plenary vote expected December 14. The package includes mandatory fraud-liability sharing between sending and receiving banks, instant-payment guarantees, and updated open-banking API standards. Fraud rules won't apply before late 2028.",
+  "why": "The ECON vote was the last gate before plenary — with committee approval, the December 14 vote is now a formality barring a political surprise. For fintech product leaders, the 2028 implementation date means planning starts now: fraud-liability sharing changes the economics of instant payments (sending PSPs bear more risk), and the new API standards will require re-engineering open-banking integrations. If you operate in the EU, start mapping the compliance timeline against your product roadmap.",
+  "tryThis": {
+   "text": "Pull the PSD3/PSR fraud-liability provisions and model how shared liability between sending and receiving banks changes your fraud-loss projections. Start the compliance gap analysis now — 2028 arrives faster than you think."
+  },
+  "trend": {
+   "id": "cross-border-payments-infra",
+   "label": "CrossBorderPaymentsInfra"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · EU Parliament records",
+   "reason": "ECON committee vote confirmed by Agence Europe and The Paypers. Plenary vote scheduled for December 14 per EU Parliament legislative train."
+  },
+  "sources": [
+   {
+    "title": "MEPs in committee approve EU-Council agreement on payment services reform",
+    "outlet": "Agence Europe",
+    "url": "https://agenceurope.eu/en/bulletin/article/13862/30/meps-in-committee-approve-european-parliament-eu-council-agreement-on-payment-services-reform"
+   },
+   {
+    "title": "PSD3 and PSR clear ECON, fraud rules due from late 2028",
+    "outlet": "The Paypers",
+    "url": "https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261204-am-01",
   "topic": "ai",
   "batch": "ai-20261204-am",

@@ -1,0 +1,43 @@
+{
+ "tldr": "The OECD's December 2026 Economic Outlook warns that an AI equity correction, combined with an energy price shock, could shave 0.7 percentage points off 2027 global GDP — the first time the OECD has named AI valuations as a systemic economic risk.",
+ "context": "The OECD publishes its Economic Outlook twice a year, with interim updates. The December 2026 edition is notable for explicitly categorising AI stock valuations as a downside risk to global growth — previously, AI appeared in OECD reports as a productivity opportunity, not a threat vector.\n\nThe 0.7pp GDP risk scenario combines two shocks: (1) an AI equity correction triggered by a gap between AI investment and AI revenue, and (2) an energy price spike from Middle East disruptions. The OECD modelled these as correlated risks — an energy shock could trigger the AI sell-off by raising operating costs for data centres and tightening capital markets simultaneously.\n\nThis follows the Bank of England's November warning about a $4.1T AI debt bubble and growing concerns from investors about the gap between AI infrastructure spending and AI revenue generation. The June 2026 OECD outlook had noted AI as 'solid underlying strong activity' — the shift in tone from June to December is significant.\n\nThe OECD also raised near-term growth forecasts slightly, suggesting the warning is about tail risks rather than a base-case prediction.",
+ "numbers": [
+  {
+   "v": "0.7pp",
+   "k": "GDP risk in combined shock scenario"
+  },
+  {
+   "v": "Dec 4",
+   "k": "Report release date"
+  },
+  {
+   "v": "$4.1T",
+   "k": "BoE AI debt bubble estimate (November)"
+  }
+ ],
+ "whyPM": "For product leaders, the OECD warning shifts AI investment conversations from 'how much should we spend' to 'can we justify this spend in a downturn.' If your AI roadmap depends on cheap GPU access, abundant VC capital, or low API pricing from AI labs running at a loss — all of which could change in a correction — you need a stress-tested plan.\n\nThe practical impact: boards and CFOs will start asking for AI ROI metrics that go beyond 'we're keeping up with competitors.' Product leaders who can show concrete revenue, cost savings, or risk reduction from AI investments will be better positioned than those still in the experimentation phase.\n\nThe correlated-risk model (energy + AI) is worth internalising: data centre energy costs are already rising, and a combined shock would hit both the supply side (more expensive compute) and the demand side (less capital available).",
+ "bull": "The warning prompts healthier AI investment discipline — companies focus on proven use cases, AI labs reach profitability faster, and the correction is mild and constructive. Near-term growth forecasts holding up suggests the base case is still positive.",
+ "bear": "The OECD warning becomes self-fulfilling as institutional investors reduce AI exposure. AI lab revenue growth slows, triggering actual valuation corrections. Smaller AI companies and agent startups face a funding crunch as capital retreats to incumbents.",
+ "unknowns": [
+  "How much of the 0.7pp risk is AI-specific versus energy-specific?",
+  "Whether the OECD will recommend policy interventions for AI investment risks",
+  "How central banks factor AI valuation risk into monetary policy decisions"
+ ],
+ "watch": [
+  "AI lab revenue disclosures in Q4 2026 and Q1 2027 earnings",
+  "Data centre energy cost trends through winter 2026-27",
+  "Whether rating agencies follow the OECD in flagging AI concentration risk"
+ ],
+ "deeper": [
+  {
+   "label": "OECD Economic Outlook December 2026",
+   "note": "Full report with risk scenarios",
+   "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2.html"
+  },
+  {
+   "label": "BoE AI debt bubble warning",
+   "note": "Bank of England November financial stability report",
+   "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+  }
+ ]
+}

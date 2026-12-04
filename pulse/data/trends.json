@@ -74,14 +74,15 @@
   "topic": "ai",
   "label": "AI bubble fears",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Higher rates, huge losses at AI labs and chipmakers funding their own customers have turned 'is this a bubble?' from a talking point into a market move. Watch capex guidance and AI pricing.",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "summary": "OECD December 2026 Economic Outlook names AI equity valuations as a systemic risk to 2027 growth for the first time, warning a correction combined with energy shock could cut 0.7pp from global GDP.",
   "cardIds": [
    "ai-20261121-pm-02",
    "startups-20261127-pm-01",
-   "fintech-20261127-pm-01"
+   "fintech-20261127-pm-01",
+   "ai-20261204-pm-02"
   ]
  },
  {
@@ -131,10 +132,10 @@
   "topic": "startups",
   "label": "Agent infrastructure boom",
   "status": "rising",
-  "mentions": 9,
+  "mentions": 10,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "Agent infrastructure expands into financial modelling (Model ML $250M) and web access (Ora $75M), adding to the growing stack of agent-enabling middleware alongside compliance, logistics and browser infrastructure.",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "summary": "Cognition's $3B+ raise at $78B valuation — with Devin Bots maintaining entire software domains autonomously — extends agent infrastructure into autonomous maintenance, the next layer above task-based coding assistance.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
@@ -144,7 +145,8 @@
    "startups-20261202-pm-02",
    "startups-20261203-am-02",
    "startups-20261204-am-01",
-   "startups-20261204-am-02"
+   "startups-20261204-am-02",
+   "startups-20261204-pm-01"
   ]
  },
  {
@@ -516,14 +518,15 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "FarMart's $35M Series C for B2B agritech validates that institutional supply chain plays can still raise growth capital in India's depressed funding environment.",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "summary": "Indian startup weekly funding stabilises at $133M (Dec 1-5), with capital concentrating in deep-tech (Ultraviolette EV) and asset-backed models.",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
-   "startups-20261203-am-01"
+   "startups-20261203-am-01",
+   "startups-20261204-pm-02"
   ]
  },
  {
@@ -584,14 +587,15 @@
  {
   "id": "cross-border-payments-infra",
   "label": "CrossBorderPaymentsInfra",
-  "mentions": 2,
+  "mentions": 3,
   "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-02T12:50:00Z",
-  "summary": "Fed finalises Regulation J amendment letting intermediary banks join FedNow for cross-border payments, positioning it as a SWIFT competitor for real-time dollar settlement.",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "summary": "EU Parliament ECON committee clears PSD3/PSR with fraud-liability sharing and instant-payment mandates, sending the package to the December 14 plenary vote.",
   "cardIds": [
    "fintech-20261128-pm-02",
-   "fintech-20261202-pm-01"
+   "fintech-20261202-pm-01",
+   "fintech-20261204-pm-02"
   ]
  },
  {
@@ -801,14 +805,15 @@
  {
   "id": "india-rate-tightening",
   "label": "IndiaRateTightening",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "lastSeen": "2026-12-04T12:51:43Z",
   "status": "rising",
-  "summary": "RBI pre-loads liquidity headroom by easing the daily CRR floor from 99% to 90% ahead of a likely 50bps rate hike at the December 4 MPC. Tightening rates but loosening liquidity management.",
+  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 — the largest single move in this cycle — calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
   "cardIds": [
    "fintech-20261201-pm-01",
-   "fintech-20261202-am-02"
+   "fintech-20261202-am-02",
+   "fintech-20261204-pm-01"
   ]
  },
  {
@@ -822,6 +827,19 @@
   "cardIds": [
    "fintech-20261201-pm-02",
    "fintech-20261203-am-01"
+  ]
+ },
+ {
+  "id": "agent-enterprise-platform",
+  "topic": "ai",
+  "label": "AgentEnterprisePlatform",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-04T12:51:43Z",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "summary": "Salesforce ships Agent Identity and Agent Memory, establishing platform-level identity and context primitives for enterprise AI agent fleets.",
+  "cardIds": [
+   "ai-20261204-pm-01"
   ]
  }
 ]

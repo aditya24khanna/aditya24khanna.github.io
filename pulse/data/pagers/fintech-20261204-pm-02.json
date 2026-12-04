@@ -1,0 +1,52 @@
+{
+ "tldr": "The EU Parliament's ECON committee approved the PSD3/PSR package, clearing the last committee hurdle before the December 14 plenary vote. Mandatory fraud-liability sharing and updated open-banking standards won't apply before late 2028.",
+ "context": "The PSD3 directive and Payment Services Regulation (PSR) replace PSD2, which has governed European payments since 2018. The package has been in negotiation since June 2023 and reached a provisional agreement between the Parliament and Council in early 2026.\n\nThe ECON committee vote on December 3-4 is the final committee approval before the full Parliament plenary vote, now expected December 14. With committee backing, the plenary vote is largely a formality — the political agreement is already in place.\n\nKey provisions of the PSD3/PSR package:\n- **Fraud liability sharing**: Sending and receiving payment service providers share liability for authorised push payment (APP) fraud. This is a significant change from the current regime where the sender's bank bears most of the loss.\n- **Instant payment guarantees**: All euro payment service providers must offer instant payments at no extra cost.\n- **Open banking API standards**: Updated requirements for account access and data sharing, building on PSD2's open banking framework.\n- **New licencing categories**: Harmonised rules for electronic money institutions and payment institutions.\n\nThe implementation timeline is long: fraud rules won't apply before late 2028, and full implementation may take until 2029. But product and compliance planning needs to start now.",
+ "numbers": [
+  {
+   "v": "Dec 14",
+   "k": "Expected plenary vote"
+  },
+  {
+   "v": "Late 2028",
+   "k": "Earliest fraud-rule application"
+  },
+  {
+   "v": "2029",
+   "k": "Likely full implementation"
+  },
+  {
+   "v": "2018",
+   "k": "PSD2 start date (being replaced)"
+  }
+ ],
+ "whyPM": "For fintech product leaders operating in the EU, PSD3/PSR changes three things:\n\n1. **Fraud liability economics**: Shared liability between sending and receiving PSPs fundamentally changes the cost model for instant payments. If you're a receiving PSP (merchant acquirer, payment facilitator), your fraud-loss exposure increases — budget for it now.\n\n2. **Open banking re-engineering**: Updated API standards mean existing PSD2 integrations will need rework. If you built your business on PSD2 account access, start planning the migration.\n\n3. **Instant payment universality**: Mandatory instant payments at no extra cost eliminates a competitive advantage for PSPs that offered it as a premium feature. The differentiation shifts to what you build on top of instant rails.",
+ "bull": "PSD3/PSR creates a level playing field that benefits innovative fintechs over incumbent banks. Fraud-liability sharing reduces APP fraud by aligning incentives across the payment chain. Open banking APIs become more reliable and standardised.",
+ "bear": "The 2028-29 timeline is so long that the market moves past these rules before they apply. Shared fraud liability increases costs for smaller PSPs that lack sophisticated fraud-detection systems. API standard changes create migration costs without proportional benefits.",
+ "unknowns": [
+  "Whether the December 14 plenary vote faces any last-minute political obstacles",
+  "How national regulators will implement the directive's provisions",
+  "Whether the fraud-liability framework will influence similar reforms in the UK, Singapore, and India"
+ ],
+ "watch": [
+  "December 14 plenary vote result and final text publication",
+  "National implementation timelines once the directive is adopted",
+  "Whether UK (which has its own APP fraud rules) aligns with or diverges from the EU approach"
+ ],
+ "deeper": [
+  {
+   "label": "ECON committee vote report",
+   "note": "Official committee approval and next steps",
+   "url": "https://agenceurope.eu/en/bulletin/article/13862/30/meps-in-committee-approve-european-parliament-eu-council-agreement-on-payment-services-reform"
+  },
+  {
+   "label": "The Paypers analysis",
+   "note": "PSD3/PSR provisions and timeline breakdown",
+   "url": "https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote"
+  },
+  {
+   "label": "Hogan Lovells legal analysis",
+   "note": "Detailed legal implications of the new framework",
+   "url": "https://www.hoganlovells.com/en/publications/final-texts-for-psd3-and-psr-awaited-as-european-parliament-and-council-of-eu-announce-provisional"
+  }
+ ]
+}

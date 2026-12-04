@@ -1,0 +1,43 @@
+{
+ "tldr": "Salesforce is shipping identity and memory primitives for enterprise AI agents, treating each agent as a first-class actor with scoped access and shared context. GA December 8.",
+ "context": "As enterprises move from one or two AI agents to hundreds, identity and context management become critical infrastructure. Without scoped identities, agents share credentials or use overprivileged service accounts — a compliance and security nightmare. Without shared memory, each agent operates in isolation, forcing human workers to be the integration layer.\n\nSalesforce's Agent Identity gives each agent a distinct identity with granular access controls, audit trails, and the ability to act within defined scopes. Agent Memory provides a shared context layer where business rules, customer history, and operational context are accessible across agents and human workers.\n\nThis is different from API key management or simple RAG: it's platform-level infrastructure for treating agents as organisational actors. The December 8 GA includes a headless toolkit for deploying agents outside the Salesforce UI.\n\nThe timing aligns with the broader industry trend: Microsoft's Azure AI Gateway (GA last month), AWS's re:Invent agent announcements, and Google's Workspace MCP mandate all point to agent middleware becoming a platform war.",
+ "numbers": [
+  {
+   "v": "Dec 8",
+   "k": "GA date"
+  },
+  {
+   "v": "3",
+   "k": "Components (Identity, Memory, Headless Toolkit)"
+  },
+  {
+   "v": "100s-1000s",
+   "k": "Target agent fleet size per enterprise"
+  }
+ ],
+ "whyPM": "This signals that the agent middleware stack is crystallising into platform features rather than custom code. For product leaders building AI products, the implication is that identity, memory, and orchestration are table-stakes expectations from enterprise buyers — not differentiators.\n\nIf you're building agents on Salesforce, these are features to adopt immediately. If you're building agents on other platforms, these set the benchmark your buyers will expect. The scoped-identity model is particularly important for regulated industries: an agent that processes financial data needs a different identity scope than one that handles customer support.\n\nThe headless toolkit is the most interesting piece — it means Salesforce is positioning as an agent platform, not just a CRM with agents bolted on.",
+ "bull": "Agent Identity and Memory become the standard for enterprise agent management, pulling agent-first companies into the Salesforce ecosystem and creating a moat similar to what Salesforce built with CRM. The headless toolkit attracts developers who weren't Salesforce users.",
+ "bear": "The primitives are too tightly coupled to Salesforce's data model, limiting adoption to existing customers. Open alternatives (MCP-based identity standards, open-source agent memory) emerge faster and win on flexibility.",
+ "unknowns": [
+  "How does Agent Memory handle cross-platform context when agents span Salesforce and non-Salesforce systems?",
+  "What are the pricing and consumption models for Identity and Memory?",
+  "How does scoped identity interact with existing Salesforce Shield and compliance controls?"
+ ],
+ "watch": [
+  "Adoption numbers at Salesforce's January earnings call",
+  "Whether Microsoft and Google ship comparable agent-identity primitives within 90 days",
+  "Enterprise feedback on the headless toolkit's flexibility outside Salesforce workflows"
+ ],
+ "deeper": [
+  {
+   "label": "Salesforce announcement",
+   "note": "Official announcement with technical details",
+   "url": "https://www.salesforce.com/news/stories/agent-identity-memory/"
+  },
+  {
+   "label": "AI Agent Store analysis",
+   "note": "Contextual analysis of the announcement",
+   "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-04"
+  }
+ ]
+}
