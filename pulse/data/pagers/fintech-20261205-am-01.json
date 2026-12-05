@@ -1,0 +1,54 @@
+{
+ "tldr": "Argentina's central bank (BCRA) granted technical approval for Mercado Pago's banking licence, enabling Latin America's largest payment platform to offer deposit accounts, payroll accounts and direct lending on its own balance sheet. The BCRA also indicated Revolut would receive its licence before year-end.",
+ "context": "Mercado Pago is the payments arm of Mercado Libre, Latin America's largest e-commerce company with a market capitalisation exceeding $85 billion. Mercado Pago already processes payments, offers money market funds, and provides credit — but through partner banking relationships that limit its products and margins.\n\nThe banking licence changes this fundamentally. As a licensed bank, Mercado Pago can hold deposits directly (eliminating the need for a partner bank to custody funds), offer payroll accounts (a critical product for employer distribution), and lend from its own balance sheet (improving unit economics by keeping the full interest margin).\n\nMercado Pago already operates as a bank in Brazil and Mexico. The Argentine licence completes the trifecta of Latin America's three largest markets, giving it a consistent banking platform across the region.\n\nThe BCRA director separately confirmed that Revolut would also receive its Argentine banking licence before the end of 2026, signalling a broader regulatory openness to fintech-to-bank conversions under the current administration's deregulation agenda.\n\nThis follows a global pattern: PayTM and PhonePe pursued banking relationships in India, Grab and GoTo in Southeast Asia, and Stripe acquired financial infrastructure companies. The common thread is that payments platforms with transaction data have an inherent advantage in underwriting credit — the licence lets them capture that value directly.",
+ "numbers": [
+  {
+   "v": "$85B+",
+   "k": "Mercado Libre market cap"
+  },
+  {
+   "v": "3",
+   "k": "LatAm markets with Mercado Pago banking licence"
+  },
+  {
+   "v": "2026",
+   "k": "Year Revolut also expected to receive licence"
+  },
+  {
+   "v": "1st",
+   "k": "Argentina's largest digital bank by user base"
+  }
+ ],
+ "whyPM": "The Mercado Pago conversion is a playbook for every payments platform considering its own banking licence. The key insight is sequencing: build payments distribution first, accumulate transaction data, then apply for the licence that lets you underwrite credit using that data.\n\nFor product leaders in fintech, three things matter. First, the unit economics of owning your balance sheet versus sharing revenue with a partner bank are dramatically better — Mercado Pago keeps 100% of the interest margin on loans it originates from its own balance sheet. Second, payroll accounts are the stickiest financial product — once an employer routes salary payments through your platform, switching costs are very high. Third, the regulatory trend is toward granting these licences, not restricting them — the BCRA, RBI (India), MAS (Singapore) and BoE (UK) have all moved in this direction.\n\nIf you're building a payments product with lending ambitions, model the licence timeline now. The process typically takes 18-36 months from application to approval.",
+ "bull": "Mercado Pago rapidly grows deposits and lending in Argentina, proves that fintech-to-bank conversions generate superior unit economics, and other LatAm fintechs accelerate their own licence applications.",
+ "bear": "Banking compliance costs eat into Mercado Pago's margin advantage, deposit competition from traditional banks intensifies, and the Argentine macro environment (inflation, currency controls) limits growth.",
+ "unknowns": [
+  "How quickly will Mercado Pago launch deposit and payroll products?",
+  "What deposit rates will it offer to compete with traditional banks?",
+  "How will the licence affect Mercado Pago's lending volume and credit losses?",
+  "Will the Argentine government maintain its deregulation stance?"
+ ],
+ "watch": [
+  "Mercado Pago deposit and payroll product launch dates",
+  "Deposit growth rate in the first six months",
+  "Lending volume and NPL ratios post-licence",
+  "Revolut's Argentine banking licence timeline"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg Línea",
+   "note": "BCRA director confirms Mercado Pago and Revolut licence timeline",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-y-revolut-obtendran-licencia-bancaria-antes-de-2027-dice-director-del-bcra/"
+  },
+  {
+   "label": "Ecosistema Startup",
+   "note": "Detailed coverage of the BCRA approval and product implications",
+   "url": "https://ecosistemastartup.com/mercado-pago-ya-es-banco-licencia-del-bcra-en-argentina/"
+  },
+  {
+   "label": "iProup",
+   "note": "Analysis of what changes for users and the competitive landscape",
+   "url": "https://www.iproup.com/finanzas/71843-mercado-pago-sera-banco-y-revolucionara-el-credito-y-cuentas-sueldo.amp"
+  }
+ ]
+}

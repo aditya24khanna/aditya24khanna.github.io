@@ -1,0 +1,62 @@
+{
+ "tldr": "India's government led Soket AI's $27M seed round through the IndiaAI Mission — mostly in-kind compute (~1,536 H100 GPUs via Yotta) — with private capital from Bajaj Finserv, Pennant Technologies and Finvolve. The startup has released Eka-1 (26.3B parameters, 22 Indian languages, Apache 2.0) and plans a 120B model in Q1 2027.",
+ "context": "Soket AI is a Bengaluru-based startup founded by Abhishek Upperwal, with approximately 20 employees. The company is building sovereign AI foundation models — models trained on and optimised for India-specific languages, domains and use cases.\n\nThe IndiaAI Mission, a government programme under the Ministry of Electronics and IT, provided approximately $21M of the round, primarily as compute and storage resources. This compute allocation gives Soket access to roughly 1,536 Nvidia H100 GPUs through Yotta Data Services. About 60% of the government support converts to equity at a discount, while 40% is a grant.\n\nThe private capital (~$6M) came from Bajaj Finserv, Pennant Technologies and Finvolve — all financial services companies, suggesting Soket's initial enterprise market is fintech and banking.\n\nTechCrunch reported that traditional VCs 'balked' at the round — building foundation models is capital-intensive with uncertain commercial returns, and most India-focused VCs prefer software-margin businesses. The government stepping in reflects a policy judgment that sovereign AI capability is a strategic priority.\n\nSoket's first model, Eka-1, is a 26.3B-parameter model covering 22 Indian languages plus about 20 other languages, with particular focus on math, coding, reasoning and agentic tasks. It's available on Hugging Face under Apache 2.0. The company is in talks to raise more than $200M for a 120B-parameter model planned for Q1 2027.",
+ "numbers": [
+  {
+   "v": "$27M",
+   "k": "Total seed round"
+  },
+  {
+   "v": "~$21M",
+   "k": "IndiaAI Mission contribution (mostly compute)"
+  },
+  {
+   "v": "1,536",
+   "k": "H100 GPUs allocated via Yotta"
+  },
+  {
+   "v": "26.3B",
+   "k": "Parameters in Eka-1"
+  },
+  {
+   "v": "22",
+   "k": "Indian languages supported"
+  },
+  {
+   "v": "120B",
+   "k": "Planned next model (Q1 2027)"
+  }
+ ],
+ "whyPM": "This deal introduces a new player in the Indian AI stack. If you're building products for Indian-language users — customer support, document processing, voice interfaces, content moderation — you now have a domestic foundation model option that's optimised for Indian languages and available under Apache 2.0.\n\nThe Bajaj Finserv investment signals that financial services will be the first enterprise vertical. Expect Soket to compete for the same use cases that GPT, Claude and Gemini serve in Indian banks — but with the data-residency and language-quality advantages of a model trained specifically for the Indian market.\n\nFor product leaders, the strategic question is whether to build on sovereign models versus global ones. The answer depends on your language mix, data residency requirements, and willingness to bet on a 20-person startup versus established providers.",
+ "bull": "Eka-1 proves competitive on Indian-language benchmarks, the $200M+ raise closes quickly, and the 120B model establishes Soket as the default Indian AI model provider for government and enterprise use cases.",
+ "bear": "The 120B model is delayed or underperforms, VCs continue to resist the capital-intensive model, and global providers improve Indian language support enough to make sovereign models unnecessary.",
+ "unknowns": [
+  "How does Eka-1 perform on Indian-language benchmarks versus GPT, Claude and Gemini?",
+  "Will the $200M+ raise close, and from whom?",
+  "What is Soket's path to commercial revenue beyond government contracts?",
+  "Will the government compute allocation scale with model size?"
+ ],
+ "watch": [
+  "Eka-1 benchmark results on Indian-language tasks",
+  "The $200M+ fundraise timeline and investor composition",
+  "Enterprise pilot announcements in financial services",
+  "IndiaAI Mission's next compute allocation decisions"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch",
+   "note": "Detailed story on why VCs passed and the government stepped in",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+  },
+  {
+   "label": "YourStory",
+   "note": "Round structure and IndiaAI Mission details",
+   "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+  },
+  {
+   "label": "Inc42",
+   "note": "120B model plans and competitive positioning",
+   "url": "https://inc42.com/?p=582875"
+  }
+ ]
+}

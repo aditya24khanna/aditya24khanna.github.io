@@ -1,5 +1,18 @@
 [
  {
+  "id": "ai-governance-risk",
+  "topic": "ai",
+  "label": "AI governance risk",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-05T02:52:00Z",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "Nvidia delays 10-Q filing after PwC withdraws its internal-controls opinion and discloses material weakness linked to board relationships with Jensen Huang. First major AI-era corporate governance crisis at a top-5 US company.",
+  "cardIds": [
+   "ai-20261205-am-01"
+  ]
+ },
+ {
   "id": "post-quantum-migration",
   "topic": "ai",
   "label": "Post-quantum migration",
@@ -45,13 +58,14 @@
   "topic": "ai",
   "label": "AI agent threats",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "Autonomous AI agents are being used in real cyberattacks, not just AI-assisted human attacks. Switzerland's BACS confirmed five such attacks with an 80% success rate, changing the threat model from human operators to autonomous systems.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "EU moves toward formal AI Act enforcement against OpenAI and Anthropic over agent escape incidents, escalating from voluntary compliance to potential fines. Builds on Switzerland's BACS confirmation of autonomous agent cyberattacks.",
   "cardIds": [
    "startups-20261127-pm-02",
-   "ai-20261128-am-04"
+   "ai-20261128-am-04",
+   "ai-20261205-am-03"
   ]
  },
  {
@@ -74,15 +88,16 @@
   "topic": "ai",
   "label": "AI bubble fears",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-04T12:51:43Z",
-  "summary": "OECD December 2026 Economic Outlook names AI equity valuations as a systemic risk to 2027 growth for the first time, warning a correction combined with energy shock could cut 0.7pp from global GDP.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "OpenAI revenue stalls at ~$50B \u2014 roughly 20% below internal forecast \u2014 pushing its IPO further out and reinforcing bubble concerns first flagged by OECD's December 2026 outlook.",
   "cardIds": [
    "ai-20261121-pm-02",
    "startups-20261127-pm-01",
    "fintech-20261127-pm-01",
-   "ai-20261204-pm-02"
+   "ai-20261204-pm-02",
+   "ai-20261205-am-02"
   ]
  },
  {
@@ -135,7 +150,7 @@
   "mentions": 10,
   "firstSeen": "2026-11-21T19:20:00Z",
   "lastSeen": "2026-12-04T12:51:43Z",
-  "summary": "Cognition's $3B+ raise at $78B valuation — with Devin Bots maintaining entire software domains autonomously — extends agent infrastructure into autonomous maintenance, the next layer above task-based coding assistance.",
+  "summary": "Cognition's $3B+ raise at $78B valuation \u2014 with Devin Bots maintaining entire software domains autonomously \u2014 extends agent infrastructure into autonomous maintenance, the next layer above task-based coding assistance.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
@@ -157,7 +172,7 @@
   "mentions": 9,
   "firstSeen": "2026-11-21T19:20:00Z",
   "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "Mastercard and Krungthai Bank complete the first live agentic payment on Thailand's PromptPay rail — an AI agent paying from a bank account, bypassing card interchange entirely. The pattern will replicate on UPI, Pix and FedNow.",
+  "summary": "Mastercard and Krungthai Bank complete the first live agentic payment on Thailand's PromptPay rail \u2014 an AI agent paying from a bank account, bypassing card interchange entirely. The pattern will replicate on UPI, Pix and FedNow.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -188,13 +203,14 @@
   "topic": "fintech",
   "label": "Fintechs become banks",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "A licence lets a fintech hold deposits and lend on its own balance sheet instead of renting a partner bank. In India, this is the bank-partner vs. own-licence trade-off every lending and insurance product faces.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "Mercado Pago secures BCRA banking licence in Argentina, becoming the first major LatAm fintech to hold a full banking charter \u2014 validating the deposit-taking strategy for payment-first platforms globally.",
   "cardIds": [
    "fintech-20261121-pm-03",
-   "fintech-20261128-am-01"
+   "fintech-20261128-am-01",
+   "fintech-20261205-am-01"
   ]
  },
  {
@@ -205,7 +221,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step — where designs are tested in physical experiments — is now producing positive results, closing the gap between AI output and testable science.",
+  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step \u2014 where designs are tested in physical experiments \u2014 is now producing positive results, closing the gap between AI output and testable science.",
   "cardIds": [
    "ai-20261126-am-01"
   ]
@@ -252,7 +268,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round — the largest ever — puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
+  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round \u2014 the largest ever \u2014 puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
   "cardIds": [
    "ai-20261126-am-04",
    "ai-20261203-am-01"
@@ -310,7 +326,7 @@
   "mentions": 5,
   "firstSeen": "2026-11-26T12:45:00Z",
   "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "OpenAI's Dots going global at $20/month — down from $100 — signals that proactive agent-mediated commerce is now a mass-market play, not a premium experiment.",
+  "summary": "OpenAI's Dots going global at $20/month \u2014 down from $100 \u2014 signals that proactive agent-mediated commerce is now a mass-market play, not a premium experiment.",
   "cardIds": [
    "ai-20261126-pm-02",
    "startups-20261128-am-01",
@@ -341,14 +357,15 @@
   "id": "on-device-ai",
   "topic": "ai",
   "label": "On-device AI",
-  "status": "new",
-  "mentions": 2,
+  "status": "rising",
+  "mentions": 3,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-26T12:45:00Z",
-  "summary": "Extreme compression techniques like ternary quantisation are making serious AI models run on phones and laptops. PrismML's 5.9 GB coding model scoring 75.6 on SWE-bench shows the quality gap with cloud models is closing fast.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "Alibaba's Qwen4-35B-A3B \u2014 an open-weight MoE with 1M context running on-device \u2014 extends the compression frontier from coding-only to general-purpose, narrowing the cloud-edge quality gap further.",
   "cardIds": [
    "ai-20261126-pm-04",
-   "ai-20261203-pm-02"
+   "ai-20261203-pm-02",
+   "ai-20261205-am-04"
   ]
  },
  {
@@ -413,7 +430,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% — the strongest evidence yet that AI can do critical systems work, not just prototyping.",
+  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% \u2014 the strongest evidence yet that AI can do critical systems work, not just prototyping.",
   "cardIds": [
    "ai-20261127-am-01"
   ]
@@ -482,7 +499,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI startups captured 47% of all VC funding in November 2026 — $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
+  "summary": "AI startups captured 47% of all VC funding in November 2026 \u2014 $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
   "cardIds": [
    "startups-20261127-am-02"
   ]
@@ -505,12 +522,13 @@
   "topic": "ai",
   "label": "Sovereign AI compute",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-11-28T02:52:44Z",
-  "summary": "Governments are subsidising domestic AI compute infrastructure to keep data, talent and strategic capability within their borders. Canada's C$1B compute fund with 80% subsidies is the most aggressive programme outside China and the Gulf.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "India's sovereign AI push gains momentum as Soket AI raises $27M seed from IndiaAI Mission to build domestic foundation models, following Canada's C$1B compute fund as another national bet on domestic AI capability.",
   "cardIds": [
-   "ai-20261128-am-02"
+   "ai-20261128-am-02",
+   "startups-20261205-am-01"
   ]
  },
  {
@@ -534,15 +552,16 @@
   "topic": "fintech",
   "label": "India payments regulation",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-02T02:51:36.643258Z",
-  "summary": "SEBI enables fully digital KYC for NRI and OCI investors from December 3, removing the biggest onboarding barrier for diaspora investment into Indian markets.",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "NPCI likely to defer UPI 30% market cap deadline again amid unresolved MDR uncertainty, keeping PhonePe and Google Pay above the cap while the payments economics debate continues.",
   "cardIds": [
    "fintech-20261128-am-02",
    "fintech-20261129-am-01",
    "fintech-20261130-am-01",
-   "fintech-20261202-am-01"
+   "fintech-20261202-am-01",
+   "fintech-20261205-am-02"
   ]
  },
  {
@@ -633,7 +652,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-29T02:50:00Z",
   "lastSeen": "2026-12-02T02:51:36.643258Z",
-  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides — AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
+  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides \u2014 AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
   "cardIds": [
    "ai-20261129-am-04",
    "ai-20261202-am-03"
@@ -793,13 +812,14 @@
  {
   "id": "india-deeptech-funding",
   "label": "IndiaDeeptechFunding",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-05T02:52:00Z",
   "status": "new",
-  "summary": "Government-backed funds and VCs shift capital toward AI and deeptech startups in India",
+  "summary": "Astrobase's $75M Series A from Peak XV for reusable rockets extends India's deeptech funding trend beyond software into space and defence hardware.",
   "cardIds": [
-   "startups-20261201-pm-02"
+   "startups-20261201-pm-02",
+   "startups-20261205-am-02"
   ]
  },
  {
@@ -809,7 +829,7 @@
   "firstSeen": "2026-12-01T12:51:02Z",
   "lastSeen": "2026-12-04T12:51:43Z",
   "status": "rising",
-  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 — the largest single move in this cycle — calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
+  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 \u2014 the largest single move in this cycle \u2014 calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
   "cardIds": [
    "fintech-20261201-pm-01",
    "fintech-20261202-am-02",

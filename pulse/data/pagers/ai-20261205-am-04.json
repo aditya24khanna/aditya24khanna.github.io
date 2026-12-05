@@ -1,0 +1,58 @@
+{
+ "tldr": "Alibaba released Qwen4-35B-A3B, the first production Qwen 4 model, as an open-weight mixture-of-experts model under Apache 2.0. It supports text, image and video input with a 1M-token context window, activates only 3.8B parameters per token, and is designed to run on laptops and edge devices.",
+ "context": "The Qwen 4 family has been anticipated since Alibaba's Apsara Conference in October, where the company revealed a 2.4-trillion-parameter Qwen4-Max behind an API. This release is the open-weight counterpart — smaller, more efficient, and designed for on-device deployment.\n\nThe architecture is a mixture-of-experts (MoE) design with 256 routed experts plus one shared expert, activating approximately 3.8B parameters per token out of a larger total. Most layers use Gated DeltaNet linear attention, with every fourth layer using Qwen Sparse Attention — a selective attention mechanism that picks about 2,048 tokens per query from the full context.\n\nThe 1-million-token context window is notable for an on-device model. A 20.5B-parameter N-gram embedding table can be offloaded to SSD on Apple Silicon, keeping GPU memory usage manageable. Multi-token prediction as a speculative drafter lifted generation speed by 22% on Apple M5 hardware running llama.cpp with Q4 quantisation.\n\nThe model ships in BF16, FP8, GGUF and OMLX formats, with day-one support for transformers, llama.cpp, vLLM, SGLang, MLX and TRL. It accepts text, image and video input, making it one of the most capable multimodal models available for local deployment.\n\nThe release continues the pattern of Chinese labs driving the open-weight frontier — DeepSeek, Qwen and Yi have collectively pushed the boundary of what's available under permissive licences.",
+ "numbers": [
+  {
+   "v": "~3.8B",
+   "k": "Active parameters per token"
+  },
+  {
+   "v": "256+1",
+   "k": "Routed + shared experts"
+  },
+  {
+   "v": "1M",
+   "k": "Token context window"
+  },
+  {
+   "v": "22%",
+   "k": "Speed boost from multi-token prediction (M5)"
+  },
+  {
+   "v": "Apache 2.0",
+   "k": "Licence"
+  }
+ ],
+ "whyPM": "This model changes the build-vs-buy calculus for on-device AI. A 1M-context multimodal model that runs on a laptop under Apache 2.0 means you can process entire document sets, long videos, or multi-turn conversations locally — no cloud calls, no data leaving the device, no per-token API costs.\n\nFor product leaders in regulated industries (healthcare, legal, finance), this is especially significant. Data residency and privacy concerns have been the main blocker for AI adoption in these sectors. An on-device model that handles long-context multimodal tasks removes that blocker entirely.\n\nThe MoE architecture means inference costs scale with the 3.8B active parameters, not the total model size — so the quality-to-cost ratio is exceptional compared to dense models of similar capability.",
+ "bull": "Qwen4-35B benchmarks match or exceed cloud models for most enterprise use cases, sparking a wave of on-device AI products that bypass API costs entirely and unlock regulated-industry adoption.",
+ "bear": "Benchmark claims don't hold up under independent evaluation, the model has significant gaps in non-Chinese languages or specific domains, and enterprise adoption is slowed by integration complexity with existing toolchains.",
+ "unknowns": [
+  "How does the model perform on independent benchmarks vs. cloud-only models?",
+  "What is the actual memory footprint on consumer hardware with the full 1M context?",
+  "How does quality compare to Qwen4-Max behind the API?",
+  "Will Alibaba restrict the licence for specific commercial applications?"
+ ],
+ "watch": [
+  "Independent benchmark results from the community",
+  "Adoption metrics on Hugging Face (downloads, forks)",
+  "Enterprise deployment announcements using the model",
+  "Response from other labs (Meta, Mistral) on open-weight MoE releases"
+ ],
+ "deeper": [
+  {
+   "label": "Hugging Face Model Page",
+   "note": "Model card, weights and technical specifications",
+   "url": "https://huggingface.co/Qwen"
+  },
+  {
+   "label": "Alibaba Cloud Press Room",
+   "note": "Official Qwen4-Max announcement and ecosystem context",
+   "url": "https://alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max"
+  },
+  {
+   "label": "HPCwire Coverage",
+   "note": "Technical analysis of the 2.4T parameter architecture",
+   "url": "https://www.hpcwire.com/aiwire/2026/11/16/alibaba-releases-qwen4-max-with-2-4-trillion-parameters/"
+  }
+ ]
+}

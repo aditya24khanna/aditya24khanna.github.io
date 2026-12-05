@@ -1,0 +1,58 @@
+{
+ "tldr": "OpenAI's annualised revenue has stalled at approximately $50 billion — flat from two months ago and nearly 20% below its internal Q4 forecast. The revenue miss is linked to a weaker GPT-6.2 debut, and the company has delayed its IPO, telling staff that revenue is the 'North Star.'",
+ "context": "OpenAI's revenue trajectory has been the central proof point for the AI investment thesis. The company was reportedly targeting $70B+ in annualised revenue by year-end 2026, based on growth projections shared with investors during its last fundraise.\n\nThe stall appears linked to GPT-6.2 Sol's weaker-than-expected market reception. While technically capable, GPT-6.2 has faced adoption headwinds — enterprise customers report marginal improvements over GPT-6 Astra that don't justify migration costs, and the model's higher pricing has pushed some users to alternatives.\n\nThe revenue miss triggered a broad sell-off, hitting Asian markets hardest: Seoul's Kospi dropped 5.2% and Tokyo's Nikkei fell 2.7%. The sell-off reflects how deeply global equity markets have priced in the AI growth narrative.\n\nOpenAI has told investors it decided against an IPO in 2026, citing safety concerns. Bloomberg reported that internally, the company framed revenue as the 'North Star' — a signal that growth metrics will drive company strategy heading into 2027.\n\nThe revenue plateau also complicates OpenAI's cost structure. Training frontier models costs hundreds of millions, and the company's compute commitments with Microsoft are structured around aggressive growth assumptions.",
+ "numbers": [
+  {
+   "v": "~$50B",
+   "k": "Annualised revenue (November 2026)"
+  },
+  {
+   "v": "~20%",
+   "k": "Below internal Q4 forecast"
+  },
+  {
+   "v": "$0",
+   "k": "Revenue growth over two months"
+  },
+  {
+   "v": "-5.2%",
+   "k": "Kospi decline on the news"
+  },
+  {
+   "v": "-2.7%",
+   "k": "Nikkei decline on the news"
+  }
+ ],
+ "whyPM": "If OpenAI's revenue is plateauing, expect pricing and packaging changes. When growth stalls, companies push harder on monetisation — that means enterprise bundle pressure, volume commitments, and potentially higher per-token pricing for the most capable models.\n\nFor product leaders using OpenAI's API, this is a signal to accelerate multi-provider strategies. A company under revenue pressure is more likely to make changes that benefit its margins at the expense of yours — usage-based pricing floors, reduced free tiers, or feature-gating capabilities behind higher plans.\n\nThe broader implication is that the AI industry's growth narrative is being tested. If the largest consumer AI company can't sustain hypergrowth, the entire ecosystem — infrastructure providers, tooling companies, AI-native startups — faces a recalibration of investor expectations.",
+ "bull": "GPT-6.2 adoption accelerates as enterprise integrations mature, ChatGPT's expanded agent capabilities drive consumer engagement, and Q1 2027 revenue resumes 30%+ growth as new enterprise contracts land.",
+ "bear": "Revenue remains flat through Q1 2027, forcing cost cuts and compute renegotiations with Microsoft. The IPO is pushed to 2028, investor sentiment cools, and AI-linked equities face a broader correction.",
+ "unknowns": [
+  "What is OpenAI's actual monthly revenue breakdown by product line (ChatGPT, API, Enterprise)?",
+  "How much of the miss is GPT-6.2 adoption versus broader market saturation?",
+  "Will OpenAI change its pricing structure to close the gap?",
+  "When will OpenAI next attempt an IPO?"
+ ],
+ "watch": [
+  "OpenAI pricing changes in Q1 2027",
+  "ChatGPT monthly active user trends",
+  "Enterprise contract announcements and renewals",
+  "Any changes to the Microsoft partnership terms"
+ ],
+ "deeper": [
+  {
+   "label": "The Guardian",
+   "note": "Comprehensive report on the revenue miss and market reaction",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+  },
+  {
+   "label": "Bloomberg",
+   "note": "Internal messaging about revenue as 'North Star'",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+  },
+  {
+   "label": "The Decoder",
+   "note": "Competitive analysis as Anthropic and Google close in",
+   "url": "https://the-decoder.com/openai-misses-revenue-targets-as-anthropic-and-google-close-in/"
+  }
+ ]
+}

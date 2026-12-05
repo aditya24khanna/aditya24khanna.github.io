@@ -1,0 +1,58 @@
+{
+ "tldr": "Nvidia filed a Form 12b-25 with the SEC on December 4, disclosing material weaknesses in financial controls and requesting a five-day extension to file its Q3 FY2027 10-Q. PwC and management withdrew their prior internal-controls opinions, and the board is investigating CEO Jensen Huang's undisclosed relationships with former executives.",
+ "context": "Nvidia has filed its quarterly 10-Q on the same day as earnings for nine consecutive quarters. This is the first missed deadline since September 2006, making it a significant departure from the company's filing history.\n\nThe material weaknesses cited in the filing are specific and serious: management's 'tone at the top,' undisclosed relationships under the conflict-of-interest policy, and a failure in the Speak Up Hotline escalation process. These aren't technical accounting issues — they point to governance failures at the executive level.\n\nThe board opened an independent investigation on November 8 covering two sets of relationships: CEO Jensen Huang's connection to a former executive at Megaspeed International, and a relationship involving Ajay Puri (former head of worldwide field operations) who is married to a former Super Micro executive. Export-control compliance is also under review.\n\nNvidia says no financial misstatement resulted and no restatement is planned. However, the withdrawal of PwC's earlier opinion and management's own disclosure-controls conclusions from three prior filings is unusual — it means the company is saying its prior assurances about its own controls were wrong.\n\nNvidia shares fell more than 8% on December 4 and are down 25% in November. Jensen Huang testified before the Senate Banking Committee on December 3, where he notably stopped repeating the claim that Nvidia found no evidence of chip diversion to China.",
+ "numbers": [
+  {
+   "v": "1st",
+   "k": "Missed filing deadline since 2006"
+  },
+  {
+   "v": "3",
+   "k": "Prior filings with withdrawn controls opinions"
+  },
+  {
+   "v": "-8%",
+   "k": "Share price decline on Dec 4"
+  },
+  {
+   "v": "-25%",
+   "k": "Share price decline in November"
+  },
+  {
+   "v": "Nov 8",
+   "k": "Board investigation opened"
+  }
+ ],
+ "whyPM": "For product leaders building on Nvidia hardware, this isn't about stock price — it's about supply chain reliability and enterprise sales cycles.\n\nGovernance investigations at this level can slow enterprise procurement processes. If compliance teams at large buyers (banks, government agencies, healthcare systems) start flagging Nvidia's governance risk, approval timelines for GPU purchases could lengthen. That's a real bottleneck if your AI roadmap depends on hardware delivery schedules.\n\nMore broadly, the export-control investigation thread is the one to watch. If the investigation reveals that Nvidia's internal tracking of chip destinations was inadequate, it could lead to tighter controls that affect allocation globally — not just to China. Product leaders should be thinking about hardware diversification now, not after a potential enforcement action constrains supply.",
+ "bull": "Nvidia says no restatement is needed, the investigation could conclude with governance reforms and no financial impact, and the five-day extension is used to file a clean 10-Q that settles the market.",
+ "bear": "The investigation expands, PwC demands more extensive reviews, the 10-Q reveals export-control violations that trigger new sanctions or allocation restrictions, and enterprise buyers pause large GPU orders pending governance resolution.",
+ "unknowns": [
+  "What specifically are the undisclosed relationships with Megaspeed International and Super Micro?",
+  "Will PwC re-issue its internal-controls opinion after the investigation?",
+  "Are there export-control violations that could trigger BIS enforcement?",
+  "How will the five-day extension filing differ from what was originally planned?"
+ ],
+ "watch": [
+  "The 10-Q filing itself — expected within five calendar days of December 4",
+  "Any SEC comment letters or enforcement referrals",
+  "PwC's next opinion letter on internal controls",
+  "Enterprise GPU order patterns in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "SEC Filing (Form 12b-25)",
+   "note": "The actual late-filing notice with material weakness disclosures",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+  },
+  {
+   "label": "CNBC Coverage",
+   "note": "Detailed breakdown of the filing delay and market reaction",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+  },
+  {
+   "label": "Semafor Analysis",
+   "note": "Context on Huang's DC testimony and investigation timeline",
+   "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+  }
+ ]
+}
