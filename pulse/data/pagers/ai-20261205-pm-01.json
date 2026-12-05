@@ -1,0 +1,51 @@
+{
+ "tldr": "TSMC broke ground on its fifth Arizona fab on December 4, bringing its total US investment commitment to $265 billion. The facility targets 2nm and below, with volume production by 2029.",
+ "context": "TSMC's Arizona expansion has been the most closely watched manufacturing project in the semiconductor industry since the CHIPS and Science Act passed in 2022. The first fab began producing chips in April 2025, initially facing yield challenges that have since been resolved — Arizona yields now reportedly match Taiwan levels for equivalent process nodes.\n\nThe fifth phase adds a south campus facility that will produce chips at 2nm and below, the most advanced process technology available. This matters because nearly every major AI chip — from Nvidia's Blackwell to Apple's M-series to AMD's MI-series — is fabricated at TSMC.\n\nThe groundbreaking was a carefully staged political event. President Trump attended alongside Tim Cook (Apple), Lisa Su (AMD) and Hock Tan (Broadcom) — the three largest TSMC customers by revenue. Trump claimed the total investment was $365 billion on stage; TSMC's official figure remains $265 billion.\n\nThe facility is expected to support 21,000 jobs directly and tens of thousands more in the supply chain. Arizona's semiconductor ecosystem has grown from essentially zero to one of the largest in the Western hemisphere in four years.\n\nFor the AI supply chain, the significance is geographic diversification. The Taiwan Strait remains the single biggest concentration risk in the global technology supply chain, and every fab on Arizona soil reduces that exposure.",
+ "numbers": [
+  {
+   "v": "$265B",
+   "k": "TSMC total US investment"
+  },
+  {
+   "v": "5",
+   "k": "Fabs planned on Arizona campus"
+  },
+  {
+   "v": "2nm",
+   "k": "Target process node"
+  },
+  {
+   "v": "2029",
+   "k": "Expected volume production"
+  },
+  {
+   "v": "21,000",
+   "k": "Direct jobs expected"
+  }
+ ],
+ "whyPM": "For product leaders building on custom or advanced silicon, TSMC's Arizona expansion fundamentally changes the supply-chain risk calculus. Until now, a Taiwan contingency meant your chip supply could be disrupted with limited alternatives. Five Arizona fabs producing at 2nm create a credible backup — not full redundancy, but enough that your board presentation on supply-chain risk looks materially different.\n\nThe practical question is allocation. TSMC's Arizona capacity is spoken for years in advance by its largest customers. If your silicon is fabbed at TSMC through a chip designer (Nvidia, Qualcomm, etc.), your access to Arizona-produced chips depends on your supplier's allocation, not yours directly. This is worth understanding at the contract level.\n\nThere's also a cost dimension. Arizona fabs are more expensive to operate than Taiwan equivalents — higher labour costs, higher energy costs, different regulatory environment. Whether that cost premium flows through to chip prices depends on how TSMC structures its pricing across geographies, but product leaders should model a 5-15% premium for US-fabbed chips as a scenario.",
+ "bull": "Arizona reaches yield parity at 2nm on schedule, TSMC accelerates its US roadmap, and the AI chip supply chain becomes genuinely dual-sourced across the Pacific — reducing geopolitical risk premiums on AI hardware.",
+ "bear": "Construction delays, yield challenges at 2nm, or a thaw in US-China relations reduce the political urgency behind domestic fab investment, and TSMC's Arizona economics never match Taiwan's cost structure.",
+ "unknowns": [
+  "Will TSMC's 2nm Arizona yields match Taiwan on the same timeline?",
+  "How will the cost premium of Arizona-produced chips be distributed across the value chain?",
+  "Does the $265B commitment include all process nodes or primarily leading-edge?"
+ ],
+ "watch": [
+  "TSMC Arizona yield reports in quarterly earnings calls",
+  "Customer allocation announcements for Arizona-produced chips",
+  "Any expansion beyond the five currently planned fabs"
+ ],
+ "deeper": [
+  {
+   "label": "Fox Business coverage",
+   "note": "Details on the groundbreaking event and job creation estimates",
+   "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs.amp"
+  },
+  {
+   "label": "TSMC Arizona construction tracker",
+   "note": "Timeline and status of all five phases",
+   "url": "https://constructionreviewonline.com/tsmc-set-to-break-ground-on-phase-5-arizona-expansion-december-4/2/"
+  }
+ ]
+}

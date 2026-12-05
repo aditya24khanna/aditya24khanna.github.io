@@ -1,0 +1,43 @@
+{
+ "tldr": "Adyen is rolling out Wero — the European Payments Initiative's account-to-account method with 75M consumers — to its first e-commerce merchants in Germany.",
+ "context": "Wero is the payment method built by the European Payments Initiative (EPI), a consortium backed by major European banks. It launched as a P2P transfer app (like Venmo for Europe) and has expanded to e-commerce checkout. The core proposition: consumers pay directly from their bank account, bypassing Visa and Mastercard entirely.\n\nAdyen — one of Europe's largest payment processors — joining as an acquirer is a critical milestone. Wero's challenge has always been the chicken-and-egg problem: consumers won't use it if merchants don't offer it, and merchants won't integrate it without consumer demand. Adyen's merchant network solves half of that equation.\n\nThe first merchants are mid-market German brands: STRAUSS (workwear), Rosenthal (porcelain) and ticket.io (online ticketing). These are test cases rather than flagship launches, but they represent the first real-world e-commerce transactions on Wero through a major acquirer.\n\nWith 75 million consumers already on the platform from P2P, Wero has user reach. The question is whether consumers will choose 'pay from bank account' over the familiar card checkout experience. Early data from similar schemes (iDEAL in the Netherlands, Swish in Sweden) suggests they will — if the checkout experience is seamless.",
+ "numbers": [
+  {
+   "v": "75M",
+   "k": "Wero consumers"
+  },
+  {
+   "v": "3",
+   "k": "First merchants named"
+  },
+  {
+   "v": "Sept 2026",
+   "k": "Adyen testing started"
+  }
+ ],
+ "whyPM": "Wero is the most credible attempt to build a European alternative to Visa and Mastercard for online payments. If it works, it changes the economics for every business selling in Europe: account-to-account payments have lower fees than card transactions, and the savings go straight to margins.\n\nFor fintech product leaders, the strategic question is whether to integrate Wero now (early mover advantage, lower fees) or wait for critical mass. Adyen's integration means the technical barrier is low if you're already on Adyen — but consumer adoption is the real variable.\n\nThe broader signal is that regulator-backed payment alternatives are gaining traction globally. India's UPI, Brazil's Pix, the EU's Wero, and the UK's Pay.UK are all variations on the same theme: governments and central banks building payment rails that bypass card networks.",
+ "bull": "Wero reaches critical mass in Germany and France within 18 months, card networks lower interchange in response, and European merchants see real savings.",
+ "bear": "Consumer habit is too strong — shoppers stick with card-on-file at checkout, and Wero remains a P2P tool rather than an e-commerce payment method.",
+ "unknowns": [
+  "What is Wero's conversion rate at checkout vs. card payments?",
+  "Will Wero expand beyond Germany and France in 2027?",
+  "How will Visa and Mastercard respond — lower interchange or launch competing A2A products?"
+ ],
+ "watch": [
+  "Merchant adoption rate through Adyen and other acquirers",
+  "Consumer checkout conversion data",
+  "Card network responses to Wero's e-commerce expansion"
+ ],
+ "deeper": [
+  {
+   "label": "Adyen Knowledge Hub",
+   "note": "Wero integration details for merchants",
+   "url": "https://www.adyen.com/knowledge-hub/wero"
+  },
+  {
+   "label": "Worldline analysis",
+   "note": "Wero's pan-European commerce potential",
+   "url": "https://worldline.com/en/home/main-navigation/resources/blogs/2026/wero-unlocking-pan-european-digital-commerce"
+  }
+ ]
+}

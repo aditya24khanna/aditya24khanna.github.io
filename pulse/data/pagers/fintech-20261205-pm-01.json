@@ -1,0 +1,43 @@
+{
+ "tldr": "Stripe launched a managed card issuing programme that lets platforms issue virtual cards linked to stablecoin balances, with fiat conversion at point of sale, across 30+ markets.",
+ "context": "Stripe has been building its stablecoin infrastructure aggressively since acquiring Bridge (a stablecoin payments company) in 2025. The card issuing programme is the latest piece: it lets any platform — marketplaces, gig economy apps, freelancer tools — issue branded virtual cards that spend from stablecoin balances.\n\nThe mechanics: a user holds stablecoins (USDC or similar) in their account on the platform. When they tap their card at a merchant, Stripe converts the stablecoins to fiat in real-time, routes the transaction through the card network (Visa or Mastercard), and settles with the merchant in local currency. The platform gets 100% of interchange revenue on eligible transactions.\n\nThe programme is live in 30+ markets, supports Apple Pay and Google Pay, and Stripe handles the full compliance stack: KYC, AML, card programme management, settlement and cardholder support. This is significant because card programme compliance is one of the highest barriers to entry in fintech.\n\nFor the stablecoin ecosystem, this solves the last-mile problem: stablecoins are useful for transfers and savings but until now had limited spending utility. Stripe's card programme makes stablecoin balances as spendable as a bank account, without the user needing a bank account.\n\nCompetitors in this space include Coinbase's card, Crypto.com's card and various neobank-crypto hybrids, but none offer the white-label, platform-first approach that Stripe is taking.",
+ "numbers": [
+  {
+   "v": "30+",
+   "k": "Markets covered"
+  },
+  {
+   "v": "100%",
+   "k": "Interchange to platforms"
+  },
+  {
+   "v": "Weeks",
+   "k": "Time to launch (Stripe claim)"
+  }
+ ],
+ "whyPM": "This is infrastructure that changes platform economics. If you run a marketplace or gig platform where users earn and hold funds, stablecoin-backed cards eliminate the banking dependency entirely. Users don't need a bank account to spend their earnings — they just need a stablecoin balance and a virtual card.\n\nThe 100% interchange model is aggressive. Traditional card issuing programmes split interchange between the programme manager and the platform. Stripe is using interchange as a growth lever, betting that the volume will come from new use cases (unbanked users, cross-border gig workers) rather than cannibalising existing card programmes.\n\nFor fintech product leaders, the question is whether to build on Stripe's infrastructure or compete with it. The compliance moat is significant: running a card programme across 30+ markets requires licenses, banking partnerships and regulatory expertise that most startups can't replicate.",
+ "bull": "Stablecoin-backed cards become the default spending mechanism for gig workers, freelancers and emerging-market consumers, and Stripe captures the infrastructure layer.",
+ "bear": "Regulatory pushback on stablecoin-to-fiat conversion at point of sale, or card networks restrict stablecoin-backed card programmes, limiting adoption.",
+ "unknowns": [
+  "Which stablecoins are supported beyond USDC?",
+  "What is the conversion spread Stripe charges on stablecoin-to-fiat?",
+  "Will card networks (Visa, Mastercard) impose specific rules on stablecoin-backed cards?"
+ ],
+ "watch": [
+  "Platform adoption announcements",
+  "Card network policy updates on stablecoin-backed programmes",
+  "Regulatory responses in key markets (US, EU, UK, Singapore)"
+ ],
+ "deeper": [
+  {
+   "label": "Stripe product page",
+   "note": "Full feature set and eligibility",
+   "url": "https://stripe.com/issuing/stablecoin-cards"
+  },
+  {
+   "label": "Stripe documentation",
+   "note": "Technical integration guide",
+   "url": "https://docs.stripe.com/issuing/stablecoin-cards"
+  }
+ ]
+}

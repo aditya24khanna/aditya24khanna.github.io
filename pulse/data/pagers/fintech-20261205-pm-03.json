@@ -1,0 +1,43 @@
+{
+ "tldr": "Noah and Catena launched a platform that lets AI agents execute B2B payments autonomously — supplier invoices, payroll and treasury — across stablecoins and 60+ fiat currencies.",
+ "context": "Noah is a stablecoin payments infrastructure company that raised $22 million in seed funding to build a global payment network. Catena Labs, founded by Circle co-founder Jeremy Allaire's former team, is building what it calls the first 'AI-native financial institution' — financial services designed from the ground up for AI agents rather than humans.\n\nTheir joint platform lets businesses assign AI agents to handle routine payment workflows. Each agent gets configurable authority: spending limits, approved counterparties, approval chains and audit trails. For transactions within the agent's authority, no human intervention is needed. For transactions that exceed limits, the agent escalates for approval.\n\nUse cases include: recurring supplier payments (agent matches invoices to POs and pays), international payroll (agent handles FX conversion and compliance), and treasury management (agent moves funds between accounts to optimise yield and liquidity).\n\nThe platform supports both stablecoin rails (USDC via Circle) and traditional banking rails, covering 60+ fiat currencies. This dual-rail approach is important because it lets businesses start with familiar bank transfers and gradually shift volume to stablecoins where the economics are better.\n\nThis is distinct from consumer agentic payments (like ChatGPT's shopping agent). B2B payments are higher-value, lower-frequency and more complex — but the total addressable market is much larger.",
+ "numbers": [
+  {
+   "v": "60+",
+   "k": "Fiat currencies supported"
+  },
+  {
+   "v": "$22M",
+   "k": "Noah seed funding"
+  },
+  {
+   "v": "$18M",
+   "k": "Catena Labs funding"
+  }
+ ],
+ "whyPM": "B2B agentic payments are where the real disruption happens. Consumer shopping agents get attention, but corporate payments — $120 trillion annually in cross-border B2B — are the prize. This platform is the first to offer a production-ready system where AI agents handle the full lifecycle.\n\nFor fintech product leaders, two questions matter. First, is your compliance framework ready for a world where the entity initiating a payment is an AI agent, not a human? Most AML and sanctions screening assumes a human decision-maker. Second, can stablecoin rails actually compete with SWIFT and correspondent banking for B2B? Noah's 60+ currency coverage suggests they're making progress, but settlement finality and regulatory acceptance vary by jurisdiction.\n\nThe broader trend is clear: AI agents are moving from information tasks (search, summarise) to transaction tasks (buy, pay, invest). Payments infrastructure needs to evolve to support non-human actors as first-class participants.",
+ "bull": "Agentic B2B payments capture 5-10% of routine corporate transactions within three years, driven by cost savings and speed. Stablecoins become a standard B2B settlement layer.",
+ "bear": "Corporate treasury teams resist delegating payment authority to AI agents due to fraud risk and regulatory uncertainty. Banks push back on stablecoin settlement for compliance reasons.",
+ "unknowns": [
+  "What is the fraud rate for agent-initiated vs. human-initiated B2B payments?",
+  "How do regulators in key markets (US, EU, Singapore) view agent-initiated payments for AML purposes?",
+  "Can the platform handle edge cases — disputed invoices, partial payments, credit terms?"
+ ],
+ "watch": [
+  "Enterprise pilot announcements and volume data",
+  "Regulatory guidance on agent-initiated payments (FCA, MAS, FinCEN)",
+  "Whether major banks or ERP systems (SAP, Oracle) integrate agent payment capabilities"
+ ],
+ "deeper": [
+  {
+   "label": "Noah agentic payments blog",
+   "note": "Platform architecture and use cases",
+   "url": "https://noah.com/blog/agentic-payments"
+  },
+  {
+   "label": "PYMNTS on Catena Labs",
+   "note": "AI-native financial institution vision",
+   "url": "https://www.pymnts.com/?p=2703725"
+  }
+ ]
+}

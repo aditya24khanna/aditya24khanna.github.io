@@ -1,0 +1,43 @@
+{
+ "tldr": "Bengaluru's Ixana disclosed $19M in total funding as its Wi-R chips — which use the human body as a communication channel — enter mass production for AI wearables.",
+ "context": "Ixana is a Purdue University spinout based in Bengaluru that has developed Wi-R (Wireless through body-channel communication), a wireless technology that uses the human body as a conductor for data transfer between wearable devices.\n\nThe technology works by sending signals through the body's natural electrical conductivity rather than through the air (like Bluetooth or Wi-Fi). This approach offers two key advantages: significantly lower power consumption (up to 100x less than Bluetooth LE in some configurations) and reduced interference, since the signal stays within the body rather than radiating outward.\n\nThe $19M in total funding ($16M in a new round, plus $3M previously raised) will fund mass production of Wi-R chips and expansion into next-generation chips for smart glasses, watches, rings and earbuds. The company says its chips are now in mass production, which is a significant milestone — semiconductor startups frequently stall between prototype and production.\n\nThe timing aligns with the AI wearables boom. Meta's Ray-Ban glasses, Apple Vision Pro, and a wave of AI-powered earbuds and rings all need efficient device-to-device communication. Current solutions (Bluetooth, UWB) work but are power-hungry for always-on AI use cases.",
+ "numbers": [
+  {
+   "v": "$19M",
+   "k": "Total funding"
+  },
+  {
+   "v": "$16M",
+   "k": "Latest round"
+  },
+  {
+   "v": "100x",
+   "k": "Power reduction vs Bluetooth LE (claimed)"
+  }
+ ],
+ "whyPM": "The AI wearables market is hitting a hardware wall: devices need to communicate constantly to share context (your glasses need to know what your earbuds are hearing, your ring needs to know what your glasses are seeing), but Bluetooth LE's power draw limits always-on multi-device experiences to a few hours of battery life.\n\nWi-R attacks this at the physics level. If body-channel communication works at scale, it enables a new class of multi-device AI experiences — persistent context sharing across 3-5 wearables simultaneously without killing battery life.\n\nFor product leaders in wearables, health tech or consumer electronics, the question is whether Wi-R can become a standard alongside Bluetooth and UWB, or whether it remains a niche technology for specific use cases.",
+ "bull": "Wi-R becomes the standard communication layer for AI wearable ecosystems, and Ixana captures the connectivity chip market the way Qualcomm captured mobile connectivity.",
+ "bear": "Bluetooth LE advances close the power gap, major wearable OEMs stick with established standards, and Wi-R remains a research curiosity.",
+ "unknowns": [
+  "Which OEMs are evaluating or integrating Wi-R chips?",
+  "What is the data throughput compared to Bluetooth LE 5.4?",
+  "Can Wi-R handle the bandwidth requirements of AI model inference?"
+ ],
+ "watch": [
+  "OEM partnership announcements at CES 2027",
+  "Comparative power benchmarks against Bluetooth LE 5.4 and UWB",
+  "Any standards-body engagement (IEEE, Bluetooth SIG)"
+ ],
+ "deeper": [
+  {
+   "label": "YourStory deep-dive",
+   "note": "Technology details and market positioning",
+   "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+  },
+  {
+   "label": "Inc42 coverage",
+   "note": "Funding details and company background",
+   "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/"
+  }
+ ]
+}

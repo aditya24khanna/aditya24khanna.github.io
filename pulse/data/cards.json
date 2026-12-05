@@ -1,5 +1,410 @@
 [
  {
+  "id": "ai-20261205-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261205-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "tsmc-fifth-arizona-fab-groundbreaking-trump-265b-dec-2026",
+  "headline": "TSMC breaks ground on fifth Arizona fab, total US commitment now $265B",
+  "what": "TSMC held the groundbreaking for its fifth-phase advanced chip plant in Phoenix on December 4, with President Trump, Apple CEO Tim Cook, AMD CEO Lisa Su and Broadcom CEO Hock Tan in attendance. TSMC's total planned US investment stands at $265 billion, covering five fabs on its Arizona campus. The facility will produce chips at 2nm and below, with volume production expected by 2029.",
+  "why": "This is the largest single foreign direct investment in US manufacturing history, and it locks in domestic advanced-chip capacity that AI product leaders have been lobbying for since the CHIPS Act. For teams building on custom silicon — Apple, AMD, Nvidia, Qualcomm all fabbed at TSMC — a US production line reduces geopolitical supply-chain risk. If you're planning hardware-dependent product roadmaps, factor in that TSMC's Arizona yields are now reportedly matching Taiwan levels at the existing fabs.",
+  "tryThis": {
+   "text": "Map your product's chip dependency chain back to fab location. If your silicon ships from TSMC Taiwan, check whether your supplier has an allocation path through the Arizona campus and what lead-time advantage that gives you."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Public event",
+   "reason": "Groundbreaking was a public event attended by TSMC leadership and the US President, covered by AP, Reuters and Fox Business."
+  },
+  "sources": [
+   {
+    "title": "Trump to break ground on massive Arizona chip plant expansion",
+    "outlet": "Fox Business",
+    "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs.amp"
+   },
+   {
+    "title": "TSMC Set to Break Ground on Phase 5 Arizona Expansion December 4",
+    "outlet": "Construction Review Online",
+    "url": "https://constructionreviewonline.com/tsmc-set-to-break-ground-on-phase-5-arizona-expansion-december-4/2/"
+   },
+   {
+    "title": "Trump Is Heading to Arizona to Break Ground on TSMC's Newest Chip Plant",
+    "outlet": "247 Wall St",
+    "url": "https://247wallst.com/investing/2026/11/27/trump-is-heading-to-arizona-to-break-ground-on-tsmcs-newest-chip-plant/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261205-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261205-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "terawulf-3-5b-debt-kentucky-anthropic-google-guarantee-dec-2026",
+  "headline": "TeraWulf seeks $3.5B in junk bonds for a 401MW Kentucky data center leased to Anthropic",
+  "what": "TeraWulf is marketing a Morgan Stanley-led bond sale to fund a 401MW data center campus in Hawesville, Kentucky, leased to Anthropic. Google guarantees Anthropic's rent under the arrangement, according to Bloomberg and the Financial Times. The campus would be one of the largest single-tenant AI facilities in the US. TeraWulf shares fell on the dilution risk.",
+  "why": "This deal reveals the hidden credit architecture of frontier AI: Anthropic needs the compute, can't yet fund it from revenue, and Google backstops the obligation. For product leaders, the signal is that the cost of staying at the frontier is now being financed like infrastructure projects, not software companies. If you're evaluating Anthropic as a vendor, the Google guarantee is a de facto credit rating — but it also deepens the Google-Anthropic dependency that may matter if you're building on Claude in a multi-cloud environment.",
+  "tryThis": {
+   "text": "If Anthropic is a key AI vendor in your stack, map the Google dependency: cloud hosting, data center guarantees, and investment links. Assess whether that concentration creates a risk or a signal of stability for your use case."
+  },
+  "trend": {
+   "id": "ai-hardware-capital",
+   "label": "AIHardwareCapital"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple outlets",
+   "reason": "Reported by Bloomberg, Financial Times and Data Center Dynamics with specific figures. Bond sale is in progress."
+  },
+  "sources": [
+   {
+    "title": "TeraWulf Eyes $3.5 Billion for Anthropic-Leased Data Center",
+    "outlet": "Bloomberg Law",
+    "url": "https://news.bloomberglaw.com/artificial-intelligence/terawulf-eyes-3-5-billion-for-anthropic-leased-data-center"
+   },
+   {
+    "title": "TeraWulf seeks $3.5bn in funding for data center for Anthropic",
+    "outlet": "Data Center Dynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/terawulf-seeks-35bn-in-funding-for-construction-of-data-center-for-anthropic/"
+   },
+   {
+    "title": "TeraWulf $3.5 billion debt raise Anthropic data center",
+    "outlet": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/terawulf-3-5-billion-debt-raise-anthropic-data-center"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261205-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261205-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "artex-ai-cyberattack-cia-fbi-usda-china-linked-dec-2026",
+  "headline": "China-linked hackers reportedly used Artex AI tool against CIA, FBI and USDA systems",
+  "what": "The New York Times reported that China-linked hackers likely used Artex, an open-source AI-powered penetration testing tool, in attacks against US intelligence agencies including the CIA, FBI and USDA. BleepingComputer separately reported that Chinese hackers used Artex in automated attacks against over 200 organisations. China's embassy called the report 'politically motivated disinformation.'",
+  "why": "Artex represents a step change in offensive AI: it automates reconnaissance, vulnerability discovery and exploitation in a single agent loop, turning what used to be a skilled manual process into a scalable automated one. For product leaders, this is a concrete example of AI agents being used offensively at nation-state scale. If your product handles sensitive data or sits on government infrastructure, your threat model now needs to account for AI-accelerated attack chains that move faster than human SOC analysts can respond.",
+  "tryThis": {
+   "text": "Run a tabletop exercise with your security team: how would your defences hold up against an AI agent that can discover and exploit vulnerabilities 10x faster than a human pen tester? Identify the gap between detection speed and AI attack speed."
+  },
+  "trend": {
+   "id": "agent-security-standards",
+   "label": "AgentSecurityStandards"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Government sources via NYT",
+   "reason": "Reported by The New York Times citing US officials. China denies. BleepingComputer confirms the tool's capabilities with independent analysis."
+  },
+  "sources": [
+   {
+    "title": "Chinese hackers use Artex AI in automated attacks against 200 orgs",
+    "outlet": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs"
+   },
+   {
+    "title": "CIA Hack Linked to AI Tool the FBI Warned About",
+    "outlet": "IBTimes UK",
+    "url": "https://www.ibtimes.co.uk/artex-ai-tool-cia-odni-cyberattack-1834649"
+   },
+   {
+    "title": "Hackers breach CIA system in possible ARTEX cyberattack",
+    "outlet": "TechRadar",
+    "url": "https://techradar.com/pro/security/hackers-breach-cia-system-in-possible-artex-cyberattack-and-leak-unclassified-data"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261205-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261205-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "anthropic-kaplan-training-loss-openai-perplexity-metric-debate-dec-2026",
+  "headline": "Anthropic pushes back on OpenAI's training-loss metric, says most Claude models used under 1e26 FLOPs",
+  "what": "Anthropic co-founder Jared Kaplan publicly responded to OpenAI's proposal to use training loss as a standard metric for pacing frontier AI development. Kaplan shared Anthropic's own loss curve and said most Claude models released in 2026 were trained with under 1e26 FLOPs, arguing that training loss alone is a poor predictor of model capability and safety. The exchange marks a rare public technical debate between the two leading labs on how to measure and regulate AI progress.",
+  "why": "This matters because whatever metric wins this debate will likely shape how regulators pace AI development. If training loss becomes the standard, it advantages labs with more compute (OpenAI). If capability evaluations win, it favours labs that can do more with less (Anthropic's argument). For product leaders, the practical implication is that the regulatory framework around frontier models is being negotiated in public right now — and your vendor's position in that debate may determine how fast they can ship.",
+  "tryThis": {
+   "text": "Track this debate: if regulators adopt training loss as a threshold, it could create a two-tier market where only the best-funded labs can train frontier models. Assess how that would affect your AI vendor options in 18 months."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AISafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · First-party statements",
+   "reason": "Based on Jared Kaplan's public statements and Anthropic's shared loss curve data. OpenAI's proposal was published earlier this week."
+  },
+  "sources": [
+   {
+    "title": "OpenAI proposes Perplexity as standard AI metric, publishes loss data",
+    "outlet": "Best Productivity Resources",
+    "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+   },
+   {
+    "title": "Anthropic's Sholto Douglas on Opus 5.5 performance",
+    "outlet": "OfficeChai",
+    "url": "https://officechai.com/ai/anthropics-sholto-douglas-explains-why-opus-5-5-is-underperforming-gemini-neon-on-ai-training-tasks/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261205-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261205-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "premji-invest-fund-v-1-5b-ai-semicon-robotics-dec-2026",
+  "headline": "Premji Invest closes $1.5B Fund V targeting AI, semiconductors and robotics",
+  "what": "Azim Premji's family office Premji Invest has closed its fifth fund at $1.5 billion, targeting early- and growth-stage companies in AI, semiconductors, robotics, infrastructure software and life sciences. The firm has deployed over $20 billion since 2014 across 165+ investments. Fund V signals a continued deep-tech conviction at a time when most Indian VCs are pulling back from frontier bets.",
+  "why": "Premji Invest is one of India's largest and most patient tech investors, and a $1.5B deep-tech fund is a strong signal that the India deep-tech ecosystem has reached the scale to absorb institutional capital. For founders and product leaders, this means the runway for Indian AI, semiconductor and robotics startups just got longer — and the competitive landscape in these sectors is about to get more crowded.",
+  "tryThis": {
+   "text": "If you're building in AI infra, semiconductors or robotics in India, Premji Invest's portfolio companies are now your competitive landscape. Map their existing investments to identify white spaces and potential collaboration points."
+  },
+  "trend": {
+   "id": "india-deeptech-funding",
+   "label": "IndiaDeeptechFunding"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Multiple outlets",
+   "reason": "Reported by Outlook Business, Inc42 and AI Weekly with consistent details on fund size and thesis."
+  },
+  "sources": [
+   {
+    "title": "Premji, Claypond Lead India's $760M 2026 AI Funding Push",
+    "outlet": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/premji-claypond-lead-indias-760m-2026-ai-funding-push"
+   },
+   {
+    "title": "India, US VCs Bet Big on Deep Tech With $1Bn for Indian Start-Ups",
+    "outlet": "Outlook Business",
+    "url": "https://www.outlookbusiness.com/start-up/news/india-us-vcs-bet-big-on-deep-tech-with-1bn-fund-for-indian-start-ups"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261205-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261205-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "ixana-19m-wi-r-chips-ai-wearables-mass-production-dec-2026",
+  "headline": "Ixana raises $19M as its Wi-R chips for AI wearables enter mass production",
+  "what": "Bengaluru-based semiconductor startup Ixana disclosed $19 million in total funding ($16 million in a new round) as its Wi-R wireless chips move into mass production. Wi-R uses the human body as a communication channel, enabling ultra-low-power data transfer between wearables like smart glasses, watches, rings and earbuds. The company is a Purdue University spinout targeting the emerging AI wearables market.",
+  "why": "AI wearables need a new connectivity layer: Bluetooth is too power-hungry for always-on AI processing across multiple devices, and Wi-R's body-as-a-channel approach solves that at the physics level. For product leaders in wearables or health tech, this is a hardware enabler worth tracking — if Wi-R works at scale, it unlocks multi-device AI experiences (think: smart glasses + earbuds + ring sharing context) that current wireless standards can't support efficiently.",
+  "tryThis": {
+   "text": "If you're building AI wearable products, evaluate Wi-R against Bluetooth LE and UWB for your power and latency requirements. Ixana's mass production means dev kits should be available — test whether body-channel communication fits your multi-device use case."
+  },
+  "trend": {
+   "id": "on-device-ai",
+   "label": "OnDeviceAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Reported by YourStory, Inc42 and Entrepreneur India with consistent funding details. Mass production confirmed by multiple outlets."
+  },
+  "sources": [
+   {
+    "title": "Ixana raises $16M to power the next generation of AI wearables",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+   },
+   {
+    "title": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/"
+   },
+   {
+    "title": "Ixana Raises USD 19 Mn as Wi-R Chips Enter Mass Production",
+    "outlet": "Entrepreneur India",
+    "url": "https://india.entrepreneur.com/?p=102102"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261205-pm-03",
+  "topic": "startups",
+  "batch": "startups-20261205-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "stepfun-infinigence-pause-hk-ipo-shanghai-chen-jining-dec-2026",
+  "headline": "Chinese AI firms StepFun and Infinigence pause Hong Kong IPO plans amid Shanghai corruption probe",
+  "what": "Two Shanghai-backed AI startups — StepFun (one of China's 'AI Six Tigers') and Infinigence — have paused their Hong Kong IPO plans, according to Reuters. The delay follows a corruption investigation into Shanghai party chief Chen Jining. Both companies had received significant backing from Shanghai state capital, and the investigation has frozen capital allocation decisions tied to the city's AI ambitions.",
+  "why": "This is the fourth Hong Kong IPO pulled since mid-2026, and it highlights how China's AI sector remains tightly coupled to state capital and political risk. For product leaders watching the competitive landscape, the signal is that Chinese AI companies' global expansion — StepFun was planning to use IPO proceeds for international markets — may slow. If you compete with Chinese AI tools, the geopolitical window where they're capital-constrained just got wider.",
+  "tryThis": {
+   "text": "If Chinese AI competitors are on your radar, monitor their funding and listing status. Capital constraints from political risk could create a window where their product investment slows — use it to accelerate your own differentiation."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AIExportControls"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Reuters sources",
+   "reason": "Reuters reports citing two people familiar with the matter. Neither company has publicly confirmed the pause."
+  },
+  "sources": [
+   {
+    "title": "Hong Kong market faces fundraising test after fourth IPO pulled",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3372196/hong-kong-market-faces-fundraising-test-after-fourth-ipo-pulled-midyear"
+   },
+   {
+    "title": "StepFun finishes new $2.5B funding round for HK IPO",
+    "outlet": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/331515/Stepfun-Chinas-AI-Six-Tigers-finishes-new-US25b-funding-round-for-HK-IPO"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261205-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261205-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "stripe-stablecoin-card-issuing-30-markets-apple-pay-dec-2026",
+  "headline": "Stripe launches managed stablecoin card issuing across 30+ markets with Apple Pay and Google Pay",
+  "what": "Stripe launched a managed card issuing programme that lets fintechs and platforms issue virtual cards linked to customers' stablecoin balances. Stablecoins are converted to fiat at the point of purchase. The programme covers 30+ markets, supports Apple Pay and Google Pay, and gives businesses 100% of interchange on eligible transactions. Stripe handles KYC, processing, conversion, settlement and cardholder support.",
+  "why": "This turns stablecoins from a crypto-native asset into a consumer spending instrument. For fintech product leaders, Stripe is doing what platforms couldn't do alone: wrapping stablecoin balances in the familiar card-network UX without requiring merchants to know or care about the underlying asset. If you run a marketplace, gig platform or freelancer tool where users hold balances, this is a ready-made way to let them spend without a bank account — and you keep the interchange.",
+  "tryThis": {
+   "text": "If your platform holds user balances (escrow, payouts, earned wages), model the economics of stablecoin-backed cards vs. traditional prepaid cards. Compare interchange revenue, conversion costs and settlement speed."
+  },
+  "trend": {
+   "id": "stablecoin-mainstream",
+   "label": "StablecoinMainstream"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Product launch",
+   "reason": "Live on Stripe's product page with documentation. Available for integration now."
+  },
+  "sources": [
+   {
+    "title": "Issue stablecoin cards globally on a proven platform",
+    "outlet": "Stripe",
+    "url": "https://stripe.com/issuing/stablecoin-cards"
+   },
+   {
+    "title": "Stablecoin-backed card issuing documentation",
+    "outlet": "Stripe Docs",
+    "url": "https://docs.stripe.com/issuing/stablecoin-cards"
+   },
+   {
+    "title": "Stripe plans stablecoin card rollout in more than 100 countries",
+    "outlet": "Northeast Times",
+    "url": "https://northeasttimes.com/2026/10/05/stripe-plans-stablecoin-card-rollout-in-more-than-100-countries/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261205-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261205-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "adyen-wero-epi-ecommerce-first-merchants-strauss-dec-2026",
+  "headline": "Adyen rolls out Wero to its first e-commerce merchants, bringing EPI's 75M consumers online",
+  "what": "Adyen named STRAUSS (workwear), Rosenthal (porcelain) and ticket.io (ticketing) as among its first merchants to offer Wero — the European Payments Initiative's account-to-account payment method — at online checkout. Wero has about 75 million consumers and started as a P2P transfer app before expanding to e-commerce. Adyen began testing the integration in September and is now rolling out gradually.",
+  "why": "Wero's bet is that European consumers will choose to pay from their bank account directly at checkout, bypassing Visa and Mastercard. Adyen's merchant rollout is the critical test: Wero has consumer reach (75M) but needs merchant reach, which large acquirers supply. For fintech product leaders, this is worth watching because if Wero gains traction, it proves the model for regulator-backed payment alternatives globally — and it changes the economics for any business paying card interchange in Europe.",
+  "tryThis": {
+   "text": "If you process payments in Europe, model your interchange savings if 10-20% of card transactions shifted to Wero (account-to-account). Factor in integration cost and the consumer adoption curve for checkout alternatives."
+  },
+  "trend": {
+   "id": "cross-border-payments-infra",
+   "label": "CrossBorderPaymentsInfra"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Company announcement",
+   "reason": "Adyen's knowledge hub confirms the rollout. Merchant names verified against Adyen's public materials."
+  },
+  "sources": [
+   {
+    "title": "Wero for businesses - Adyen Knowledge Hub",
+    "outlet": "Adyen",
+    "url": "https://www.adyen.com/knowledge-hub/wero"
+   },
+   {
+    "title": "Wero e-commerce is now live in Germany",
+    "outlet": "The Paypers",
+    "url": "https://thepaypers.com/payments/news/wero-ecommerce-is-now-live-in-germany"
+   },
+   {
+    "title": "Wero: unlocking pan-European digital commerce",
+    "outlet": "Worldline",
+    "url": "https://worldline.com/en/home/main-navigation/resources/blogs/2026/wero-unlocking-pan-european-digital-commerce"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261205-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20261205-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-05T12:51:29Z",
+  "dedupeKey": "noah-catena-agentic-stablecoin-b2b-payments-60-currencies-dec-2026",
+  "headline": "Noah and Catena launch agentic stablecoin payments for B2B — AI agents can now execute corporate payments",
+  "what": "Stablecoin infrastructure provider Noah and AI-native financial institution Catena launched a platform that lets AI agents initiate and execute business payments autonomously. Use cases include supplier payments, international payroll and treasury management. Businesses set spending limits and approval rules per agent. The platform supports stablecoins and traditional rails across 60+ fiat currencies.",
+  "why": "Consumer agentic payments get the headlines, but B2B is where the volume and complexity live. This is the first production platform that lets AI agents handle the full payment lifecycle — from invoice matching to execution — without a human in the loop for routine transactions. For fintech product leaders, the question isn't whether agentic B2B payments will happen, but whether your compliance and fraud frameworks can handle a world where the 'user' clicking 'pay' is a software agent.",
+  "tryThis": {
+   "text": "Audit your payment authorisation workflows: could an AI agent fit into your existing approval chain? Identify which payment types (recurring supplier, payroll, treasury) could safely be delegated to an agent with spending limits."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Product launch",
+   "reason": "Noah's blog confirms the agentic payments capability. Catena's partnership with Circle for Arc infrastructure is verified."
+  },
+  "sources": [
+   {
+    "title": "Noah Agentic Payments Blog",
+    "outlet": "Noah",
+    "url": "https://noah.com/blog/agentic-payments"
+   },
+   {
+    "title": "Catena Labs Raises $18 Million to Build AI-Native Financial Institution",
+    "outlet": "PYMNTS",
+    "url": "https://www.pymnts.com/?p=2703725"
+   },
+   {
+    "title": "Circle Co-Founder's Next Billion-Dollar Bet on Agentic Finance",
+    "outlet": "PYMNTS",
+    "url": "https://www.pymnts.com/?p=2707669"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261205-am-01",
   "topic": "ai",
   "batch": "ai-20261205-am",

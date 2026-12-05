@@ -1,0 +1,34 @@
+{
+ "tldr": "Anthropic co-founder Jared Kaplan pushed back on OpenAI's proposal to use training loss as a standard metric for pacing AI, sharing Claude's loss curve and arguing most 2026 models used under 1e26 FLOPs.",
+ "context": "OpenAI's chief scientist recently proposed using training loss — specifically, perplexity on a standardised benchmark — as the primary metric for measuring and regulating AI progress. The idea is that training loss is objective, measurable and correlates with capability.\n\nAnthropic co-founder Jared Kaplan, one of the original authors of the neural scaling laws papers, publicly disagreed. His argument: training loss is a necessary but insufficient metric. Two models with identical training loss can have vastly different capabilities depending on architecture, data quality, post-training alignment and inference-time compute (chain-of-thought, search, etc.).\n\nKaplan shared Anthropic's own loss curve and noted that most Claude models shipped in 2026 were trained with under 1e26 FLOPs — a data point that positions Anthropic as doing more with less compute compared to OpenAI's GPT-6 family.\n\nThis is not an academic debate. The EU AI Act, the US executive order framework and the UK AI Safety Institute all need a metric to determine which models require additional scrutiny. Training loss is one candidate; capability evaluations are another. The choice has real consequences for which labs can operate and how fast they can iterate.\n\nThe exchange is also notable for being public. AI lab technical leaders rarely engage in direct public disagreements, and the fact that both Kaplan and OpenAI's chief scientist are doing so suggests the regulatory stakes are high enough to warrant breaking the usual norm of private dialogue.",
+ "numbers": [
+  {
+   "v": "<1e26",
+   "k": "FLOPs for most 2026 Claude models (Anthropic claim)"
+  },
+  {
+   "v": "3%",
+   "k": "EU AI Act fine ceiling (% of global revenue)"
+  }
+ ],
+ "whyPM": "This debate will determine how fast your AI vendors can ship. If regulators adopt training loss as the threshold for enhanced scrutiny, it creates a regime where more compute = more regulatory overhead. That advantages labs with political capital and compliance teams (OpenAI, Google) over leaner operators.\n\nIf capability evaluations win, the regulatory burden shifts to what models can do rather than how they were built. That's harder to measure but arguably more relevant to actual risk.\n\nFor product leaders, the practical move is to track this debate and model both scenarios. In the training-loss regime, your vendor options narrow to well-capitalised labs. In the capability-evaluation regime, they stay broader but the evaluation process itself may slow release cycles.",
+ "bull": "The debate leads to a nuanced regulatory framework that uses both metrics, preserving competition among labs of different sizes and approaches.",
+ "bear": "One metric wins and creates perverse incentives — either a compute arms race (training loss) or gaming of capability evaluations (evals).",
+ "unknowns": [
+  "Will regulators engage with this technical debate or defer to one lab's proposal?",
+  "How do other labs (Google, Meta, Mistral) position on this question?",
+  "Is Kaplan's FLOPs claim verifiable, and does it account for inference-time compute?"
+ ],
+ "watch": [
+  "EU AI Office response to both proposals",
+  "US AISI's measurement framework updates",
+  "Other labs' public positions on the metric debate"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic on Opus 5.5 performance",
+   "note": "Sholto Douglas on how Anthropic thinks about model capability vs. training compute",
+   "url": "https://officechai.com/ai/anthropics-sholto-douglas-explains-why-opus-5-5-is-underperforming-gemini-neon-on-ai-training-tasks/"
+  }
+ ]
+}

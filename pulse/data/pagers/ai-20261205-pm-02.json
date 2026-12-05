@@ -1,0 +1,51 @@
+{
+ "tldr": "TeraWulf is raising $3.5 billion in junk bonds via Morgan Stanley to fund a 401MW data center in Kentucky leased to Anthropic, with Google guaranteeing the rent.",
+ "context": "TeraWulf started as a Bitcoin mining company but has been pivoting aggressively toward AI data center infrastructure, following the playbook of several former crypto-mining firms that see higher returns in AI compute.\n\nThe Hawesville, Kentucky campus would be a 401MW facility — roughly the power consumption of a small city — dedicated entirely to Anthropic's AI training and inference workloads. At that scale, it would be one of the largest single-tenant AI data centers in the United States.\n\nThe deal structure reveals the financial engineering behind frontier AI. Anthropic, despite being valued at over $60 billion, doesn't have the balance sheet to fund its own data center infrastructure. Google, Anthropic's largest investor and cloud partner, guarantees the rent — effectively putting its AAA-equivalent credit behind Anthropic's compute needs.\n\nMorgan Stanley is leading the bond sale. The debt is rated below investment grade ('junk'), reflecting TeraWulf's credit profile rather than the underlying lease economics. TeraWulf shares fell on the news, suggesting the market is pricing in dilution risk.\n\nThis is part of a broader pattern: AI companies are funding compute infrastructure through creative financial structures because traditional venture capital and corporate balance sheets can't scale fast enough to meet training compute demand.",
+ "numbers": [
+  {
+   "v": "$3.5B",
+   "k": "Bond sale target"
+  },
+  {
+   "v": "401MW",
+   "k": "Campus power capacity"
+  },
+  {
+   "v": "Google",
+   "k": "Rent guarantor"
+  },
+  {
+   "v": "Hawesville, KY",
+   "k": "Location"
+  },
+  {
+   "v": "Morgan Stanley",
+   "k": "Lead arranger"
+  }
+ ],
+ "whyPM": "This deal tells product leaders two things about the AI infrastructure market. First, the cost of staying at the frontier is now being financed like power plants, not software companies. A $3.5 billion bond sale for a single data center is infrastructure-grade capital — and it means the barriers to entry for frontier AI are rising in lockstep with capital requirements.\n\nSecond, the Google guarantee reveals the depth of the Google-Anthropic relationship. Google is not just an investor and cloud provider — it's now a credit backstop for Anthropic's physical infrastructure. For product leaders building on Claude, this is simultaneously reassuring (Anthropic's compute is funded) and concerning (the Google dependency is deeper than the API relationship suggests).\n\nIf you're evaluating AI vendors, this is a signal to look at the full capital stack, not just the API pricing. The labs that can secure infrastructure financing will have more compute, which translates to better models and more competitive pricing.",
+ "bull": "The bond sale succeeds, the data center is built on time, and Anthropic secures a compute advantage that lets it compete with OpenAI and Google on training scale.",
+ "bear": "High-yield debt markets tighten, the bond sale is downsized, and Anthropic faces compute constraints at a critical moment in the frontier race.",
+ "unknowns": [
+  "What is the lease term and pricing structure between TeraWulf and Anthropic?",
+  "Does Google's guarantee extend beyond rent to other operational costs?",
+  "How does this campus fit into Anthropic's total compute footprint?"
+ ],
+ "watch": [
+  "Bond sale pricing and demand indicators",
+  "Construction timeline and power procurement",
+  "Any similar deals from other AI labs"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg Law",
+   "note": "Details on the bond structure and Google guarantee",
+   "url": "https://news.bloomberglaw.com/artificial-intelligence/terawulf-eyes-3-5-billion-for-anthropic-leased-data-center"
+  },
+  {
+   "label": "Data Center Dynamics",
+   "note": "Technical specs of the Hawesville campus",
+   "url": "https://www.datacenterdynamics.com/en/news/terawulf-seeks-35bn-in-funding-for-construction-of-data-center-for-anthropic/"
+  }
+ ]
+}
