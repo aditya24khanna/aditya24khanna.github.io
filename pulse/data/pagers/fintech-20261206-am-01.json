@@ -1,0 +1,47 @@
+{
+ "tldr": "Seventeen South Korean organisations — banks, card companies, Naver, Kakao Pay and the KFTC — are building a national standard for how AI agents make payments. It's the first country to treat agent payments as public infrastructure rather than a private protocol.",
+ "context": "South Korea's digital payments ecosystem is among the most advanced globally, with near-universal adoption of mobile payments through Kakao Pay, Naver Pay and Samsung Pay. The country's approach to agent payments follows the same infrastructure-first pattern: rather than letting individual companies or global networks define the rules, the KFTC is coordinating a national standard.\n\nThe K-Agent Payment Protocol will address the fundamental questions that agent payments raise: how is an AI agent identified to a merchant? How does the agent prove it has the customer's permission to pay? What authentication is required? Who is liable if something goes wrong? And what regulatory changes are needed?\n\nThis contrasts with the approach taken so far by Western players. Visa launched agent payment trials in November (50K transactions per week). Mastercard completed its first agentic bank payment in Thailand. OpenAI's ChatGPT wallet connects to Amex, Visa and Mastercard. AWS just launched AgentCore Payments through Stripe, PayPal and Amazon Pay. Each of these is a private protocol controlled by one company or network.\n\nForter's Cyber Week data provides real-world context: AI-agent orders rose 116x year-on-year, with the average agent order at $217 versus $98 for consumers. About 80% of agent orders bypassed dedicated agentic protocols and went through ordinary merchant checkout — highlighting the gap between infrastructure ambition and current reality.",
+ "numbers": [
+  {
+   "v": "17",
+   "k": "organisations in the consortium"
+  },
+  {
+   "v": "8",
+   "k": "banks participating"
+  },
+  {
+   "v": "6",
+   "k": "card companies participating"
+  },
+  {
+   "v": "116x",
+   "k": "YoY growth in agent orders (Forter, Cyber Week)"
+  }
+ ],
+ "whyPM": "If you build payments products, this is the first time a government has drawn the blueprint for agent payment infrastructure. Watch the design choices closely: they will influence how other countries approach the same problem.\n\nThe key product question is whether agent payments will flow through existing card and bank rails (with agent identity bolted on) or through new purpose-built protocols. South Korea's answer appears to be 'purpose-built' — which creates opportunity for payments startups that can build to the new standard, and risk for those locked into card-network-only architectures.\n\nThe liability question is the one that matters most for product leaders. When a customer's AI agent buys something the customer didn't intend, who eats the cost? The K-Agent Payment Protocol's answer to this question will set a precedent that shapes product design globally. Build your agent commerce features with explicit customer confirmation checkpoints until this is resolved.",
+ "bull": "South Korea's protocol becomes a de facto global template, adopted by ASEAN and eventually the EU. Clear rules unlock mass adoption of agent payments, creating a new commerce channel that benefits merchants, consumers and payment providers. Interoperability between national agent payment systems follows the UPI-TIPS model.",
+ "bear": "The protocol takes years to finalise and is overtaken by private standards from Visa, Mastercard and big tech. Fragmentation across national protocols creates compliance overhead that slows agent commerce adoption. Consumer trust issues with agent-initiated payments limit adoption regardless of infrastructure.",
+ "unknowns": [
+  "What is the target timeline for the protocol's first version?",
+  "Will stablecoins be included as a settlement option?",
+  "How will cross-border agent payments be handled — will the protocol interoperate with Visa/Mastercard's agent payment frameworks?"
+ ],
+ "watch": [
+  "Protocol specification drafts — expected Q1-Q2 2027",
+  "Whether Japan, Singapore or India announce similar national initiatives",
+  "Forter and other fraud-prevention firms' data on agent payment fraud rates"
+ ],
+ "deeper": [
+  {
+   "label": "KFTC announcement (Korean)",
+   "note": "Original consortium announcement",
+   "url": "https://dev.to/tomwangcn/kftc-builds-koreas-ai-agent-payment-rail-2o9g"
+  },
+  {
+   "label": "Korea Herald",
+   "note": "Coverage including stablecoin integration angle",
+   "url": "https://biz.heraldcorp.com/article/10775567"
+  }
+ ]
+}

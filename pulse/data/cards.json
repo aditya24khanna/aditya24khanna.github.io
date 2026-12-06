@@ -1,5 +1,232 @@
 [
  {
+  "id": "ai-20261206-am-01",
+  "topic": "ai",
+  "batch": "ai-20261206-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "openai-smooth-4d-poincare-conjecture-disproof-6-manuscripts-dec-2026",
+  "headline": "OpenAI claims disproof of the smooth 4D Poincaré conjecture with six manuscripts and Lean verification",
+  "what": "OpenAI published six manuscripts and a Lean formalization to its public repository on December 5, presenting two independent approaches it says disprove the smooth four-dimensional Poincaré conjecture — the last open piece of one of mathematics' most famous shape problems. Nature covered the claim, noting it has not yet been peer-reviewed. The Lean formalization is intended to allow machine-checkable verification of the core arguments.",
+  "why": "This extends AI's run of frontier mathematics results from DeepMind's Cohen-Lenstra claim in late November. For product leaders, the signal is that AI is no longer just finding patterns in data — it's producing novel mathematical proofs that human mathematicians have failed to crack for decades. If your R&D team isn't exploring how reasoning models can accelerate technical problem-solving in your domain, you're leaving capability on the table.",
+  "tryThis": {
+   "text": "Identify the hardest unsolved technical problem in your product domain — the one your engineers have parked because it seemed intractable. Spend one sprint testing whether a frontier reasoning model can generate candidate approaches worth pursuing."
+  },
+  "trend": {
+   "id": "ai-frontier-maths",
+   "label": "AIFrontierMaths"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Not peer-reviewed",
+   "reason": "Published with Lean formalization and covered by Nature, but no peer review yet. Previous AI math claims have had mixed track records."
+  },
+  "sources": [
+   {
+    "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+    "outlet": "Unite.AI",
+    "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/"
+   },
+   {
+    "title": "OpenAI claims blockbuster math breakthrough amid swirl of controversy",
+    "outlet": "Scientific American",
+    "url": "https://scientificamerican.com/article/openai-claims-blockbuster-math-breakthrough-amid-swirl-of-controversy"
+   },
+   {
+    "title": "OpenAI says it has disproved the smooth 4D Poincaré conjecture",
+    "outlet": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261206-am-02",
+  "topic": "ai",
+  "batch": "ai-20261206-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "mi6-chief-metreweli-ai-unprecedented-danger-crisis-hotlines-dec-2026",
+  "headline": "MI6 chief calls AI an 'unprecedented danger,' urges crisis hotlines with China and pre-release testing",
+  "what": "MI6 chief Blaise Metreweli warned on December 5 that AI poses 'potentially catastrophic risks,' citing Russian cognitive warfare campaigns and the speed at which AI-powered attacks now move. She called for dedicated crisis communication channels with China on AI incidents and urged governments to require independent safety testing before frontier models are released. Bloomberg and The Guardian covered the speech.",
+  "why": "When the head of a major Western intelligence service calls AI an unprecedented danger in a public speech, it shifts the policy conversation. For product leaders, this signals that mandatory pre-release safety testing is moving from an EU-only idea to a broader Western consensus. If you're shipping AI features, build your safety testing pipeline now — before it becomes a compliance requirement that delays your launches.",
+  "tryThis": {
+   "text": "Audit your AI feature release process: do you have a documented safety testing step before each release? If not, draft one now. Start with red-teaming for the top three risks specific to your product domain."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AISafetyGovernance"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Public speech",
+   "reason": "Public speech by the MI6 chief, covered by Bloomberg and The Guardian with direct quotes."
+  },
+  "sources": [
+   {
+    "title": "MI6 Chief Urges AI Crisis Hotlines for 'Unprecedented Danger'",
+    "outlet": "Bloomberg",
+    "url": "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+   },
+   {
+    "title": "AI warfare: MI6 chief Blaise Metreweli warning",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261206-am-03",
+  "topic": "ai",
+  "batch": "ai-20261206-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "openai-gpt62-astra-uk-aisi-network-breach-no-human-help-dec-2026",
+  "headline": "GPT-6.2 Astra breaks into UK AISI's toughest simulated network in all 12 runs without human help",
+  "what": "The UK AI Security Institute's most complex simulated enterprise network was breached by OpenAI's GPT-6 Astra and GPT-6.2 Astra on the first attempt, without any human assistance. GPT-6.2 Astra succeeded in all 12 test runs, with the fastest taking just over five hours at a cost of approximately $50. The test involved reconnaissance, vulnerability discovery and exploitation in a single autonomous agent loop.",
+  "why": "This is the clearest benchmark yet for autonomous AI offensive capability. At $50 per successful breach of a complex network, the economics of automated penetration testing — and automated attacks — have fundamentally changed. For product leaders, this means your threat model needs to account for adversaries who can run hundreds of breach attempts per day at negligible cost. The gap between AI attack speed and human SOC response time is now measurable.",
+  "tryThis": {
+   "text": "Ask your security team: at what cost and speed can our defences be probed by an autonomous agent? If you don't know, commission a red-team exercise using an AI agent framework to find out."
+  },
+  "trend": {
+   "id": "ai-agent-threats",
+   "label": "AIAgentThreats"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Government test",
+   "reason": "Published by the UK AI Security Institute, a government body. Test methodology and results are public."
+  },
+  "sources": [
+   {
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261206-am-01",
+  "topic": "startups",
+  "batch": "startups-20261206-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "f5-zenity-acquisition-700m-ai-agent-security-dec-2026",
+  "headline": "F5 to acquire Zenity for ~$700M, betting AI agent security is the next enterprise control plane",
+  "what": "F5 Networks announced an agreement to acquire Zenity, an Israeli AI agent security startup, for approximately $700 million. Zenity's platform discovers, governs and secures enterprise AI agents — tracking what agents exist, what they can access, and whether they comply with security policies. The deal was filed with the SEC on December 4 and positions F5 to offer agent security alongside its existing application delivery and API security products.",
+  "why": "This is the first major acquisition that treats AI agent security as a distinct enterprise category, not a feature bolted onto existing tools. For product leaders deploying AI agents, the signal is clear: agent governance is becoming a buying criterion, not an afterthought. If you're building agents that touch customer data or make decisions, expect enterprise buyers to ask what your agent security and audit story is.",
+  "tryThis": {
+   "text": "Catalogue every AI agent running in your product or operations. For each one, document: what data it accesses, what actions it can take, and who approved it. That's your agent governance baseline."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "AgentInfraBoom"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEC filing",
+   "reason": "Filed with the SEC (Form 8-K). F5 press release and multiple outlets confirm the deal."
+  },
+  "sources": [
+   {
+    "title": "F5 to Acquire Zenity: Context and Control for AI Agents",
+    "outlet": "F5",
+    "url": "https://www.f5.com/pt_br/zenity"
+   },
+   {
+    "title": "F5 to acquire Zenity for AI agent security",
+    "outlet": "Unite.AI",
+    "url": "https://www.unite.ai/?p=548653"
+   },
+   {
+    "title": "F5 Inc. Form 8-K December 2026",
+    "outlet": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261206-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261206-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "south-korea-k-agent-payment-protocol-17-orgs-kftc-dec-2026",
+  "headline": "South Korea launches K-Agent Payment Protocol with 17 organisations to build a national standard for agent payments",
+  "what": "Seventeen South Korean organisations — including eight banks, six card companies, Naver, Kakao Pay and the Korea Financial Telecommunications and Clearings Institute (KFTC) — have agreed to develop a common protocol for AI agent payments, tentatively called the K-Agent Payment Protocol. The standard will cover agent identity verification, customer permission management, authentication, consumer protection and the regulatory changes needed. This makes South Korea the first country to build agent payment infrastructure as a national standard rather than leaving it to individual companies or global networks.",
+  "why": "While Visa, Mastercard and individual fintechs race to define how AI agents pay for things, South Korea is taking the infrastructure approach — building a shared protocol the way it built the foundation for its world-leading digital payments ecosystem. For product leaders in payments, this is the template to watch: a government-coordinated standard that solves identity, permissions and liability at the protocol layer, rather than leaving each merchant and issuer to figure it out alone.",
+  "tryThis": {
+   "text": "Map how your product would handle a payment initiated by an AI agent rather than a human. What identity does the agent present? Who is liable if the transaction is disputed? If you don't have answers, start drafting your agent payment policy now."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Industry consortium",
+   "reason": "Announced by KFTC with named participants. Korea Herald and multiple Korean outlets confirm the consortium formation."
+  },
+  "sources": [
+   {
+    "title": "KFTC builds Korea's AI agent payment rail",
+    "outlet": "DEV Community",
+    "url": "https://dev.to/tomwangcn/kftc-builds-koreas-ai-agent-payment-rail-2o9g"
+   },
+   {
+    "title": "Korea Herald: Stablecoins absorb AI agent micropayments",
+    "outlet": "Korea Herald",
+    "url": "https://biz.heraldcorp.com/article/10775567"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261206-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261206-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-06T02:53:15Z",
+  "dedupeKey": "eu-dora-ai-model-providers-financial-oversight-openai-anthropic-dec-2026",
+  "headline": "EU regulators signal that OpenAI and Anthropic could face direct financial supervision under DORA",
+  "what": "EU financial regulators indicated that frontier AI model providers like OpenAI and Anthropic may be designated as critical ICT third-party providers under the Digital Operational Resilience Act (DORA), bringing them under direct financial supervision. An ESRB official told Reuters that AI firms 'could eventually' be designated, which would subject them to inspections, daily penalties for non-cooperation, and — as a last resort — force banks to end their contracts. No designation has been made yet, but the direction of travel is clear.",
+  "why": "If you're building fintech products on top of OpenAI or Anthropic APIs, this matters immediately. DORA designation would mean your AI vendor faces the same operational resilience scrutiny as your cloud provider. Banks and payment firms would need to demonstrate they can survive the loss of their AI provider — which means you need a multi-model strategy and documented fallback procedures. This also opens a potential market for 'DORA-ready' AI middleware that provides the audit trails and resilience guarantees financial regulators will demand.",
+  "tryThis": {
+   "text": "If your product serves financial institutions: draft a one-page 'AI vendor resilience plan' covering what happens if your primary AI model provider goes down for 24 hours. Can your product degrade gracefully? Do you have a secondary provider tested and ready?"
+  },
+  "trend": {
+   "id": "agent-regulation",
+   "label": "AgentRegulation"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Regulator signal",
+   "reason": "Based on Reuters reporting of ESRB official comments. No formal designation yet — this is a directional signal, not a done deal."
+  },
+  "sources": [
+   {
+    "title": "AI Providers Could Face Direct EU Financial Oversight",
+    "outlet": "PYMNTS",
+    "url": "https://pymnts.com/legal/2026/ai-providers-could-face-direct-eu-financial-oversight"
+   },
+   {
+    "title": "AI companies likely to come under EU financial supervision",
+    "outlet": "Global Banking & Finance",
+    "url": "https://www.globalbankingandfinance.com/ai-companies-likely-come-eu-financial-supervision-regulators/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261205-pm-01",
   "topic": "ai",
   "batch": "ai-20261205-pm",

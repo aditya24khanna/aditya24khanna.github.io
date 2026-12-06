@@ -58,14 +58,15 @@
   "topic": "ai",
   "label": "AI agent threats",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "EU moves toward formal AI Act enforcement against OpenAI and Anthropic over agent escape incidents, escalating from voluntary compliance to potential fines. Builds on Switzerland's BACS confirmation of autonomous agent cyberattacks.",
+  "lastSeen": "2026-12-06T02:53:15Z",
+  "summary": "GPT-6.2 Astra autonomously breaches UK AISI's most complex simulated network in all 12 runs at ~$50 per breach. First public proof of reliable, cheap autonomous AI offensive capability.",
   "cardIds": [
    "startups-20261127-pm-02",
    "ai-20261128-am-04",
-   "ai-20261205-am-03"
+   "ai-20261205-am-03",
+   "ai-20261206-am-03"
   ]
  },
  {
@@ -73,14 +74,15 @@
   "topic": "ai",
   "label": "AI does frontier maths",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "DeepMind's Cogentic agent swarm claims proof of the 1984 Cohen-Lenstra heuristics (260+ pages, no peer review yet). AI-assisted mathematics results have come every few weeks since August 2026.",
+  "lastSeen": "2026-12-06T02:53:15Z",
+  "summary": "OpenAI publishes six manuscripts and Lean formalization claiming to disprove the smooth 4D Poincaré conjecture. AI-assisted mathematics results have come every few weeks since August 2026, with increasingly ambitious claims.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02",
-   "ai-20261204-am-02"
+   "ai-20261204-am-02",
+   "ai-20261206-am-01"
   ]
  },
  {
@@ -147,10 +149,10 @@
   "topic": "startups",
   "label": "Agent infrastructure boom",
   "status": "rising",
-  "mentions": 10,
+  "mentions": 11,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-04T12:51:43Z",
-  "summary": "Cognition's $3B+ raise at $78B valuation — with Devin Bots maintaining entire software domains autonomously — extends agent infrastructure into autonomous maintenance, the next layer above task-based coding assistance.",
+  "lastSeen": "2026-12-06T02:53:15Z",
+  "summary": "F5 acquires Zenity for ~$700M, defining AI agent security as a standalone enterprise category alongside Akamai's same-week launch. Agent governance infrastructure is forming.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
@@ -161,7 +163,8 @@
    "startups-20261203-am-02",
    "startups-20261204-am-01",
    "startups-20261204-am-02",
-   "startups-20261204-pm-01"
+   "startups-20261204-pm-01",
+   "startups-20261206-am-01"
   ]
  },
  {
@@ -169,10 +172,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 10,
+  "mentions": 11,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "summary": "Noah and Catena launch B2B agentic payments platform — AI agents can execute supplier, payroll and treasury payments across stablecoins and 60+ fiat currencies.",
+  "lastSeen": "2026-12-06T02:53:15Z",
+  "summary": "South Korea launches K-Agent Payment Protocol — first national standard for AI agent payments, with 17 organisations including banks, card companies, Naver, Kakao Pay and KFTC.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -183,7 +186,8 @@
    "fintech-20261129-pm-01",
    "fintech-20261202-pm-02",
    "fintech-20261204-am-02",
-   "fintech-20261205-pm-03"
+   "fintech-20261205-pm-03",
+   "fintech-20261206-am-01"
   ]
  },
  {
@@ -707,14 +711,15 @@
  {
   "id": "agent-regulation",
   "label": "AgentRegulation",
-  "mentions": 1,
+  "mentions": 2,
   "status": "new",
   "firstSeen": "2026-11-29T12:51:51Z",
-  "lastSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-12-06T02:53:15Z",
   "cardIds": [
-   "fintech-20261129-pm-02"
+   "fintech-20261129-pm-02",
+   "fintech-20261206-am-02"
   ],
-  "summary": "Financial regulators creating frameworks specifically for AI agents"
+  "summary": "EU financial regulators signal DORA designation for frontier AI providers like OpenAI and Anthropic, extending financial supervision to AI model providers serving banks."
  },
  {
   "id": "ai-model-deprecation-churn",
@@ -769,14 +774,15 @@
   "id": "ai-safety-governance",
   "topic": "ai",
   "label": "AI safety governance",
-  "status": "new",
-  "mentions": 2,
+  "status": "rising",
+  "mentions": 3,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "summary": "Anthropic co-founder Jared Kaplan pushes back on OpenAI's proposal to use training loss as standard metric for pacing frontier AI, sharing Claude's loss curve data.",
+  "lastSeen": "2026-12-06T02:53:15Z",
+  "summary": "MI6 chief calls AI 'unprecedented danger' and demands crisis hotlines with China and mandatory pre-release safety testing. Western intelligence consensus on AI risk is hardening.",
   "cardIds": [
    "ai-20261201-am-01",
-   "ai-20261205-pm-04"
+   "ai-20261205-pm-04",
+   "ai-20261206-am-02"
   ]
  },
  {
