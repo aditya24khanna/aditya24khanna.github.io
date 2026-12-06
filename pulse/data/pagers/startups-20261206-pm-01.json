@@ -1,0 +1,38 @@
+{
+ "tldr": "Ghent-based Aikido Security raised a $370M Series C led by PSG Equity for its AI-driven application and cloud security platform that automatically detects and fixes vulnerabilities. It's one of the largest European cybersecurity rounds of 2026.",
+ "context": "Aikido Security builds an AI-powered platform for application and cloud security that goes beyond detection to automated remediation \u2014 it doesn't just flag vulnerabilities, it fixes them. The $370M Series C, led by PSG Equity, makes it one of the best-funded cybersecurity startups in Europe.\n\nThe round comes at a time when AI-generated code is flooding production systems. As more engineering teams use AI coding assistants (Cursor, Antigravity, Claude Code, Devin), the volume of code entering production has increased dramatically. Traditional security scanning that flags issues for human developers to fix can't keep pace with AI-accelerated development velocity.\n\nAikido's value proposition is that security needs to operate at the same speed as the AI tools writing the code. If a coding agent can write and deploy a feature in hours, the security review can't take days.\n\nThe European cybersecurity market has been consolidating rapidly. F5's $700M acquisition of Zenity (AI agent security) earlier this week is part of the same trend \u2014 enterprises want fewer, more capable security platforms rather than point solutions.",
+ "numbers": [
+  {
+   "v": "$370M",
+   "k": "Series C amount"
+  },
+  {
+   "v": "PSG Equity",
+   "k": "Lead investor"
+  },
+  {
+   "v": "Ghent",
+   "k": "Headquarters"
+  }
+ ],
+ "whyPM": "If your engineering team uses AI coding assistants, your security tooling needs to keep pace. The old model \u2014 scan, flag, ticket, wait for a developer to fix \u2014 breaks down when code is being generated and deployed faster than security teams can review it.\n\nAikido's round validates the market for 'security-as-code' that plugs into CI/CD and fixes issues automatically. Product leaders should evaluate whether their current AppSec pipeline can handle the increased code velocity from AI tools, or whether they need a tool that can remediate, not just detect.",
+ "bull": "Aikido becomes the default security layer for AI-accelerated development teams, capturing the European enterprise market and expanding globally. The automated fix capability proves reliable enough to run without human review for low-severity issues.",
+ "bear": "Automated remediation introduces its own risks \u2014 AI-generated fixes that change application behaviour or introduce new vulnerabilities. Enterprises remain cautious about fully automated security patching in production systems.",
+ "unknowns": [
+  "Aikido's current revenue run rate and customer count",
+  "How the automated fix capability handles complex, context-dependent vulnerabilities",
+  "Whether PSG Equity's growth equity approach signals a path to IPO"
+ ],
+ "watch": [
+  "Aikido's customer announcements and enterprise adoption metrics",
+  "Whether competing tools (Snyk, Veracode, Semgrep) add similar auto-fix capabilities",
+  "Further consolidation in the AI security tooling market"
+ ],
+ "deeper": [
+  {
+   "label": "StartupsRaised: December 2026 rounds",
+   "note": "Aikido's round in the broader funding context",
+   "url": "https://www.startupsraised.com/months/2026-12"
+  }
+ ]
+}

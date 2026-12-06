@@ -17,12 +17,13 @@
   "topic": "ai",
   "label": "Post-quantum migration",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-04T02:52:00Z",
-  "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "NSA, CISA and White House issue joint post-quantum cryptography migration advisory with hard 2030/2031 deadlines under EO 14412. Eight tech companies endorse. Anthropic publishes lattice cryptography research.",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "Labs and governments push organisations to migrate from classical to post-quantum cryptography as AI-accelerated cryptanalysis becomes real.",
   "cardIds": [
-   "ai-20261204-am-01"
+   "ai-20261204-am-01",
+   "ai-20261206-pm-01"
   ]
  },
  {
@@ -30,13 +31,14 @@
   "topic": "ai",
   "label": "AI security consolidation",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "Visa's $2.4B BioCatch acquisition brings behavioural biometrics into the payment network as a standard fraud signal, extending security consolidation from endpoint and cloud into financial infrastructure.",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "Large funding rounds and acquisitions consolidate the AI security tooling market.",
   "cardIds": [
    "ai-20261127-pm-01",
-   "fintech-20261204-am-01"
+   "fintech-20261204-am-01",
+   "startups-20261206-pm-01"
   ]
  },
  {
@@ -58,15 +60,16 @@
   "topic": "ai",
   "label": "AI agent threats",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-06T02:53:15Z",
-  "summary": "GPT-6.2 Astra autonomously breaches UK AISI's most complex simulated network in all 12 runs at ~$50 per breach. First public proof of reliable, cheap autonomous AI offensive capability.",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "AI agents are being weaponised for cyberattacks, from autonomous penetration testing to credential stuffing at scale.",
   "cardIds": [
    "startups-20261127-pm-02",
    "ai-20261128-am-04",
    "ai-20261205-am-03",
-   "ai-20261206-am-03"
+   "ai-20261206-am-03",
+   "ai-20261206-pm-02"
   ]
  },
  {
@@ -77,7 +80,7 @@
   "mentions": 4,
   "firstSeen": "2026-11-21T17:35:00Z",
   "lastSeen": "2026-12-06T02:53:15Z",
-  "summary": "OpenAI publishes six manuscripts and Lean formalization claiming to disprove the smooth 4D Poincaré conjecture. AI-assisted mathematics results have come every few weeks since August 2026, with increasingly ambitious claims.",
+  "summary": "OpenAI publishes six manuscripts and Lean formalization claiming to disprove the smooth 4D Poincar\u00e9 conjecture. AI-assisted mathematics results have come every few weeks since August 2026, with increasingly ambitious claims.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02",
@@ -93,7 +96,7 @@
   "mentions": 5,
   "firstSeen": "2026-11-21T17:35:00Z",
   "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "OpenAI revenue stalls at ~$50B — roughly 20% below internal forecast — pushing its IPO further out and reinforcing bubble concerns first flagged by OECD's December 2026 outlook.",
+  "summary": "OpenAI revenue stalls at ~$50B \u2014 roughly 20% below internal forecast \u2014 pushing its IPO further out and reinforcing bubble concerns first flagged by OECD's December 2026 outlook.",
   "cardIds": [
    "ai-20261121-pm-02",
    "startups-20261127-pm-01",
@@ -172,10 +175,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 11,
+  "mentions": 13,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-06T02:53:15Z",
-  "summary": "South Korea launches K-Agent Payment Protocol — first national standard for AI agent payments, with 17 organisations including banks, card companies, Naver, Kakao Pay and KFTC.",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "Payment rails, protocols and merchant infrastructure adapt to handle AI-agent-initiated transactions at scale.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -187,7 +190,9 @@
    "fintech-20261202-pm-02",
    "fintech-20261204-am-02",
    "fintech-20261205-pm-03",
-   "fintech-20261206-am-01"
+   "fintech-20261206-am-01",
+   "fintech-20261206-pm-02",
+   "fintech-20261206-pm-03"
   ]
  },
  {
@@ -208,14 +213,15 @@
   "topic": "fintech",
   "label": "Fintechs become banks",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "Mercado Pago secures BCRA banking licence in Argentina, becoming the first major LatAm fintech to hold a full banking charter — validating the deposit-taking strategy for payment-first platforms globally.",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "Regulators clarify rules for fintech licensing, bank-fintech partnerships and investment structures.",
   "cardIds": [
    "fintech-20261121-pm-03",
    "fintech-20261128-am-01",
-   "fintech-20261205-am-01"
+   "fintech-20261205-am-01",
+   "fintech-20261206-pm-01"
   ]
  },
  {
@@ -226,7 +232,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step — where designs are tested in physical experiments — is now producing positive results, closing the gap between AI output and testable science.",
+  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step \u2014 where designs are tested in physical experiments \u2014 is now producing positive results, closing the gap between AI output and testable science.",
   "cardIds": [
    "ai-20261126-am-01"
   ]
@@ -274,7 +280,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round — the largest ever — puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
+  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round \u2014 the largest ever \u2014 puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
   "cardIds": [
    "ai-20261126-am-04",
    "ai-20261203-am-01"
@@ -334,7 +340,7 @@
   "mentions": 5,
   "firstSeen": "2026-11-26T12:45:00Z",
   "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "OpenAI's Dots going global at $20/month — down from $100 — signals that proactive agent-mediated commerce is now a mass-market play, not a premium experiment.",
+  "summary": "OpenAI's Dots going global at $20/month \u2014 down from $100 \u2014 signals that proactive agent-mediated commerce is now a mass-market play, not a premium experiment.",
   "cardIds": [
    "ai-20261126-pm-02",
    "startups-20261128-am-01",
@@ -440,7 +446,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% — the strongest evidence yet that AI can do critical systems work, not just prototyping.",
+  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% \u2014 the strongest evidence yet that AI can do critical systems work, not just prototyping.",
   "cardIds": [
    "ai-20261127-am-01"
   ]
@@ -509,7 +515,7 @@
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI startups captured 47% of all VC funding in November 2026 — $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
+  "summary": "AI startups captured 47% of all VC funding in November 2026 \u2014 $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
   "cardIds": [
    "startups-20261127-am-02"
   ]
@@ -664,7 +670,7 @@
   "mentions": 2,
   "firstSeen": "2026-11-29T02:50:00Z",
   "lastSeen": "2026-12-02T02:51:36.643258Z",
-  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides — AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
+  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides \u2014 AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
   "cardIds": [
    "ai-20261129-am-04",
    "ai-20261202-am-03"
@@ -847,7 +853,7 @@
   "firstSeen": "2026-12-01T12:51:02Z",
   "lastSeen": "2026-12-04T12:51:43Z",
   "status": "rising",
-  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 — the largest single move in this cycle — calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
+  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 \u2014 the largest single move in this cycle \u2014 calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
   "cardIds": [
    "fintech-20261201-pm-01",
    "fintech-20261202-am-02",
@@ -879,5 +885,53 @@
   "cardIds": [
    "ai-20261204-pm-01"
   ]
+ },
+ {
+  "id": "open-weight-governance",
+  "label": "OpenWeightGovernance",
+  "mentions": 1,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "cardIds": [
+   "ai-20261206-pm-03"
+  ],
+  "status": "new",
+  "summary": "AI labs formalise policies for when to release \u2014 and when to withhold \u2014 open-weight model releases based on capability thresholds."
+ },
+ {
+  "id": "ai-coding-tools",
+  "label": "AICodingTools",
+  "mentions": 1,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "cardIds": [
+   "ai-20261206-pm-04"
+  ],
+  "status": "new",
+  "summary": "AI-powered coding tools reach mass adoption, with multiple players competing for developer workflows."
+ },
+ {
+  "id": "ai-consumer-regulation",
+  "label": "AIConsumerRegulation",
+  "mentions": 1,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "cardIds": [
+   "ai-20261206-pm-05"
+  ],
+  "status": "new",
+  "summary": "Governments mandate transparency and human fallback requirements for consumer-facing AI systems."
+ },
+ {
+  "id": "defense-tech-boom",
+  "label": "DefenseTechBoom",
+  "mentions": 1,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "cardIds": [
+   "startups-20261206-pm-02"
+  ],
+  "status": "new",
+  "summary": "Defense technology startups attract mega-rounds as autonomous systems and AI move from labs to procurement."
  }
 ]

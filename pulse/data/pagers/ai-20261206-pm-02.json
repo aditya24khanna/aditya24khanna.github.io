@@ -1,0 +1,44 @@
+{
+ "tldr": "The FBI confirmed that threat actors have been using AI agent tools in live cyberattacks since at least October 2026, targeting government, law enforcement and critical infrastructure. The alert names ARTEX, an open-source AI penetration-testing tool.",
+ "context": "The FBI's Internet Crime Complaint Center (IC3) published Public Service Announcement PSA261205 on December 5, warning that autonomous AI agent tools are being actively used in cyberattacks against high-value targets worldwide.\n\nThis isn't a hypothetical scenario. The FBI says attacks using agent-style AI tools have been observed since at least October 2026, covering the full kill chain from target reconnaissance through data exfiltration. The alert specifically names ARTEX \u2014 an open-source AI penetration-testing framework that was originally built for defensive security research but has been repurposed by threat actors.\n\nThe warning signs the FBI lists are practical: bursts of fast automated requests that exceed human typing speed, rapid reuse of stolen credentials across multiple systems, and automated lateral movement patterns. These indicators reflect the fundamental advantage AI agents give attackers \u2014 speed and parallelism that overwhelm traditional detection thresholds.\n\nThis follows a pattern of escalation. In November, Microsoft identified the ARTEX framework being used by state-linked actors. The FBI's December alert confirms the tool has spread beyond state actors to a broader set of threat groups. Switzerland's BACS also reported five AI-agent cyberattacks in November.",
+ "numbers": [
+  {
+   "v": "Oct 2026",
+   "k": "Earliest observed AI-agent attacks"
+  },
+  {
+   "v": "5",
+   "k": "Swiss AI-agent attacks in November"
+  },
+  {
+   "v": "PSA261205",
+   "k": "FBI alert identifier"
+  }
+ ],
+ "whyPM": "For product leaders building AI-capable systems, this alert changes the security conversation from 'what if' to 'right now.' Three things matter immediately.\n\nFirst, your rate-limiting and anomaly detection need to be calibrated for agent-speed traffic, not human-speed traffic. If your systems flag unusual behaviour based on request frequency thresholds designed for human users, AI agents will fly under the wire.\n\nSecond, the ARTEX mention highlights a dual-use problem. Open-source agent tooling that your engineering team might use for legitimate testing is the same tooling attackers are deploying. Your security team needs visibility into which agent frameworks are running in your environment.",
+ "bull": "Security vendors rapidly ship agent-aware detection capabilities. The FBI alert drives faster adoption of agent authentication standards (like those being developed by Visa and Mastercard), creating a clearer boundary between legitimate and malicious agent traffic.",
+ "bear": "ARTEX forks and derivatives proliferate faster than defenses can adapt. AI agents enable less-skilled attackers to execute sophisticated multi-step intrusions, dramatically expanding the threat landscape. Critical infrastructure faces a wave of agent-driven attacks.",
+ "unknowns": [
+  "How many organisations have been successfully compromised by AI-agent attacks",
+  "Whether ARTEX variants with enhanced capabilities are circulating",
+  "How traditional security vendors are adjusting detection thresholds for agent-speed traffic"
+ ],
+ "watch": [
+  "Security vendor announcements about agent-aware detection features",
+  "Updates to the MITRE ATT&CK framework reflecting AI-agent TTPs",
+  "Any follow-up FBI or CISA guidance with specific mitigation steps",
+  "Insurance industry response \u2014 whether AI-agent attacks affect cyber policy terms"
+ ],
+ "deeper": [
+  {
+   "label": "FBI PSA261205",
+   "note": "The original FBI public service announcement",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+  },
+  {
+   "label": "The Hacker News coverage",
+   "note": "Analysis of the FBI warning and ARTEX tool",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+  }
+ ]
+}

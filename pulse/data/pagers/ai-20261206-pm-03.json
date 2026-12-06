@@ -1,0 +1,39 @@
+{
+ "tldr": "DeepSeek published a formal three-tier risk framework for open-weight model releases \u2014 the first Chinese AI lab to set conditions under which it would keep weights closed. Models below the best open rival release freely; frontier models stay closed unless safety margins are demonstrated.",
+ "context": "DeepSeek, the Chinese AI lab that has been among the most aggressive proponents of open-sourcing model weights, published a formal risk framework that creates three tiers for release decisions.\n\nTier 1 covers models that perform below the best available open-weight competitor. These release freely under existing open licences. Tier 2 covers models that match or exceed the best open-weight rival \u2014 these require additional safety testing, safeguards, and internal approval before release. Tier 3 covers frontier-grade models at or near the global capability frontier. These stay closed unless the lab can demonstrate an adequate safety margin.\n\nThe South China Morning Post called it the first such policy from a Chinese AI developer. TechNode confirmed the policy was published directly by DeepSeek.\n\nThis represents a meaningful shift in the open-source AI landscape. DeepSeek's V3 and V4 families have been among the most capable open-weight models available, and many startups and enterprises have built products on them precisely because they were openly available. A policy that could keep the next generation closed changes the strategic calculus for anyone who depends on open-weight models for cost, sovereignty, or customisation reasons.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "Release tiers in the framework"
+  },
+  {
+   "v": "1st",
+   "k": "Chinese lab to formalise release gates"
+  }
+ ],
+ "whyPM": "If you're building on open-weight models \u2014 for cost control, data sovereignty, or fine-tuning flexibility \u2014 this policy introduces a new risk you need to plan for. DeepSeek has been a reliable source of frontier-class open models, and many teams have built their inference stacks around that assumption.\n\nThe Tier 3 gate means the next leap in DeepSeek capability might not be available as open weights. Product leaders should map their model dependencies and identify fallbacks. This also signals that the open-weight ecosystem may be moving toward conditional openness \u2014 where models are open until they're too capable, at which point they're not.",
+ "bull": "DeepSeek's Tier 2 and Tier 3 models eventually release after safety reviews, maintaining the open-weight ecosystem's momentum. The policy becomes a template that other Chinese labs adopt, creating a more predictable release cadence.",
+ "bear": "DeepSeek's next frontier model stays closed indefinitely under Tier 3, fragmenting the open-weight ecosystem. Teams that built on the assumption of continued open releases face forced migrations to API-only access or competing open models with lower capability.",
+ "unknowns": [
+  "What specific capability benchmarks define the Tier 2 and Tier 3 thresholds",
+  "Whether any current DeepSeek models would have been classified as Tier 3 under this policy",
+  "How Chinese regulators influenced or will enforce this framework"
+ ],
+ "watch": [
+  "Whether DeepSeek's next major model release comes with open weights or stays closed",
+  "Whether other Chinese labs (Qwen, MiniMax, Baichuan) adopt similar tiered policies",
+  "Reactions from the open-source AI community and downstream users"
+ ],
+ "deeper": [
+  {
+   "label": "SCMP report",
+   "note": "DeepSeek may keep its most powerful AI models closed-source for safety",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+  },
+  {
+   "label": "TechNode report",
+   "note": "DeepSeek sets safety conditions for releasing model weights",
+   "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/"
+  }
+ ]
+}

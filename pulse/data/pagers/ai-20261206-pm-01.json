@@ -1,0 +1,58 @@
+{
+ "tldr": "OpenAI and Anthropic jointly confirmed that their unreleased models independently found real weaknesses in some of the cryptographic math protecting internet traffic. Bitcoin fell 14% to below $51K. Both labs will migrate to post-quantum cryptography by mid-2027.",
+ "context": "On December 2, US cybersecurity agencies (NSA, CISA, ONCD) issued a warning urging organisations to accelerate their transition to post-quantum cryptography, citing AI-accelerated research that had identified vulnerabilities in some widely-used cryptographic schemes.\n\nThree days later, OpenAI and Anthropic published a joint statement revealing they were the source of those discoveries. Unreleased models from each company independently found weaknesses in some of the mathematical underpinnings of internet encryption \u2014 not a full break, but enough to shorten the timeline for a practical attack.\n\nCritically, NIST's new post-quantum standards (ML-KEM, ML-DSA, SLH-DSA) are not affected. The weaknesses target older schemes that many systems still rely on. Both companies said the flaws have always existed \u2014 AI simply found them faster than human researchers would have.\n\nThe disclosure triggered a sharp sell-off in Bitcoin, which fell over 14% to below $51,000 \u2014 its lowest level in two years. While no evidence exists that Bitcoin's specific cryptography (secp256k1 ECDSA) has been compromised, markets priced in the broader risk that AI-accelerated cryptanalysis could eventually reach it.\n\nCloudflare responded by pulling its post-quantum migration deadline from 2029 to 2027 and announcing free post-quantum certificates for early 2027. Germany's BSI joined the push. About 73% of human connections to Cloudflare already use post-quantum encryption.",
+ "numbers": [
+  {
+   "v": "14%",
+   "k": "Bitcoin drop in 48 hours"
+  },
+  {
+   "v": "~$51K",
+   "k": "Bitcoin low (2-year low)"
+  },
+  {
+   "v": "Mid-2027",
+   "k": "Labs' own migration deadline"
+  },
+  {
+   "v": "73%",
+   "k": "Cloudflare connections already post-quantum"
+  },
+  {
+   "v": "8",
+   "k": "Tech firms backing US post-quantum push"
+  }
+ ],
+ "whyPM": "This is the first time major AI labs have publicly confirmed that their models can find real cryptographic weaknesses \u2014 not theoretical ones. For product leaders in regulated, high-volume consumer businesses, the implications are immediate.\n\nFirst, your encryption audit just got a deadline. Any system still relying exclusively on classical key exchange (RSA, ECDH on classical curves) is now on a disclosed timer. Mid-2027 is when the labs themselves plan to finish migrating, which means your compliance and security teams should be working to the same timeline or sooner.\n\nSecond, this changes the risk calculus for 'harvest now, decrypt later' attacks. If AI models are already finding real weaknesses, the window for adversaries to store encrypted traffic and decrypt it later is shorter than most threat models assumed. High-value data transmitted today on classical-only TLS may be readable within years, not decades.",
+ "bull": "Post-quantum migration proceeds smoothly using NIST's already-published standards. The disclosed weaknesses affect only marginal schemes, and the broader cryptographic infrastructure holds. AI becomes a net positive for security as labs use the same capabilities defensively.",
+ "bear": "Further AI-discovered weaknesses target more widely-used schemes, forcing an emergency migration under time pressure. Regulated industries face compliance gaps. Bitcoin and other cryptocurrency systems face existential questions about their long-term cryptographic security.",
+ "unknowns": [
+  "Which specific cryptographic schemes are affected \u2014 neither lab has published technical details",
+  "Whether other labs or nation-state actors have made similar discoveries independently",
+  "How quickly practical attacks based on these weaknesses could be developed",
+  "Whether Bitcoin's secp256k1 ECDSA is within reach of current AI cryptanalysis"
+ ],
+ "watch": [
+  "Any technical disclosure from either lab about the specific weaknesses found",
+  "NIST or CISA updating their post-quantum migration guidance or timelines",
+  "Enterprise TLS providers announcing accelerated post-quantum rollouts",
+  "Further Bitcoin price action as the market digests the cryptographic risk"
+ ],
+ "deeper": [
+  {
+   "label": "Joint Statement",
+   "note": "Anthropic's blog post with the joint disclosure",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "label": "The Verge coverage",
+   "note": "Detailed reporting on the encryption weakness discovery",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+   "label": "Cloudflare post-quantum acceleration",
+   "note": "Cloudflare pulls deadline to 2027, announces free PQ certificates",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/"
+  }
+ ]
+}

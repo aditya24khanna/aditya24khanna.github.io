@@ -1,0 +1,39 @@
+{
+ "tldr": "The ECB is working toward a pilot in H1 2027 that would link the Eurosystem's TIPS instant payment infrastructure with India's UPI, enabling instant cross-border euro-rupee payments with built-in currency conversion.",
+ "context": "The European Central Bank has signalled its intent to pilot a direct link between TIPS (TARGET Instant Payment Settlement), the Eurosystem's instant payment settlement platform, and India's Unified Payments Interface (UPI). The target is the first half of 2027.\n\nIf realised, this would create a direct, low-cost corridor for instant retail and SME payments between the eurozone and India \u2014 bypassing the traditional correspondent banking chain (SWIFT, intermediary banks, nostro/vostro accounts) that makes cross-border payments slow and expensive.\n\nThe pilot would include built-in euro-rupee currency conversion, meaning senders and receivers deal in their local currencies. This is architecturally similar to what NPCI has done with UPI's international linkages to Singapore (PayNow), Thailand (PromptPay) and Malaysia (DuitNow), but Europe represents a far larger corridor.\n\nSeparately, the ECB and the European Payments Council signed an agreement to let the digital euro reuse standards already built for existing European payments, including QR-code initiation and payee name matching. This signals the digital euro is being designed to plug into existing infrastructure rather than replace it.",
+ "numbers": [
+  {
+   "v": "H1 2027",
+   "k": "Pilot target"
+  },
+  {
+   "v": "TIPS",
+   "k": "European instant payment rail"
+  },
+  {
+   "v": "UPI",
+   "k": "Indian instant payment rail"
+  }
+ ],
+ "whyPM": "The Europe-India remittance corridor is massive \u2014 India receives more remittances than any other country, and the eurozone is a significant source. A direct TIPS-UPI link would dramatically cut the cost and time for these payments.\n\nFor fintech product leaders, the strategic question is whether to build on top of this rail when it arrives, or whether to focus on the value-added services around it (compliance, identity verification, reconciliation, multi-currency treasury management). The rail itself will likely be low-margin, but the services around it won't be.",
+ "bull": "The pilot succeeds and extends to full production, establishing TIPS-UPI as the primary euro-rupee payment rail. Remittance costs drop significantly, and the model is replicated with other Asian payment networks.",
+ "bear": "Regulatory and technical complexity delays the pilot past H1 2027. Currency conversion, AML compliance and settlement timing mismatches prove harder to solve than expected. Established remittance players lobby to slow the rollout.",
+ "unknowns": [
+  "Which banks and payment processors will participate in the pilot",
+  "How currency conversion will be handled \u2014 ECB-managed or market-rate providers",
+  "Whether the pilot includes both P2P and B2B payment types",
+  "Settlement timing alignment between TIPS (seconds) and UPI (seconds) across time zones"
+ ],
+ "watch": [
+  "Formal pilot announcement from the ECB with participant list",
+  "NPCI's response and any technical integration announcements",
+  "RBI's position on the pilot and any regulatory requirements for Indian participation"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech newsletter",
+   "note": "Coverage of the ECB-TIPS-UPI pilot plan",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-da3"
+  }
+ ]
+}

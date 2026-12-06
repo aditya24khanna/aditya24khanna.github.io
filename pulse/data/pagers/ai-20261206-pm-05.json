@@ -1,0 +1,38 @@
+{
+ "tldr": "California's Assembly Bill 1609 takes effect January 1, 2027, requiring businesses with over $500M in revenue to disclose when customers interact with an AI chatbot and provide a clear path to reach a human. A separate law mandates chatbot age verification from July.",
+ "context": "Assembly Bill 1609 is California's most specific regulation targeting AI-powered customer service. Starting January 1, 2027, any business with annual revenue exceeding $500 million must clearly disclose when a customer is interacting with an AI chatbot rather than a human agent. The law also requires businesses to offer a visible and functional way for customers to reach a human agent at any point during the interaction.\n\nA separate law, known as Adam's Law, adds another requirement from July 2027: chatbot operators must verify the ages of users interacting with their systems.\n\nThe $500M revenue threshold is designed to target large consumer-facing businesses \u2014 think airlines, telecoms, banks, insurance companies, and large retailers. Smaller businesses are exempt for now, though the threshold could be revised in future legislative sessions.\n\nCalifornia has historically set the template for US consumer protection regulation. The state's data privacy law (CCPA/CPRA) became a de facto national standard, and AB 1609 could follow a similar path. The EU's AI Act already requires similar disclosures, and several other US states have introduced comparable bills.",
+ "numbers": [
+  {
+   "v": "Jan 1, 2027",
+   "k": "Disclosure requirement effective date"
+  },
+  {
+   "v": "$500M",
+   "k": "Revenue threshold"
+  },
+  {
+   "v": "Jul 2027",
+   "k": "Age verification requirement"
+  }
+ ],
+ "whyPM": "If your business serves California customers and has over $500M in revenue, you have less than a month to comply. The practical requirements are straightforward \u2014 a visible disclosure that the user is talking to AI, and a working path to a human \u2014 but implementing them well requires design decisions.\n\nThe bigger question is whether this becomes a national template. If it does, every consumer-facing AI product needs a 'human escalation' architecture. Product leaders should build this as a first-class feature, not a compliance checkbox, because the user experience of the handoff will determine whether the regulation helps or hurts your NPS.",
+ "bull": "The regulation drives better AI-to-human handoff experiences, improving customer satisfaction. Clear disclosure builds consumer trust in AI-powered service channels. Other states adopt similar frameworks, creating a consistent national standard.",
+ "bear": "Rigid compliance implementations create friction that pushes customers away from AI channels without improving outcomes. The $500M threshold creates competitive asymmetry, exempting smaller companies from disclosure requirements. Adam's Law age verification adds significant technical burden.",
+ "unknowns": [
+  "What enforcement mechanisms and penalties apply for non-compliance",
+  "Whether the $500M threshold will be lowered in future amendments",
+  "How 'clear path to a human' will be interpreted \u2014 a phone number vs a live transfer"
+ ],
+ "watch": [
+  "Other US states introducing similar AI chatbot disclosure legislation",
+  "How major companies implement the disclosure UX before January 1",
+  "Any guidance from California's attorney general on enforcement approach"
+ ],
+ "deeper": [
+  {
+   "label": "KTLA coverage",
+   "note": "Overview of AB 1609 and Adam's Law requirements",
+   "url": "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/"
+  }
+ ]
+}

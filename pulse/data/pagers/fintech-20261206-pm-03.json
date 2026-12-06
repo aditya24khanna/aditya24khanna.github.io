@@ -1,0 +1,52 @@
+{
+ "tldr": "Forter's Cyber Week data shows AI-agent-placed orders surged 116x year-on-year, with an average order value of $217 versus $98 for direct consumer orders. Meta's Muse led with 53% of agentic orders. Agents ordered from 55% of sampled retailers but made up under 1% of total orders.",
+ "context": "Forter, a fraud prevention platform that processes transactions across a large merchant network, released its Cyber Week data showing that AI-agent-placed orders grew 116-fold compared to the same period last year. The data provides the first large-scale quantitative snapshot of agentic commerce in action.\n\nKey findings: the average agentic order was $217, more than double the $98 average for direct consumer orders. This higher AOV suggests agents are being used for considered purchases, not impulse buys. Meta's Muse dominated with 53% of agentic orders, followed by xAI's Grok (19%), ChatGPT (18%), Instinct (6%), ChatGPT Agent (2%) and Google (2%).\n\nCritically, 80% of agent-placed orders were completed through existing merchant checkout pages \u2014 meaning most merchants are already processing agent transactions without dedicated infrastructure. Only 20% used dedicated agentic commerce protocols.\n\nSeparate research from Accertify found that agents attempted purchases from 55% of sampled retailers on Black Friday, but agentic orders still made up under 1% of total order volume. Meanwhile, a Reuters test of Meta's Muse with a $200 budget found 11 of its purchase attempts failed due to retailer security, logins and checkout friction \u2014 only 2 of 5 intended gifts arrived on time.",
+ "numbers": [
+  {
+   "v": "116x",
+   "k": "YoY growth in agent orders"
+  },
+  {
+   "v": "$217",
+   "k": "Average agentic order value"
+  },
+  {
+   "v": "$98",
+   "k": "Average direct consumer order value"
+  },
+  {
+   "v": "53%",
+   "k": "Muse share of agentic orders"
+  },
+  {
+   "v": "<1%",
+   "k": "Agent share of total orders"
+  },
+  {
+   "v": "80%",
+   "k": "Agent orders via existing checkout"
+  }
+ ],
+ "whyPM": "This is the first real data point showing agentic commerce at scale, and there are three insights for product leaders.\n\nFirst, 80% of agent orders going through standard checkout means your existing payment infrastructure is already handling agent traffic \u2014 you're just not tracking it. If you don't instrument for agent-pattern detection, you're flying blind on a channel that's growing 116x YoY.\n\nSecond, the $217 AOV versus $98 direct is striking. Agents are being used for higher-value, more considered purchases. This suggests agentic commerce isn't cannibalising impulse purchases \u2014 it's a new channel for deliberate buying.\n\nThird, the Reuters test showing 11 of 16 purchase attempts failing tells you that most checkout flows aren't agent-ready. Retailers who optimise for agent-compatible checkout (no CAPTCHAs, stable selectors, clear product data) will capture disproportionate agentic spend.",
+ "bull": "Agentic commerce grows from <1% to 5-10% of e-commerce volume within 18 months as agents get better at checkout. Merchants who build agent-friendly infrastructure see meaningfully higher conversion from agent traffic. AOV premium persists.",
+ "bear": "Fraud and return rates from agent orders prove significantly higher than direct orders. Merchants add more friction to block agents, limiting growth. The <1% share suggests the 116x multiplier reflects a tiny base, not a durable trend.",
+ "unknowns": [
+  "What the return and fraud rates are for agent-placed orders versus direct",
+  "Whether the $217 AOV premium persists or reflects early-adopter selection bias",
+  "How merchants will handle agent-initiated returns and customer service",
+  "Whether payment networks will require different authentication for agent transactions"
+ ],
+ "watch": [
+  "Full Q4 agentic commerce data from Forter, Accertify and payment processors",
+  "Merchant announcements of agent-specific checkout flows or APIs",
+  "Visa and Mastercard agentic payment authentication standards timeline",
+  "Return rate and fraud data for agent-placed orders as the sample grows"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech newsletter",
+   "note": "Forter Cyber Week data and agentic commerce analysis",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-da3"
+  }
+ ]
+}

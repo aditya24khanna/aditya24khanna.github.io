@@ -1,0 +1,43 @@
+{
+ "tldr": "Google's AI coding tool Antigravity reached 5 million weekly active users. Separately, paying subscribers can now choose Gemini 4 Neon or Carbon for AI Mode in Google Search, turning Search into a multi-model platform.",
+ "context": "Google disclosed that Antigravity, its AI-powered coding application, now has 5 million weekly active users. To mark the milestone, Google reset everyone's Gemini usage quotas. A recent update gave remote agents the same capabilities that local agents already had, addressing a gap that limited adoption among teams using cloud development environments.\n\nGoogle also said Gemini app usage overall is at an all-time high since the Gemini 4 model family launched in October 2026.\n\nSeparately, Google rolled out model selection in AI Mode for Search. AI Pro and AI Ultra subscribers can now choose between Gemini 4 Neon (the most capable model) and Gemini 4 Carbon for their AI Mode queries, alongside the default Gemini 4 Hydrogen. The feature is accessible from a '+' button in the AI Mode interface.\n\nThis makes Google Search the first major search engine to let users choose their AI model at query time \u2014 a small UI change with large implications for how users interact with search and how Google positions its model tiers.",
+ "numbers": [
+  {
+   "v": "5M",
+   "k": "Antigravity weekly active users"
+  },
+  {
+   "v": "3",
+   "k": "Gemini 4 models available in Search AI Mode"
+  },
+  {
+   "v": "Oct 2026",
+   "k": "Gemini 4 family launch"
+  }
+ ],
+ "whyPM": "Two signals here for product leaders. First, Antigravity at 5M WAU puts it in the same league as Cursor and positions it ahead of most AI coding tools. If your engineering team is evaluating AI coding assistants, Antigravity now has the scale to justify inclusion in any shortlist. The remote agent parity update also matters \u2014 it means teams on cloud IDEs no longer face a capability gap.\n\nSecond, model selection in Search is a product strategy signal. Google is treating AI Mode as a platform with pluggable models, not a fixed experience. If this pattern extends to other Google products, it could change how enterprises think about model lock-in within the Google ecosystem.",
+ "bull": "Antigravity's growth accelerates as remote agent parity removes adoption barriers. Model selection in Search drives meaningful upselling to AI Pro/Ultra tiers and sets a precedent for user-controlled model choice across Google products.",
+ "bear": "5M WAU represents early adopters and growth plateaus as Cursor and Claude Code retain their developer communities. Model selection in Search confuses mainstream users who don't understand model differences, limiting its impact to power users.",
+ "unknowns": [
+  "What percentage of Antigravity users are on paid vs free tiers",
+  "Whether model selection in Search materially changes query quality or user behaviour",
+  "How Antigravity's retention and usage depth compare to Cursor and Claude Code"
+ ],
+ "watch": [
+  "Antigravity's next WAU milestone and any enterprise adoption announcements",
+  "Whether Google extends model selection to other products beyond Search",
+  "Developer surveys comparing Antigravity, Cursor, Devin and Claude Code"
+ ],
+ "deeper": [
+  {
+   "label": "9to5Google: Antigravity 5M users",
+   "note": "Coverage of the milestone and quota reset",
+   "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+  },
+  {
+   "label": "9to5Google: Gemini 4 Neon in Search",
+   "note": "Model selection arrives in AI Mode",
+   "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+  }
+ ]
+}
