@@ -1,0 +1,47 @@
+{
+ "tldr": "At a congressional hearing, the FDIC and OCC said they expect most GENIUS Act stablecoin rules to be ready by the January deadline, but Fed Vice Chair Michelle Bowman warned the Fed would find the deadline difficult to meet. The FDIC asked Congress to clarify its role if an uninsured stablecoin-issuing bank fails.",
+ "context": "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) was signed into law in mid-2026, establishing a federal framework for stablecoin issuance, reserves and supervision. It set a January 2027 deadline for regulators to finalise implementing rules.\n\nThree federal regulators share responsibility: the OCC (national bank charters), the FDIC (deposit insurance and resolution) and the Federal Reserve (monetary policy and systemic risk). Each must write rules covering different aspects of stablecoin operations.\n\nThe FDIC and OCC indicated at the hearing that most of their rules would be ready on time. The Fed's warning is more concerning because it oversees the monetary-policy implications of stablecoin reserves, which could reach hundreds of billions of dollars.\n\nThe FDIC's question about its role in a stablecoin bank failure highlights an unresolved structural issue: if a national bank issues stablecoins without FDIC insurance, who handles resolution? This ambiguity could become critical if a major stablecoin issuer faces a run.\n\nStablecoin transaction volume reached $482 billion in the first nine months of 2026, up 45% year on year, according to Allium data.",
+ "numbers": [
+  {
+   "v": "Jan 2027",
+   "k": "GENIUS Act rule deadline"
+  },
+  {
+   "v": "$482B",
+   "k": "Stablecoin payments volume (Jan-Sep 2026)"
+  },
+  {
+   "v": "45%",
+   "k": "YoY growth in stablecoin payments"
+  },
+  {
+   "v": "3",
+   "k": "Federal agencies writing rules (OCC, FDIC, Fed)"
+  }
+ ],
+ "whyPM": "Regulatory uncertainty is the biggest risk for fintech PMs building stablecoin products. If the Fed misses the deadline, you get a patchwork — OCC and FDIC rules apply, but the Fed's monetary-policy guardrails don't. That creates compliance gaps that could bite later.\n\nThe FDIC's resolution question is even more fundamental. If your product uses a stablecoin issued by an uninsured bank, what happens to your users' funds in a failure scenario? This is the kind of risk that needs to be in your product's risk register now, not after a crisis.",
+ "bull": "All three agencies meet the deadline, providing clear rules that unlock institutional adoption and push stablecoin payments past $1 trillion in 2027.",
+ "bear": "The Fed misses the deadline, creating regulatory uncertainty that freezes institutional adoption and gives offshore stablecoin issuers a temporary advantage.",
+ "unknowns": [
+  "Which specific Fed rules are at risk of missing the deadline?",
+  "Will Congress extend the deadline if the Fed can't meet it?",
+  "How will the FDIC's resolution question be answered — legislation or regulation?"
+ ],
+ "watch": [
+  "Fed rulemaking progress toward the January deadline",
+  "Congressional response to Bowman's warning",
+  "Major stablecoin issuers' (Circle, Tether, PayPal) compliance preparations"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: GENIUS Act deadline pressure",
+   "note": "Congressional hearing coverage",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-da3"
+  },
+  {
+   "label": "Oobit stablecoin Payment Links launch",
+   "note": "Allium data on stablecoin volume",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-da3"
+  }
+ ]
+}

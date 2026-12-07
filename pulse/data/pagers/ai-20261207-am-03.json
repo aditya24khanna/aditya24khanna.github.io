@@ -1,0 +1,47 @@
+{
+ "tldr": "Walmart now lets shoppers authorize AI agents to make purchases on their behalf with configurable spending limits. This follows Cyber Week data showing AI-agent orders surged 116-fold year on year across merchant networks.",
+ "context": "Agentic commerce — where AI agents browse, select and purchase products on behalf of consumers — has moved from concept to reality in late 2026. Forter's Cyber Week data showed AI-agent orders rose 116x year on year, with Meta's Muse agent accounting for 53% of agentic orders.\n\nThe average agentic order was $217, more than double the $98 average for direct consumer purchases. However, the technology is far from smooth: a Reuters test of Meta's Muse agent found 11 failed purchase attempts out of 5 gift-buying tasks, with only 2 of 5 gifts arriving on time.\n\nWalmart's move to officially support agent-authorised purchases is significant because of its scale — it is the world's largest retailer by revenue. By adding spending limits and explicit authorisation flows, Walmart is building the trust infrastructure that agentic commerce needs to scale.\n\nThis follows OpenAI's ChatGPT Wallet launch and the broader push by payment networks (Visa, Mastercard, Stripe) to build agent-compatible payment rails.",
+ "numbers": [
+  {
+   "v": "116x",
+   "k": "YoY growth in AI-agent orders (Cyber Week)"
+  },
+  {
+   "v": "$217",
+   "k": "Average agentic order value"
+  },
+  {
+   "v": "$98",
+   "k": "Average direct consumer order value"
+  },
+  {
+   "v": "53%",
+   "k": "Muse's share of agentic orders"
+  }
+ ],
+ "whyPM": "When Walmart — the world's largest retailer — officially supports AI agent purchases, it validates the category and pressures every other retailer to follow. Product leaders need to think about two things: first, whether their own checkout flows work for agents (most don't), and second, whether they should be building agent-first shopping experiences.\n\nThe spending-limit mechanism is worth studying. It solves the trust problem — consumers are willing to delegate if they can cap the downside. This pattern will likely become standard across agentic commerce.",
+ "bull": "Agent-authorised shopping becomes a standard retail feature within 12 months, driving a new wave of conversion optimisation focused on agent UX rather than human UX.",
+ "bear": "High failure rates (like Muse's 11 failed attempts) erode consumer trust before the technology matures, and spending limits keep average order values low enough to hurt margins.",
+ "unknowns": [
+  "What percentage of Walmart shoppers will actually authorize agent purchases?",
+  "Which AI agents does Walmart support — is it open to any agent or only approved ones?",
+  "How does Walmart handle returns, disputes and fraud for agent-initiated orders?"
+ ],
+ "watch": [
+  "Other major retailers (Amazon, Target, Costco) announcing agent support",
+  "Conversion rates for agent vs human checkout flows",
+  "Payment network updates to support agent-initiated transactions at scale"
+ ],
+ "deeper": [
+  {
+   "label": "AI Agent Store: Walmart agent shopping",
+   "note": "Coverage of the announcement",
+   "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-06"
+  },
+  {
+   "label": "Behind Fintech: Forter Cyber Week data",
+   "note": "116x growth in agent orders",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-da3"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "tldr": "MiniMax launched M4, a 2.74-trillion-parameter MoE model that runs on Huawei's Ascend 950DT chips at 100 tokens per second per user. It is the first competitive frontier model designed to work without Nvidia silicon, and MiniMax shares rose 42% on the news.",
+ "context": "The global AI compute stack has been built almost entirely on Nvidia GPUs. US export controls have restricted China's access to high-end Nvidia chips since 2022, creating both a supply bottleneck and a strategic dependency for Chinese AI labs.\n\nMiniMax, a Shanghai-based AI company that went public in 2026, has been building models optimised for domestic Chinese hardware. M4 uses a mixture-of-experts architecture with 2.74 trillion total parameters but only 66 billion active per token, keeping inference costs manageable.\n\nThe Ascend 950DT, Huawei's latest AI accelerator, has roughly half the memory of Nvidia's GB300 and about 13% of its FP4 compute, according to MiniMax's benchmarks. Despite this hardware gap, MiniMax claims M4 achieves throughput of 1,589 tokens per second per chip — enough to serve production workloads.\n\nOn MiniMax's own evaluations, M4 led the open-weight group on 27 of 30 benchmarks but still trails frontier proprietary models from Anthropic, OpenAI and Google on agentic coding tasks. The API is priced at $0.80 input and $3.10 output per million tokens.\n\nDuring development, MiniMax reports that M4 cracked several peer-reviewed cryptographic schemes. The public release has weakened cyber capabilities; a separate Cyber edition is restricted to approved security research groups.",
+ "numbers": [
+  {
+   "v": "2.74T",
+   "k": "Total parameters"
+  },
+  {
+   "v": "66B",
+   "k": "Active parameters per token"
+  },
+  {
+   "v": "1M",
+   "k": "Context window (tokens)"
+  },
+  {
+   "v": "42%",
+   "k": "MiniMax share price jump"
+  },
+  {
+   "v": "$0.80/$3.10",
+   "k": "API price per 1M tokens (in/out)"
+  },
+  {
+   "v": "100",
+   "k": "Tokens/sec per user on Ascend 950DT"
+  }
+ ],
+ "whyPM": "This is a fork in the AI supply chain. Until now, 'which model should we use?' and 'which chip should we run on?' were separate questions. M4 ties them together: choosing it means choosing the Huawei compute stack, which may carry export-control and compliance implications for companies operating in regulated Western markets.\n\nFor product leaders building AI products for global audiences, the question is no longer just model quality — it is jurisdictional. A competitor serving Chinese users on Huawei chips may have fundamentally different cost structures and regulatory constraints than one serving US or EU users on Nvidia.\n\nThe pricing is aggressive. At $0.80/$3.10 per million tokens, M4 undercuts Claude Opus 5.5 by roughly 5x on MiniMax's blended comparison. If quality gaps narrow further, this creates real pricing pressure across the industry.",
+ "bull": "MiniMax proves that frontier AI is achievable on domestic Chinese chips, breaking Nvidia's lock on the AI compute stack. This attracts sovereign customers, creates a viable second ecosystem, and forces Western chip makers to compete on price.",
+ "bear": "The hardware gap is real — M4 still trails on agentic coding benchmarks, and Huawei's chip roadmap depends on SMIC's ability to advance node technology under sanctions. The 42% share jump may price in progress that hasn't been delivered yet.",
+ "unknowns": [
+  "How does M4 perform on sustained, production-scale workloads versus benchmark conditions?",
+  "Will MiniMax release open weights as promised, and will they run efficiently on non-Huawei hardware?",
+  "What are the export-control implications for non-Chinese companies using M4's API?"
+ ],
+ "watch": [
+  "MiniMax's open-weight release timeline and whether independent benchmarks confirm their claims",
+  "Whether other Chinese labs (DeepSeek, Zhipu, Baidu) follow with Ascend-optimised models",
+  "US Commerce Department response to a frontier model running entirely on Chinese silicon"
+ ],
+ "deeper": [
+  {
+   "label": "MiniMax M4 API launch details",
+   "note": "Full benchmark tables and pricing breakdown",
+   "url": "https://betanews.com/article/minimax-m4-model-api-launch/"
+  },
+  {
+   "label": "SCMP: MiniMax built for Chinese chips",
+   "note": "Market reaction and Huawei chip context",
+   "url": "https://scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+  },
+  {
+   "label": "MiniMax official blog post",
+   "note": "Primary source with architecture details",
+   "url": "https://www.minimax.io/blog/m4"
+  }
+ ]
+}

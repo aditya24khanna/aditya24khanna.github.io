@@ -1,0 +1,43 @@
+{
+ "tldr": "Mathematician Sylvia Serfaty (NYU) has published a collection of expert commentaries scrutinising AI-generated mathematical proofs, including OpenAI's claimed disproof of the smooth 4D Poincaré conjecture. This is the first organised expert response to the string of AI math claims from labs.",
+ "context": "Since August 2026, AI labs have made increasingly ambitious mathematical claims. OpenAI published six manuscripts and a Lean formalisation in late November claiming to disprove the smooth 4D Poincaré conjecture — a problem that has resisted human mathematicians for decades.\n\nGoogle's Cogentic system claimed to solve five open problems, and DeepMind's earlier work on the Cohen-Lenstra conjecture drew similar attention. These claims have been covered widely in tech media but have not yet been through traditional peer review.\n\nSerfaty's commentary collection represents the first structured expert response. It was posted to her academic website and surfaced on Hacker News on December 6, drawing attention from the research community.\n\nThe gap between AI-generated proofs and verified mathematics is significant. Lean formalisation catches some errors but does not guarantee that the mathematical strategy is sound. Human mathematicians are still needed to assess whether the proof approach is correct at a conceptual level.",
+ "numbers": [
+  {
+   "v": "6",
+   "k": "OpenAI manuscripts on the Poincaré claim"
+  },
+  {
+   "v": "4D",
+   "k": "Dimension of the conjecture"
+  },
+  {
+   "v": "5",
+   "k": "Open problems Google's Cogentic claims to have solved"
+  }
+ ],
+ "whyPM": "The 'AI does science' narrative is a key pitch for enterprise AI adoption — if models can prove theorems, surely they can do analysis, forecasting and research. But if expert review reveals significant gaps in AI-generated proofs, it recalibrates what autonomous AI reasoning can actually deliver.\n\nProduct leaders should care because the same reasoning capabilities that (allegedly) prove theorems are being sold as the backbone of AI-powered analytics, compliance analysis and decision support. If the ceiling is lower than the headlines suggest, the roadmap for AI-autonomous workflows needs adjustment.",
+ "bull": "Expert review validates the core results, establishing AI as a legitimate tool for mathematical research and strengthening the case for AI-driven analytical products.",
+ "bear": "Commentaries reveal fundamental errors, undermining confidence in AI reasoning claims and setting back adoption of AI for high-stakes analytical work.",
+ "unknowns": [
+  "What do the expert commentaries actually conclude — do they confirm, question or refute the claims?",
+  "Will OpenAI respond with additional evidence or corrections?",
+  "How will this affect funding and credibility for AI-for-science startups?"
+ ],
+ "watch": [
+  "Full content of Serfaty's commentaries once widely read",
+  "Responses from OpenAI, Google and DeepMind to expert critiques",
+  "Whether journals accept or reject the AI-generated proof manuscripts"
+ ],
+ "deeper": [
+  {
+   "label": "Serfaty's expert commentaries (PDF)",
+   "note": "The primary document",
+   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf"
+  },
+  {
+   "label": "Quanta: The AI Revolution in Math",
+   "note": "Background on AI-assisted mathematics",
+   "url": "https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260410/"
+  }
+ ]
+}

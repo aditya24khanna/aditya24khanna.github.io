@@ -1,0 +1,43 @@
+{
+ "tldr": "Cursor shipped multiplayer cloud agents that teammates can steer from Slack, Microsoft Teams, Linear, GitHub and Jira using @Build. Agents run under team-owned service accounts with per-user auth and billing.",
+ "context": "AI coding agents have mostly been single-player tools — one developer, one agent, one task. Cursor's multiplayer update changes this by letting any team member redirect a running agent from the collaboration tools they already use.\n\nThe implementation runs agents under team-owned service accounts rather than individual developer credentials. Each user's auth, attribution and billing are tracked separately, so the team gets shared control without shared credentials.\n\nThis follows Slack's broader push to make coding agents first-class citizens in team channels. Slack published a developer guide on engineering agents in Slack in late 2026, and multiple coding tools (including Claude Code and GitHub Copilot) now have Slack integrations.\n\nThe Cloud Agents API has rate limits: 5 requests per minute and 30 per hour per caller on the repository listing endpoint. The @Build command replaces the previous @Cursor mention syntax.",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "Platforms supported (Slack, Teams, Linear, GitHub, Jira)"
+  },
+  {
+   "v": "5/min",
+   "k": "API rate limit per caller"
+  },
+  {
+   "v": "30/hr",
+   "k": "Hourly API rate limit per caller"
+  }
+ ],
+ "whyPM": "This is the moment coding agents become a product management tool, not just a developer tool. When a PM can @Build in a Slack thread and steer the agent toward a different acceptance criterion mid-implementation, the gap between product intent and shipped code shrinks.\n\nFor product leaders evaluating dev tooling, the question shifts from 'how good is the agent at coding?' to 'how well does it integrate into our team's workflow?' Multiplayer agents make the team collaboration model the differentiator.",
+ "bull": "Multiplayer agents become the default mode for AI-assisted development, compressing the product-to-code feedback loop from days to hours.",
+ "bear": "Too many cooks — multiple teammates steering one agent creates conflicting instructions and wastes compute on thrashing, making the tool slower than a single developer using it alone.",
+ "unknowns": [
+  "How does the agent handle conflicting instructions from multiple teammates?",
+  "What is the pricing model for team-owned agent compute?",
+  "Will competing tools (Claude Code, GitHub Copilot, Windsurf) ship similar multiplayer features?"
+ ],
+ "watch": [
+  "Adoption metrics for multiplayer vs single-player agent usage",
+  "Competing multiplayer agent announcements from GitHub, Anthropic or Google",
+  "Whether the @Build pattern spreads to non-coding agent use cases"
+ ],
+ "deeper": [
+  {
+   "label": "Cursor changelog: Multiplayer Agents",
+   "note": "Official feature announcement",
+   "url": "https://cursor.com/changelog/multiplayer-slack"
+  },
+  {
+   "label": "Slack: Engineering Agents in Slack",
+   "note": "Platform perspective on coding agents",
+   "url": "https://slack.com/blog/developers/coding-agents-in-slack"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tldr": "The UK Payment Systems Regulator has directed Visa and Mastercard to submit detailed financial reports on their UK card operations, after finding no effective competition and unjustified fee increases in scheme and processing services.",
+ "context": "The PSR's market review into card scheme and processing fees, which began in 2022, concluded that Mastercard and Visa do not face effective competition in the UK for the services they provide to merchants and acquirers.\n\nThe regulator found that scheme fees — the charges card networks levy on banks and payment processors — have risen significantly without clear cost justification. Merchants ultimately bear these costs, which are passed through in higher prices to consumers.\n\nThe PSR's final decision requires both networks to submit detailed financial data on their UK card operations, including profitability breakdowns. This is intended to create transparency that enables future regulatory action if needed.\n\nThe UK is not alone in scrutinising card fees. The EU's Interchange Fee Regulation, Australia's RBA reforms, and India's zero-MDR policy on UPI all reflect a global trend toward constraining card network pricing power.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "Card networks affected (Visa, Mastercard)"
+  },
+  {
+   "v": "2022",
+   "k": "Year the PSR market review began"
+  },
+  {
+   "v": "0",
+   "k": "Effective competitors found by the PSR"
+  }
+ ],
+ "whyPM": "Fee transparency is the first step toward fee regulation. If the PSR's data shows outsized profitability on UK card operations, mandatory fee caps become politically inevitable. Product leaders in payments should model the impact of 10-20% fee reductions on their unit economics.\n\nThis also strengthens the case for account-to-account payment alternatives. Open Banking Pay by Bank, already live in the UK FCA sandbox via TrueLayer, becomes more attractive to merchants as the true cost of card acceptance becomes visible.",
+ "bull": "Transparency leads to negotiated fee reductions, lowering costs for merchants and making card payments more competitive against A2A alternatives.",
+ "bear": "Card networks argue the data shows costs are justified, and the PSR lacks authority to impose fee caps, leaving merchants where they started.",
+ "unknowns": [
+  "What level of profitability detail will Visa and Mastercard actually disclose?",
+  "Will the PSR use the data to propose fee caps or just publish it?",
+  "How will this affect card network fees in other markets?"
+ ],
+ "watch": [
+  "First Visa and Mastercard financial disclosures under the new direction",
+  "Whether the PSR proposes fee intervention based on the data",
+  "Open Banking payment volume growth in the UK as merchants seek alternatives"
+ ],
+ "deeper": [
+  {
+   "label": "PSR final decision on card fees",
+   "note": "Official regulator statement",
+   "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-takes-action-to-boost-transparency-and-governance-in-card-scheme-and-processing-fees/"
+  },
+  {
+   "label": "PYMNTS: UK orders Visa and Mastercard to open books",
+   "note": "Coverage and context",
+   "url": "https://pymnts.com/legal/2026/uk-orders-visa-and-mastercard-to-open-their-books-amid-card-fee-probe"
+  }
+ ]
+}
