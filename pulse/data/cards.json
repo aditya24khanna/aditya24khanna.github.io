@@ -1,5 +1,165 @@
 [
  {
+  "id": "ai-20261207-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261207-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-07T12:48:05Z",
+  "dedupeKey": "fujitsu-kozuchi-photon-11x-faster-open-llm-inference-dec-2026",
+  "headline": "Fujitsu ships PHOTON engine — open LLMs run 11.4x faster on commodity GPUs",
+  "what": "Fujitsu launched Kozuchi PHOTON, an inference engine that runs open-weight large language models up to 11.4 times faster than standard frameworks. Its in-house 35-billion-parameter model outperformed Google's Gemma 4 on 21 of 26 benchmarks while running on commodity hardware. Business trials began December 4 through the Kozuchi AI platform.",
+  "why": "Inference cost is the dominant line item for most AI products. An 11x speed-up on commodity GPUs changes the build-vs-buy calculus: teams running open-weight models can now approach proprietary-API latency at a fraction of the cost. If the benchmarks hold under production load, PHOTON could shift enterprise inference from cloud APIs back to self-hosted stacks.",
+  "tryThis": {
+   "text": "Benchmark your heaviest open-weight model workload against PHOTON's public trial on Kozuchi — if latency drops even 3-4x in practice, recalculate your inference spend versus API costs."
+  },
+  "trend": {
+   "id": "open-model-inference-race",
+   "label": "Open-model inference race"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · shipped product with live trials",
+   "reason": "Fujitsu published benchmarks on its corporate blog and opened business trials through Kozuchi. The 35B model's benchmark results against Gemma 4 are first-party claims pending independent replication."
+  },
+  "sources": [
+   {
+    "title": "Fujitsu Develops World's Fastest Technology for AI Inference of Open-Weight LLMs",
+    "outlet": "Fujitsu Global",
+    "url": "https://www.fujitsu.com/global/about/resources/news/press-releases/2026/1204-01.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261207-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261207-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-07T12:48:05Z",
+  "dedupeKey": "arondite-cobalt-ai-30m-series-a-hv-defence-mission-orchestration-dec-2026",
+  "headline": "UK defence-tech Arondite raises $30M to scale Cobalt AI mission platform",
+  "what": "Arondite, a UK defence-technology company, raised a $30 million Series A led by HV Capital. The funding will scale its Cobalt AI mission-orchestration platform and expand into allied European nations. The round follows a £3.1 million UK government contract. The platform coordinates multi-domain military operations using AI agents.",
+  "why": "Defence is becoming the highest-stakes proving ground for AI agent orchestration. Arondite's Cobalt platform must coordinate agents across domains with zero tolerance for hallucination or latency — lessons that transfer directly to enterprise agent systems in regulated industries. Product leaders watching agentic AI reliability should track defence-grade requirements as a leading indicator.",
+  "tryThis": {
+   "text": "Review your AI agent error-handling framework against defence-grade requirements: if your agents can't explain their decisions and gracefully degrade when uncertain, they aren't ready for high-stakes enterprise use either."
+  },
+  "trend": {
+   "id": "defence-ai-agents",
+   "label": "Defence AI agents"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · reported round with named lead investor",
+   "reason": "Round details reported by multiple outlets citing HV Capital as lead. UK government contract is public record. No independent verification of platform capabilities beyond company claims."
+  },
+  "sources": [
+   {
+    "title": "Arondite raises $30M Series A for Cobalt AI",
+    "outlet": "AI News Brief",
+    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-07-us-weighs-ai-crypto-limits-cobalt-ai-ai-hay-raise-funds/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261207-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261207-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-07T12:48:05Z",
+  "dedupeKey": "oyo-prism-ipo-fast-track-december-rhp-3350cr-fresh-issue-dec-2026",
+  "headline": "OYO parent PRISM fast-tracks IPO — RHP filing next week, fresh issue halved to ₹3,350 Cr",
+  "what": "Oravel Stays (PRISM), OYO's parent company, is fast-tracking its IPO with the red herring prospectus expected next week. The fresh issue has been halved from ₹6,650 crore to ₹3,350 crore. FY26 revenue reached Rs 9,358 crore (up 49.7% YoY) with a PAT of Rs 994 crore, marking a sharp turnaround from years of losses. Five book-running lead managers are handling the offer.",
+  "why": "OYO's IPO signal-checks the appetite for Indian consumer-tech listings after years of scepticism. The halved fresh issue suggests the company is prioritising valuation protection over cash raise — a pattern that tells product leaders the market still punishes dilution. If OYO prices well, it reopens the window for other consumer-tech IPOs that have been waiting.",
+  "tryThis": {
+   "text": "If your company is considering a listing, study OYO's playbook: halving the fresh issue to protect valuation while showing profitability. Map your own path-to-profitability metrics against what public-market investors are rewarding this quarter."
+  },
+  "trend": {
+   "id": "india-tech-ipo-wave",
+   "label": "India tech IPO wave"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · DRHP filed, financials from public filings",
+   "reason": "PRISM's DRHP is filed with SEBI. Revenue and PAT figures are from the prospectus. RHP timing reported by multiple financial outlets citing banking sources."
+  },
+  "sources": [
+   {
+    "title": "OYO parent PRISM fast-tracks IPO, RHP filing next week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/oyo-parent-prism-ipo/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261207-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261207-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-07T12:48:05Z",
+  "dedupeKey": "trackk-8m-series-a-z47-gen-z-investing-platform-dec-2026",
+  "headline": "Gen Z investing platform Trackk raises $8M Series A led by Z47",
+  "what": "Trackk, an Indian wealth-creation platform targeting Gen Z investors, raised $8 million in a Series A round led by Z47 (formerly Zenith Partners). Lightspeed and Info Edge Ventures also participated. The company says nearly 90% of its users are Gen Z. Funds will go toward expanding across asset classes and accelerating customer acquisition.",
+  "why": "Gen Z is the first generation building wealth natively through apps, and their investing behaviour — frequent, small-ticket, multi-asset — is reshaping distribution economics. Z47 leading signals institutional conviction that this cohort's AUM will compound into something large enough to build a business around. Product leaders in fintech should watch whether Trackk's multi-asset expansion works or fragments the value proposition.",
+  "tryThis": {
+   "text": "Analyse your product's user demographics by generation — if Gen Z is growing but monetisation lags, study how Trackk structures its multi-asset offering to increase revenue per user without raising minimums."
+  },
+  "trend": {
+   "id": "india-fintech-gen-z",
+   "label": "India fintech Gen Z"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · announced round with named investors",
+   "reason": "Round reported by YourStory with Z47 as named lead and Lightspeed and Info Edge Ventures confirmed. The 90% Gen Z user claim is from the company."
+  },
+  "sources": [
+   {
+    "title": "Gen Z investing platform Trackk raises Series A led by Z47",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261207-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261207-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-07T12:48:05Z",
+  "dedupeKey": "razorpay-updated-drhp-2700cr-fresh-issue-b2b-ebitda-positive-dec-2026",
+  "headline": "Razorpay files updated DRHP — ₹2,700 Cr fresh issue, India B2B turns EBITDA positive",
+  "what": "Razorpay filed an updated draft red herring prospectus with SEBI for a ₹2,700 crore fresh issue alongside an offer for sale. H1 FY27 revenue reached Rs 2,408 crore. The India B2B segment turned EBITDA positive for the first time. Five book-running lead managers — Axis Capital, Citi, JP Morgan, Kotak Mahindra Capital and Goldman Sachs — are handling the offer.",
+  "why": "Razorpay's DRHP is the most consequential Indian fintech filing in years. B2B turning EBITDA positive answers the unit-economics question that has hung over Indian payment companies since the zero-MDR era. The five-bank syndicate signals serious institutional demand. For fintech PMs, Razorpay's public financials will become the benchmark every Indian payment startup is measured against.",
+  "tryThis": {
+   "text": "Pull Razorpay's DRHP from SEBI and study the B2B segment's path to EBITDA positive — map those margin drivers against your own payment product's cost structure to identify where you're leaking margin."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "India fintech IPO wave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · regulatory filing with audited financials",
+   "reason": "The DRHP is a SEBI filing with audited financial statements. Revenue and EBITDA figures are from the prospectus. Book-runner appointments are confirmed in the filing."
+  },
+  "sources": [
+   {
+    "title": "Razorpay files updated DRHP with SEBI",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/razorpay-ipo/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261207-am-01",
   "topic": "ai",
   "batch": "ai-20261207-am",

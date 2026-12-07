@@ -1,0 +1,42 @@
+{
+ "tldr": "Fujitsu launched Kozuchi PHOTON, an inference engine that accelerates open-weight LLMs by up to 11.4x on commodity GPUs. Its in-house 35B model beat Google's Gemma 4 on 21 of 26 benchmarks. Business trials are live through the Kozuchi AI platform.",
+ "context": "Inference cost and latency remain the biggest blockers for enterprise adoption of open-weight models. Most organisations default to proprietary APIs because self-hosting large models requires expensive GPU clusters and complex optimisation.\n\nFujitsu's PHOTON engine attacks this gap with compiler-level optimisations that extract more throughput from standard hardware. The company claims an 11.4x speed-up over standard inference frameworks, though the baseline framework isn't specified in the press release.\n\nThe 35-billion-parameter model is Fujitsu's own, trained on undisclosed data. Its Gemma 4 comparison covers 26 benchmarks across reasoning, coding and language tasks — it wins 21 but loses on 5, including some coding benchmarks where larger models typically dominate.\n\nBusiness trials launched December 4 through Kozuchi, Fujitsu's enterprise AI platform. Kozuchi already serves Japanese enterprise customers across manufacturing, logistics and financial services. PHOTON is positioned as an add-on that makes open-weight models viable for latency-sensitive production workloads.",
+ "numbers": [
+  {
+   "v": "11.4x",
+   "k": "Maximum inference speed-up claimed"
+  },
+  {
+   "v": "35B",
+   "k": "Parameters in Fujitsu's benchmark model"
+  },
+  {
+   "v": "21/26",
+   "k": "Benchmarks where Fujitsu 35B beat Gemma 4"
+  },
+  {
+   "v": "Dec 4",
+   "k": "Business trials launch date"
+  }
+ ],
+ "whyPM": "Inference cost is typically 60-80% of an AI product's variable cost. An 11x speed-up — even if real-world gains are 3-5x — could make self-hosted open-weight models competitive with proprietary APIs for many production workloads.\n\nThis matters most for teams in regulated industries (finance, healthcare, government) where data residency requirements make API calls to US cloud providers complicated. A fast, self-hosted open model removes the data-sovereignty objection.\n\nThe strategic question is whether PHOTON's optimisations are model-agnostic or tied to Fujitsu's own architecture. If they generalise to Llama, Qwen and other popular open-weight families, the impact on the inference market is much larger.",
+ "bull": "PHOTON democratises fast inference for open-weight models, breaking the speed advantage proprietary APIs have held. Enterprise teams can now self-host with competitive latency, keeping data on-premises and cutting inference costs by 5-10x.",
+ "bear": "The 11.4x claim lacks a specified baseline and independent verification. Fujitsu's 35B model is untested by the community. Japanese enterprise AI adoption has historically lagged US and China, limiting PHOTON's near-term market impact.",
+ "unknowns": [
+  "What inference framework is the 11.4x speed-up measured against?",
+  "Does PHOTON work with non-Fujitsu open-weight models (Llama, Qwen, Mistral)?",
+  "What is the pricing model for PHOTON through Kozuchi?"
+ ],
+ "watch": [
+  "Independent benchmarks from enterprise customers in the trial programme",
+  "Whether Fujitsu open-sources PHOTON or keeps it proprietary to Kozuchi",
+  "Competitive responses from vLLM, TensorRT-LLM and other inference engines"
+ ],
+ "deeper": [
+  {
+   "label": "Fujitsu press release on PHOTON",
+   "note": "Primary source with benchmark claims",
+   "url": "https://www.fujitsu.com/global/about/resources/news/press-releases/2026/1204-01.html"
+  }
+ ]
+}

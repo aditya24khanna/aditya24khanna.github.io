@@ -124,7 +124,7 @@
   "id": "ai-megarounds",
   "topic": "startups",
   "label": "AI megarounds",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-21T19:20:00Z",
   "lastSeen": "2026-11-21T19:20:00Z",
@@ -200,7 +200,7 @@
   "id": "finance-ops-ai",
   "topic": "fintech",
   "label": "AI for finance ops",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-21T19:20:00Z",
   "lastSeen": "2026-11-21T19:20:00Z",
@@ -230,7 +230,7 @@
   "id": "ai-bio-design",
   "topic": "ai",
   "label": "AIBioDesign",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
@@ -310,7 +310,7 @@
   "id": "fintech-cyber-risk",
   "topic": "fintech",
   "label": "FintechCyberRisk",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-26T02:35:00Z",
   "lastSeen": "2026-11-26T02:35:00Z",
@@ -406,7 +406,7 @@
   "id": "ai-workforce-impact",
   "topic": "startups",
   "label": "AI workforce impact",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-26T12:45:00Z",
   "lastSeen": "2026-11-26T12:45:00Z",
@@ -433,7 +433,7 @@
   "id": "open-banking-credit",
   "topic": "fintech",
   "label": "Open banking meets credit",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-26T12:45:00Z",
   "lastSeen": "2026-11-26T12:45:00Z",
@@ -446,7 +446,7 @@
   "id": "ai-builds-ai",
   "topic": "ai",
   "label": "AI builds AI",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
@@ -475,7 +475,7 @@
   "id": "ai-data-infrastructure",
   "topic": "ai",
   "label": "AI data infrastructure",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
@@ -502,7 +502,7 @@
   "id": "ai-customer-agents",
   "topic": "startups",
   "label": "AI customer agents",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
@@ -515,7 +515,7 @@
   "id": "ai-funding-concentration",
   "topic": "startups",
   "label": "AI funding concentration",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
@@ -528,7 +528,7 @@
   "id": "india-fintech-ipo",
   "topic": "fintech",
   "label": "India fintech IPO",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-27T02:45:00Z",
   "lastSeen": "2026-11-27T02:45:00Z",
@@ -615,7 +615,7 @@
   "id": "payments-consolidation",
   "label": "PaymentsConsolidation",
   "mentions": 1,
-  "status": "new",
+  "status": "fading",
   "firstSeen": "2026-11-28T12:49:49Z",
   "lastSeen": "2026-11-28T12:49:49Z",
   "summary": "PE-driven consolidation in payment processing as firms seek to extract margin from high-volume infrastructure",
@@ -643,7 +643,7 @@
   "id": "ai-reliability-gap",
   "topic": "ai",
   "label": "AIReliabilityGap",
-  "status": "new",
+  "status": "fading",
   "mentions": 1,
   "firstSeen": "2026-11-29T02:50:00Z",
   "lastSeen": "2026-11-29T02:50:00Z",
@@ -699,7 +699,7 @@
   "id": "ai-legal-friction",
   "label": "AILegalFriction",
   "mentions": 1,
-  "status": "new",
+  "status": "fading",
   "firstSeen": "2026-11-29T12:51:51Z",
   "lastSeen": "2026-11-29T12:51:51Z",
   "cardIds": [
@@ -711,7 +711,7 @@
   "id": "fintech-megarounds",
   "label": "FintechMegarounds",
   "mentions": 1,
-  "status": "new",
+  "status": "fading",
   "firstSeen": "2026-11-29T12:51:51Z",
   "lastSeen": "2026-11-29T12:51:51Z",
   "cardIds": [
@@ -951,6 +951,71 @@
   "summary": "MiniMax M4 runs on Huawei Ascend 950DT, the first competitive frontier model designed for Chinese domestic chips without Nvidia silicon.",
   "cardIds": [
    "ai-20261207-am-01"
+  ]
+ },
+ {
+  "id": "open-model-inference-race",
+  "topic": "ai",
+  "label": "Open-model inference race",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Competition intensifies to make open-weight LLM inference faster and cheaper, with new engines and hardware optimisations challenging proprietary API dominance.",
+  "cardIds": [
+   "ai-20261207-pm-01"
+  ]
+ },
+ {
+  "id": "defence-ai-agents",
+  "topic": "ai",
+  "label": "Defence AI agents",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Defence-tech startups build AI agent orchestration platforms for military operations, pushing reliability and explainability standards that will transfer to enterprise.",
+  "cardIds": [
+   "ai-20261207-pm-02"
+  ]
+ },
+ {
+  "id": "india-tech-ipo-wave",
+  "topic": "startups",
+  "label": "India tech IPO wave",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Multiple high-profile Indian tech companies race to list in a narrow window, testing public-market appetite for consumer-tech and fintech after years of scepticism.",
+  "cardIds": [
+   "startups-20261207-pm-01"
+  ]
+ },
+ {
+  "id": "india-fintech-gen-z",
+  "topic": "startups",
+  "label": "India fintech Gen Z",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "A new wave of Indian fintech platforms targets Gen Z investors with multi-asset, small-ticket, mobile-first investing experiences.",
+  "cardIds": [
+   "startups-20261207-pm-02"
+  ]
+ },
+ {
+  "id": "india-fintech-ipo-wave",
+  "topic": "fintech",
+  "label": "India fintech IPO wave",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Indian fintech companies including Razorpay and PhonePe prepare for public listings, forcing transparency on payment economics and B2B margin structures.",
+  "cardIds": [
+   "fintech-20261207-pm-01"
   ]
  }
 ]
