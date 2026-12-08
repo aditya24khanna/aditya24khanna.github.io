@@ -1,0 +1,53 @@
+{
+ "tldr": "Cohere has released Transcribe 2 and Transcribe Nano, open-source speech recognition models supporting 14 languages under Apache 2.0, claiming the top spot on ASR benchmarks with a 4.39% word error rate.",
+ "context": "Cohere's Transcribe 2 is a 2B-parameter automatic speech recognition model that supports 14 languages with language detection, word-level timestamps and both verbatim and cleaned-up output modes. It reports a 4.39% word error rate across seven standard English test sets, which Cohere claims makes it the top model on Hugging Face's Open ASR Leaderboard.\n\nTranscribe Nano is a smaller variant designed for on-device use, targeting edge deployments where latency and data residency matter. Both models are released under the Apache 2.0 licence, making them free for commercial use.\n\nThe release enters a competitive market. OpenAI's Whisper has been the dominant open-source ASR model, but its development has slowed. Deepgram, AssemblyAI and other API providers offer commercial alternatives, but they require sending audio data to third-party servers.\n\nFor product teams, the combination of near-commercial accuracy and a permissive licence changes the build-vs-buy calculation for voice features. On-device ASR at this quality level was previously only available through proprietary APIs from Google, Apple or Amazon.",
+ "numbers": [
+  {
+   "v": "4.39%",
+   "k": "Word error rate (English)"
+  },
+  {
+   "v": "14",
+   "k": "Languages supported"
+  },
+  {
+   "v": "2B",
+   "k": "Parameters (Transcribe 2)"
+  },
+  {
+   "v": "#1",
+   "k": "Hugging Face Open ASR Leaderboard (claimed)"
+  }
+ ],
+ "whyPM": "Open-source ASR at near-commercial quality removes a key dependency for any product with voice features. For high-volume consumer apps in regulated industries like fintech and insurance, the ability to run speech recognition on-premises or on-device solves two problems at once: latency and data residency.\n\nThe Apache 2.0 licence means you can fine-tune on your domain vocabulary (insurance terms, financial jargon) without licensing complications. The 14-language support is particularly relevant for Indian products that need to handle multiple languages in a single interaction.",
+ "bull": "Transcribe 2 and Nano close the quality gap with proprietary ASR APIs, and the Apache 2.0 licence drives rapid adoption. Voice-first features become table stakes for consumer apps.",
+ "bear": "The 4.39% WER doesn't hold on domain-specific or accented speech, fine-tuning requires significant compute, and the model size limits practical on-device deployment to high-end devices.",
+ "unknowns": [
+  "How does Transcribe Nano perform on Indian-accented English and Indian languages?",
+  "What's the actual model size and compute requirement for Nano?",
+  "Will Cohere offer commercial support and fine-tuning services?"
+ ],
+ "watch": [
+  "Independent benchmarks on non-English languages, especially Indian languages",
+  "Whisper team response or new release from OpenAI",
+  "Enterprise adoption case studies",
+  "Transcribe Nano performance on mobile and edge devices"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch",
+   "note": "Launch coverage",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "label": "Cohere blog",
+   "note": "Technical details and benchmarks",
+   "url": "https://cohere.com/blog/transcribe-2"
+  },
+  {
+   "label": "Hugging Face",
+   "note": "Model card and release blog",
+   "url": "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release"
+  }
+ ]
+}

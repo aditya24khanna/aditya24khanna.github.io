@@ -1,0 +1,50 @@
+{
+ "tldr": "TechCrunch reports Nvidia's undisclosed agreement with Chinese regulators during the 2019 Mellanox acquisition included keeping key networking technology out of the US, effectively helping Chinese AI labs build competitive training clusters.",
+ "context": "During the 2019 acquisition of Mellanox Technologies for $6.9B, Nvidia reached an undisclosed agreement with Chinese regulators as a condition for antitrust approval. Congressional investigators have now revealed that the deal included a commitment not to transfer certain Mellanox networking technologies — particularly InfiniBand expertise — to the United States.\n\nInfiniBand is the high-speed interconnect technology that links GPUs in AI training clusters. It's arguably as important as the GPUs themselves for training large models, because it determines how fast thousands of chips can communicate during distributed training runs.\n\nRepresentative John Moolenaar (R-MI), chair of the House Select Committee on China, has called the agreement a 'secret deal' that effectively gave Chinese AI labs access to critical networking expertise while US export controls focused narrowly on GPU chips. Jensen Huang acknowledged the existence of the 'nonpublic' agreement during congressional testimony.\n\nThe revelation raises questions about whether US export controls on AI chips have been undermined by focusing on GPUs while ignoring the networking stack that makes GPU clusters functional. Nvidia's lawyer has also disclosed that Chinese tech giants gave feedback to the US on planned chip sale guardrails, further complicating the regulatory picture.\n\nThis follows Huang's earlier testimony where he admitted Nvidia chips were 'diverted' to China through third-party channels, adding another layer to the chip-control debate.",
+ "numbers": [
+  {
+   "v": "$6.9B",
+   "k": "Nvidia Mellanox acquisition price"
+  },
+  {
+   "v": "2019",
+   "k": "Year of the deal and secret agreement"
+  },
+  {
+   "v": "1",
+   "k": "Congressional committee investigating"
+  }
+ ],
+ "whyPM": "This story matters for two reasons. First, it reveals that the geopolitical AI supply-chain picture is more complex than 'can China buy GPUs.' The networking layer — how GPUs talk to each other — is equally critical, and it may have already leaked through legal channels.\n\nSecond, it signals that US export controls are likely to expand beyond chips to cover the full AI training stack: networking, cooling, software and potentially even model architectures. Product leaders building AI infrastructure should be planning for a world where every component in the training pipeline has export-control exposure.",
+ "bull": "The agreement's impact was limited because InfiniBand technology evolved significantly since 2019, and Chinese labs would have developed alternatives regardless. Congressional scrutiny leads to clearer, more comprehensive export controls.",
+ "bear": "The networking expertise transferred via the Mellanox deal was foundational enough that Chinese labs are now closer to parity than export controls intended, and the revelation triggers unpredictable new restrictions that disrupt supply chains globally.",
+ "unknowns": [
+  "What specific technologies were covered by the agreement?",
+  "Has the agreement been terminated or is it still in effect?",
+  "Will Congress pass legislation targeting networking technology exports?",
+  "How did Chinese regulators use the technology access in practice?"
+ ],
+ "watch": [
+  "House Select Committee on China next hearing and report",
+  "Any new executive orders on AI infrastructure export controls",
+  "Nvidia's next SEC filing for updated risk disclosures",
+  "Chinese AI labs' next-generation training cluster architectures"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch investigation",
+   "note": "Full story on the secret deal",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  },
+  {
+   "label": "Korea JoongAng Daily",
+   "note": "Huang confirms nonpublic deal",
+   "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
+  },
+  {
+   "label": "FourWeekMBA",
+   "note": "Moolenaar's secret agreement claim",
+   "url": "https://fourweekmba.com/ai-moolenaar-nvidia-made-a-secret-agreement-with-beijing/"
+  }
+ ]
+}

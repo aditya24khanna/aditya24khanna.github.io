@@ -1,5 +1,284 @@
 [
  {
+  "id": "ai-20261208-am-01",
+  "topic": "ai",
+  "batch": "ai-20261208-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "nsa-asks-openai-anthropic-pause-cryptography-research-dec-2026",
+  "headline": "NSA asks OpenAI and Anthropic to pause cryptography research",
+  "what": "The NSA has quietly asked OpenAI and Anthropic to halt their AI-powered cryptography research after both labs disclosed they had found theoretical weaknesses in post-quantum encryption schemes. The request follows weeks of escalating concern since the labs' joint disclosure triggered a 14% Bitcoin drop and urgent government advisories from the US, UK and Italy.",
+  "why": "If AI can find cracks in post-quantum crypto before it's even deployed, every product that handles sensitive data needs to rethink its encryption roadmap now. Product leaders should be tracking which algorithms their systems rely on and whether migration timelines need to accelerate.",
+  "tryThis": {
+   "text": "Audit which cryptographic libraries your product uses and check if they're on the CNSA 2.0 migration path."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "PostQuantumMigration"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · multiple outlets",
+   "reason": "Reported by NYT, CyberNews and GovTech citing sources; NSA has not publicly confirmed but has not denied."
+  },
+  "sources": [
+   {
+    "title": "NSA asked OpenAI and Anthropic to pause encryption-risk research",
+    "outlet": "CyberNews",
+    "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
+   },
+   {
+    "title": "Why did the NSA ask AI companies to stop researching cryptography?",
+    "outlet": "GovTech",
+    "url": "https://www.govtech.com/question-of-the-day/why-did-the-nsa-ask-ai-companies-to-stop-researching-cryptography"
+   },
+   {
+    "title": "NSA urges immediate encryption upgrades",
+    "outlet": "Gizmodo",
+    "url": "https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261208-am-02",
+  "topic": "ai",
+  "batch": "ai-20261208-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "github-copilot-fusion-ga-coding-agent-one-third-cost-dec-2026",
+  "headline": "GitHub ships Copilot Fusion GA — claims #1 coding agent at a third of the cost",
+  "what": "GitHub has made Copilot Fusion generally available across all Copilot plans, with Standard, High and Max effort levels. The system routes coding tasks across multiple models and claims to top coding-agent leaderboards while costing roughly a third of competing agents like Claude Code. GitHub also reported that agents now start 40% of pull requests on the platform.",
+  "why": "The coding-agent market just got its first serious price war. For product leaders budgeting AI dev tools, this changes the cost calculus and puts pressure on Anthropic and others to match on price or differentiate on quality.",
+  "tryThis": {
+   "text": "Run a head-to-head on your team's top 5 most common coding tasks across Copilot Fusion and your current agent to compare quality and cost."
+  },
+  "trend": {
+   "id": "ai-coding-tools",
+   "label": "AICodingTools"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · official launch",
+   "reason": "Announced on the official GitHub blog with pricing and availability details."
+  },
+  "sources": [
+   {
+    "title": "Copilot Fusion: #1 among coding agents at one-third the cost",
+    "outlet": "GitHub Blog",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+   },
+   {
+    "title": "GitHub Launches Copilot Fusion",
+    "outlet": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/tech/github-launches-copilot-fusion-claims-to-offer-cheaper-ai-coding"
+   },
+   {
+    "title": "GitHub launches Copilot Fusion as agents start 40% of pull requests",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261208-am-03",
+  "topic": "ai",
+  "batch": "ai-20261208-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "nvidia-secret-beijing-deal-mellanox-chinese-ai-catch-up-dec-2026",
+  "headline": "Nvidia’s secret deal with Beijing helped Chinese AI labs catch up",
+  "what": "TechCrunch reports that Nvidia’s undisclosed agreement with Chinese regulators during the 2019 Mellanox acquisition ($6.9B) included a commitment not to transfer key networking technology to the US. Congressional investigators now say this effectively gave Chinese AI labs access to Mellanox’s InfiniBand expertise, helping them build competitive training clusters despite US export controls.",
+  "why": "This reframes the chip-control debate from ‘can China get GPUs’ to ‘did China already get the networking stack?’ For product leaders in regulated industries, the geopolitical supply-chain risk just became harder to model.",
+  "tryThis": {
+   "text": "Review your AI infrastructure vendor’s supply-chain disclosures for dependencies on networking hardware with dual-use export-control exposure."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AI export controls"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · congressional testimony",
+   "reason": "Based on TechCrunch reporting of congressional testimony and lawmaker statements; Nvidia has acknowledged the deal exists."
+  },
+  "sources": [
+   {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+   },
+   {
+    "title": "Huang confirms Nvidia’s ‘nonpublic’ deal with China",
+    "outlet": "Korea JoongAng Daily",
+    "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
+   },
+   {
+    "title": "Moolenaar: Nvidia Made a ‘Secret Agreement’ With Beijing",
+    "outlet": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-moolenaar-nvidia-made-a-secret-agreement-with-beijing/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261208-am-04",
+  "topic": "ai",
+  "batch": "ai-20261208-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "cohere-transcribe-2-open-source-speech-14-languages-dec-2026",
+  "headline": "Cohere open-sources Transcribe 2 — tops speech recognition benchmarks",
+  "what": "Cohere has released Transcribe 2 and Transcribe Nano, open-source speech recognition models supporting 14 languages under Apache 2.0. Transcribe 2 reports a 4.39% word error rate across seven English test sets, claiming the top spot on Hugging Face’s ASR leaderboard. Nano is designed for on-device use.",
+  "why": "Open-source ASR at this quality level lets product teams ship voice features without locking into a proprietary API. For high-volume consumer apps, the cost savings and data-residency benefits of on-device recognition are significant.",
+  "tryThis": {
+   "text": "Benchmark Transcribe Nano against your current ASR provider on your top 3 languages for latency, accuracy and cost per hour of audio."
+  },
+  "trend": {
+   "id": "open-weight-enterprise-ai",
+   "label": "OpenWeightEnterpriseAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · official release",
+   "reason": "Published on Cohere’s blog and Hugging Face with model weights and benchmarks available."
+  },
+  "sources": [
+   {
+    "title": "Cohere updates its open-source transcription model, launches a Nano version",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+   },
+   {
+    "title": "Introducing Cohere Transcribe 2",
+    "outlet": "Cohere Blog",
+    "url": "https://cohere.com/blog/transcribe-2"
+   },
+   {
+    "title": "Cohere Transcribe 2B open-source ASR model takes #1 on leaderboard",
+    "outlet": "NYU Shanghai",
+    "url": "https://rits.shanghai.nyu.edu/ai/cohere-transcribe-2b-open-source-asr-model-takes-1-on-leaderboard/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261208-am-01",
+  "topic": "startups",
+  "batch": "startups-20261208-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "india-startups-219m-week-nov30-dec4-astrobase-farmart-2026",
+  "headline": "Indian startups raise $219M in a week — up 49% as hardware and AI dominate",
+  "what": "Indian startups raised about $219M across 18 deals in the week of Nov 30 – Dec 4, up 49% from $147M the prior week. Advanced hardware and space tech led with Astrobase’s $75M Series A (Peak XV), followed by FarMart’s $35M Series C in agritech and Soket AI’s $23M seed from IndiaAI Mission. Pre-seed and seed funding surged from $820K to $33.4M.",
+  "why": "The seed-stage surge and deep-tech tilt suggest Indian VCs are starting to back riskier, earlier bets again after months of caution. The IndiaAI Mission’s continued backing of sovereign AI (Soket) signals government capital is becoming a real factor in India’s AI ecosystem.",
+  "tryThis": {
+   "text": "If you’re evaluating Indian AI vendors, check whether they’re in the IndiaAI Mission pipeline — government co-investment can signal both capability validation and long-term funding stability."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "India startup ecosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · deal tracker",
+   "reason": "Based on Inc42’s weekly funding tracker with individual deal confirmations."
+  },
+  "sources": [
+   {
+    "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   },
+   {
+    "title": "Weekly Funding Roundup: Deals in week of December 6",
+    "outlet": "TheReader.AI",
+    "url": "https://thereader.ai/news/business/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-december-6-6b13e8ec6041649643327d7f"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261208-am-02",
+  "topic": "startups",
+  "batch": "startups-20261208-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "datologyai-100m-series-b-1b-valuation-ai-training-data-dec-2026",
+  "headline": "DatologyAI raises $100M at $1B — AI training data becomes its own category",
+  "what": "DatologyAI has raised a $100M Series B at a $1B valuation, co-led by Bain Capital Ventures and New Enterprise Associates. The company helps enterprises select and prepare training data for custom models in their own clouds, positioning itself as the picks-and-shovels layer of enterprise AI adoption.",
+  "why": "Data curation for custom models is becoming a standalone market. As enterprises move from API-only AI to fine-tuned models, the companies that control data quality control model quality — and that’s where DatologyAI is betting.",
+  "tryThis": {
+   "text": "Evaluate whether your team’s model fine-tuning pipeline has a systematic data-quality step, or if you’re relying on ad hoc filtering."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company announcement",
+   "reason": "Reported by Investing.com with round details and investor names confirmed."
+  },
+  "sources": [
+   {
+    "title": "AI data startup DatologyAI raises $100M at $1B valuation",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261208-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261208-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-08T02:55:55.987146Z",
+  "dedupeKey": "incred-holdings-ipo-dec-9-price-band-123-130-1bn-valuation-dec-2026",
+  "headline": "InCred Holdings IPO opens Dec 9 — eyes $1B valuation at ₹123–130",
+  "what": "KKR-backed InCred Holdings has set its IPO price band at ₹123–130 per share, valuing the digital lending platform at about ₹9,475 Cr (~$1B) at the top end. The ₹1,494 Cr issue opens December 9 and closes December 11. InCred operates across personal loans, SME lending and housing finance with an AI-driven underwriting stack.",
+  "why": "InCred’s listing alongside Razorpay’s updated DRHP and PRISM’s fast-tracked IPO creates a critical mass of Indian fintech IPOs that will publicly benchmark AI-driven lending economics for the first time. Watch the subscription numbers for how the market prices AI-first vs traditional NBFCs.",
+  "tryThis": {
+   "text": "Compare InCred’s IPO valuation multiples against Bajaj Finance and other listed NBFCs to benchmark what premium the market gives AI-driven underwriting."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "India fintech IPO wave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · regulatory filing",
+   "reason": "Price band and dates confirmed via SEBI filings and exchange announcements."
+  },
+  "sources": [
+   {
+    "title": "InCred Holdings IPO price band announced",
+    "outlet": "Business Today",
+    "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
+   },
+   {
+    "title": "InCred Holdings sets IPO price band at Rs 123-130",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation"
+   },
+   {
+    "title": "InCred Sets ₹123–₹130 IPO Price Band, Eyes $1 Bn Valuation",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/incred-sets-₹123-₹130-ipo-price-band-eyes-1-bn-valuation/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261207-pm-01",
   "topic": "ai",
   "batch": "ai-20261207-pm",

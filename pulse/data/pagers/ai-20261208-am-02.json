@@ -1,0 +1,53 @@
+{
+ "tldr": "GitHub has made Copilot Fusion generally available, claiming it tops coding-agent leaderboards at roughly one-third the cost of Claude Code. Agents now start 40% of PRs on GitHub.",
+ "context": "GitHub announced general availability of Copilot Fusion at its Universe 2026 event, making it available across all Copilot subscription tiers (Individual, Business and Enterprise) with three effort levels: Standard, High and Max.\n\nCopilot Fusion routes coding tasks across multiple AI models rather than relying on a single one, selecting the best model for each sub-task. GitHub claims this multi-model approach delivers top-tier results at approximately one-third the token cost of single-model agents like Claude Code.\n\nThe announcement was paired with GitHub's Octoverse 2026 data showing that AI coding agents now initiate 40% of all pull requests on the platform, up from roughly 15% a year ago. This signals a fundamental shift in how code gets written — agents are no longer assistants reviewing human code, they're increasingly the first author.\n\nThe competitive landscape is heating up. Cursor recently launched multiplayer cloud agents, Anthropic's Claude Code continues to lead on complex reasoning tasks, and Amazon's CodeWhisperer is pushing deeper into enterprise. The price competition could compress margins across the category.\n\nGitHub also announced Copilot Projects, which gives agents the ability to self-manage longer development workflows with token cost controls — a nod to enterprise concerns about runaway AI compute spend.",
+ "numbers": [
+  {
+   "v": "40%",
+   "k": "PRs now started by AI agents on GitHub"
+  },
+  {
+   "v": "~1/3",
+   "k": "Cost vs Claude Code (GitHub's claim)"
+  },
+  {
+   "v": "3",
+   "k": "Effort levels (Standard, High, Max)"
+  },
+  {
+   "v": "15%",
+   "k": "Agent-initiated PRs one year ago"
+  }
+ ],
+ "whyPM": "The coding-agent market just entered its price-war phase. GitHub's move to make Fusion available on all plans at a third of competitor pricing puts pressure on every team's AI dev-tools budget.\n\nFor product leaders, this changes two calculations. First, the cost of AI-assisted development is falling fast enough that 'too expensive' is no longer a valid reason to delay adoption. Second, the 40% PR stat means your competitors' engineering teams are likely already agent-augmented — if yours aren't, you're falling behind on velocity.\n\nThe multi-model routing approach also signals where the market is heading: away from single-provider lock-in and toward orchestration layers that pick the best model for each task. Product architectures that hardcode a single AI provider will face increasing switching costs.",
+ "bull": "Multi-model routing delivers genuine cost savings without quality loss, enterprise adoption accelerates, and GitHub's platform advantage (where the code already lives) makes Fusion the default choice for most teams.",
+ "bear": "The 'one-third cost' claim doesn't hold on complex tasks where model quality matters most, the multi-model approach introduces inconsistency, and enterprises with security requirements resist routing code through multiple third-party models.",
+ "unknowns": [
+  "How does Fusion perform on complex, multi-file refactoring vs single-model agents?",
+  "What models does the routing system actually use, and can enterprises control the selection?",
+  "Will Anthropic and others respond with price cuts?"
+ ],
+ "watch": [
+  "Independent benchmarks comparing Fusion to Claude Code and Cursor on real-world tasks",
+  "Enterprise adoption numbers in GitHub's next earnings",
+  "Competitor pricing responses from Anthropic and Cursor",
+  "Agent-initiated PR percentage trends quarter over quarter"
+ ],
+ "deeper": [
+  {
+   "label": "GitHub Blog",
+   "note": "Official Fusion GA announcement",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
+   "label": "The Next Web",
+   "note": "Fusion launch and 40% PR stat",
+   "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents"
+  },
+  {
+   "label": "The New Stack",
+   "note": "Technical deep-dive on Fusion architecture",
+   "url": "https://thenewstack.io/github-copilot-fusion/"
+  }
+ ]
+}

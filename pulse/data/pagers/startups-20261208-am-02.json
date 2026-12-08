@@ -1,0 +1,39 @@
+{
+ "tldr": "AI training data startup DatologyAI has raised $100M at a $1B valuation from Bain Capital Ventures and NEA, positioning data curation as a standalone enterprise AI category.",
+ "context": "DatologyAI helps enterprises select and prepare training data for custom AI models deployed in their own clouds. The $100M Series B, co-led by Bain Capital Ventures and New Enterprise Associates, values the company at $1B.\n\nThe company sits at a critical junction in the enterprise AI stack. As more companies move from using off-the-shelf AI APIs to fine-tuning custom models on their own data, the quality and composition of training datasets becomes the primary lever for model performance. DatologyAI's pitch is that most companies are bad at this, and that systematic data curation can deliver better models at lower training cost.\n\nThe raise reflects a broader pattern: the enterprise AI infrastructure market is unbundling into specialised layers. Data curation (DatologyAI), inference serving (Baseten, recently at $30B), model routing (Azure AI Gateway), and agent security (Zenity, acquired by F5 for $700M) are each becoming standalone categories.\n\nThe unicorn valuation for a data-curation tool also signals that investors expect the custom-model market to grow significantly. If most enterprises end up running their own fine-tuned models rather than relying solely on foundation model APIs, the total addressable market for training data tools could be very large.",
+ "numbers": [
+  {
+   "v": "$100M",
+   "k": "Series B raised"
+  },
+  {
+   "v": "$1B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "2",
+   "k": "Lead investors (BCV + NEA)"
+  }
+ ],
+ "whyPM": "DatologyAI's unicorn valuation validates a thesis product leaders should pay attention to: in enterprise AI, data quality beats model size. If your team is fine-tuning models, the question isn't which foundation model to start from — it's whether your training data is good enough to justify the compute spend.\n\nThis also signals that the enterprise AI stack is maturing into discrete, investable layers. Product leaders building AI platforms should be thinking about which layers they own and which they buy, rather than trying to build everything in-house.",
+ "bull": "Custom model fine-tuning becomes the dominant enterprise AI pattern, data curation is a natural chokepoint with pricing power, and DatologyAI's cloud-agnostic approach lets it capture customers across AWS, GCP and Azure.",
+ "bear": "Foundation model APIs get good enough that most enterprises never need custom fine-tuning, the data curation market commoditises quickly, or the major cloud providers build competing tools into their AI platforms.",
+ "unknowns": [
+  "What's DatologyAI's current revenue and growth rate?",
+  "How defensible is data curation as a standalone product vs a feature?",
+  "Are AWS, GCP or Azure building competing tools?"
+ ],
+ "watch": [
+  "Enterprise fine-tuning adoption rates in 2027",
+  "Cloud provider AI platform feature launches",
+  "DatologyAI customer announcements and case studies",
+  "Other data-curation startups raising (competition signal)"
+ ],
+ "deeper": [
+  {
+   "label": "Investing.com",
+   "note": "Round details",
+   "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+  }
+ ]
+}
