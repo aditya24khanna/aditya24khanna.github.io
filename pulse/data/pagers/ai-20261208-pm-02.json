@@ -1,0 +1,47 @@
+{
+ "tldr": "Bloomberg's Mark Gurman reports Apple has discussed a dedicated App Store for AI agents, with agent integrations potentially accepted for review in spring 2027. Apple's own agent isn't expected until late 2027.",
+ "context": "Apple's App Store generates over $20B annually in services revenue, making it the company's most profitable distribution channel per dollar of infrastructure. Any shift in how software reaches iPhone users \u2014 including AI agents \u2014 will be shaped by Apple's desire to protect that business.\n\nThe report suggests Apple is exploring a model where downloading an iPhone app would automatically install its companion AI agent. This is a significant architectural decision: it ties agent distribution to the existing app ecosystem rather than creating a standalone agent marketplace.\n\nApple's approach contrasts with the open-agent model favoured by companies like Anthropic and OpenAI, where agents operate as general-purpose tools that can interact with any service. Apple appears to be thinking about agents as extensions of specific apps, not as independent entities.\n\nThe spring 2027 timeline for accepting agent integrations into App Store review means Apple is at least 6 months away from even beginning to review third-party agents. Its own agent \u2014 presumably an evolution of Siri \u2014 isn't expected until late 2027.\n\nThis is a preliminary report from a single newsletter. Apple has not confirmed any plans, and the company's AI strategy has shifted multiple times in the past two years.",
+ "numbers": [
+  {
+   "v": "$20B+",
+   "k": "Annual App Store revenue"
+  },
+  {
+   "v": "~$20B",
+   "k": "Google search deal value (at risk from agents)"
+  },
+  {
+   "v": "Spring 2027",
+   "k": "Reported agent review timeline"
+  },
+  {
+   "v": "Late 2027",
+   "k": "Expected Apple own-agent launch"
+  }
+ ],
+ "whyPM": "If you're building AI agents that interact with consumer apps, Apple's distribution decisions will matter as much as model capabilities. The App Store controls what 1.5B+ active devices can install.\n\nThe companion-agent model \u2014 where your app's agent comes bundled with the app \u2014 has major product implications. It means agent capabilities become a feature of your app, not a standalone product. That's good for retention (users stay in your app) but bad for horizontal agent plays (a general-purpose insurance agent that works across carriers, for instance).\n\nThe spring 2027 timeline gives product teams about 6 months to prepare. If your roadmap includes an AI agent that acts on behalf of users \u2014 making purchases, managing subscriptions, handling claims \u2014 start designing it now with Apple's permission model in mind. App Review has historically been strict about apps that take autonomous actions, especially around payments.\n\nThe bigger strategic question is whether Apple's gatekeeping will slow agent adoption on iOS the way it slowed sideloading, or whether it will accelerate it by providing a trusted distribution channel.",
+ "bull": "Apple creates a well-regulated agent marketplace that accelerates mainstream adoption by providing a trusted distribution and permissions framework. First-mover apps with strong agents get a distribution advantage.",
+ "bear": "Apple's review process throttles innovation, imposes a 30% agent-transaction tax, and its own late-arriving Siri agent gets preferential treatment, squeezing third-party agents.",
+ "unknowns": [
+  "Will Apple take a revenue share on agent-initiated transactions?",
+  "How will App Review evaluate agent safety and permissions?",
+  "Will standalone agents without a parent app be allowed?"
+ ],
+ "watch": [
+  "Apple WWDC 2027 announcements on agent developer tools",
+  "iOS 21 beta releases for signs of agent APIs",
+  "Regulatory pressure from EU DMA on agent distribution"
+ ],
+ "deeper": [
+  {
+   "label": "Apple Weighs App Store for AI Agents",
+   "note": "AI Weekly summary of Bloomberg report",
+   "url": "https://aiweekly.co/alerts/apple-weighs-app-store-for-ai-agents-to-protect-20b-business"
+  },
+  {
+   "label": "Emergent coverage",
+   "note": "Additional context on Apple's agent strategy",
+   "url": "https://emergent.sh/news/apple-weighs-app-store-ai-agents"
+  }
+ ]
+}

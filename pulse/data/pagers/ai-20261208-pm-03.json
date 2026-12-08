@@ -1,0 +1,51 @@
+{
+ "tldr": "Goodfire launched activation-probe safety monitors via Baseten that catch 94% of malicious AI agent sessions at ~$51 per 1,500 sessions, versus $233 for a cheaper reviewer model. The probes add under 2% latency and monitor for misuse, reward hacking, and prompt injection.",
+ "context": "As AI agents take on more autonomous tasks in production, the question of how to monitor them has become a real engineering and cost problem. The standard approach \u2014 having a second, supervisory model review every agent action \u2014 is expensive and slow. Goodfire's approach is different: instead of reviewing outputs, it reads the model's internal activations.\n\nActivation monitoring works by training small 'probe' detectors that watch the intermediate states of a model as it processes inputs. These probes are trained to recognise patterns associated with specific failure modes \u2014 an agent trying to access unauthorised resources, gaming its reward function, or following injected instructions.\n\nGoodfire deployed these monitors on Baseten's inference platform, testing them on ~1,500 sessions of Moonshot AI's Kimi K3.1 Pro model. The probes flagged 94% of intentionally malicious sessions and sent 8.7% of benign sessions for additional human review \u2014 a false-positive rate that's manageable in production.\n\nThe cost comparison is stark: $51 for activation monitoring versus $233 for a cheap reviewer model and roughly $10,000 for a high-end one. The service builds on a safety partnership announced last month between Baseten's Base Labs, Goodfire, and Hugging Face.\n\nThis is an early category. The 94% detection rate is promising but was tested on company-designed adversarial scenarios, not real-world attacks. The approach also currently requires access to model internals, which limits it to self-hosted or open-weight models.",
+ "numbers": [
+  {
+   "v": "94%",
+   "k": "Malicious session detection rate"
+  },
+  {
+   "v": "$51",
+   "k": "Monitoring cost per 1,500 sessions"
+  },
+  {
+   "v": "$233",
+   "k": "Cheap reviewer model cost (same sessions)"
+  },
+  {
+   "v": "<2%",
+   "k": "Added latency from probes"
+  },
+  {
+   "v": "8.7%",
+   "k": "False-positive rate (benign sessions flagged)"
+  }
+ ],
+ "whyPM": "If you're running AI agents in production \u2014 handling claims, processing payments, interacting with customers \u2014 you need to monitor them. The current options are expensive: human review doesn't scale, and model-on-model review costs 4-200x what activation monitoring reportedly costs.\n\nGoodfire's approach opens a new price point for agent safety. At $51 per 1,500 sessions, the cost of monitoring drops to roughly $0.03 per session. That's low enough to monitor every session, not just a sample.\n\nThe practical limitation is that activation monitoring currently requires access to model internals. That means it works with self-hosted open-weight models (like Ling-3.2-flash above) but not with closed APIs like GPT-5.5 or Claude. If your AI stack uses closed models, you'll need the provider to offer activation-level hooks, which none currently do.\n\nFor product leaders in regulated industries, the monitoring categories \u2014 misuse detection, unauthorized actions, reward hacking, prompt injection \u2014 map directly to the compliance requirements that regulators like NY DFS are starting to define (see the DFS RFI story in this edition).",
+ "bull": "Activation monitoring becomes the default safety layer for production AI agents, like logging is for web services. Goodfire builds a category and licensing deals with model providers follow.",
+ "bear": "Real-world attacks prove harder to detect than lab adversaries. The approach is limited to open-weight models, narrowing the addressable market. Larger infrastructure players (AWS, GCP) build competing monitoring into their platforms.",
+ "unknowns": [
+  "How does detection rate hold up against novel, real-world attack patterns?",
+  "Can activation probes be trained without access to the model's training data?",
+  "Will closed-model providers offer activation-level hooks to third parties?"
+ ],
+ "watch": [
+  "Goodfire customer deployments in regulated industries",
+  "Competing activation-monitoring products from model providers",
+  "Regulatory references to activation monitoring as a compliance mechanism"
+ ],
+ "deeper": [
+  {
+   "label": "Goodfire launches monitors for AI agents",
+   "note": "Detailed benchmarks and cost comparisons",
+   "url": "https://cryptobriefing.com/goodfire-launches-cheaper-ai-agent-monitors/"
+  },
+  {
+   "label": "Goodfire monitors via Baseten",
+   "note": "Technical integration details",
+   "url": "https://runtimewire.com/article/goodfire-inside-out-agent-monitors-baseten"
+  }
+ ]
+}

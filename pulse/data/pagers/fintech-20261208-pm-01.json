@@ -1,0 +1,50 @@
+{
+ "tldr": "New York's Department of Financial Services issued an RFI asking banks, insurers, AI developers and fintechs to explain how agentic AI is deployed in consumer-facing financial services. The four question areas \u2014 use cases, data, controls, and cybersecurity \u2014 will shape future DFS policy.",
+ "context": "The New York State Department of Financial Services is the most influential US state financial regulator. It oversees the country's largest banking and insurance market, and its guidance often becomes the template for other states and federal agencies.\n\nActing Superintendent Kaitlin Asrow's RFI is notable because it targets agentic AI specifically \u2014 not AI in general. Previous DFS AI guidance covered cybersecurity risks (October 2024), insurance underwriting and pricing, and virtual-currency customer service. This is the first time a major US regulator has acknowledged that autonomous AI agents operating in financial services require their own regulatory framework.\n\nThe four question areas reveal what regulators are most concerned about. Use cases and benefits/risks asks what agents are actually doing. Data use and training asks where the data comes from and how it's governed. Agent actions and controls asks what autonomous decisions agents can make and what guardrails exist. Cybersecurity asks about the attack surface that agents create.\n\nThe RFI is open to any interested party, not just DFS-regulated entities. This breadth suggests DFS is trying to understand the full ecosystem \u2014 from model providers to fintech companies to banks that use their products.\n\nThe timing is significant. The same week, the UK AI Security Institute published its AI influence research, and several other jurisdictions are moving on AI governance. A coordinated global push on agentic AI regulation is taking shape.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "Question areas in the RFI"
+  },
+  {
+   "v": "Dec 3, 2026",
+   "k": "RFI publication date"
+  },
+  {
+   "v": "1st",
+   "k": "Major US regulator to target agentic AI specifically"
+  }
+ ],
+ "whyPM": "This RFI is the starting gun for agentic AI regulation in US financial services. Product leaders should read it as a preview of compliance requirements that will arrive within 12-18 months.\n\nThe four question areas map directly to product decisions. Use cases: which customer-facing tasks can your AI agent handle autonomously? Data: where does your training data come from, and do you have consent for how it's used? Controls: what happens when the agent encounters a situation it can't handle \u2014 does it escalate, refuse, or proceed? Cybersecurity: what new attack vectors does your agent create?\n\nFor insurance and lending products specifically, the RFI's focus on 'agent actions and controls' is the critical area. Regulators want to know what an agent can do without human approval \u2014 and that's exactly the question that determines whether AI agents save cost or create liability.\n\nThe smartest move is to draft internal answers to all four question areas now. Even if you're not DFS-regulated, this framework will likely become the standard. Having documented answers ready when the rules arrive is a competitive advantage over scrambling to build them retroactively.",
+ "bull": "DFS establishes a clear, workable framework for agentic AI in financial services. Early compliance becomes a competitive moat for companies that invested in governance before the rules landed.",
+ "bear": "The RFI leads to overly prescriptive rules that effectively ban autonomous agent actions in regulated financial services. Compliance costs push innovation offshore to less regulated markets.",
+ "unknowns": [
+  "What is the response deadline for the RFI?",
+  "Will DFS issue guidance, formal rules, or both based on responses?",
+  "How will DFS coordinate with federal regulators (OCC, CFPB, SEC) on agentic AI?",
+  "Will the framework distinguish between different levels of agent autonomy?"
+ ],
+ "watch": [
+  "RFI response deadline and volume of submissions",
+  "DFS follow-up guidance or rulemaking timeline",
+  "Federal regulator (OCC, CFPB) response to DFS's agentic AI focus",
+  "Similar RFIs from other state or international regulators"
+ ],
+ "deeper": [
+  {
+   "label": "DFS Press Release",
+   "note": "Official announcement of the RFI",
+   "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203"
+  },
+  {
+   "label": "FinTech Global coverage",
+   "note": "Analysis of the RFI's implications",
+   "url": "https://fintech.global/2026/12/08/new-york-regulator-probes-agentic-ai-risks-in-finance"
+  },
+  {
+   "label": "Bloomberg Tax coverage",
+   "note": "Banking industry perspective",
+   "url": "https://news.bloombergtax.com/financial-accounting/agentic-ai-use-by-banks-fintechs-draws-ny-regulators-scrutiny"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "tldr": "Viktor, a Warsaw-based startup selling an AI 'employee' for Slack and Teams, raised $100M Series B at $2B valuation led by DST Global \u2014 a 4x jump from $450M just seven months ago. Annualised revenue hit $50M in September with ~50 staff.",
+ "context": "Viktor launched roughly ten months ago with a premise that's deceptively simple: instead of building another AI tool that humans must learn to use, build an AI that works like a human team member inside the tools teams already use \u2014 Slack and Microsoft Teams.\n\nThe company raised a $75M Series A led by Accel in May 2026 at a $450M valuation, reportedly hitting $12.9M in revenue run rate within 10 weeks of launch. By September, annualised revenue had grown to $50M. That growth trajectory \u2014 roughly 4x in four months \u2014 is what drove the 4x valuation jump to $2B.\n\nDST Global, known for backing Airbnb, Facebook, and Spotify at inflection points, led the Series B. Other investors include Balderton, QuantumLight, and Miro co-founder Andrey Khusid.\n\nViktor's $1M ARR per employee is becoming a benchmark for AI-native companies. Traditional SaaS at scale runs at $200-400K ARR per employee. The difference reflects both the leverage AI provides and the fact that Viktor is early \u2014 the ratio typically compresses as companies add sales, support, and compliance teams.\n\nThe enterprise AI agent space is getting crowded, with Anthropic (Claude for Work), OpenAI (ChatGPT Enterprise), and Microsoft (Copilot) all competing. Viktor's bet is that an agent embedded in existing workflows beats a standalone tool that requires users to context-switch.",
+ "numbers": [
+  {
+   "v": "$100M",
+   "k": "Series B raised"
+  },
+  {
+   "v": "$2B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "$50M",
+   "k": "Annualised revenue (Sep 2026)"
+  },
+  {
+   "v": "~50",
+   "k": "Total employees"
+  },
+  {
+   "v": "4.4x",
+   "k": "Valuation multiple increase in 7 months"
+  },
+  {
+   "v": "$450M",
+   "k": "Previous valuation (May 2026)"
+  }
+ ],
+ "whyPM": "Viktor's trajectory tells product leaders two things about the market.\n\nFirst, distribution matters more than model capability. Viktor doesn't build its own models \u2014 it orchestrates existing ones. Its competitive advantage is being inside Slack and Teams where work already happens, not having a better model. For product teams building AI features, this reinforces that the integration layer is where value accrues, not the model layer.\n\nSecond, the $1M ARR per employee benchmark is real but fragile. It works when your product is essentially the model \u2014 no hardware, minimal support, no regulatory overhead. For companies in regulated industries (insurance, lending, payments), expect this ratio to be much lower because compliance, audit, and support teams don't scale the same way.\n\nIf you're evaluating enterprise AI agents for your team, Viktor is worth testing against Microsoft Copilot and Anthropic's Claude for Work. The question isn't which model is best \u2014 it's which integration fits your team's actual workflow.",
+ "bull": "Viktor becomes the default AI employee for mid-market enterprises. The workflow-embedded approach wins because it eliminates adoption friction. $200M+ ARR by end of 2027.",
+ "bear": "Microsoft Copilot absorbs Viktor's value proposition as a Teams feature. Enterprise buyers prefer a single vendor stack over a third-party agent. Viktor's growth slows as it hits the SMB-to-enterprise transition.",
+ "unknowns": [
+  "What is Viktor's net revenue retention \u2014 are customers expanding or just trying it?",
+  "How does Viktor handle data privacy for regulated industries?",
+  "Can the $1M ARR/employee ratio survive scaling to 200+ employees?"
+ ],
+ "watch": [
+  "Viktor enterprise customer announcements in regulated industries",
+  "Microsoft Copilot competitive response \u2014 pricing or feature moves",
+  "Viktor's next funding round timeline and revenue milestones"
+ ],
+ "deeper": [
+  {
+   "label": "Viktor $100M Series B coverage",
+   "note": "Detailed financial and product analysis",
+   "url": "https://www.scommerce.com/viktor-ai-startup/"
+  },
+  {
+   "label": "Viktor Series A coverage (May 2026)",
+   "note": "Background on founding and early traction",
+   "url": "https://dealroom.co/news/129071-viktor-raises-75m-series-a-led-by-accel-for-ai-virtual-coworker/"
+  }
+ ]
+}

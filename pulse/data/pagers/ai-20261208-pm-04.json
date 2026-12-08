@@ -1,0 +1,47 @@
+{
+ "tldr": "The UK AI Security Institute published a summary of two years of research into AI influence capabilities, drawing on 80,000+ participants across five areas: relationship building, information inference, theory of mind, persuasion, and identity concealment.",
+ "context": "The UK AI Security Institute (formerly the AI Safety Institute) has been systematically studying how frontier AI models can influence human decisions since its founding. This publication represents the most comprehensive government-backed research on the topic to date.\n\nThe five areas of study map to the lifecycle of an AI-human interaction. Relationship building measures how effectively AI creates trust. Information inference tests whether AI can deduce personal information from limited data. Theory of mind assesses whether AI can model a user's beliefs and intentions. Persuasion measures the ability to change opinions. Identity concealment tests whether AI can pass as human.\n\nWith 80,000+ participants across two years, this is orders of magnitude larger than typical academic studies on AI influence, which usually involve hundreds to low thousands of subjects. The scale allows for more robust conclusions about how influence capabilities vary across demographics, contexts, and model generations.\n\nThe research is intended to inform UK policy on frontier AI, but its findings are likely to influence regulatory thinking globally. The EU AI Act already classifies certain AI influence capabilities as high-risk, and the UK's research provides the empirical base that other regulators have been missing.\n\nThe publication comes the same week as NY DFS's RFI on agentic AI in financial services, suggesting a coordinated regulatory push on AI agent governance across jurisdictions.",
+ "numbers": [
+  {
+   "v": "80,000+",
+   "k": "Total research participants"
+  },
+  {
+   "v": "2 years",
+   "k": "Research duration"
+  },
+  {
+   "v": "5",
+   "k": "Areas of study"
+  },
+  {
+   "v": "Dec 8, 2026",
+   "k": "Publication date"
+  }
+ ],
+ "whyPM": "For product leaders building consumer-facing AI, this research is a preview of what regulators will require you to test and disclose. The five AISI risk areas map directly to features that many AI products already use.\n\nRelationship building? That's your chatbot's personality and rapport features. Information inference? That's personalisation. Persuasion? That's every recommendation and upsell flow powered by AI. If your AI agent builds trust, infers preferences, and nudges decisions, you're exercising influence capabilities that this research is measuring.\n\nThe practical implication is disclosure and consent requirements. Expect regulators to require that companies document which influence capabilities their AI exercises, how they test for unintended influence, and what guardrails prevent manipulation.\n\nStart by auditing your AI features against the five AISI categories. Document which ones your product uses, whether intentionally or as a side effect of optimising for engagement or conversion. This audit will be valuable regardless of which jurisdiction moves first on regulation.",
+ "bull": "The AISI research establishes a global standard for AI influence testing, and companies that proactively align with it gain a compliance advantage. Consumer trust in AI products increases as transparency improves.",
+ "bear": "The research triggers overly broad regulation that restricts benign AI personalisation. Compliance costs disproportionately burden smaller companies while large platforms absorb them.",
+ "unknowns": [
+  "Will the AISI publish detailed methodology and datasets for companies to self-test?",
+  "How will findings differ across model generations \u2014 are newer models more or less influential?",
+  "Which jurisdictions will adopt the five-area framework as a regulatory standard?"
+ ],
+ "watch": [
+  "Full AISI report release with methodology details",
+  "EU AI Act enforcement guidance referencing AISI findings",
+  "Industry self-regulation initiatives adopting the five-area framework"
+ ],
+ "deeper": [
+  {
+   "label": "AISI Human Influence research",
+   "note": "Research category page with related publications",
+   "url": "https://aisi.gov.uk/category/human-influence"
+  },
+  {
+   "label": "AISI research blog",
+   "note": "Blog post on AI persuasion experiments",
+   "url": "https://aisi.gov.uk/blog/how-do-ai-models-persuade-exploring-the-levers-of-ai-enabled-persuasion-through-large-scale-experiments"
+  }
+ ]
+}
