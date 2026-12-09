@@ -1,0 +1,47 @@
+{
+ "tldr": "LiteLLM has raised $24.7M in combined seed and Series A funding led by Kleiner Perkins for its open-source, self-hosted AI gateway that routes requests across 140+ model providers. The platform gives enterprises spend tracking, budget controls, and provider-agnostic routing — critical infrastructure as model deprecation cycles accelerate.",
+ "context": "The AI model landscape is fragmenting fast. With OpenAI shutting down GPT-5 and o3 on December 11, Google deprecating Gemini 4 Carbon, and Anthropic retiring Claude Sonnet 4.5 in recent weeks, enterprises face a treadmill of mandatory migrations. Each migration carries engineering cost, regression risk, and potential downtime.\n\nLiteLLM addresses this by sitting between application code and model providers as a routing layer. It's open-source and self-hosted, meaning enterprises keep their data on-premises while routing requests through a unified API. The platform supports over 140 model providers and adds spend tracking at the team and customer level — a capability most enterprises lack today.\n\nThe AI gateway category has been forming quickly. Azure AI Gateway went GA in November, and startups like Portkey and Martian have raised significant rounds. LiteLLM's differentiation is its open-source, self-hosted model — enterprises don't have to trust a third-party proxy with their API traffic.\n\nKleiner Perkins leading suggests institutional conviction that AI middleware is a durable category, not a feature that model providers will absorb. The comparison to API gateways in the microservices era is apt: what Kong and Apigee did for REST APIs, routing layers may do for LLM calls.",
+ "numbers": [
+  {
+   "v": "$24.7M",
+   "k": "Total raised (seed + Series A)"
+  },
+  {
+   "v": "140+",
+   "k": "Model providers supported"
+  },
+  {
+   "v": "2 days",
+   "k": "Until GPT-5/o3 shutdown (Dec 11)"
+  },
+  {
+   "v": "5 months",
+   "k": "Average flagship model lifespan in 2026"
+  }
+ ],
+ "whyPM": "For product leaders in regulated, high-volume consumer businesses, model lock-in is now an operational risk, not a strategic choice. When your payments fraud model runs on a provider that deprecates the underlying model every five months, you need a routing layer that lets you fail over without rewriting integration code.\n\nThe spend-tracking angle matters too. Most product teams today cannot answer 'how much does AI cost per user per feature.' LiteLLM's per-team, per-customer attribution gives PMs the unit economics data they need to make pricing and feature-gating decisions.\n\nThe broader pattern: AI infrastructure is maturing along the same path as cloud infrastructure. First comes the raw compute (GPUs, models), then the middleware (gateways, observability, cost management), then the platform play. Product leaders should be building on the middleware layer, not directly on raw model APIs.",
+ "bull": "AI gateway becomes as essential as API gateway was for microservices. LiteLLM's open-source community moat and self-hosted model make it the default choice for regulated industries. Grows into a broader AI operations platform with routing, caching, eval, and cost optimization.",
+ "bear": "Model providers absorb gateway functionality into their own SDKs, reducing the value of a standalone layer. The open-source model struggles to monetize as enterprises build internal equivalents. The 140+ provider count becomes a maintenance burden as providers change APIs frequently.",
+ "unknowns": [
+  "What's the revenue model for the open-source core vs. enterprise features?",
+  "How much latency does the routing layer add, and does it matter at scale?",
+  "Will major providers (OpenAI, Anthropic) maintain compatible APIs or deliberately diverge?"
+ ],
+ "watch": [
+  "Whether OpenAI or Anthropic ships a native multi-model routing feature",
+  "LiteLLM's enterprise customer count and ARR trajectory over the next two quarters",
+  "How many teams use the December 11 GPT-5 shutdown as the trigger to adopt a gateway"
+ ],
+ "deeper": [
+  {
+   "label": "LiteLLM GitHub",
+   "note": "Open-source repo with 25k+ stars",
+   "url": "https://github.com/BerriAI/litellm"
+  },
+  {
+   "label": "PR Newswire announcement",
+   "note": "Full funding details and investor quotes",
+   "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"
+  }
+ ]
+}

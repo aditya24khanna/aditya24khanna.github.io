@@ -1,0 +1,42 @@
+{
+ "tldr": "Reflexivity has raised $52M in a Series C led by LSEG (London Stock Exchange Group) for its AI-powered investment research platform. The 'Alfred' AI analyst generates institutional-grade research from a financial knowledge graph, with the exchange group's backing signalling that AI-native research is moving from novelty to institutional infrastructure.",
+ "context": "The financial research industry is worth an estimated $30B+ annually, dominated by sell-side analysts at investment banks, independent research houses, and data terminal providers like Bloomberg and Refinitiv (owned by LSEG). AI-generated research has been a talking point since GPT-3, but institutional adoption has been slow due to accuracy, compliance, and trust concerns.\n\nReflexivity's approach combines a structured financial knowledge graph — linking companies, filings, earnings, macro data, and news — with an AI 'analyst' called Alfred that generates research reports. The knowledge graph is the differentiation: it provides the structured context that prevents hallucination, the core problem with using raw LLMs for financial analysis.\n\nLSEG leading the Series C is the most telling detail. LSEG owns Refinitiv, one of the two dominant financial data terminals (alongside Bloomberg). LSEG paid $3.5B to feed its AI strategy in 2026. By investing in Reflexivity rather than building in-house, LSEG is signalling that the AI research layer will be a separate product from the data terminal — and that it's willing to partner rather than compete.\n\nThis follows a broader pattern: incumbents are acquiring or investing in AI-native research rather than trying to retrofit AI onto existing terminal products. The user experience gap between a traditional terminal query and an AI analyst that proactively generates insights is too large to bridge incrementally.",
+ "numbers": [
+  {
+   "v": "$52M",
+   "k": "Series C raised"
+  },
+  {
+   "v": "$3.5B",
+   "k": "LSEG spent on AI data strategy in 2026"
+  },
+  {
+   "v": "$30M",
+   "k": "Reflexivity's previous Series B"
+  },
+  {
+   "v": "$30B+",
+   "k": "Estimated annual financial research market"
+  }
+ ],
+ "whyPM": "For fintech product leaders building wealth management, trading, or advisory products, the LSEG-Reflexivity deal signals that AI-generated financial research is about to become a commodity input, not a premium feature. If the exchange group that owns Refinitiv is backing an AI research engine, it will likely integrate into LSEG's data ecosystem and become available to everyone on the platform.\n\nThe product implications: if research becomes AI-generated and cheap, the value shifts to personalisation (what does this mean for my portfolio?) and action (what should I do?). Products that can connect AI research to execution — 'Alfred says sell, here's the button' — will capture more value than those that just display reports.\n\nFor Indian market context: NSE and BSE don't have equivalent data terminal businesses, but the pattern applies. Indian fintech platforms that can generate AI-native research in Hindi and regional languages for retail investors may find a large underserved market.",
+ "bull": "AI research becomes the standard for institutional investors within 3 years. Reflexivity becomes the 'AI analyst' that every fund manager uses alongside their Bloomberg terminal. LSEG integrates Alfred into Refinitiv, giving it instant distribution to 400,000+ financial professionals.",
+ "bear": "Bloomberg builds a comparable AI analyst that's deeply integrated with its terminal, making a standalone product redundant. Financial institutions resist AI-generated research due to liability concerns — who's responsible when Alfred is wrong? LSEG's strategic investment doesn't translate into deep product integration.",
+ "unknowns": [
+  "What's Reflexivity's current ARR and customer count among institutional investors?",
+  "How does LSEG plan to integrate Alfred with Refinitiv's existing research and data products?",
+  "What's the accuracy rate of AI-generated research vs. human analysts on measurable metrics?"
+ ],
+ "watch": [
+  "Whether LSEG announces a Reflexivity integration into Refinitiv Workspace in 2027",
+  "Bloomberg's response — an internal AI analyst or a competing investment/acquisition",
+  "Adoption by Indian asset managers and brokerages as AI research tools mature"
+ ],
+ "deeper": [
+  {
+   "label": "Reflexivity press release",
+   "note": "Series C details and product description",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"
+  }
+ ]
+}

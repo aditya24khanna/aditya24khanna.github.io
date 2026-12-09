@@ -1,0 +1,42 @@
+{
+ "tldr": "Ceres, formerly Opticore, has emerged from stealth with $65M led by Maverick Silicon. The Berkeley startup has built a 256×256 silicon photonic matrix processor that it claims delivers up to 100× better energy efficiency than electronic accelerators for AI inference, potentially reshaping the economics of running AI at scale.",
+ "context": "AI inference costs are becoming the dominant expense for companies running AI products at scale. While training costs get headlines, inference — the cost of actually serving predictions to users — often exceeds training spend within months of launch. Nvidia's GPU dominance means inference pricing is largely set by one company's hardware roadmap.\n\nPhotonic computing uses light instead of electricity to perform matrix multiplications — the core mathematical operation in neural network inference. Light-based processors theoretically offer massive energy savings because photons don't generate heat the way electrons do, and matrix operations can happen at the speed of light.\n\nSeveral startups are pursuing this approach. NeuroPhos raised $110M in January 2026 for exaflop-scale photonic chips. Volantis raised $88M for photonic memory architecture. Celestial AI and Enlightra are also in the space. Ceres differentiates by targeting inference specifically (not training) with a production-ready 256×256 processor.\n\nThe '100× efficiency' claim is unverified by independent benchmarks. Photonic computing has historically struggled with the digital-to-analog conversion overhead and manufacturing yield. The gap between lab performance and production deployment has killed previous photonic computing startups.",
+ "numbers": [
+  {
+   "v": "$65M",
+   "k": "Funding raised from stealth"
+  },
+  {
+   "v": "100×",
+   "k": "Claimed energy efficiency vs. electronic accelerators"
+  },
+  {
+   "v": "256×256",
+   "k": "Photonic matrix processor dimensions"
+  },
+  {
+   "v": "$110M",
+   "k": "NeuroPhos raised in Jan 2026 (competitor)"
+  }
+ ],
+ "whyPM": "If you're running AI inference at scale in a consumer product, your GPU bill is likely your fastest-growing cost line. Photonic processors could fundamentally change inference unit economics — but only if they deliver on efficiency claims at production volumes and with real-world model architectures.\n\nThe practical question for product leaders is timing. Photonic inference is likely 2-3 years from production availability. In the meantime, the right moves are: (1) measure your inference cost per query precisely, (2) evaluate existing optimization techniques (quantization, distillation, model routing), and (3) build your inference stack to be hardware-agnostic so you can adopt new compute when it's ready.\n\nThe energy efficiency angle also matters for sustainability commitments. If your company has carbon reduction targets, photonic inference could be the technology that makes AI-heavy products compatible with those goals.",
+ "bull": "Photonic inference delivers on the efficiency claims and reaches production in 2028-29. Ceres becomes the TSMC of AI inference — the foundry everyone routes through. Energy costs for AI products drop by an order of magnitude, enabling new categories of always-on AI features.",
+ "bear": "The 100× claim doesn't survive independent benchmarking at production scale. Manufacturing yield issues keep costs high. Nvidia's next-gen chips close enough of the efficiency gap to make photonic computing a niche technology. The digital-to-analog conversion overhead eats the theoretical gains.",
+ "unknowns": [
+  "Has any customer validated the 100× efficiency claim on production workloads?",
+  "What's the manufacturing yield and unit cost trajectory?",
+  "Which model architectures (transformers, MoE, diffusion) benefit most from photonic processing?"
+ ],
+ "watch": [
+  "Independent benchmark results from customers or research labs",
+  "Whether Nvidia or AMD announces photonic partnerships or acquisitions",
+  "Ceres's first named customer and production deployment timeline"
+ ],
+ "deeper": [
+  {
+   "label": "Ceres press release",
+   "note": "Full stealth exit announcement with technical details",
+   "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html"
+  }
+ ]
+}
