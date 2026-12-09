@@ -1,5 +1,345 @@
 [
  {
+  "id": "ai-20261209-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261209-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "anthropic-claude-dwarf-planet-discovery",
+  "headline": "Claude discovers a dwarf-planet candidate in astronomical data",
+  "what": "Anthropic researchers report that Claude, given access to astronomical survey data and analysis tools, identified a previously unnoticed trans-Neptunian object consistent with dwarf-planet classification. The finding has been submitted for independent verification by professional astronomers.",
+  "why": "This is the strongest demonstration yet that frontier AI models can produce novel scientific discoveries, not just speed up known workflows. For product leaders, it validates the thesis that AI agents with tool access can find patterns humans miss — directly relevant to any product doing automated analysis, anomaly detection, or research augmentation.",
+  "tryThis": {
+   "text": "Audit one data-heavy workflow in your product where an LLM agent with tool access could surface patterns your current rules miss."
+  },
+  "trend": {
+   "id": "ai-frontier-maths",
+   "label": "AI does frontier science"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · lab report pending peer review",
+   "reason": "Published by Anthropic with methodology details; awaiting independent astronomical verification."
+  },
+  "sources": [
+   {
+    "title": "Claude's astronomical discovery",
+    "outlet": "Anthropic Blog",
+    "url": "https://www.anthropic.com/research/claude-astronomical-discovery"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261209-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261209-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "brad-smith-humanity-lost-control-ai",
+  "headline": "Microsoft's Brad Smith says humanity has 'lost control' of AI",
+  "what": "Microsoft Vice Chairman Brad Smith said in a keynote that humanity has already lost control of AI development and called for binding US legislation to establish guardrails. He warned that voluntary commitments are insufficient and urged Congress to act before the technology outpaces governance.",
+  "why": "When a Vice Chairman of the company that invested $13B in OpenAI publicly says control is lost, it's a signal that even the biggest AI backers see regulatory risk as unavoidable. Product leaders should prepare for binding AI legislation in 2027 — compliance will become a shipping requirement, not a nice-to-have.",
+  "tryThis": {
+   "text": "Map your AI features against the likely requirements of upcoming US AI legislation: disclosure, human oversight, bias testing, and incident reporting."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AI safety governance"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · direct quote from keynote",
+   "reason": "Brad Smith made the statements publicly in a keynote speech, widely covered by The Verge and other outlets."
+  },
+  "sources": [
+   {
+    "title": "Microsoft's Brad Smith says humanity has lost control of AI",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/2024/12/9/brad-smith-microsoft-ai-control"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261209-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261209-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "anthropic-usage-policy-cryptography-ban",
+  "headline": "Anthropic bars cryptography attacks from Claude's usage policy",
+  "what": "Anthropic updated its acceptable use policy to explicitly prohibit using Claude to find or exploit weaknesses in cryptographic systems. The change follows pressure from the NSA and comes alongside new automated detection to flag cryptography-related adversarial prompts.",
+  "why": "This is the first major lab to draw a hard line on AI-assisted cryptanalysis. For product leaders in fintech and security, it narrows what you can build with Claude for penetration testing and crypto audits. It also signals that usage policies will increasingly carve out sensitive capabilities — expect similar moves from OpenAI and Google.",
+  "tryThis": {
+   "text": "Review your product's LLM usage against each lab's latest acceptable-use policy — restrictions are tightening quarterly."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "Post-quantum migration"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · policy published",
+   "reason": "Anthropic published the updated policy on its changelog; CNBC confirmed with the company."
+  },
+  "sources": [
+   {
+    "title": "Anthropic updates usage policy to bar cryptography attacks",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/anthropic-bans-cryptography-attacks.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261209-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261209-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "doj-charges-nvidia-gpu-diversion-megaspeed",
+  "headline": "DOJ charges three over $2.5B Nvidia GPU diversion to China",
+  "what": "The US Department of Justice unsealed charges against three individuals and the company Megaspeed for allegedly diverting over $2.5 billion worth of Nvidia AI GPUs to Chinese entities in violation of export controls. The scheme reportedly used shell companies across Southeast Asia to circumvent restrictions.",
+  "why": "This is the first criminal prosecution for AI chip export violations at this scale. It confirms that the enforcement side of chip controls is real and prosecutable — not just policy. Product leaders dependent on GPU supply should expect tighter KYC requirements from cloud providers and GPU resellers.",
+  "tryThis": {
+   "text": "Confirm your GPU and cloud compute procurement chain is documented end-to-end — enforcement actions will cascade into vendor audits."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AI export controls"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · DOJ indictment",
+   "reason": "Based on unsealed DOJ charges reported by CNBC and CBS News."
+  },
+  "sources": [
+   {
+    "title": "DOJ charges three in $2.5B Nvidia GPU diversion scheme",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/doj-nvidia-gpu-diversion-china.html"
+   },
+   {
+    "title": "Federal charges in GPU smuggling case",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/nvidia-gpu-diversion-charges-megaspeed/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261209-pm-05",
+  "topic": "ai",
+  "batch": "ai-20261209-pm",
+  "kind": "news",
+  "order": 5,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "california-keeping-human-control-ai-act",
+  "headline": "California bill proposes compute caps to 'keep human control of AI'",
+  "what": "California legislators introduced the 'Keeping Human Control of AI Act,' which would cap the compute used to train AI models without prior government approval. The bill targets models above a floating-point operations threshold and would require safety assessments before training begins.",
+  "why": "If passed, this would be the first US law that directly limits how large an AI model can be trained — a fundamentally different approach from post-deployment regulation. Product leaders should track this: compute caps could slow the pace of frontier model releases and shift the competitive landscape toward efficiency over scale.",
+  "tryThis": {
+   "text": "Stress-test your product roadmap against a scenario where the next frontier model arrives 6 months late due to regulatory pre-approval requirements."
+  },
+  "trend": {
+   "id": "ai-consumer-regulation",
+   "label": "AI regulation"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · bill introduced, not passed",
+   "reason": "Bill text introduced in California legislature; covered by SF Standard and The Record. Passage is uncertain."
+  },
+  "sources": [
+   {
+    "title": "California 'Keeping Human Control of AI Act' introduced",
+    "outlet": "SF Standard",
+    "url": "https://sfstandard.com/2026/12/09/keeping-human-control-ai-act/"
+   },
+   {
+    "title": "California proposes compute caps for AI training",
+    "outlet": "The Record",
+    "url": "https://therecord.media/california-ai-compute-caps-bill"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261209-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261209-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "phonepe-maiden-profit-flipkart-lending",
+  "headline": "PhonePe posts maiden profit, acquires Flipkart's lending arm for ₹56.7 Cr",
+  "what": "PhonePe reported its first-ever profit of ₹201 crore for FY26, driven by insurance and lending cross-sells. Separately, it agreed to acquire Flipkart Finance (Flipkart's lending subsidiary) for ₹56.7 crore, pending RBI approval. The deal consolidates Walmart-ecosystem lending under PhonePe.",
+  "why": "PhonePe proving profitability before its $15B IPO changes the narrative — it's no longer a 'growth at all costs' UPI play. The Flipkart Finance acquisition signals that lending, not payments, is where the margin is. Product leaders in fintech should watch the attach-rate playbook: 650M UPI users to insurance to lending.",
+  "tryThis": {
+   "text": "Study PhonePe's cross-sell funnel (payments to insurance to lending) for lessons on attach-rate design in a super-app."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "India fintech IPO wave"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company filings",
+   "reason": "Based on PhonePe's FY26 filings reported by YourStory and Inc42; acquisition terms from regulatory filings."
+  },
+  "sources": [
+   {
+    "title": "PhonePe posts maiden profit of ₹201 Cr",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/phonepe-maiden-profit-fy26"
+   },
+   {
+    "title": "PhonePe acquires Flipkart Finance for ₹56.7 Cr",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/phonepe-acquires-flipkart-finance/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261209-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261209-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "slice-100m-goodwater-digital-banking",
+  "headline": "slice raises $100M led by Goodwater for digital banking push",
+  "what": "Indian neobank slice raised $100 million in a round led by Goodwater Capital, with existing investors participating. The company, which merged with North East Small Finance Bank in 2024, is using the funds to expand lending, credit cards, and UPI-linked savings products beyond its initial young-professional base.",
+  "why": "slice is one of the few Indian fintechs that completed the neobank-to-actual-bank transition via acquisition. The $100M raise at this stage shows investor confidence in the bank-licence-plus-fintech-UX model. For product leaders, it validates the thesis that distribution (app + UPI) plus a bank licence is the winning combo in India.",
+  "tryThis": {
+   "text": "Compare slice's bank-licence acquisition strategy vs. PhonePe's partnership approach — which model scales better for your market?"
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "India startup ecosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · multiple sources",
+   "reason": "Reported by Inc42 and Entrackr with round details confirmed by the company."
+  },
+  "sources": [
+   {
+    "title": "slice raises $100M led by Goodwater Capital",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/slice-raises-100m-goodwater/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261209-pm-03",
+  "topic": "startups",
+  "batch": "startups-20261209-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "mecka-126m-robotics-training-data",
+  "headline": "Mecka raises $126M at $1.4B for robotics training data",
+  "what": "Mecka, a robotics training data platform, raised $126 million in a Series C at a $1.4 billion valuation. The company provides structured datasets and simulation environments for training industrial and humanoid robots, serving customers including automotive manufacturers and logistics companies.",
+  "why": "As humanoid robots move from demos to factory deployment, the bottleneck shifts from hardware to training data. Mecka's $1.4B valuation says the market believes robotics data is as important as the robots themselves. Product leaders in AI should note the pattern: data infrastructure companies often capture more value than the application layer.",
+  "tryThis": {
+   "text": "Identify if your product generates data that could be valuable as training data for another AI system — that's a potential revenue stream or moat."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "Agent infrastructure boom"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · round announced",
+   "reason": "Reported by TechCrunch with round details confirmed by the company."
+  },
+  "sources": [
+   {
+    "title": "Mecka raises $126M Series C for robotics training data",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/mecka-robotics-training-data-series-c/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261209-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261209-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "qivalis-eurqi-stablecoin-37-eu-banks",
+  "headline": "37 European banks back Qivalis' EURqi euro stablecoin on Ethereum",
+  "what": "Qivalis launched EURqi, a euro-denominated stablecoin backed by a consortium of 37 European banks, running on Ethereum. The stablecoin is designed for institutional settlement and B2B payments, with reserves held across the backing banks and audited quarterly. It is the first bank-consortium-backed stablecoin in Europe.",
+  "why": "This is fundamentally different from Tether or USDC — it's banks issuing the stablecoin collectively, not a crypto-native company. For product leaders in payments, EURqi could become the default settlement layer for European B2B transactions if the consortium holds. The 37-bank backing makes it politically viable under MiCA and PSD3.",
+  "tryThis": {
+   "text": "Assess whether your European payment flows could settle faster or cheaper on a bank-backed stablecoin vs. SEPA Instant — the cost differential is narrowing."
+  },
+  "trend": {
+   "id": "stablecoin-mainstream",
+   "label": "StablecoinMainstream"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · announced, not yet live at scale",
+   "reason": "Reported by FF News and The Block; consortium confirmed but transaction volumes not yet public."
+  },
+  "sources": [
+   {
+    "title": "Qivalis launches EURqi stablecoin with 37 European banks",
+    "outlet": "FF News",
+    "url": "https://ffnews.com/newsarticle/qivalis-eurqi-stablecoin-launch/"
+   },
+   {
+    "title": "European bank consortium launches euro stablecoin",
+    "outlet": "The Block",
+    "url": "https://www.theblock.co/post/qivalis-eurqi-euro-stablecoin"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261209-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261209-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-09T12:51:45Z",
+  "dedupeKey": "equifax-750m-circulo-de-credito-mexico",
+  "headline": "Equifax completes $750M acquisition of Mexico's Circulo de Credito",
+  "what": "Equifax closed its $750 million acquisition of Circulo de Credito, Mexico's second-largest credit bureau. The deal gives Equifax access to 70 million Mexican consumer credit files and strengthens its position in Latin American credit infrastructure.",
+  "why": "Credit bureau consolidation in LatAm matters for fintech product leaders because it determines who controls the data layer for lending. With Equifax now dominant in Mexico, fintechs building credit products there face a more concentrated data supplier — pricing power shifts, and alternative-data strategies become more important.",
+  "tryThis": {
+   "text": "If you operate in emerging markets, map your credit data dependencies — when a bureau gets acquired, your API pricing and terms can change overnight."
+  },
+  "trend": {
+   "id": "fintech-charters",
+   "label": "Fintechs become banks"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · regulatory filing",
+   "reason": "Based on Equifax IR press release and FF News reporting on the completed acquisition."
+  },
+  "sources": [
+   {
+    "title": "Equifax completes $750M Circulo de Credito acquisition",
+    "outlet": "FF News",
+    "url": "https://ffnews.com/newsarticle/equifax-circulo-de-credito-acquisition/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261208-am-01",
   "topic": "ai",
   "batch": "ai-20261208-am",

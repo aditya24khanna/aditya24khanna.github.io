@@ -1,0 +1,27 @@
+{
+ "tldr": "37 European banks launched EURqi, the first bank-consortium-backed euro stablecoin on Ethereum, designed for institutional settlement and B2B payments under MiCA compliance.",
+ "context": "Qivalis, a European fintech infrastructure company, coordinated 37 banks to issue EURqi — a euro-denominated stablecoin running on the Ethereum blockchain. Unlike USDC (issued by Circle) or USDT (issued by Tether), EURqi's reserves are distributed across the backing banks and subject to quarterly audits.\n\nThe stablecoin is designed primarily for institutional and B2B settlement, not retail. Target use cases include cross-border trade finance, supply chain payments, and intercompany settlement within multinational corporations.\n\nThe timing aligns with MiCA (Markets in Crypto-Assets Regulation) enforcement in Europe, which requires stablecoin issuers to maintain adequate reserves and comply with prudential standards. A bank-consortium-backed stablecoin has a natural compliance advantage over crypto-native issuers.\n\nEurope has been a laggard in stablecoin adoption compared to the US and Asia. EURqi's bank backing may change this by addressing the trust deficit that has kept European institutions away from blockchain-based settlement.\n\nThe competitive landscape includes ECB's digital euro project (which is at least two years from launch), Societe Generale's EUR CoinVertible, and various national central bank digital currency pilots. EURqi is positioned between private stablecoins and CBDCs — bank-issued but blockchain-native.",
+ "numbers": [
+  {"v": "37", "k": "European banks in the consortium"},
+  {"v": "EUR", "k": "Denomination"},
+  {"v": "Ethereum", "k": "Blockchain"},
+  {"v": "Quarterly", "k": "Reserve audit frequency"}
+ ],
+ "whyPM": "Bank-backed stablecoins sit at the intersection of two trends: banks moving onto blockchain rails, and stablecoins becoming compliant enough for institutional use. For payment product leaders, the question is whether EURqi becomes the default euro settlement layer for B2B — if it does, your payment infrastructure needs to support it.\n\nThe 37-bank consortium is both a strength (credibility, distribution) and a weakness (governance complexity, slow decision-making). Product leaders should watch whether the consortium can iterate fast enough to compete with more agile issuers.\n\nFor insurance and lending products with European exposure, stablecoin settlement could reduce cross-border payment costs by 60-80% compared to SWIFT. The product opportunity is in building settlement flows that use EURqi for the actual money movement while abstracting the crypto complexity from the end user.",
+ "bull": "EURqi becomes the euro's USDC equivalent — the default stablecoin for European institutional settlement, processing 100B+ EUR annually within three years.",
+ "bear": "The 37-bank consortium can't agree on governance, the ECB's digital euro launches faster than expected and renders EURqi redundant, or MiCA compliance costs make the stablecoin uneconomical.",
+ "unknowns": [
+  "What are the transaction fees and settlement times compared to SEPA Instant?",
+  "How will the consortium handle governance disputes among 37 banks?",
+  "Will ECB view EURqi as a complement or competitor to the digital euro?"
+ ],
+ "watch": [
+  "EURqi transaction volumes in the first quarter",
+  "Additional banks joining or leaving the consortium",
+  "ECB's public response to bank-issued stablecoins under MiCA"
+ ],
+ "deeper": [
+  {"label": "FF News", "note": "Launch details", "url": "https://ffnews.com/newsarticle/qivalis-eurqi-stablecoin-launch/"},
+  {"label": "The Block", "note": "Analysis of the bank consortium model", "url": "https://www.theblock.co/post/qivalis-eurqi-euro-stablecoin"}
+ ]
+}

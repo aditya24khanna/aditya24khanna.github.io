@@ -1,0 +1,25 @@
+{
+ "tldr": "Anthropic updated its acceptable use policy to explicitly ban using Claude for cryptanalysis or exploiting cryptographic weaknesses, the first major lab to draw this line.",
+ "context": "The policy change follows weeks of pressure from the NSA, which earlier asked both OpenAI and Anthropic to pause AI-powered cryptography research. Anthropic's response goes further than a pause — it's a permanent prohibition in the usage policy.\n\nThe new policy specifically bars using Claude to 'identify, exploit, or develop attacks against cryptographic systems, protocols, or implementations.' It also adds automated detection to flag adversarial prompts related to cryptanalysis.\n\nThis sits in a broader context of AI labs tightening usage policies as models become more capable. What was once theoretical — an AI finding a zero-day in a crypto protocol — is now plausible enough to warrant preventive action.\n\nThe move creates an interesting asymmetry: defensive security teams that use Claude for crypto auditing may now need to switch to other tools, while the actual threat actors weren't using official APIs anyway. Critics argue this is security theatre that hurts defenders more than attackers.\n\nThe policy applies to all Claude products including the API, meaning enterprise customers doing legitimate security research will need explicit exceptions or alternative tools.",
+ "numbers": [
+  {"v": "1st", "k": "Major lab to ban crypto attacks in usage policy"},
+  {"v": "All", "k": "Claude products affected (consumer + API)"},
+  {"v": "Automated", "k": "Detection for crypto-related adversarial prompts"}
+ ],
+ "whyPM": "If your product uses Claude for anything adjacent to security analysis — penetration testing, compliance checking, code review for crypto implementations — verify you're not running afoul of the new policy. The boundary between 'finding vulnerabilities to fix them' and 'exploiting weaknesses' is exactly where your security team operates.\n\nMore broadly, this signals that AI usage policies are becoming a material product constraint. The capabilities you can access today may be restricted tomorrow. Product leaders should build abstraction layers that let them switch between model providers when usage policies shift.\n\nFor fintech specifically, any AI-assisted security testing of payment systems, encryption, or tokenisation needs to be re-evaluated against each provider's current policy.",
+ "bull": "Responsible capability restriction prevents a catastrophic crypto incident and builds trust with enterprise customers in regulated industries.",
+ "bear": "The restriction is unenforceable against bad actors, hurts legitimate security researchers, and sets a precedent for capability-stripping that reduces model utility over time.",
+ "unknowns": [
+  "Will OpenAI and Google follow with similar policy changes?",
+  "How will Anthropic handle enterprise customers with legitimate crypto security use cases?",
+  "What's the false positive rate on the automated detection — will it block benign cryptography questions?"
+ ],
+ "watch": [
+  "Whether other labs adopt similar cryptography restrictions",
+  "Enterprise customer pushback and exception policies",
+  "Any shift in actual AI-assisted crypto attacks (or lack thereof)"
+ ],
+ "deeper": [
+  {"label": "CNBC report", "note": "Coverage of the policy update", "url": "https://www.cnbc.com/2026/12/09/anthropic-bans-cryptography-attacks.html"}
+ ]
+}

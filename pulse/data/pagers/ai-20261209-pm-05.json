@@ -1,0 +1,26 @@
+{
+ "tldr": "California introduced the 'Keeping Human Control of AI Act,' which would require government approval before training AI models above a compute threshold — the first US bill targeting pre-training regulation.",
+ "context": "The bill, introduced by California state legislators, proposes a floating-point operations (FLOP) threshold above which AI model training requires prior government safety assessment and approval. The specific threshold would be set by a new state agency and adjusted annually.\n\nThis represents a fundamentally different regulatory approach from post-deployment rules (like the EU AI Act's risk categories) or voluntary safety commitments. By targeting the training stage, it would affect AI development before a model exists, not after it's deployed.\n\nCalifornia has been the most active US state on AI legislation, having passed disclosure requirements and chatbot identification laws in earlier sessions. This bill goes significantly further, potentially affecting every major AI lab headquartered in the state (OpenAI, Anthropic, Google, Meta).\n\nCritics argue that compute thresholds are a poor proxy for model capability, that the bill would push AI development to other states or countries, and that prior-approval requirements would slow innovation. Supporters counter that some form of pre-deployment oversight is necessary as models approach potentially dangerous capabilities.\n\nThe bill is at the introduction stage and faces a long legislative path. Similar bills in 2024 and 2025 were vetoed by Governor Newsom, though the political landscape has shifted with increased AI safety concerns.",
+ "numbers": [
+  {"v": "1st", "k": "US bill targeting pre-training compute caps"},
+  {"v": "CA", "k": "State (home to most major AI labs)"},
+  {"v": "Annual", "k": "Planned threshold adjustment frequency"}
+ ],
+ "whyPM": "Even if this bill doesn't pass, it signals where regulation is heading. Product leaders should model a world where frontier model releases slow down — not because of technical limits but because of regulatory pre-approval. That changes your roadmap: you'd lean harder on existing models, fine-tuning, and open-weight alternatives rather than waiting for the next GPT.\n\nThe efficiency-over-scale thesis gets a regulatory tailwind: if training bigger models requires government approval, the market rewards teams that extract more from smaller models. This benefits product teams that invest in prompt engineering, RAG, and application-layer intelligence.\n\nFor California-based companies (which is most of the AI industry), the compliance implications are direct — even tracking this bill and preparing for public comment periods is a resource commitment.",
+ "bull": "Pre-training oversight prevents a catastrophic AI accident and creates a licensing regime that benefits established, well-resourced labs with compliance infrastructure.",
+ "bear": "Compute caps prove unenforceable across jurisdictions, push AI training offshore, and create a regulatory bottleneck that slows US AI development without improving safety.",
+ "unknowns": [
+  "Will Governor Newsom sign this bill if it passes, given his veto of SB 1047?",
+  "How will the FLOP threshold be calibrated — will it catch current frontier models or only future ones?",
+  "Will other states introduce similar legislation?"
+ ],
+ "watch": [
+  "California legislature committee hearings and votes",
+  "AI lab lobbying positions on the bill",
+  "Whether the bill is amended to address prior veto concerns"
+ ],
+ "deeper": [
+  {"label": "SF Standard", "note": "Bill details and sponsor interviews", "url": "https://sfstandard.com/2026/12/09/keeping-human-control-ai-act/"},
+  {"label": "The Record", "note": "Analysis of compute cap approach", "url": "https://therecord.media/california-ai-compute-caps-bill"}
+ ]
+}
