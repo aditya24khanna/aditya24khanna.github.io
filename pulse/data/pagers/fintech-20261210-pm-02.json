@@ -1,0 +1,36 @@
+{
+ "tldr": "RBI Deputy Governor Swaminathan J called for new bank supervision rules as AI agents move from recommending to acting. He wants banks to define agent permissions, set transaction limits, and give customers control — including the ability to withdraw agent access.",
+ "context": "RBI Deputy Governor Swaminathan J made remarks at an industry event calling for a new supervision framework for agentic banking. His core argument: when AI moves from advising (suggesting a transaction) to acting (executing it), the existing supervisory framework — built for human decision-making — needs to change.\n\nHe outlined four specific demands for banks deploying AI agents: define what agents are authorised to do, set hard transaction limits, provide customers with real-time monitoring of agent actions, and give customers the ability to restrict or withdraw agent permissions at any time.\n\nHe also flagged systemic risk: if many banks rely on the same underlying AI foundation models, a single model failure or misalignment could cascade across the banking system. This echoes the Bank of England's earlier concerns about cloud concentration risk, but applied specifically to AI models.\n\nThe remarks come weeks after the RBI hiked rates to 6% and issued seven new directions on KYC, digital payments and money mule accounts. The central bank is clearly moving toward comprehensive AI governance in banking, and these remarks are likely a preview of formal guidance or a circular in 2027.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "Requirements outlined by Dep. Governor"
+  },
+  {
+   "v": "6%",
+   "k": "RBI repo rate after Dec hike"
+  }
+ ],
+ "whyPM": "This is a preview of regulation, not regulation itself — but for product leaders in Indian fintech, it's the clearest signal yet of what's coming. The RBI Deputy Governor effectively outlined a spec for agentic banking controls: permission definitions, transaction limits, customer monitoring dashboards and kill switches.\n\nIf you're building any AI agent feature for a regulated financial product in India, these four requirements should go straight into your product spec. The circular will likely arrive in H1 2027, and retrofitting permissions and limits is much harder than building them in.\n\nThe systemic risk comment about model concentration is also worth flagging to your risk team: if your bank or NBFC partner uses the same foundation model as everyone else, you may need to demonstrate model diversity as part of your risk management.",
+ "bull": "RBI issues clear, proportionate guidance that gives fintechs a framework to build within, accelerating responsible AI agent adoption in Indian banking.",
+ "bear": "Guidance is overly prescriptive, creates compliance barriers that slow innovation, and India falls behind markets with lighter-touch regulation.",
+ "unknowns": [
+  "Timeline for formal RBI circular or guidance on agentic banking",
+  "Whether the guidance will apply to NBFCs and fintechs, not just scheduled banks",
+  "How 'model concentration risk' would be measured and supervised",
+  "Whether customer agent permissions will be mandated or recommended"
+ ],
+ "watch": [
+  "RBI circulars in Q1 2027 on AI governance in banking",
+  "IRDAI parallel guidance on AI agents in insurance",
+  "How SBI, HDFC Bank and ICICI respond with internal agent policies",
+  "Global regulatory coordination — FCA, MAS, CFPB positions on agentic finance"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: RBI on agentic banking",
+   "note": "Coverage of the Deputy Governor's remarks and implications",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+  }
+ ]
+}

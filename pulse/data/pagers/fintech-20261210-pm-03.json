@@ -1,0 +1,36 @@
+{
+ "tldr": "Fiserv launched real-time Pay by Bank for Walmart shoppers via its NOW Network, upgrading from the slower ACH-based system. The model lets banks earn revenue on A2A payments, addressing the key commercial barrier to account-to-account payments at US retail scale.",
+ "context": "Walmart has offered Pay by Bank as a checkout option since 2024, but it originally ran over ACH — meaning payments took 1-3 business days to settle. The Fiserv NOW Network upgrade brings real-time settlement, making the experience comparable to card payments from the shopper's perspective.\n\nThe key innovation is on the commercial side: Fiserv's model lets banks earn revenue on these account-to-account payments. This addresses the fundamental objection banks have had to A2A payments — that they cannibalise card interchange revenue without offering a replacement income stream. If banks can earn from A2A, they're incentivised to support it rather than block it.\n\nThis launch comes in the context of a broader A2A payments push in the US. FedNow has been live since July 2023 but adoption has been slow. India's UPI and Brazil's Pix have shown that real-time A2A can work at massive scale, but the US has lacked both the regulatory push and the commercial incentive. Fiserv's bank-revenue model could be the missing piece.\n\nWalmart is the ideal test case: it has the volume to prove A2A economics at scale, the merchant power to push adoption, and a customer base that skews toward value-conscious shoppers who might prefer avoiding card fees.",
+ "numbers": [
+  {
+   "v": "2024",
+   "k": "Walmart Pay by Bank launch (ACH)"
+  },
+  {
+   "v": "Real-time",
+   "k": "Settlement speed (upgraded from ACH)"
+  }
+ ],
+ "whyPM": "Real-time A2A payments at the world's largest retailer is a proof point that matters for every fintech PM working on payments. If Walmart's math works — lower merchant fees than cards, real-time settlement, and bank revenue on the A2A flow — it removes the two biggest objections to open banking payments in the US.\n\nFor Indian fintech PMs, this is also relevant context: the US is finally catching up to UPI-style real-time payments, but through a bank-revenue model rather than the near-zero-cost model India uses. Watch how US merchants and banks respond to understand whether the Indian free-UPI model or the US bank-revenue model becomes the global template.",
+ "bull": "Walmart's Pay by Bank drives 5-10% checkout adoption within a year, other major retailers follow, and A2A payments gain meaningful card-displacement momentum in the US.",
+ "bear": "Consumer adoption is negligible — card rewards and habit prove too strong, banks don't earn enough from the NOW Network to actively promote A2A, and the initiative stalls.",
+ "unknowns": [
+  "What revenue banks earn per A2A transaction through NOW Network",
+  "Consumer adoption rates for Pay by Bank at Walmart",
+  "Whether other major retailers are in talks with Fiserv for similar launches",
+  "How card networks (Visa, Mastercard) will respond competitively"
+ ],
+ "watch": [
+  "Walmart Pay by Bank adoption metrics (if disclosed)",
+  "Other retailers launching real-time Pay by Bank",
+  "FedNow instant payment volume trends",
+  "Visa and Mastercard's A2A payment counter-strategies"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: Fiserv Pay by Bank",
+   "note": "Analysis of the launch and commercial model",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+  }
+ ]
+}

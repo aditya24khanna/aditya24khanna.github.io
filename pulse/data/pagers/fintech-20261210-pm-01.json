@@ -1,0 +1,40 @@
+{
+ "tldr": "JPMorgan is blocking outside AI agents from accessing customer accounts but is in talks with AI companies for direct card-payment integrations with per-transaction approval. It already works with OpenAI. Other large US banks are updating terms to push AI-agent losses onto customers.",
+ "context": "JPMorgan Chase began blocking external AI agents from accessing customer bank accounts with login credentials less than two months ago. The bank's concern: AI agents using customer credentials to access accounts creates uncontrolled risk — the bank can't distinguish between a human customer and an AI agent, and existing fraud detection wasn't built for autonomous agents.\n\nBut rather than simply blocking agent access, JPMorgan is now in talks with several AI companies about direct integrations where agents can make purchases using Chase cards, with the customer approving each transaction. It already has such an arrangement with OpenAI.\n\nMeanwhile, other large US banks are taking a different approach. Wells Fargo, Citi and Bank of America have updated their customer terms or issued warnings that place losses from AI agent actions on the customer. California consumer authorities are examining whether these terms override existing consumer protections under Regulation E, which generally caps customer liability for unauthorised transfers at $500.\n\nThe split approach — JPMorgan building controlled rails vs. competitors disclaiming liability — will likely converge toward the JPMorgan model, as regulators and consumers push back on blanket liability disclaimers.",
+ "numbers": [
+  {
+   "v": "<2 months",
+   "k": "Since JPMorgan started blocking AI agents"
+  },
+  {
+   "v": "$500",
+   "k": "Reg E liability cap for unauthorised transfers"
+  },
+  {
+   "v": "4",
+   "k": "Major US banks updating agent terms"
+  }
+ ],
+ "whyPM": "JPMorgan's approach is likely to become the industry standard for agentic payments: bank-controlled rails with per-transaction customer approval. For fintech product leaders, this means three things.\n\nFirst, screen-scraping and credential-sharing for AI agents is dead in US banking. Build for API-based integrations.\n\nSecond, the per-transaction approval model (customer confirms each agent purchase) is the floor, not the ceiling. You'll need to design agent-payment UX that makes approval fast and low-friction while still giving customers control.\n\nThird, the liability question is unresolved. If your product enables AI agents to make financial transactions, you need a clear position on who bears the loss when an agent makes a mistake or is manipulated. Don't wait for regulators to decide for you.",
+ "bull": "Bank-mediated agentic payments become a standard protocol, with clear liability frameworks and low-friction approval flows. Agent commerce scales safely inside banking rails.",
+ "bear": "Liability uncertainty chills agent commerce, banks over-restrict agent access to avoid risk, and the US falls behind Asia in agentic payments adoption.",
+ "unknowns": [
+  "Details of JPMorgan-OpenAI integration: approval flow, spending limits, merchant restrictions",
+  "Whether California consumer authorities will challenge the Wells Fargo/Citi/BofA liability terms",
+  "How Regulation E applies to customer-authorised AI agents vs. unauthorised access",
+  "Timeline for a cross-industry agentic payments standard"
+ ],
+ "watch": [
+  "CFPB or state AG actions on bank AI-agent liability terms",
+  "JPMorgan's expanded AI company partnerships",
+  "India's RBI response (see: RBI Deputy Governor's separate call for agentic banking rules)",
+  "Agent-payment volumes at banks that have opened integrations"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: JPMorgan and AI agents",
+   "note": "Full analysis of the blocking-then-partnering strategy",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+  }
+ ]
+}

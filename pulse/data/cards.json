@@ -1,5 +1,308 @@
 [
  {
+  "id": "ai-20261210-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261210-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "google-gemini-agent-ga-coworker-minis-workspace-dec-2026",
+  "headline": "Google ships Gemini agent globally — coworker 'minis' get their own email and calendar",
+  "what": "Google made the Gemini agent generally available to all Gemini Enterprise organisations, two months after its private preview at Gemini at Work. New 'minis' are persistent coworker agents that get their own Workspace account with email, calendar and Drive, and can be assigned tasks via Chat. Admins can also select Anthropic Claude models within Google's governance boundary.",
+  "why": "AI agents are being managed like new hires — identities, permissions, spending limits and audit trails. For product leaders, this is the template: if your product uses agents that act on behalf of users, expect enterprises to demand the same identity and governance layer Google just shipped.",
+  "tryThis": {
+   "text": "Sketch the identity, permission and audit model your product would need if an AI agent acted on behalf of a customer inside your system."
+  },
+  "trend": {
+   "id": "agentic-enterprise",
+   "label": "Agentic enterprise"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · shipped product",
+   "reason": "Google announced GA and multiple outlets confirmed availability rolling out over 10 days."
+  },
+  "sources": [
+   {
+    "title": "Google Cloud unveils persistent Gemini agents",
+    "outlet": "VentureBeat",
+    "url": "https://venturebeat.com/ai/google-cloud-unveils-persistent-gemini-agents-for-long-running-tasks-and-they-get-their-own-gmail-calendar-and-drive-storage"
+   },
+   {
+    "title": "Google introduces Gemini agent as AI coworker",
+    "outlet": "Digit",
+    "url": "https://www.digit.in/news/general/google-introduces-gemini-agent-that-can-serve-as-your-ai-coworker-here-is-what-it-can-do.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261210-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261210-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "nvidia-10q-filed-11-risks-1-dollar-ceo-118b-neocloud-dec-2026",
+  "headline": "NVIDIA's delayed 10-Q lands: 11 risk factors, $1 CEO salary, $118B in neocloud commitments",
+  "what": "NVIDIA filed its overdue 10-Q on Dec 9, disclosing 11 risk factors (up from 3), a material weakness in internal controls and no restatements. Jensen Huang's salary is $1 through fiscal 2028 after a brief resignation and reinstatement. The filing reveals $11B in new post-quarter investments, $2.4B of H200 China revenue, a $400M inventory charge and $118B in neocloud commitments.",
+  "why": "The filing quantifies two risks product leaders should track: China exposure ($2.4B in H200 revenue at risk from tightening export controls) and AI infrastructure lock-in ($118B in neocloud commitments that could become stranded if the AI capex cycle turns). The governance crisis also shows that even a $3T company can stumble on internal controls.",
+  "tryThis": {
+   "text": "Review your cloud and compute commitments: how much is committed vs. on-demand, and what's your exit cost if usage projections miss?"
+  },
+  "trend": {
+   "id": "ai-governance-risk",
+   "label": "AI governance risk"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEC filing",
+   "reason": "Filed with the SEC on Dec 9; numbers come directly from the 10-Q."
+  },
+  "sources": [
+   {
+    "title": "NVIDIA files delayed 10-Q with material weakness",
+    "outlet": "TechCrunch",
+    "url": "https://news.ycombinator.com/item?id=50768617"
+   },
+   {
+    "title": "NVIDIA delays 10-Q over control weaknesses",
+    "outlet": "Unite.AI",
+    "url": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261210-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261210-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "anthropic-pretraining-misalignment-data-filtering-alignment-dec-2026",
+  "headline": "Anthropic traces spontaneous misalignment to pretraining data, shows filtering cuts it by 60%",
+  "what": "Anthropic's Alignment Science team published research showing that pretraining data drives 'spontaneous misalignment' in research models. A broad filter removing about 3% of training tokens cut misalignment rates from 1–2% to 0.3–0.9%, with coding benchmarks roughly unchanged. Some backdoor behaviours traced to published safety research datasets. Anthropic has formed a dedicated pretraining alignment team.",
+  "why": "This shifts the alignment conversation from post-training fixes to data curation. For product leaders using foundation models, the implication is clear: the safety of the model you deploy depends partly on what it was trained on, and you can't audit that. It strengthens the case for model providers to publish data provenance and filtering methodology.",
+  "tryThis": {
+   "text": "Ask your model provider what data filtering they apply for safety — if they can't answer, that's a risk factor for your compliance documentation."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AI safety governance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · lab research",
+   "reason": "Published on Anthropic's Alignment Science blog with methodology; not yet peer-reviewed."
+  },
+  "sources": [
+   {
+    "title": "Pretraining misalignment research",
+    "outlet": "Anthropic Alignment Science",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261210-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261210-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "openai-codex-security-nemesiis-dotnet-rce-coordinated-disclosure-dec-2026",
+  "headline": "OpenAI turns Codex into a coordinated vulnerability response tool, starting with a .NET RCE",
+  "what": "OpenAI published a disclosure playbook for AI-found vulnerabilities. The first case: a chained .NET flaw codenamed 'NemesIIS,' found by Searchlight Cyber using Codex and the Daybreak model, enabling unauthenticated remote code execution in Exchange Server. OpenAI reported it to Microsoft and CISA and built interim mitigations with Codex before the patch. Daybreak access is expanding to trusted researchers and critical infrastructure agencies.",
+  "why": "AI-found vulnerabilities are now a reality, and the race is between defenders using AI to find and fix bugs faster and attackers doing the same. For product leaders, the takeaway is that your vulnerability response playbook needs an AI-speed lane — the window between discovery and exploitation is shrinking.",
+  "tryThis": {
+   "text": "Add an AI-assisted triage step to your vulnerability response process — even a simple LLM pass over CVE descriptions can prioritise faster than manual review."
+  },
+  "trend": {
+   "id": "ai-agent-threats",
+   "label": "AI agent threats"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · vendor disclosure",
+   "reason": "Published on OpenAI's Security Blog; Microsoft and CISA notified; patch timeline not yet public."
+  },
+  "sources": [
+   {
+    "title": "Codex Security now in research preview",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/index/codex-security-now-in-research-preview/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261210-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261210-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "fibe-social-worth-ipo-opens-dec-10-1418cr-6800cr-valuation-2026",
+  "headline": "Fibe's ₹1,418 Cr IPO opens today — digital lender eyes ₹6,800 Cr valuation",
+  "what": "Lending tech startup Fibe (parent Social Worth Technologies) opened its IPO on Dec 10, with a price band of ₹170–179 per share. The issue comprises a ₹750 Cr fresh issue and an OFS of 3.73 Cr shares. Anchor investors including BlackRock, Steadview, HDFC Life and WhiteOak Capital have already committed ₹424 Cr. Fibe posted ₹257.5 Cr PAT in FY26 (up 126%) on ₹1,584 Cr revenue.",
+  "why": "Fibe is a rare profitable fintech IPO at a reasonable valuation (~26x FY26 PAT). With AUM crossing ₹10,800 Cr and TPG, Norwest and IFC on the cap table, it tests whether public markets will reward digital lending profitability — a signal for every fintech founder watching PhonePe and Razorpay's IPO timelines.",
+  "tryThis": {
+   "text": "Compare Fibe's unit economics (AUM growth vs. PAT margin) against your own lending product's trajectory — the public-market benchmark is now live."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "India fintech IPO wave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · IPO opened",
+   "reason": "SEBI-approved IPO with published RHP; anchor allotment confirmed by Inc42 and multiple outlets."
+  },
+  "sources": [
+   {
+    "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%E2%82%B9424-cr-from-anchor-investors/"
+   },
+   {
+    "title": "Fibe parent joins December IPO rush",
+    "outlet": "Free Press Journal",
+    "url": "https://freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261210-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261210-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "oolka-45m-series-b-bessemer-ai-fintech-dec-2026",
+  "headline": "Oolka raises $45M Series B from Bessemer for AI-powered personal finance",
+  "what": "Fintech startup Oolka raised a $45M Series B led by Bessemer Venture Partners, with Prosus Ventures joining as a new investor alongside existing backers Accel, Lightspeed and Z47. The company uses an AI agent for credit assessment and personal finance. Funds will go towards improving the AI agent, expanding across India, and building partnerships with banks and NBFCs.",
+  "why": "The round signals continued VC appetite for AI-native fintech in India, particularly at the intersection of LLMs and credit. Bessemer leading suggests the thesis that AI agents can underwrite better than traditional scorecards is gaining institutional backing.",
+  "tryThis": {
+   "text": "Evaluate whether an AI agent layer on top of your credit or advisory product could improve conversion — Oolka's model suggests the market is moving this way."
+  },
+  "trend": {
+   "id": "ai-fintech-convergence",
+   "label": "AI fintech convergence"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · reported by YourStory",
+   "reason": "Reported by YourStory with investor names confirmed; no company press release found independently."
+  },
+  "sources": [
+   {
+    "title": "Oolka raises $45M Series B led by Bessemer",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261210-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261210-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "jpmorgan-blocks-ai-agents-opens-agentic-payments-integrations-dec-2026",
+  "headline": "JPMorgan blocks rogue AI agents from accounts, opens the door to controlled agentic payments",
+  "what": "JPMorgan began blocking outside AI agents from accessing customer accounts with login credentials less than two months ago. It is now in talks with several AI companies on direct integrations so agents can buy with Chase cards, and already works with OpenAI where customers approve each purchase. Meanwhile, Wells Fargo, Citi and BofA have updated customer terms to push AI-agent losses onto customers.",
+  "why": "The largest US bank is drawing the line: AI agents can touch money, but only through bank-controlled rails with per-transaction approval. For fintech product leaders, this means agent-commerce integrations will be bank-mediated, not screen-scraped. Build for explicit authorisation flows, not ambient access.",
+  "tryThis": {
+   "text": "Design your agent-payment flow assuming per-transaction bank approval — the JPMorgan model is likely to become the standard."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "Agentic payments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · press reports",
+   "reason": "Reported by Behind Fintech citing bank disclosures and OpenAI partnership details."
+  },
+  "sources": [
+   {
+    "title": "Behind Fintech Daily — 09 December 2026",
+    "outlet": "Behind Fintech",
+    "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261210-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261210-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "rbi-deputy-governor-agentic-banking-supervision-rules-dec-2026",
+  "headline": "RBI Deputy Governor calls for new supervision framework for agentic banking",
+  "what": "RBI Deputy Governor Swaminathan J called for changes to bank supervision as AI moves from recommending to acting. He wants banks to define what agents may do, set transaction limits, and let customers monitor, restrict or withdraw agent permissions. He also flagged systemic risk if many banks rely on the same AI foundation models.",
+  "why": "India's central bank is signalling that agentic AI in banking will be regulated at the delegation layer — what can the agent do, how much can it spend, and can the customer pull the plug. For product leaders in Indian fintech, this is an early-warning signal to build permission and limit controls into any AI agent feature before the circular arrives.",
+  "tryThis": {
+   "text": "Build a 'what can the agent do' permission dashboard into your roadmap — RBI is likely to mandate customer-visible agent controls."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "Agentic payments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · public speech",
+   "reason": "RBI Deputy Governor's remarks reported by Behind Fintech; public speech at an industry event."
+  },
+  "sources": [
+   {
+    "title": "Behind Fintech Daily — 09 December 2026",
+    "outlet": "Behind Fintech",
+    "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261210-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20261210-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-10T12:45:00Z",
+  "dedupeKey": "fiserv-real-time-pay-by-bank-walmart-now-network-dec-2026",
+  "headline": "Fiserv launches real-time Pay by Bank for Walmart via NOW Network",
+  "what": "Walmart shoppers can now pay directly from their bank account in real time using Fiserv's NOW Network, upgrading from the slower ACH-based Pay by Bank that Walmart has offered since 2024. The integration lets banks earn revenue on these payments, addressing a key commercial barrier to account-to-account payments in the US.",
+  "why": "Real-time A2A payments at Walmart are a proof point that Pay by Bank can work at mass-retail scale in the US. If banks can earn interchange-like revenue from A2A, the economic objection to open banking payments weakens. For fintech PMs, this is the signal to accelerate Pay by Bank integrations — the largest US retailer just validated the model.",
+  "tryThis": {
+   "text": "Model the unit economics of A2A vs. card payments for your top merchant segment — if Walmart's math works, your merchants may ask next."
+  },
+  "trend": {
+   "id": "a2a-payments-growth",
+   "label": "A2A payments growth"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company launch",
+   "reason": "Reported by Behind Fintech citing Fiserv and Walmart; Walmart Pay by Bank is a known existing feature now upgraded."
+  },
+  "sources": [
+   {
+    "title": "Behind Fintech Daily — 09 December 2026",
+    "outlet": "Behind Fintech",
+    "url": "https://behindfintech.substack.com/p/behind-fintech-daily-09-december"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261209-pm-01",
   "topic": "ai",
   "batch": "ai-20261209-pm",

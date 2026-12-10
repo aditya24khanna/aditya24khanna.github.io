@@ -1,0 +1,40 @@
+{
+ "tldr": "OpenAI published a playbook for coordinating AI-found vulnerabilities, demonstrated with a chained .NET flaw (NemesIIS) enabling unauthenticated remote code execution in Exchange Server. Daybreak model access is expanding to trusted researchers and critical infrastructure agencies.",
+ "context": "OpenAI's Security Blog published a post on December 8 describing how it handled a vulnerability discovered by its Codex tool in collaboration with Searchlight Cyber researcher Adam Kues. The flaw, codenamed NemesIIS, is a chained .NET vulnerability that enables unauthenticated remote code execution in Microsoft Exchange Server. SharePoint is also affected but requires an account with content-edit rights.\n\nThe disclosure playbook involves three steps: AI-assisted discovery using Codex and the Daybreak security model, coordinated reporting to the vendor (Microsoft) and national agencies (CISA), and AI-assisted interim mitigation while the vendor develops a patch.\n\nThis follows an earlier precedent from October when Wiz and Cloudflare used AI to find and report vulnerabilities. OpenAI is positioning Codex as not just a coding tool but a security tool, and the Daybreak model as a specialised capability for vulnerability research.\n\nOpenAI proposes a new metric: time from AI discovery to fix deployed on end systems. The post also explicitly warns that attackers have the same AI-assisted discovery capability, making speed of response critical.\n\nDaybreak access is expanding beyond OpenAI to trusted security researchers, vendors and critical infrastructure agencies, suggesting that AI-powered vulnerability hunting will become distributed rather than centralised.",
+ "numbers": [
+  {
+   "v": "RCE",
+   "k": "Severity: remote code execution"
+  },
+  {
+   "v": "Exchange",
+   "k": "Primary target: Microsoft Exchange Server"
+  },
+  {
+   "v": "3",
+   "k": "Steps in the disclosure playbook"
+  }
+ ],
+ "whyPM": "AI-found vulnerabilities compress the timeline between discovery and exploitation. For product leaders, the practical impact is twofold.\n\nFirst, your security response team needs to be faster. If an AI can find a critical vulnerability in your product, attackers can too. The window between discovery and patch deployment is now measured in hours, not weeks. Build AI-assisted triage into your vulnerability response process.\n\nSecond, if you're building security features or working with regulated infrastructure, OpenAI's Daybreak model expansion means more AI-powered security tools are coming. This could be a partnership opportunity (access Daybreak for your security team) or a competitive threat (your customers expect AI-speed security response).",
+ "bull": "Coordinated AI-vulnerability disclosure becomes industry standard, dramatically reducing the time-to-fix for critical vulnerabilities and making software ecosystems measurably safer.",
+ "bear": "Attackers adopt the same AI tools faster than defenders, the disclosure playbook creates a false sense of security, and the .NET flaw is exploited in the wild before Microsoft patches it.",
+ "unknowns": [
+  "Microsoft's patch timeline for NemesIIS",
+  "Whether the vulnerability has been exploited in the wild",
+  "Daybreak model's false positive rate on vulnerability discovery",
+  "How the disclosure playbook handles zero-day situations where the vendor is slow to respond"
+ ],
+ "watch": [
+  "Microsoft's patch release for the NemesIIS flaw",
+  "Daybreak model access expansion timeline",
+  "Other AI-discovered vulnerabilities following this playbook",
+  "CISA's response and any new guidance on AI-assisted vulnerability research"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI Codex Security preview",
+   "note": "Full disclosure playbook and NemesIIS details",
+   "url": "https://openai.com/index/codex-security-now-in-research-preview/"
+  }
+ ]
+}

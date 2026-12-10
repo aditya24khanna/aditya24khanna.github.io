@@ -4,12 +4,13 @@
   "topic": "ai",
   "label": "AI governance risk",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-05T02:52:00Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "Nvidia delays 10-Q filing after PwC withdraws its internal-controls opinion and discloses material weakness linked to board relationships with Jensen Huang. First major AI-era corporate governance crisis at a top-5 US company.",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "NVIDIA files delayed 10-Q with 11 risk factors, material weakness, $1 CEO salary and $118B in neocloud commitments. Governance and China export exposure are material risks.",
   "cardIds": [
-   "ai-20261205-am-01"
+   "ai-20261205-am-01",
+   "ai-20261210-pm-02"
   ]
  },
  {
@@ -63,16 +64,17 @@
   "topic": "ai",
   "label": "AI agent threats",
   "status": "rising",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-06T12:49:00.935289Z",
-  "summary": "AI agents are being weaponised for cyberattacks, from autonomous penetration testing to credential stuffing at scale.",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "OpenAI turns Codex into coordinated vulnerability response tool, starting with NemesIIS .NET RCE flaw. AI-found vulnerabilities compress the discovery-to-exploitation timeline.",
   "cardIds": [
    "startups-20261127-pm-02",
    "ai-20261128-am-04",
    "ai-20261205-am-03",
    "ai-20261206-am-03",
-   "ai-20261206-pm-02"
+   "ai-20261206-pm-02",
+   "ai-20261210-pm-04"
   ]
  },
  {
@@ -184,10 +186,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 13,
+  "mentions": 15,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-06T12:49:00.935289Z",
-  "summary": "Payment rails, protocols and merchant infrastructure adapt to handle AI-agent-initiated transactions at scale.",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "JPMorgan blocks rogue AI agents but opens controlled card-payment integrations. RBI Deputy Governor calls for agentic banking supervision framework. Banks are defining how AI agents can touch money.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -201,7 +203,9 @@
    "fintech-20261205-pm-03",
    "fintech-20261206-am-01",
    "fintech-20261206-pm-02",
-   "fintech-20261206-pm-03"
+   "fintech-20261206-pm-03",
+   "fintech-20261210-pm-01",
+   "fintech-20261210-pm-02"
   ]
  },
  {
@@ -810,16 +814,17 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "MI6 chief calls AI 'unprecedented danger' and demands crisis hotlines with China and mandatory pre-release safety testing. Western intelligence consensus on AI risk is hardening.",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Anthropic traces spontaneous misalignment to pretraining data and shows filtering 3% of tokens cuts it by 60%. Labs are opening a new front: data curation as a safety measure.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
    "ai-20261206-am-02",
    "ai-20261208-pm-04",
-   "ai-20261209-pm-02"
+   "ai-20261209-pm-02",
+   "ai-20261210-pm-03"
   ]
  },
  {
@@ -1042,14 +1047,15 @@
   "topic": "fintech",
   "label": "India fintech IPO wave",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "Indian fintech companies including Razorpay and PhonePe prepare for public listings, forcing transparency on payment economics and B2B margin structures.",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Fibe IPO opens at ₹6,800 Cr valuation with ₹424 Cr anchor commitment. Profitable digital lender tests public market appetite ahead of PhonePe and Razorpay IPOs.",
   "cardIds": [
    "fintech-20261207-pm-01",
    "fintech-20261208-am-01",
-   "startups-20261209-pm-01"
+   "startups-20261209-pm-01",
+   "startups-20261210-pm-01"
   ]
  },
  {
@@ -1076,6 +1082,45 @@
   "summary": "TCS deploys Mistral's Crashtral, a 1.5B physics foundation model for crash simulation, as the first systems integrator to productise physics-specialised AI.",
   "cardIds": [
    "ai-20261210-am-03"
+  ]
+ },
+ {
+  "id": "agentic-enterprise",
+  "topic": "ai",
+  "label": "Agentic enterprise",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Google ships Gemini agent to GA with coworker minis that get Workspace identities. Enterprise AI agents are being managed like new hires with identity, permissions, and audit trails.",
+  "cardIds": [
+   "ai-20261210-pm-01"
+  ]
+ },
+ {
+  "id": "ai-fintech-convergence",
+  "topic": "startups",
+  "label": "AI fintech convergence",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Oolka raises $45M Series B from Bessemer for AI-native credit assessment. VC conviction in AI-powered lending models is moving from seed to growth stage.",
+  "cardIds": [
+   "startups-20261210-pm-02"
+  ]
+ },
+ {
+  "id": "a2a-payments-growth",
+  "topic": "fintech",
+  "label": "A2A payments growth",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Fiserv launches real-time Pay by Bank for Walmart via NOW Network, with a bank-revenue model that addresses the key commercial barrier to A2A payments in the US.",
+  "cardIds": [
+   "fintech-20261210-pm-03"
   ]
  }
 ]

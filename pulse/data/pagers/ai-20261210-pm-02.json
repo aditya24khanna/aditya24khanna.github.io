@@ -1,0 +1,57 @@
+{
+ "tldr": "NVIDIA filed its overdue 10-Q with the SEC, revealing 11 risk factors (up from 3), a material weakness in internal controls, $118B in neocloud commitments and $2.4B in H200 China revenue at risk from export controls. Jensen Huang's salary is $1 through fiscal 2028.",
+ "context": "NVIDIA's 10-Q for the quarter ended October 25 was filed on December 9, weeks after the original deadline. The delay followed PwC's withdrawal of its internal-controls opinion and a board-level governance crisis involving CEO Jensen Huang.\n\nThe filing discloses a material weakness in internal controls but no misstatements requiring restatement. Risk factors expanded from 3 to 11, covering China export controls, board independence, the pending $12.93B Hugging Face acquisition and AI infrastructure concentration.\n\nKey financial disclosures include $11B in new investments since quarter-end, $2.4B in H200 revenue from China (at risk from tightening export controls), a $400M inventory charge and $118B in neocloud commitments — long-term contracts with cloud providers building AI infrastructure.\n\nHuang briefly resigned as CEO on November 11 before being reinstated by the board. His salary was reset to $1 through fiscal 2028 as part of a governance cleanup. He is scheduled to testify before the House Intelligence Committee on December 10.\n\nThe stock rose about 3% after hours following the filing, suggesting the market had priced in worse outcomes. But the governance narrative is far from over: the House testimony, the Hugging Face deal review and the China revenue exposure remain open threads.",
+ "numbers": [
+  {
+   "v": "11",
+   "k": "Risk factors (up from 3)"
+  },
+  {
+   "v": "$118B",
+   "k": "Neocloud commitments"
+  },
+  {
+   "v": "$2.4B",
+   "k": "H200 China revenue at risk"
+  },
+  {
+   "v": "$400M",
+   "k": "Inventory charge"
+  },
+  {
+   "v": "$11B",
+   "k": "New post-quarter investments"
+  },
+  {
+   "v": "$1",
+   "k": "Huang's salary through FY2028"
+  }
+ ],
+ "whyPM": "For product leaders in AI, the $118B neocloud commitment figure is the most important number in this filing. It quantifies the infrastructure overhang: if the AI capex cycle slows or customer demand doesn't materialise, these commitments could become a drag on the entire cloud ecosystem.\n\nThe China exposure ($2.4B in H200 revenue) matters because export controls are tightening, and any further restrictions could disrupt supply chains that your cloud provider depends on for GPU allocation. If NVIDIA's China revenue drops, global GPU supply could actually improve — but pricing dynamics would shift.\n\nThe governance crisis is also a cautionary tale for product leaders at fast-growing companies: internal controls and board independence matter, and regulatory scrutiny follows when they break down.",
+ "bull": "The filing clears the worst governance uncertainty, the stock recovers, and the $118B in neocloud commitments reflects genuine demand that sustains GPU pricing power and AI infrastructure buildout.",
+ "bear": "Export controls tighten further, cutting H200 China revenue; neocloud commitments prove over-built as AI demand plateaus; the governance crisis deepens with congressional investigations.",
+ "unknowns": [
+  "Whether the House Intelligence Committee hearing produces new subpoenas or legislative action",
+  "Timeline and regulatory risk for the $12.93B Hugging Face acquisition",
+  "How much of the $118B neocloud pipeline converts to actual revenue vs. contractual overhang",
+  "Whether PwC's concerns are fully resolved or lead to further board changes"
+ ],
+ "watch": [
+  "Huang's House Intelligence Committee testimony on Dec 10",
+  "FTC and DOJ review of the Hugging Face acquisition",
+  "Export control policy changes in Q1 2027",
+  "Neocloud customer utilisation rates vs. committed capacity"
+ ],
+ "deeper": [
+  {
+   "label": "NVIDIA 10-Q filing",
+   "note": "The actual SEC filing with full financial details",
+   "url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  },
+  {
+   "label": "Finimize analysis",
+   "note": "Summary of the control weaknesses and market reaction",
+   "url": "https://finimize.com/content/nvidia-missed-its-10-q-deadline-and-flagged-control-weaknesses"
+  }
+ ]
+}

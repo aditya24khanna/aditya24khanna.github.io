@@ -1,0 +1,49 @@
+{
+ "tldr": "Google made the Gemini agent generally available to all Enterprise organisations, with new 'minis' — persistent coworker agents that get their own Workspace account, email, calendar and Drive storage. This is the first major cloud provider to ship agents-as-employees at scale.",
+ "context": "Google first previewed the Gemini agent at its Gemini at Work event in October 2026, offering it to select enterprise customers. The agent was designed as a universal AI assistant that works across Workspace, desktop, mobile and CLI, handling multi-step tasks that can run for hours or days.\n\nThe December 10 GA launch introduces two tiers: a personal assistant for individual employees, and persistent 'minis' — team-level coworker agents. Minis are assigned work through Google Chat or document edits and get their own Workspace identity, complete with email address, calendar and Drive storage. This means they can be cc'd on emails, invited to meetings and given access to shared drives, just like a human employee.\n\nGoogle's governance layer lets admins control which AI models agents can use — including Anthropic's Claude alongside Google's own Gemini models — set project-level spending limits, and restrict what data agents can access. Every agent action is logged, and complex tasks run in isolated containers.\n\nSpecialised versions for Financial Services (with FactSet and LSEG integrations) and Legal (with NetDocuments and iManage) are already in preview. Government, retail and healthcare versions are expected soon.\n\nThe move puts Google ahead of Microsoft's Copilot agents, which are task-specific, and Salesforce's Agentforce, which is CRM-bound. Google is positioning agents as general-purpose enterprise workers, not just tool-specific assistants.",
+ "numbers": [
+  {
+   "v": "90%",
+   "k": "Fortune 100 using Gemini Enterprise"
+  },
+  {
+   "v": "65,000+",
+   "k": "BNP Paribas employees on Gemini"
+  },
+  {
+   "v": "10,000+",
+   "k": "Custom agents at SOMPO"
+  },
+  {
+   "v": "10 days",
+   "k": "GA rollout timeline"
+  }
+ ],
+ "whyPM": "This launch sets the template for how enterprises will manage AI agents. The identity-and-permissions model — agents as named team members with controlled access, spending limits and audit trails — is becoming a product requirement, not a nice-to-have.\n\nFor product leaders building AI features, the implication is architectural: if your product serves enterprise customers, you need to support agent identities alongside human ones. That means API authentication for agent accounts, permission scoping, activity logging and spending controls. Google just defined the expectations your enterprise buyers will bring to the table.\n\nThe multi-model governance is also notable: admins can restrict which foundation models agents use, with cost and performance trade-offs managed through Smart Routing. This suggests that model selection will increasingly be an admin decision, not a product decision — build for model-agnosticism.",
+ "bull": "Agent coworkers become the standard enterprise AI interface within 18 months, with Google capturing the majority of agent-identity infrastructure. Every SaaS product needs an agent-compatible API layer.",
+ "bear": "Persistent agents prove unreliable on long cross-app tasks, enterprise adoption stalls at pilot stage, and the coworker metaphor creates liability confusion around agent actions.",
+ "unknowns": [
+  "Whether coworker Workspace accounts carry additional licence fees",
+  "What data retention and residency rules apply when Claude is used through Google's boundary",
+  "Reliability benchmarks for multi-day autonomous tasks",
+  "How agent actions interact with enterprise compliance and e-discovery requirements"
+ ],
+ "watch": [
+  "Microsoft's response — Copilot agent identity and governance features",
+  "Enterprise adoption numbers beyond Fortune 100 pilot stage",
+  "Agent-caused incidents: data leaks, overspending, or compliance violations",
+  "Whether Google publishes reliability metrics for long-running agent tasks"
+ ],
+ "deeper": [
+  {
+   "label": "VentureBeat deep dive",
+   "note": "Detailed analysis of the agent architecture and governance features",
+   "url": "https://venturebeat.com/ai/google-cloud-unveils-persistent-gemini-agents-for-long-running-tasks-and-they-get-their-own-gmail-calendar-and-drive-storage"
+  },
+  {
+   "label": "Google Workspace blog",
+   "note": "Official announcement with product details",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-google-workspace-studio-agents-for-everyday-work"
+  }
+ ]
+}
