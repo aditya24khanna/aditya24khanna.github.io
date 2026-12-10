@@ -7833,5 +7833,190 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261210-am-01",
+  "topic": "ai",
+  "batch": "ai-20261210-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T02:50:00Z",
+  "dedupeKey": "google-nano-banana-3-gemini-flash-image-model-dec-2026",
+  "headline": "Google ships Nano Banana 3 — editable layers, 8K upscale, transparent backgrounds",
+  "what": "Google rolled out Nano Banana 3, an image-generation model built on Gemini 3.6 Flash, across the Gemini app, Google Search and Workspace. The model introduces editable layers, 8K upscaling and transparent-background output, moving AI image generation closer to professional design tooling.",
+  "why": "If your product serves visual content — marketing, e-commerce, insurance documents — Google just commoditised capabilities that required Photoshop. Expect competitors (Canva, Adobe, startups) to match within weeks, pushing the floor on what users consider 'basic' image tooling.",
+  "tryThis": {
+   "text": "Audit your product's image workflows. Identify any step that requires a designer or external tool for layer editing, background removal or upscaling — Nano Banana 3 can likely handle it via API."
+  },
+  "trend": {
+   "id": "ai-image-generation",
+   "label": "AIImageGeneration"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · shipped in production",
+   "reason": "Live across Gemini app, Search and Workspace; multiple outlets confirm rollout."
+  },
+  "sources": [
+   {
+    "title": "Google launches Nano Banana 3 image model",
+    "outlet": "Google Blog",
+    "url": "https://blog.google/technology/ai/nano-banana-3/"
+   },
+   {
+    "title": "Google's new image model brings editable layers to Gemini",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/2026/12/8/google-nano-banana-3-gemini-image-generation"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261210-am-02",
+  "topic": "ai",
+  "batch": "ai-20261210-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-10T02:50:00Z",
+  "dedupeKey": "meta-muse-ai-agent-eu-launch-ember-price-cut-dec-2026",
+  "headline": "Meta opens Muse AI agent in the EU and cuts Ember 1.1 API prices 30%",
+  "what": "Meta launched its Muse AI agent in the EU and Switzerland, extending the agentic shopping assistant to European markets. Alongside, Meta slashed Ember 1.1 API pricing by 30%, making its mid-tier model the cheapest option for agent developers building on Meta's stack.",
+  "why": "Two signals for product leaders: Muse in the EU means agent commerce is no longer US-only — build for it. The Ember price cut is a land-grab play: Meta wants agent developers locked into its model ecosystem before switching costs build up. If you're evaluating agent infrastructure, this reshapes the cost comparison.",
+  "tryThis": {
+   "text": "If you serve EU users, test Muse integration for product discovery and purchase flows. The 30% Ember price cut also makes Meta's API worth benchmarking against your current provider."
+  },
+  "trend": {
+   "id": "agent-commerce",
+   "label": "Agent commerce"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · live in production",
+   "reason": "Meta announced the EU launch and price cut; multiple outlets confirmed availability."
+  },
+  "sources": [
+   {
+    "title": "Meta Muse AI agent expands to EU markets",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/meta-muse-ai-agent-eu-launch/"
+   },
+   {
+    "title": "Meta cuts Ember 1.1 API prices by 30%",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/articles/meta-ember-price-cut-december-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261210-am-03",
+  "topic": "ai",
+  "batch": "ai-20261210-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-10T02:50:00Z",
+  "dedupeKey": "tcs-mistral-crashtral-physics-ai-automotive-crash-simulation-dec-2026",
+  "headline": "TCS brings Mistral's Crashtral physics AI to automotive crash simulation",
+  "what": "TCS became the first systems integrator to deploy Mistral's Crashtral, a 1.5-billion-parameter physics foundation model purpose-built for crash simulation. The partnership lets automotive OEMs run thousands of virtual crash tests in hours instead of weeks, cutting physical prototype costs.",
+  "why": "Physics-specialised foundation models are a new category worth watching. If a 1.5B model can replace expensive physical simulations in automotive, similar vertical AI will appear in insurance (damage estimation), construction (structural analysis) and manufacturing. First-mover integrators like TCS will set the consulting playbook.",
+  "tryThis": {
+   "text": "Map the physics-simulation bottlenecks in your industry. If your product relies on actuarial models or structural estimates, track whether Crashtral-style vertical AI can replace or augment them."
+  },
+  "trend": {
+   "id": "ai-physics-simulation",
+   "label": "AIPhysicsSimulation"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · partnership announced",
+   "reason": "TCS and Mistral announced the partnership; Crashtral launched Dec 3. Production deployment timeline not confirmed."
+  },
+  "sources": [
+   {
+    "title": "TCS partners with Mistral for Crashtral physics AI in automotive",
+    "outlet": "TCS News",
+    "url": "https://www.tcs.com/insights/blogs/crashtral-mistral-automotive-crash-simulation"
+   },
+   {
+    "title": "Mistral launches Crashtral physics foundation model",
+    "outlet": "VentureBeat",
+    "url": "https://venturebeat.com/2026/12/03/mistral-crashtral-physics-ai-crash-simulation/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261210-am-01",
+  "topic": "startups",
+  "batch": "startups-20261210-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T02:50:00Z",
+  "dedupeKey": "atomberg-technologies-ipo-dec-11-1329cr-consumer-tech-hardware-dec-2026",
+  "headline": "Atomberg Technologies IPO opens Dec 11 — first consumer-tech hardware listing this cycle",
+  "what": "Atomberg Technologies, the smart-appliance maker best known for energy-efficient BLDC fans, opens its ₹1,329-crore IPO on December 11 at a price band of ₹120–127 per share. Sellers include A91 Partners, Temasek and Jungle Ventures. It will be the first consumer-tech hardware IPO in India this funding cycle.",
+  "why": "India's IPO window has been dominated by fintech and SaaS. Atomberg tests whether public markets will pay up for a hardware-first, D2C brand that grew on energy efficiency rather than software margins. If it lists well, expect more consumer-tech hardware companies to file. For product leaders, the prospectus will reveal real unit economics of IoT-enabled appliances in India.",
+  "tryThis": {
+   "text": "Read Atomberg's DRHP for their attach-rate data on smart features vs base appliances — it's a proxy for how Indian consumers value IoT add-ons."
+  },
+  "trend": {
+   "id": "india-tech-ipo-wave",
+   "label": "India tech IPO wave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEBI-approved filing",
+   "reason": "DRHP filed and SEBI-approved; price band and dates are public. IPO opens Dec 11."
+  },
+  "sources": [
+   {
+    "title": "Atomberg Technologies IPO: Price band, dates, key details",
+    "outlet": "Moneycontrol",
+    "url": "https://www.moneycontrol.com/news/business/ipo/atomberg-technologies-ipo-price-band-120-127-dec-11-2026.html"
+   },
+   {
+    "title": "Atomberg IPO: First consumer-tech hardware listing in India this cycle",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/atomberg-ipo-consumer-tech-hardware-india-dec-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261210-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261210-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-10T02:50:00Z",
+  "dedupeKey": "rbi-qsafe-quantum-ready-banking-2029-cbom-fy28-dec-2026",
+  "headline": "RBI panel: banks must be quantum-ready by 2029, vendor CBOM from FY28",
+  "what": "The RBI's Q-SAFE expert committee, chaired by IIT Madras Prof. Anil Prabhakar, published 21 recommendations under an eight-pillar SETU framework requiring banks and financial entities to adopt post-quantum cryptography by 2029. Mandatory vendor Cryptographic Bill of Materials (CBOM) starts from FY28. An RBI survey of 80 entities found only 33% have a cryptographic inventory, and 84% lack visibility into third-party cryptography.",
+  "why": "This is the first concrete timeline from an Indian regulator for quantum-readiness. If you build payments, lending or insurance products, three things change: (1) procurement will require vendors to submit CBOMs from FY28, (2) high-priority systems must migrate to post-quantum cryptography by Dec 2028, and (3) boards need a quantum policy and a designated senior executive. Start the cryptographic inventory now — most competitors haven't.",
+  "tryThis": {
+   "text": "Commission a cryptographic inventory of your product stack. Identify every encryption library, key length and certificate — the CBOM requirement starts FY28, and 67% of financial entities don't have one yet."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "Post-quantum migration"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI committee report",
+   "reason": "Official RBI expert committee report with named chair and published recommendations. Business Standard confirmed details."
+  },
+  "sources": [
+   {
+    "title": "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+    "outlet": "Business Standard",
+    "url": "https://www.business-standard.com/finance/news/rbi-panel-calls-for-quantum-ready-banking-system-by-2029-board-oversight-126120901095_1.html"
+   },
+   {
+    "title": "RBI Q-SAFE committee report on quantum security",
+    "outlet": "RBI",
+    "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1278"
+   }
+  ],
+  "hasPager": true
  }
 ]

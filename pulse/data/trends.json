@@ -17,15 +17,16 @@
   "topic": "ai",
   "label": "Post-quantum migration",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-12-04T02:52:00Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "NSA asks OpenAI and Anthropic to pause AI-powered cryptography research as the encryption crisis deepens following joint disclosure of theoretical attack vectors.",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "RBI Q-SAFE committee mandates banks adopt post-quantum cryptography by 2029 with vendor CBOM from FY28. Only 33% of financial entities have a cryptographic inventory.",
   "cardIds": [
    "ai-20261204-am-01",
    "ai-20261206-pm-01",
    "ai-20261208-am-01",
-   "ai-20261209-pm-03"
+   "ai-20261209-pm-03",
+   "fintech-20261210-am-01"
   ]
  },
  {
@@ -351,10 +352,10 @@
   "topic": "ai",
   "label": "Agent commerce",
   "status": "rising",
-  "mentions": 7,
+  "mentions": 8,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-08T12:51:41Z",
-  "summary": "Walmart officially supports AI-agent purchases with spending limits, joining the agentic commerce wave as Forter reports 116x YoY growth in agent orders.",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "Meta opens Muse AI shopping agent in the EU and cuts Ember 1.1 API prices 30%, making agent commerce a cross-Atlantic reality.",
   "cardIds": [
    "ai-20261126-pm-02",
    "startups-20261128-am-01",
@@ -362,7 +363,8 @@
    "startups-20261130-pm-01",
    "ai-20261203-am-03",
    "ai-20261207-am-03",
-   "ai-20261208-pm-02"
+   "ai-20261208-pm-02",
+   "ai-20261210-am-02"
   ]
  },
  {
@@ -1012,13 +1014,14 @@
   "id": "india-tech-ipo-wave",
   "topic": "startups",
   "label": "India tech IPO wave",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-07T12:48:05Z",
-  "summary": "Multiple high-profile Indian tech companies race to list in a narrow window, testing public-market appetite for consumer-tech and fintech after years of scepticism.",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "Atomberg Technologies opens ₹1,329 Cr IPO on Dec 11, becoming the first consumer-tech hardware listing in India this cycle, adding to the tech IPO wave.",
   "cardIds": [
-   "startups-20261207-pm-01"
+   "startups-20261207-pm-01",
+   "startups-20261210-am-01"
   ]
  },
  {
@@ -1047,6 +1050,32 @@
    "fintech-20261207-pm-01",
    "fintech-20261208-am-01",
    "startups-20261209-pm-01"
+  ]
+ },
+ {
+  "id": "ai-image-generation",
+  "topic": "ai",
+  "label": "AIImageGeneration",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T02:50:00Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "Google ships Nano Banana 3 with editable layers, 8K upscale and transparent backgrounds across Gemini, Search and Workspace, commoditising professional image editing.",
+  "cardIds": [
+   "ai-20261210-am-01"
+  ]
+ },
+ {
+  "id": "ai-physics-simulation",
+  "topic": "ai",
+  "label": "AIPhysicsSimulation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T02:50:00Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "TCS deploys Mistral's Crashtral, a 1.5B physics foundation model for crash simulation, as the first systems integrator to productise physics-specialised AI.",
+  "cardIds": [
+   "ai-20261210-am-03"
   ]
  }
 ]

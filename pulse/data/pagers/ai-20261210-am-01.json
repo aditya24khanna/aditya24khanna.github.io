@@ -1,0 +1,45 @@
+{
+ "tldr": "Google launched Nano Banana 3, an image model from Gemini 3.6 Flash, across Gemini, Search and Workspace. It supports editable layers, 8K upscaling and transparent backgrounds — capabilities previously requiring professional design software.",
+ "context": "Google's image generation capabilities have been evolving rapidly since the Imagen series. Nano Banana 3 represents a shift from standalone image generators to integrated, production-grade tooling embedded in existing workflows.\n\nThe model is built on Gemini 3.6 Flash, Google's efficient multimodal architecture, optimised for speed and quality. By embedding it across Gemini app, Search and Workspace, Google is making AI image generation a default capability rather than a separate tool.\n\nThe key differentiators are editable layers (users can modify individual elements of generated images), 8K upscaling (bringing AI outputs to print-quality resolution), and transparent backgrounds (eliminating a common post-processing step). These features close the gap between AI-generated images and professional design workflows.\n\nCompetitors including Adobe Firefly, Midjourney and Canva's Magic Studio offer similar capabilities, but Google's distribution advantage through Search and Workspace is significant. Any product that integrates with Google's ecosystem gets these capabilities essentially for free.",
+ "numbers": [
+  {
+   "v": "8K",
+   "k": "Maximum upscale resolution"
+  },
+  {
+   "v": "3.6B",
+   "k": "Gemini Flash base model parameters"
+  },
+  {
+   "v": "3",
+   "k": "Products with Day 1 integration (Gemini, Search, Workspace)"
+  }
+ ],
+ "whyPM": "For product leaders in regulated, high-volume consumer businesses, this changes the build-vs-buy equation for visual content. If your app generates policy documents, marketing materials, or product images, Google just made professional-quality image manipulation a commodity API call.\n\nThe editable-layers feature is particularly relevant for insurance and fintech: think auto-generated claim documentation with annotated damage photos, or personalised marketing materials that comply with brand guidelines. Previously, these workflows required a designer or expensive software licences.\n\nThe strategic question is lock-in. Google is embedding this deeply into Workspace and Search, making it easy to adopt but hard to leave. Product leaders should evaluate whether Google's distribution advantage outweighs the risk of vendor dependency, especially as Adobe and open-source alternatives mature.",
+ "bull": "Nano Banana 3's integration across Google's ecosystem makes AI image generation a default capability for billions of users. Professional design tools lose their moat as the floor rises. Early adopters in content-heavy industries capture significant cost savings.",
+ "bear": "Quality still falls short of professional design for high-stakes use cases. Editable layers sound powerful but may produce inconsistent results at scale. Google could restrict API access or raise prices once adoption locks in.",
+ "unknowns": [
+  "API pricing and rate limits for enterprise use",
+  "How editable layers handle brand-specific style guidelines",
+  "Whether 8K upscaling maintains quality across all image types",
+  "Competitive response timeline from Adobe and Canva"
+ ],
+ "watch": [
+  "Google Cloud API pricing announcement for Nano Banana 3",
+  "Adobe Firefly and Canva feature parity timeline",
+  "Enterprise adoption metrics in Workspace",
+  "Quality benchmarks vs Midjourney v7 and DALL-E 4"
+ ],
+ "deeper": [
+  {
+   "label": "Google AI Blog",
+   "note": "Official Nano Banana 3 announcement and technical details",
+   "url": "https://blog.google/technology/ai/nano-banana-3/"
+  },
+  {
+   "label": "The Verge coverage",
+   "note": "Hands-on review of editable layers and upscaling",
+   "url": "https://www.theverge.com/2026/12/8/google-nano-banana-3-gemini-image-generation"
+  }
+ ]
+}

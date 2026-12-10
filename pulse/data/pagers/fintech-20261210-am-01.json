@@ -1,0 +1,57 @@
+{
+ "tldr": "The RBI's Q-SAFE expert committee published 21 recommendations requiring banks and financial entities to adopt post-quantum cryptography by 2029, with mandatory vendor Cryptographic Bill of Materials (CBOM) from FY28. Only 33% of surveyed entities have a cryptographic inventory today.",
+ "context": "The Q-SAFE (Quantum Secure and Adaptive Financial Ecosystem) committee was constituted by the RBI in May 2026 and chaired by Prof. Anil Prabhakar of IIT Madras. Members included representatives from the Department of Science and Technology, SBI, NPCI, MeitY, the Data Security Council of India and Quantum India.\n\nThe committee's core concern is 'Harvest Now, Decrypt Later' — adversaries collecting encrypted financial data today to decrypt once quantum computers break current public-key cryptography. This makes the transition urgent before commercially viable quantum machines arrive.\n\nThe 21 recommendations sit under an eight-pillar SETU framework (Secure and Strengthen Trust, Evolve and Adapt, Timely Preparedness and Continuity, Unified Ecosystem Readiness and Assurance). Key requirements include board-approved quantum policies, senior executive oversight, complete cryptographic asset inventories, and phased migration to post-quantum cryptography.\n\nThe RBI's survey of 80 financial entities revealed stark gaps: only 33% had a cryptographic inventory, 21% had none at all, and 84% lacked visibility into third-party cryptography. The biggest barriers cited were system readiness (88%), skilled manpower (83%), and vendor support (76%).\n\nTimelines are aligned with a national roadmap: foundational work by Dec 2027, high-priority system migration by Dec 2028, broader adoption by Dec 2029.",
+ "numbers": [
+  {
+   "v": "21",
+   "k": "Recommendations in Q-SAFE report"
+  },
+  {
+   "v": "2029",
+   "k": "Target year for full PQC adoption in BFSI"
+  },
+  {
+   "v": "33%",
+   "k": "Financial entities with cryptographic inventory today"
+  },
+  {
+   "v": "84%",
+   "k": "Without third-party crypto visibility"
+  },
+  {
+   "v": "FY28",
+   "k": "Mandatory vendor CBOM in procurement"
+  },
+  {
+   "v": "80",
+   "k": "Financial entities surveyed by RBI"
+  }
+ ],
+ "whyPM": "This is the first Indian regulatory timeline for quantum-readiness in financial services, and it's aggressive. Three deadlines matter for product leaders:\n\n1. FY28 (starting April 2027): Your vendors must submit Cryptographic Bills of Materials. If your payment gateway, cloud provider or HSM vendor can't produce one, they become a procurement risk. Start asking now.\n\n2. December 2028: High-priority systems must be on post-quantum cryptography. For payments and lending, this likely means core banking, payment processing and customer authentication. Plan the migration budget now — it's 24 months away.\n\n3. Board-level requirement: Every regulated entity needs a board-approved quantum policy and a designated senior executive. If you're at a fintech that hasn't started this conversation, you're behind 67% of your peers — and they're behind too.\n\nThe CBOM requirement is the most actionable near-term change. It forces visibility into an area where most companies are blind — 84% don't know what cryptography is in their third-party stack.",
+ "bull": "India leads among developing economies in quantum-readiness regulation. Early movers gain competitive advantage in procurement and compliance. The CBOM standard could become a template for other APAC regulators.",
+ "bear": "Timelines may slip given that only 33% of entities have basic inventory readiness. Post-quantum cryptography standards (NIST's Kyber, Dilithium) are still maturing. Skilled manpower shortage (cited by 83%) could make compliance expensive.",
+ "unknowns": [
+  "Whether the timelines are binding or advisory",
+  "Which specific PQC algorithms the RBI will endorse",
+  "Cost estimates for migration across the financial sector",
+  "Whether IRDAI and SEBI will align with the same timelines"
+ ],
+ "watch": [
+  "RBI circular formalising Q-SAFE recommendations into binding directions",
+  "IRDAI and SEBI quantum-readiness guidelines",
+  "Vendor announcements of CBOM-ready product versions",
+  "NIST PQC standard finalisation timeline"
+ ],
+ "deeper": [
+  {
+   "label": "Business Standard",
+   "note": "Detailed coverage of Q-SAFE recommendations and survey findings",
+   "url": "https://www.business-standard.com/finance/news/rbi-panel-calls-for-quantum-ready-banking-system-by-2029-board-oversight-126120901095_1.html"
+  },
+  {
+   "label": "RBI Report",
+   "note": "Official Q-SAFE committee report",
+   "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1278"
+  }
+ ]
+}
