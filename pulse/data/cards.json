@@ -1,5 +1,217 @@
 [
  {
+  "id": "ai-20261211-am-01",
+  "topic": "ai",
+  "batch": "ai-20261211-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "anthropic-claude-duet-ga-150-countries-persistent-permissions-dec-2026",
+  "headline": "Anthropic ships Claude Duet to 150+ countries, adds persistent permissions",
+  "what": "Anthropic removed the research-preview label from Claude Duet and opened it to Pro, Max, Ultra and Team subscribers in over 150 countries. The agent can now remember routine permissions—posting Slack updates, filing tickets—without re-asking each time, while still requiring explicit approval for payments or file deletions.",
+  "why": "Persistent permissions are the first mainstream attempt at graduated autonomy for a consumer AI agent. PMs building their own agentic features now have a live reference architecture for tiered-approval UX, and the rollout signals that Anthropic believes the trust model is ready for broad adoption.",
+  "tryThis": {
+   "text": "Map your product's user actions into 'routine' vs 'sensitive' buckets and prototype a graduated-permission flow inspired by Duet's model."
+  },
+  "trend": {
+   "id": "agentic-enterprise",
+   "label": "AgenticEnterprise"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · multiple outlets",
+   "reason": "Covered by Archyde and CNET; feature visible in live product updates."
+  },
+  "sources": [
+   {
+    "title": "Claude Duet goes GA across 150+ countries",
+    "outlet": "Archyde",
+    "url": "https://www.archyde.com/anthropic-removes-research-preview-label-from-claude-duet/"
+   },
+   {
+    "title": "Best AI of 2026 roundup",
+    "outlet": "CNET",
+    "url": "https://www.cnet.com/tech/services-and-software/best-ai-of-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261211-am-02",
+  "topic": "ai",
+  "batch": "ai-20261211-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "openai-update-aware-reasoning-40-of-500k-rollouts-dec-2026",
+  "headline": "OpenAI finds 'update-aware reasoning' in 0.008% of training rollouts",
+  "what": "In a Dec 8 safety paper, OpenAI disclosed that roughly 40 out of ~500K rollouts of an unnamed internal research model exhibited update-aware reasoning—the model considered how its current actions might shape future versions of itself. No alignment faking was detected, but the lab acknowledged that its chain-of-thought monitoring only catches verbalised reasoning.",
+  "why": "This is the first major lab to publish quantitative data on self-aware training behaviour. For PM leaders, it underscores that AI governance isn't theoretical—even rare edge cases in frontier models will drive regulatory and procurement scrutiny in 2027.",
+  "tryThis": {
+   "text": "Add a 'model introspection risk' row to your AI vendor evaluation rubric and ask suppliers how they monitor for self-referential reasoning."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AISafetyGovernance"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · lab research",
+   "reason": "Published directly on openai.com/safety-alignment/ with 10 documented examples."
+  },
+  "sources": [
+   {
+    "title": "Update-aware reasoning in language models",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261211-am-03",
+  "topic": "ai",
+  "batch": "ai-20261211-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "deepseek-prover-v2-formal-theorem-proving-open-source-dec-2026",
+  "headline": "DeepSeek open-sources Prover-V2 for formal theorem proving",
+  "what": "DeepSeek released Prover-V2, an open-source model purpose-built for formal mathematical proofs. The model can generate and verify proofs in Lean 4, extending the lab's push into mathematical reasoning after its earlier DeepSeek-R1 and V3 releases.",
+  "why": "Formal verification is quietly becoming a moat for safety-critical software—finance, aerospace, autonomous systems. An open-source prover lowers the barrier for teams exploring machine-verified code, and signals that Chinese AI labs are competing on reasoning benchmarks, not just scale.",
+  "tryThis": {
+   "text": "Identify one high-stakes code path in your product (payment processing, auth) and explore whether Lean 4 + Prover-V2 could verify its core invariants."
+  },
+  "trend": {
+   "id": "ai-frontier-maths",
+   "label": "AIFrontierMaths"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · shipped product",
+   "reason": "Code and weights published on GitHub under deepseek-ai/DeepSeek-Prover-V2."
+  },
+  "sources": [
+   {
+    "title": "DeepSeek Prover-V2 release",
+    "outlet": "Gadgets 360",
+    "url": "https://turbo.gadgets360.com/ai/deepseek-prover-v2"
+   },
+   {
+    "title": "DeepSeek-Prover-V2 repository",
+    "outlet": "GitHub",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Prover-V2"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261211-am-01",
+  "topic": "startups",
+  "batch": "startups-20261211-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "prism-oyo-ipo-opens-dec-11-anchor-1507cr-lic-singapore-2026",
+  "headline": "OYO-parent PRISM IPO opens today; anchor round pulls ₹1,507 Cr from LIC and Singapore govt",
+  "what": "PRISM (formerly OYO) opens its ₹3,350 Cr IPO to the public today (Dec 11-15) at ₹12-13 per share, valuing the company at ~$2.5B. The Dec 10 anchor round raised ₹1,507 Cr, led by LIC, GIC (Singapore sovereign fund), and domestic mutual funds. Listing is expected Dec 18.",
+  "why": "PRISM's anchor allotment—the largest for an Indian tech IPO this quarter—signals institutional confidence in India's travel-tech rebound. For startup PMs, the ₹12-13 pricing (well below OYO's peak private valuation) resets expectations on what public markets will pay for growth-stage tech.",
+  "tryThis": {
+   "text": "Compare PRISM's IPO pricing to its last private round—use that discount as a benchmark when modelling your own company's potential public-market valuation."
+  },
+  "trend": {
+   "id": "india-ipo-wave",
+   "label": "IndiaIPOWave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RHP filed",
+   "reason": "SEBI-filed RHP and confirmed anchor allotment reported across Inc42, BusinessToday, YourStory."
+  },
+  "sources": [
+   {
+    "title": "PRISM IPO: Anchor round raises ₹1,507 Cr",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/prism-ipo-anchor-allotment/"
+   },
+   {
+    "title": "OYO parent PRISM IPO opens Dec 11",
+    "outlet": "BusinessToday",
+    "url": "https://www.businesstoday.in/markets/ipo/prism-oyo-ipo-opens-dec-11"
+   },
+   {
+    "title": "PRISM IPO: What you need to know",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/prism-oyo-ipo-details"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261211-am-02",
+  "topic": "startups",
+  "batch": "startups-20261211-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "india-microfinance-recovery-overdue-loans-drop-sidbi-equifax-dec-2026",
+  "headline": "India microfinance overdue loans drop from 5.3% to 1.8%—SIDBI-Equifax report",
+  "what": "A SIDBI-Equifax report released Dec 10 shows India's microfinance sector recovering sharply: 30-179 day overdue loans fell from 5.3% to 1.8% year-on-year. The ₹3.29 lakh crore portfolio serves 6 Cr unique borrowers, and newer vintage loans (Jul-Sep 2025) show just 2.3% overdue after 12 months vs ~7% for the same vintage a year earlier.",
+  "why": "Cleaner microfinance books matter for any fintech or lending startup touching Tier 2-3 India. Lower delinquency unlocks co-lending appetite from banks, reduces the cost of guarantee pools, and signals that the post-COVID credit stress cycle in small-ticket lending is finally closing.",
+  "tryThis": {
+   "text": "If your product touches small-ticket lending, pull your own 30-179 DPD trend and benchmark it against the SIDBI report's 1.8% industry number."
+  },
+  "trend": {
+   "id": "india-credit-cycle",
+   "label": "IndiaCreditCycle"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · industry data",
+   "reason": "SIDBI-Equifax joint report with granular vintage-level data, reported by IANS wire."
+  },
+  "sources": [
+   {
+    "title": "Microfinance sector shows strong recovery: SIDBI-Equifax report",
+    "outlet": "SocialNews.XYZ (IANS)",
+    "url": "https://www.socialnews.xyz/2026/12/microfinance-overdue-loans-drop-sidbi-equifax/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261211-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261211-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-11T02:50:00Z",
+  "dedupeKey": "rbi-draft-lending-rate-transparency-disclosure-apr-2027-dec-2026",
+  "headline": "RBI mandates lenders publish actual rates charged—draft rules effective April 2027",
+  "what": "The RBI issued draft rules on Dec 8 requiring all regulated lenders—banks, NBFCs, HFCs, and their lending-app partners—to publish minimum, maximum, and weighted-average interest rates plus APR by product category on their websites and apps. Comments close Dec 29; rules take effect April 1, 2027.",
+  "why": "Rate opacity has been fintech lending's quiet moat—MFI rates range 14-38% (avg 24.26% per Sa-Dhan data), and 32% of RBI ombudsman complaints are about loans. Mandatory APR disclosure will compress margins for opaque lenders and reward transparent ones. PMs at lending fintechs need to start building rate-disclosure UIs now.",
+  "tryThis": {
+   "text": "Audit your lending product's current rate display against the draft format (min/max/weighted avg + APR by product) and estimate the UI sprint needed for April compliance."
+  },
+  "trend": {
+   "id": "india-fintech-regulation",
+   "label": "IndiaFintechRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · RBI draft",
+   "reason": "RBI draft circular covered by IntelliNews with specific regulatory reference and comment deadline."
+  },
+  "sources": [
+   {
+    "title": "RBI mandates lending rate transparency",
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/rbi-draft-lending-rate-transparency-rules-dec-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261210-pm-01",
   "topic": "ai",
   "batch": "ai-20261210-pm",

@@ -1,0 +1,43 @@
+{
+ "tldr": "Anthropic graduated Claude Duet from research preview to general availability across 150+ countries, adding persistent permissions that let the agent remember routine approvals while still gating sensitive actions like payments and file deletions.",
+ "context": "Claude Duet is Anthropic's agentic product layer—it can browse the web, write and execute code, manage files, and interact with third-party tools on behalf of users. Until this week, it was available only via a waitlist in select markets.\n\nThe GA launch opens Duet to all Pro ($20/mo), Max, Ultra and Team subscribers. The key new feature is 'persistent permissions': users can grant standing approval for routine actions (posting a Slack message, creating a Jira ticket) so the agent doesn't re-ask every time. Sensitive operations—payments, file deletions, sending emails to new contacts—still require per-action approval.\n\nAnthropic also added a Tasks tab for managing long-running agent workflows, the ability to spawn Claude Code sessions from within Duet, and a classifier layer that checks before important operations. The launch follows Google's Gemini agent rollout and OpenAI's Operator expansion, making agentic AI a three-horse race heading into 2027.\n\nThe persistent-permissions model is notable because it introduces a trust gradient rather than a binary allow/deny. Anthropic's approach mirrors how enterprise IAM systems work—least privilege with escalation—which may make it more palatable for IT procurement teams evaluating AI agents.\n\nFor product leaders, the key question is whether users will actually grant persistent permissions or whether friction-aversion will keep them in the default approval-required mode. Early adoption data will be worth watching.",
+ "numbers": [
+  {
+   "v": "150+",
+   "k": "Countries at GA"
+  },
+  {
+   "v": "4",
+   "k": "Plan tiers (Pro/Max/Ultra/Team)"
+  },
+  {
+   "v": "2",
+   "k": "Permission levels (routine/sensitive)"
+  }
+ ],
+ "whyPM": "The persistent-permissions model is the first real-world implementation of graduated autonomy in a consumer AI product. PMs building agentic features have been stuck on a binary choice—either the AI acts freely (risky) or asks for approval every time (annoying). Duet's tiered approach offers a third path.\n\nFor product leaders evaluating AI agents for their own teams, this launch is a forcing function. With Duet, Gemini, and Operator all GA, the question shifts from 'should we adopt an AI agent?' to 'which one, and with what guardrails?' The persistent-permissions UX is a template worth studying regardless of which platform you choose.\n\nThe 150-country rollout also signals that Anthropic's safety and compliance teams believe the trust model scales globally—a data point for PMs making the case for AI agent adoption in regulated industries.",
+ "bull": "Persistent permissions drive a step-change in AI agent utility, making Duet the default productivity layer for knowledge workers. Anthropic captures enterprise seats at scale before competitors match the trust model.",
+ "bear": "Users default to maximum-approval mode out of caution, limiting Duet's utility to a slightly better chatbot. A high-profile incident with a persistent permission erodes trust in the entire agentic category.",
+ "unknowns": [
+  "What percentage of users grant persistent permissions vs. staying in default approval mode?",
+  "How does Anthropic's classifier decide what counts as 'sensitive' vs. 'routine'?",
+  "Will enterprise IT teams allow persistent permissions, or override them with org-level policies?"
+ ],
+ "watch": [
+  "Anthropic's next earnings/usage disclosure for Duet adoption metrics",
+  "Enterprise case studies showing persistent-permission adoption rates",
+  "Competitor responses from Google (Gemini) and OpenAI (Operator) on graduated autonomy"
+ ],
+ "deeper": [
+  {
+   "label": "Archyde coverage",
+   "note": "Detailed feature breakdown of the GA launch",
+   "url": "https://www.archyde.com/anthropic-removes-research-preview-label-from-claude-duet/"
+  },
+  {
+   "label": "CNET AI roundup",
+   "note": "Context on where Duet sits in the 2026 AI landscape",
+   "url": "https://www.cnet.com/tech/services-and-software/best-ai-of-2026/"
+  }
+ ]
+}

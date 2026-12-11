@@ -82,17 +82,18 @@
   "topic": "ai",
   "label": "AI does frontier maths",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "Expert mathematicians publish first organised peer review of AI-generated proofs, scrutinising OpenAI's Poincaré conjecture disproof and other lab claims.",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "AI labs competing on mathematical reasoning—formal theorem proving, proof verification, and reasoning benchmarks.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02",
    "ai-20261204-am-02",
    "ai-20261206-am-01",
    "ai-20261207-am-02",
-   "ai-20261209-pm-01"
+   "ai-20261209-pm-01",
+   "ai-20261211-am-03"
   ]
  },
  {
@@ -814,17 +815,18 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "Anthropic traces spontaneous misalignment to pretraining data and shows filtering 3% of tokens cuts it by 60%. Labs are opening a new front: data curation as a safety measure.",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "AI safety research quantifying emergent model behaviours—update-aware reasoning, alignment monitoring, self-referential training patterns.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
    "ai-20261206-am-02",
    "ai-20261208-pm-04",
    "ai-20261209-pm-02",
-   "ai-20261210-pm-03"
+   "ai-20261210-pm-03",
+   "ai-20261211-am-02"
   ]
  },
  {
@@ -1089,12 +1091,13 @@
   "topic": "ai",
   "label": "Agentic enterprise",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "Google ships Gemini agent to GA with coworker minis that get Workspace identities. Enterprise AI agents are being managed like new hires with identity, permissions, and audit trails.",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "Enterprise AI agents gaining graduated autonomy features—persistent permissions, tiered approval models.",
   "cardIds": [
-   "ai-20261210-pm-01"
+   "ai-20261210-pm-01",
+   "ai-20261211-am-01"
   ]
  },
  {
@@ -1121,6 +1124,45 @@
   "summary": "Fiserv launches real-time Pay by Bank for Walmart via NOW Network, with a bank-revenue model that addresses the key commercial barrier to A2A payments in the US.",
   "cardIds": [
    "fintech-20261210-pm-03"
+  ]
+ },
+ {
+  "id": "india-ipo-wave",
+  "topic": "startups",
+  "label": "IndiaIPOWave",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "Indian tech IPO pipeline reopening—PRISM listing, institutional anchor demand, valuation resets.",
+  "cardIds": [
+   "startups-20261211-am-01"
+  ]
+ },
+ {
+  "id": "india-credit-cycle",
+  "topic": "startups",
+  "label": "IndiaCreditCycle",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "India's credit cycle turning—microfinance delinquency falling, newer loan vintages performing better.",
+  "cardIds": [
+   "startups-20261211-am-02"
+  ]
+ },
+ {
+  "id": "india-fintech-regulation",
+  "topic": "fintech",
+  "label": "IndiaFintechRegulation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "RBI tightening fintech regulation—lending rate transparency, APR disclosure mandates, digital lending compliance.",
+  "cardIds": [
+   "fintech-20261211-am-01"
   ]
  }
 ]

@@ -1,0 +1,46 @@
+{
+ "tldr": "A SIDBI-Equifax report released Dec 10 shows India's microfinance sector healing fast—30-179 day overdue loans dropped from 5.3% to 1.8% year-on-year, with newer loan vintages performing significantly better than older ones.",
+ "context": "The Small Industries Development Bank of India (SIDBI) and Equifax released their latest microfinance pulse report on Dec 10, covering the sector's ₹3.29 lakh crore portfolio serving 6 crore unique borrowers.\n\nThe headline number—30-179 day overdue loans dropping from 5.3% to 1.8%—is the sharpest improvement in three years. The 90-179 day bucket (a more serious delinquency measure) fell even more dramatically from 3.3% to 1.0%. These aren't seasonal fluctuations; the vintage analysis confirms structural improvement: loans originated in Jul-Sep 2025 show just 2.3% overdue after 12 months, compared to ~7% for the same vintage a year earlier.\n\nThe improvement in aspirational districts (India's least-developed regions) is particularly notable—30+ day overdue fell from 5.3% to 1.7%, suggesting that credit discipline is improving even in the riskiest segments.\n\nThis recovery follows a painful 2023-24 period where microfinance NPAs spiked due to overleveraging, multiple-lending, and the lingering effects of COVID-era moratoriums. Regulatory interventions (RBI's stress-testing mandates, credit bureau integration) and industry self-regulation (MFIN's guardrails on household debt limits) appear to be working.\n\nThe sector's recovery has implications beyond microfinance. Banks and NBFCs use MFI portfolio quality as a leading indicator for broader unsecured lending health in Tier 2-3 India.",
+ "numbers": [
+  {
+   "v": "₹3.29L Cr",
+   "k": "Total MFI portfolio"
+  },
+  {
+   "v": "6 Cr",
+   "k": "Unique borrowers"
+  },
+  {
+   "v": "5.3% → 1.8%",
+   "k": "30-179 day overdue (YoY)"
+  },
+  {
+   "v": "3.3% → 1.0%",
+   "k": "90-179 day overdue (YoY)"
+  },
+  {
+   "v": "~7% → 2.3%",
+   "k": "12-month overdue for new vintages"
+  }
+ ],
+ "whyPM": "If your product touches lending, insurance, or financial inclusion in India, this data directly affects your underwriting and go-to-market assumptions. A 1.8% delinquency rate is approaching pre-COVID levels, which means: banks are more willing to co-lend with fintechs in MFI segments, guarantee pool costs drop, and embedded lending products become viable in categories previously considered too risky.\n\nFor PMs at lending fintechs, the vintage data is especially useful. The sharp improvement in newer loans suggests that tighter origination standards and better bureau coverage are working—validate whether your own origination funnel shows the same pattern.\n\nThe aspirational-district improvement opens market-expansion conversations. If you've been avoiding Tier 3-4 markets due to credit risk, this data point may justify a pilot. But move carefully—the aggregate improvement doesn't mean every pocket is safe.",
+ "bull": "Microfinance delinquency continues falling through 2027, unlocking a wave of co-lending partnerships and embedded-finance products for Tier 2-3 India. Fintechs that move early into recovering segments capture outsized market share.",
+ "bear": "The recovery is fragile and concentrated in specific geographies. A macroeconomic shock (rate hikes, monsoon failure, commodity price spike) could reverse the trend quickly, trapping lenders who expanded too aggressively into 'recovering' segments.",
+ "unknowns": [
+  "Is the improvement uniform across states, or concentrated in a few?",
+  "How much of the vintage improvement comes from tighter origination (fewer risky loans) vs. genuine borrower improvement?",
+  "What's the overleveraging rate (borrowers with 3+ active MFI loans) compared to 2023?"
+ ],
+ "watch": [
+  "Next SIDBI-Equifax quarterly report for trend confirmation",
+  "RBI's microfinance regulatory review expected in Q1 2027",
+  "Co-lending deal flow between banks and MFI-focused fintechs"
+ ],
+ "deeper": [
+  {
+   "label": "SIDBI-Equifax report coverage",
+   "note": "Detailed vintage and district-level data",
+   "url": "https://www.socialnews.xyz/2026/12/microfinance-overdue-loans-drop-sidbi-equifax/"
+  }
+ ]
+}

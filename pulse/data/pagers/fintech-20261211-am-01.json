@@ -1,0 +1,50 @@
+{
+ "tldr": "The RBI issued draft rules requiring all regulated lenders—banks, NBFCs, HFCs, and their lending-app partners—to publish minimum, maximum, and weighted-average interest rates plus APR by product on websites and apps, effective April 1, 2027.",
+ "context": "On December 8, the Reserve Bank of India published draft guidelines on lending rate transparency, with public comments invited until December 29. The rules would apply from April 1, 2027, to all commercial banks, small finance banks, regional rural banks, cooperative banks, housing finance companies, and NBFCs—including lending apps operated by or on behalf of these entities.\n\nThe disclosure requirements are specific: lenders must publish the minimum rate, maximum rate, and weighted-average rate actually charged, plus the Annual Percentage Rate (APR), broken down by product category. This goes beyond the current requirement to publish 'benchmark rates' or 'rate ranges' and into actual rates charged to real borrowers.\n\nThe timing is notable. The RBI hiked the repo rate to 6% on December 4—just four days before issuing these transparency rules. With rates rising, the gap between what lenders advertise and what borrowers actually pay becomes more visible and politically sensitive.\n\nContext: 32% of complaints to the RBI's ombudsman are about loans, with rate-related grievances a persistent category. Industry data from Sa-Dhan shows MFI rates ranging from 14% to 38%, with an average of 24.26%—a spread that mandatory disclosure would make visible to every borrower.\n\nThe requirement for lending apps to disclose rates is particularly significant. Many NBFCs operate through partner apps that obscure the actual cost of credit behind processing fees, insurance add-ons, and complex EMI structures. Mandatory APR disclosure would force these costs into a single comparable number.\n\nThis is part of a broader RBI push toward digital lending transparency that began with the 2022 Digital Lending Guidelines and the 2024 Key Fact Statement mandate.",
+ "numbers": [
+  {
+   "v": "Apr 1, 2027",
+   "k": "Effective date"
+  },
+  {
+   "v": "Dec 29",
+   "k": "Comment deadline"
+  },
+  {
+   "v": "32%",
+   "k": "Ombudsman complaints about loans"
+  },
+  {
+   "v": "14-38%",
+   "k": "MFI rate range"
+  },
+  {
+   "v": "24.26%",
+   "k": "Average MFI rate (Sa-Dhan)"
+  },
+  {
+   "v": "6%",
+   "k": "Current repo rate (hiked Dec 4)"
+  }
+ ],
+ "whyPM": "If you're a PM at a lending fintech, this is a compliance deadline with product implications. You need to: (1) build rate-disclosure UIs that show min/max/weighted-avg/APR by product, (2) ensure your data pipeline can compute weighted-average rates across your actual book, and (3) rethink pricing if your rates look uncompetitive when displayed next to peers.\n\nThe APR requirement is the sharpest edge. Many lending apps currently quote flat rates or monthly rates that obscure the true cost. When borrowers can compare APRs across lenders on a standard basis, price competition intensifies. PMs should model the impact on conversion rates—will transparent APR disclosure improve trust and conversion, or will sticker shock reduce applications?\n\nFor embedded lending PMs (insurance with loans, BNPL, etc.), the requirement that lending apps run by NBFC partners must also disclose is a supply-chain issue. You'll need to ensure your NBFC partners' rate data flows into your disclosure UI.",
+ "bull": "Mandatory transparency rewards well-priced lenders and drives a flight to quality. Fintechs with competitive rates and clean UIs gain market share from opaque incumbents. Trust improves, expanding the addressable market.",
+ "bear": "Compliance costs disproportionately hit smaller NBFCs and fintechs. Rate compression squeezes margins below sustainability for lenders serving high-risk segments, reducing credit access for the borrowers who need it most.",
+ "unknowns": [
+  "Will the final rules differ materially from the draft after the comment period?",
+  "How will lenders handle rate disclosure for dynamic/risk-based pricing models?",
+  "Will the RBI mandate a specific disclosure format/template, or leave presentation to lenders?"
+ ],
+ "watch": [
+  "Industry body (FIDC, MFIN, Sa-Dhan) responses during the Dec 29 comment period",
+  "Whether the RBI mandates a standard APR calculation methodology",
+  "Impact on lending app conversion rates after April 2027 implementation"
+ ],
+ "deeper": [
+  {
+   "label": "IntelliNews coverage",
+   "note": "Detailed breakdown of the draft rules and context",
+   "url": "https://www.intellinews.com/rbi-draft-lending-rate-transparency-rules-dec-2026/"
+  }
+ ]
+}
