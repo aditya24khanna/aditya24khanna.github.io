@@ -1,0 +1,53 @@
+{
+ "tldr": "Google DeepMind launched Gemini 3.5 Transcribe (batch, 93 languages, up to 8 hours) and Transcribe Live (real-time streaming, 88 languages, 8 kHz telephony support). Both support custom vocabulary biasing for domain-specific terms.",
+ "context": "Speech-to-text has long been dominated by a handful of providers — Whisper's open-source release in 2022 began commoditising the space, but telephony-grade accuracy at scale remained elusive.\n\nGoogle's move to separate transcription from its chat-focused Gemini line signals a shift: treating speech recognition as specialised infrastructure rather than a feature of a general model. The two models serve different use cases — Transcribe for batch processing of recorded audio (call recordings, meetings, podcasts), and Transcribe Live for real-time streaming (live captioning, call centres, voice interfaces).\n\nThe 93-language coverage and 8 kHz telephony support are the most commercially significant features. Most enterprise call recording happens at 8 kHz (standard telephony), and existing ASR models often struggle with this lower sample rate. Speaker diarisation and word-level timestamps address the two biggest pain points in call analytics.\n\nCustom vocabulary biasing for up to 1,000 terms lets domain-specific deployments (insurance, healthcare, legal) improve accuracy on jargon without fine-tuning. This directly competes with AWS Transcribe's custom vocabulary and Azure's custom speech features.\n\nPricing and throughput limits will determine whether this displaces existing providers or simply adds another option. Google's cloud-first distribution means enterprises already on GCP have the lowest switching cost.",
+ "numbers": [
+  {
+   "v": "93",
+   "k": "languages supported (batch)"
+  },
+  {
+   "v": "88",
+   "k": "languages supported (live)"
+  },
+  {
+   "v": "8 hrs",
+   "k": "max audio length per request"
+  },
+  {
+   "v": "1,000",
+   "k": "custom vocabulary terms supported"
+  },
+  {
+   "v": "8 kHz",
+   "k": "minimum audio sample rate (telephony)"
+  }
+ ],
+ "whyPM": "For product leaders in industries that process large volumes of voice interactions — insurance claims calls, lending verification, customer support — this release collapses the build-vs-buy decision on transcription infrastructure.\n\nThe key question is whether Gemini Transcribe is accurate enough on your domain's vocabulary to replace your current provider. The custom vocabulary biasing for 1,000 terms is generous but not unlimited — if your domain has more specialised terms, you'll need to test whether the base model's accuracy on untrained terms is acceptable.\n\nThe real product opportunity is in what you build on top of transcription. Accurate, cheap, real-time speech-to-text is the foundation for sentiment analysis on live calls, automated compliance monitoring, and agent-assist tools. If your current transcription vendor is a bottleneck on accuracy or cost, this is the moment to benchmark alternatives.",
+ "bull": "Gemini Transcribe becomes the default speech API for GCP customers within 12 months, driving transcription costs below $0.01/minute and enabling a wave of voice-first product features that were previously too expensive to build at scale.",
+ "bear": "Accuracy on domain-specific audio (accented speech, noisy environments, specialised vocabulary beyond 1,000 terms) underperforms established providers like AWS Transcribe and Deepgram, making it unsuitable for production workloads in regulated industries without significant custom tuning.",
+ "unknowns": [
+  "Per-minute pricing and rate limits not yet published for all tiers",
+  "Accuracy benchmarks on accented and noisy telephony audio vs. AWS Transcribe and Deepgram",
+  "Whether custom vocabulary biasing works across all 93 languages or only a subset",
+  "Data residency and compliance certifications for regulated industries"
+ ],
+ "watch": [
+  "Pricing announcements and enterprise tier details",
+  "Independent accuracy benchmarks on telephony-grade audio",
+  "Integration with Google Contact Center AI and Vertex AI pipelines",
+  "Competitive response from AWS, Azure and Deepgram"
+ ],
+ "deeper": [
+  {
+   "label": "Google DeepMind blog",
+   "note": "Technical details on architecture and language support",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+  },
+  {
+   "label": "Google blog",
+   "note": "Product positioning and use cases",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/"
+  }
+ ]
+}

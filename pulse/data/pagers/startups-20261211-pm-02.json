@@ -1,0 +1,53 @@
+{
+ "tldr": "Exa Labs closed a $500M Series D at $7B valuation, tripling from $2.2B seven months ago. Exa builds search APIs for AI agents covering web, financial, flight, transit and business data.",
+ "context": "Exa Labs sits at the intersection of two massive trends: the explosion of AI agents and the need for those agents to access real-time external data. The company's search APIs are purpose-built for machine consumption, not human browsing — a fundamental architectural distinction from traditional search engines.\n\nThe $500M raise, coming just seven months after a $250M round, reflects the velocity of the agent infrastructure buildout. Menlo Ventures led, with participation from existing investors. The 3.2x valuation jump in seven months is aggressive but consistent with the pace of the agent tooling market.\n\nExa's coverage spans web search, financial data, flight and transit information, and business directories. This breadth matters because agents need diverse data sources to be useful — a travel agent needs flights and hotels, a financial analyst agent needs market data and filings, a sales agent needs company information.\n\nThe competitive landscape includes Perplexity (which has its own API), Tavily (search API for AI), and direct integrations with data providers. Exa's bet is that a unified search API across multiple data types wins over point solutions, similar to how Stripe won by unifying payment methods.\n\nAt $7B with no consumer product, Exa is a pure infrastructure play. The business model depends on agent developers choosing its APIs over building their own search pipelines — a classic platform bet.",
+ "numbers": [
+  {
+   "v": "$500M",
+   "k": "Series D raise"
+  },
+  {
+   "v": "$7B",
+   "k": "post-money valuation"
+  },
+  {
+   "v": "3.2x",
+   "k": "valuation increase in 7 months"
+  },
+  {
+   "v": "$750M",
+   "k": "total raised in 2026"
+  },
+  {
+   "v": "5+",
+   "k": "data verticals covered"
+  }
+ ],
+ "whyPM": "Exa's trajectory is a leading indicator for product leaders building agent-powered features. The company's growth tells you that the market has decided agents need specialised search infrastructure — building your own web scraping and data pipeline is becoming as quaint as running your own email server.\n\nThe practical question is whether to adopt Exa or a competitor. The factors that matter: accuracy of results for your domain, latency (agents need fast responses to stay interactive), cost per query at your expected volume, and data coverage for your specific use case.\n\nMore strategically, Exa at $7B means investor consensus that agent infrastructure is a durable market, not a hype cycle. If you're building agent features, the infrastructure layer is stabilising — this is the moment to commit to APIs rather than building from scratch.",
+ "bull": "Exa becomes the 'Stripe of agent search' — a default infrastructure layer that every agent developer plugs into. The $500M funds expansion into more data verticals, creating a moat through data breadth and API reliability.",
+ "bear": "Major cloud providers (Google, AWS, Azure) launch competing agent search APIs at commodity pricing, using their existing search infrastructure and cloud relationships. Exa's $7B valuation compresses to match infrastructure multiples rather than AI hype multiples.",
+ "unknowns": [
+  "Exa's current revenue and unit economics",
+  "Customer concentration — how many large agent platforms drive most revenue",
+  "Defensibility against cloud provider entry",
+  "Whether the unified search API model wins vs. specialised vertical data providers"
+ ],
+ "watch": [
+  "Cloud provider announcements on agent search APIs",
+  "Exa's customer acquisition and enterprise adoption metrics",
+  "Agent framework integrations (LangChain, CrewAI, etc.)",
+  "Competitive pricing and feature launches from Tavily and Perplexity API"
+ ],
+ "deeper": [
+  {
+   "label": "Fortune exclusive",
+   "note": "Round details and investor thesis",
+   "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+  },
+  {
+   "label": "SiliconAngle coverage",
+   "note": "Technical capabilities and market context",
+   "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
+  }
+ ]
+}

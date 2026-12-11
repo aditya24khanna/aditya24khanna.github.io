@@ -1,0 +1,49 @@
+{
+ "tldr": "Spain's three largest banks — Santander, BBVA and CaixaBank — launched FrauDfense Check, a shared fraud-detection platform that pools transaction fraud signals across the industry, claiming to prevent €50M in annual fraud losses.",
+ "context": "FrauDfense Check is the first major-economy example of top-tier banks agreeing to share fraud signals in real time. The platform emerged from a year-long trial between Santander, BBVA and CaixaBank, and is now open to other Spanish financial institutions.\n\nThe premise is straightforward: fraud crosses institutional boundaries, so defences should too. A mule account that receives proceeds at Bank A was opened with stolen credentials that originated at Bank B. Without shared signals, neither bank has the full picture.\n\nThe €50M annual fraud prevention claim covers the trial period and early operations. For context, payment fraud in Spain was estimated at over €600M annually, so FrauDfense addresses roughly 8% of total losses — significant but not transformative on its own.\n\nThe political and competitive dynamics of three rival banks cooperating on a shared platform are as interesting as the technology. Each bank had to agree on data governance, liability frameworks, and competitive protections. The fact that they reached agreement suggests the fraud problem was painful enough to override competitive instincts.\n\nRegulators in other markets have been pushing for similar cooperation. The UK's Confirmation of Payee (CoP) system and India's NPCI fraud-sharing protocols are earlier examples, but neither involves the top three banks sharing raw fraud signals in real time.\n\nThe platform being open to other Spanish financial institutions creates network effects: the more banks participate, the more complete the fraud picture becomes, and the harder it is for fraudsters to find gaps.",
+ "numbers": [
+  {
+   "v": "€50M",
+   "k": "annual fraud losses prevented"
+  },
+  {
+   "v": "3",
+   "k": "founding banks"
+  },
+  {
+   "v": "1 year",
+   "k": "trial period before launch"
+  },
+  {
+   "v": "€600M+",
+   "k": "estimated annual payment fraud in Spain"
+  }
+ ],
+ "whyPM": "For product leaders in payments, lending or any financial product that handles transactions, FrauDfense is the template for where industry fraud defences are heading.\n\nThe implication is that individual institution-level fraud detection is becoming necessary but not sufficient. Regulators and industry bodies are moving toward shared-signal platforms because cross-institutional fraud patterns are invisible to any single participant.\n\nIf you operate in a market without shared fraud intelligence, your fraud stack has a blind spot. The question is not whether shared platforms will arrive — it's when. Being prepared to plug into one (standardised fraud signals, real-time API capability, data governance frameworks) is a competitive advantage.",
+ "bull": "FrauDfense becomes the template for European and global fraud-sharing platforms. Regulators mandate similar cooperation in other markets. Fraud losses drop significantly as network effects make mule accounts and social engineering harder to execute across the system.",
+ "bear": "Data governance and competitive concerns limit participation beyond the founding three banks. The €50M prevention figure doesn't scale linearly with participants. Privacy regulators raise concerns about cross-institutional data sharing, complicating expansion to other jurisdictions.",
+ "unknowns": [
+  "Data governance and liability framework details",
+  "Whether other Spanish banks will join",
+  "Scalability of the platform beyond Spain",
+  "Privacy and GDPR implications of cross-institutional fraud data sharing"
+ ],
+ "watch": [
+  "Adoption by additional Spanish financial institutions",
+  "Regulatory response — endorsement or privacy concerns",
+  "Similar initiatives in other European markets",
+  "Fraud loss reduction metrics as network expands"
+ ],
+ "deeper": [
+  {
+   "label": "Santander press release",
+   "note": "Official announcement and cooperation details",
+   "url": "https://www.santander.com/en/press-room/press-releases/2026/12/banco-santander-bbva-and-caixabank-bring-the-industry-together-to-join-forces-against-emerging-financial-crime-challenges"
+  },
+  {
+   "label": "FF News report",
+   "note": "Industry impact analysis",
+   "url": "https://ffnews.com/news/caixabank-banco-santander-and-bbva-bring-the-industry-together-to-join-forces-ag-9b3836a4"
+  }
+ ]
+}
