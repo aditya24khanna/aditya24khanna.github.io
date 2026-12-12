@@ -1,0 +1,48 @@
+{
+ "tldr": "Clearstream and Euroclear announced plans to build a joint DLT-based digital asset infrastructure network for tokenised bond settlement by 2027. Meanwhile, DTCC's tokenised collateral pilot with JPMorgan, Goldman, and BlackRock has moved to production with ~40 firms.",
+ "context": "Europe's two central securities depositories joining forces on digital asset infrastructure is a watershed moment for tokenised securities. Clearstream (Deutsche Börse) and Euroclear together handle the vast majority of European securities settlement.\n\nThe move follows DTCC's pioneering tokenised collateral pilot in the US, which launched in July 2026 and has since moved to production trades. The DTCC pilot covers tokenised stocks, ETFs, and US Treasuries with approximately 40 firms including JPMorgan Chase, Goldman Sachs, BlackRock, Vanguard, and the New York Stock Exchange.\n\nThe DTCC processed $4.7 quadrillion in securities transactions in 2025, so even a small fraction of that volume moving to tokenised rails would be transformative.\n\nThe UK's Project Athena (launched December 2026 with a 2032 horizon) adds a third major jurisdiction building tokenised market infrastructure. Together, these moves suggest tokenised securities are transitioning from fintech experiments to core financial plumbing.\n\nNotably, the Clearstream-Euroclear network targets bonds first — the most natural asset for tokenisation given their standardised structure and settlement pain points.",
+ "numbers": [
+  {
+   "v": "2027",
+   "k": "Target go-live for European network"
+  },
+  {
+   "v": "~40",
+   "k": "Firms in DTCC production pilot"
+  },
+  {
+   "v": "$4.7Q",
+   "k": "DTCC 2025 transaction volume"
+  },
+  {
+   "v": "3",
+   "k": "Major jurisdictions building tokenised infrastructure"
+  }
+ ],
+ "whyPM": "When both European CSDs and the DTCC are building tokenised infrastructure simultaneously, the question shifts from 'will tokenised securities happen?' to 'will your product be ready when they do?'\n\nFor fintech PMs in capital markets, custody, or settlement, the 2027 European deadline creates a hard planning constraint. Products that touch bond settlement, collateral management, or repo transactions need DLT integration on the roadmap now.\n\nThe DTCC pilot's move to production is the stronger signal — it means tokenised collateral is no longer theoretical. With JPMorgan and Goldman using it for real trades, the technology has cleared the institutional trust bar. Products that can bridge traditional and tokenised settlement will have a window of competitive advantage.",
+ "bull": "Tokenised securities become standard infrastructure by 2028; early movers in DLT-compatible products capture the transition; settlement costs drop dramatically.",
+ "bear": "Interoperability between US and European DLT networks proves harder than expected; regulatory fragmentation slows adoption; legacy systems resist migration.",
+ "unknowns": [
+  "Which DLT platform(s) the European network will use",
+  "Whether the DTCC's October 2026 scale-up proceeded as planned",
+  "Interoperability plans between US and European tokenised infrastructure"
+ ],
+ "watch": [
+  "Clearstream/Euroclear technical partner selection",
+  "DTCC production volume data for tokenised collateral",
+  "UK Project Athena milestones",
+  "Basel Committee guidance on tokenised asset capital treatment"
+ ],
+ "deeper": [
+  {
+   "label": "The CODEW coverage",
+   "note": "Clearstream-Euroclear announcement details",
+   "url": "https://www.thecodew.com/"
+  },
+  {
+   "label": "Decrypt coverage of DTCC pilot",
+   "note": "Detailed breakdown of the July 2026 pilot launch with participant list",
+   "url": "https://decrypt.co/373571/blackrock-goldman-sachs-jp-morgan-dtcc-tokenized-stocks"
+  }
+ ]
+}

@@ -232,10 +232,10 @@
   "topic": "fintech",
   "label": "Fintechs become banks",
   "status": "rising",
-  "mentions": 9,
+  "mentions": 10,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-11T12:50:00Z",
-  "summary": "Crypto and fintech firms acquiring banking infrastructure: Payward gets OCC national trust charter; UK launches Project Athena for tokenised markets.",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Clearstream and Euroclear to build European digital asset infrastructure by 2027; tokenised securities move to production rails.",
   "cardIds": [
    "fintech-20261121-pm-03",
    "fintech-20261128-am-01",
@@ -245,7 +245,8 @@
    "fintech-20261209-am-01",
    "fintech-20261209-pm-02",
    "fintech-20261211-pm-01",
-   "fintech-20261211-pm-02"
+   "fintech-20261211-pm-02",
+   "fintech-20261212-pm-01"
   ]
  },
  {
@@ -441,13 +442,14 @@
   "id": "ai-workforce-impact",
   "topic": "startups",
   "label": "AI workforce impact",
-  "status": "fading",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-26T12:45:00Z",
-  "summary": "Enterprise data shows AI is reorganising work more than replacing workers. Hiring is down and contractors are being cut, but outright job elimination is rare. The highest value comes from changing who does what, not from automation alone.",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Goldman Sachs considers 10% junior hiring cut as AI tools handle entry-level analytical work.",
   "cardIds": [
-   "startups-20261126-pm-02"
+   "startups-20261126-pm-02",
+   "ai-20261212-pm-04"
   ]
  },
  {
@@ -592,10 +594,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 8,
+  "mentions": 9,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "Ripik.ai raises $14M Series B for factory AI in India with $5.4M FY26 revenue, proving enterprise willingness to pay for industrial AI in India.",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Indian startups raise $410M in Dec 7-13 week, an 87% surge driven by fintech and AI rounds.",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -604,7 +606,8 @@
    "startups-20261208-am-01",
    "startups-20261208-pm-02",
    "startups-20261209-am-02",
-   "startups-20261209-pm-02"
+   "startups-20261209-pm-02",
+   "startups-20261212-pm-02"
   ]
  },
  {
@@ -831,10 +834,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 8,
+  "mentions": 9,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "summary": "Anthropic publicly raises automated AI R&D risk and voluntarily delays pretraining.",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "US officials privately discuss 'soft nationalisation' of frontier AI, including classifying research.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -843,7 +846,8 @@
    "ai-20261209-pm-02",
    "ai-20261210-pm-03",
    "ai-20261211-am-02",
-   "ai-20261212-am-02"
+   "ai-20261212-am-02",
+   "ai-20261212-pm-03"
   ]
  },
  {
@@ -986,15 +990,16 @@
  {
   "id": "defense-tech-boom",
   "label": "DefenseTechBoom",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-09T02:50:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
   "cardIds": [
    "startups-20261206-pm-02",
-   "startups-20261209-am-01"
+   "startups-20261209-am-01",
+   "startups-20261212-pm-01"
   ],
-  "status": "new",
-  "summary": "Overland AI raises $360M at $1.5B from Benchmark for autonomous military ground vehicle production. Defense tech attracts venture-scale capital at unicorn valuations."
+  "status": "rising",
+  "summary": "India's Raphe mPhibr becomes the country's first defence tech unicorn at $2.3B valuation."
  },
  {
   "id": "china-chip-independence",
@@ -1124,12 +1129,13 @@
   "topic": "startups",
   "label": "AI fintech convergence",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "Oolka raises $45M Series B from Bessemer for AI-native credit assessment. VC conviction in AI-powered lending models is moving from seed to growth stage.",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Databricks launches Genie for Financial Services with 5 Context Engines, positioning ontology as the AI moat in finance.",
   "cardIds": [
-   "startups-20261210-pm-02"
+   "startups-20261210-pm-02",
+   "fintech-20261212-pm-02"
   ]
  },
  {
@@ -1182,6 +1188,32 @@
   "summary": "RBI tightening fintech regulation—lending rate transparency, APR disclosure mandates, digital lending compliance.",
   "cardIds": [
    "fintech-20261211-am-01"
+  ]
+ },
+ {
+  "id": "ai-image-generation-race",
+  "topic": "ai",
+  "label": "AIImageGenerationRace",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-12T12:31:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Midjourney V9 ships real-time preview and 4K upscaler",
+  "cardIds": [
+   "ai-20261212-pm-01"
+  ]
+ },
+ {
+  "id": "agent-governance-gap",
+  "topic": "ai",
+  "label": "AgentGovernanceGap",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-12T12:31:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "EY survey: 99% of orgs deploying AI agents had incidents",
+  "cardIds": [
+   "ai-20261212-pm-02"
   ]
  }
 ]

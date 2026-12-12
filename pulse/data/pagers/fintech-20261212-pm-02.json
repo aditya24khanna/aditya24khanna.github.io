@@ -1,0 +1,46 @@
+{
+ "tldr": "Databricks launched Genie for Financial Services with five Context Engines covering credit risk, treasury, AML, underwriting, and investment research. Available now on Databricks Marketplace with 10 data partners including S&P, Moody's, and MSCI.",
+ "context": "Genie for Financial Services is Databricks' first industry-specific AI offering, built on the Genie Ontology context layer introduced in June 2026. The core thesis is that AI in finance fails not because models are weak, but because they don't know how a specific firm defines its business.\n\nEach Context Engine ships with reference business terms, metric definitions, domain knowledge, and benchmark questions. A Genie Code installation skill maps these to the firm's own tables. Critically, firms can customise the reference definitions — metric views live in their Unity Catalog and can be modified.\n\nThe five engines target the highest-value use cases in financial services: credit risk in commercial lending, finance/treasury metrics (NIM, capital headroom), KYC/AML operations, underwriting/actuarial, and investment research.\n\nTen data partners — including S&P, Moody's, MSCI, Nasdaq, FactSet, and Dun & Bradstreet — provide optional licensed data connections. S&P Dow Jones Indices (with $32 trillion benchmarked) and Aon (with 20+ additional Genie Agents planned) are early adopters.\n\nDatabricks has 2,000+ FS customers including 9 of the top 10 G-SIBs, giving the product immediate distribution. Manufacturing, retail, and healthcare versions are due in January 2027.",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "Context Engines at launch"
+  },
+  {
+   "v": "2,000+",
+   "k": "Databricks FS customers"
+  },
+  {
+   "v": "10",
+   "k": "Data partners"
+  },
+  {
+   "v": "$32T",
+   "k": "Assets benchmarked to S&P indices"
+  },
+  {
+   "v": "$190B",
+   "k": "Databricks valuation (Aug 2026)"
+  }
+ ],
+ "whyPM": "Databricks is making a bet that the AI moat in financial services is the ontology, not the model. CEO Ali Ghodsi's framing — 'every bank can rent the same AI model' — positions Genie as the layer that makes AI actually useful for a specific institution.\n\nFor fintech PMs, this creates both opportunity and threat. Opportunity: if your product generates or consumes financial metrics, integrating with Genie's Context Engines could make your data more valuable to the 2,000+ firms already on Databricks. Threat: if you're building AI features that require understanding a firm's business definitions, Databricks just commoditised that translation layer.\n\nThe read-only constraint is important — Genie doesn't approve credit, place trades, or file SARs. This means it's a decision-support tool, not an autonomous agent, which keeps it in the safer regulatory lane for now. But with Aon planning 20+ additional agents, the trajectory toward autonomous action is clear.",
+ "bull": "Genie becomes the standard ontology layer for financial AI; industry-specific Context Engines create network effects as more firms adopt; data partner integrations become a revenue multiplier.",
+ "bear": "Firms resist mapping proprietary definitions to a third-party platform; competing offerings from Bloomberg, Refinitiv, or cloud providers fragment the market; regulatory scrutiny of AI in financial decisions slows adoption.",
+ "unknowns": [
+  "Pricing model for Genie and data partner access",
+  "Whether Context Engine customisations create vendor lock-in",
+  "How Genie handles cross-jurisdictional regulatory differences"
+ ],
+ "watch": [
+  "Genie for Industries expansion to manufacturing, retail, healthcare in January 2027",
+  "Aon's 20+ Genie Agent pipeline — what use cases they target",
+  "Competitor responses from Bloomberg Terminal AI and Refinitiv"
+ ],
+ "deeper": [
+  {
+   "label": "SiliconANGLE coverage",
+   "note": "Detailed product breakdown with partner list and customer quotes",
+   "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+  }
+ ]
+}

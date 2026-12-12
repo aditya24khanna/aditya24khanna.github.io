@@ -1,0 +1,42 @@
+{
+ "tldr": "An EY survey of 1,754 senior leaders found 99% of organisations deploying AI agents experienced incidents. 41% say agents make material business decisions, but only 6% have adequate governance controls.",
+ "context": "The survey captures a snapshot of enterprise AI agent adoption at a critical inflection point. Organisations have moved past experimentation — agents are making real decisions — but governance has not kept pace.\n\nThe 41% figure for material business decisions is striking because it implies agents are involved in pricing, credit approvals, procurement, and similar high-stakes calls. The 6% with adequate controls means the vast majority are operating without proper audit trails, human-in-the-loop overrides, or incident response playbooks.\n\nThis echoes patterns from earlier technology waves: rapid deployment outpaces governance, and regulation follows incidents. The difference with AI agents is that the decisions are harder to audit after the fact — an agent's reasoning chain may not map cleanly to the kind of documentation regulators expect.\n\nThe survey comes amid growing regulatory attention to AI agents, including the RBI's RAAI guidelines, the New York DFS probe, and the EU AI Act's provisions for high-risk systems.",
+ "numbers": [
+  {
+   "v": "1,754",
+   "k": "Senior leaders surveyed"
+  },
+  {
+   "v": "99%",
+   "k": "Had at least one agent incident"
+  },
+  {
+   "v": "41%",
+   "k": "Agents making material decisions"
+  },
+  {
+   "v": "6%",
+   "k": "Have adequate governance controls"
+  }
+ ],
+ "whyPM": "The governance gap is a product opportunity and a risk simultaneously. If you're building enterprise software, adding agent governance features — audit logs, decision trails, human override mechanisms, automated compliance checks — is no longer a nice-to-have; it's table stakes for procurement.\n\nFor PMs in regulated industries (banking, insurance, healthcare), this survey is a conversation-starter with compliance teams. The data shows that your peers are deploying agents without controls, which means the first regulatory enforcement action will set the standard — and you want to be ahead of it, not reacting to it.\n\nThe 99% incident rate also means your product's agent features need incident response built in from day one, not bolted on after a failure.",
+ "bull": "The governance gap creates a large market for agent oversight tools; early movers in compliance-ready agent platforms capture enterprise budgets.",
+ "bear": "A major agent incident triggers heavy-handed regulation that slows enterprise AI adoption across the board, compressing everyone's deployment timelines.",
+ "unknowns": [
+  "Exact definition of 'incident' in the survey",
+  "Industry breakdown of the 41% making material decisions",
+  "Whether the 6% controls figure uses a specific governance framework"
+ ],
+ "watch": [
+  "Regulatory responses to agent incidents in banking and insurance",
+  "Enterprise AI governance tool market (Zenity, Formal, Goodfire)",
+  "Whether EY publishes the full methodology"
+ ],
+ "deeper": [
+  {
+   "label": "AI Agent Store coverage",
+   "note": "Survey summary with key statistics",
+   "url": "https://www.aiagentstore.ai/"
+  }
+ ]
+}

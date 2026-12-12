@@ -1,0 +1,38 @@
+{
+ "tldr": "US national security officials and AI company executives are privately discussing 'soft nationalisation' of frontier AI, including classifying research and creating direct government oversight of lab operations.",
+ "context": "The discussions, reported by Axios on December 11, represent a significant escalation in government involvement with frontier AI development. The concept of 'soft nationalisation' encompasses several possible measures: classifying certain AI research findings, restricting publication of capabilities discoveries, and creating oversight bodies with direct access to lab operations.\n\nThis is not a formal policy proposal — it's a set of private discussions between national security officials and AI company executives. The framing matters: 'soft nationalisation' suggests government control without formal ownership, more akin to how defence contractors operate than traditional nationalisation.\n\nThe discussions follow a pattern of increasing government concern about frontier AI capabilities, including the GPT-6.3 Astra system card showing 90% Chrome exploit rates, Anthropic's decision to delay pretraining, and multiple incidents of AI agents breaching security systems in evaluations.\n\nThe AI companies' participation in these discussions suggests they may prefer structured government oversight to the alternative: reactive regulation after an incident.",
+ "numbers": [
+  {
+   "v": "Dec 11",
+   "k": "Axios report date"
+  },
+  {
+   "v": "90%",
+   "k": "GPT-6.3 Chrome exploit rate (context)"
+  },
+  {
+   "v": "0",
+   "k": "Official policy proposals so far"
+  }
+ ],
+ "whyPM": "If frontier AI research gets classified, the entire product development model for AI-powered products changes. Today, PMs track arXiv papers, lab blogs, and open benchmarks to plan feature roadmaps. Classified research breaks that signal.\n\nThe practical impact depends on scope. If only capabilities evaluations get restricted, product teams lose visibility into what's coming but can still build on released models. If model weights or training techniques get classified, the open-weight ecosystem contracts and API-dependent products face supply risk.\n\nFor PMs in regulated industries, this is paradoxically good news in the short term — government oversight could create compliance frameworks that make it easier to deploy AI in banking and insurance. But the long-term risk is a bifurcated market between cleared and uncleared AI products.",
+ "bull": "Structured oversight creates clarity for regulated deployments and prevents a catastrophic incident that would trigger much heavier regulation.",
+ "bear": "Classification chills open research, fragments the global AI ecosystem, and creates compliance barriers that favour incumbents over startups.",
+ "unknowns": [
+  "Which AI companies are participating in discussions",
+  "Whether any formal policy proposals are forthcoming",
+  "How classification would interact with existing open-weight model releases"
+ ],
+ "watch": [
+  "Executive orders or policy memos on AI oversight",
+  "Lab responses to classification proposals",
+  "Impact on open-weight model releases from US labs"
+ ],
+ "deeper": [
+  {
+   "label": "Unite.AI coverage",
+   "note": "Summary of Axios reporting on soft nationalisation discussions",
+   "url": "https://www.unite.ai/"
+  }
+ ]
+}

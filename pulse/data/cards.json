@@ -1,5 +1,266 @@
 [
  {
+  "id": "ai-20261212-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261212-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "midjourney-v9-launch-real-time-preview-4k-upscaler-dec-2026",
+  "headline": "Midjourney V9 ships real-time preview and 4K upscaler",
+  "what": "Midjourney launched V9 on December 9, making it the default model. Key additions include real-time image preview in the prompt field, a 4K upscaler (replacing 2K), native thinking mode, and better handling of long, multi-condition prompts. The model cycle has halved — V9 arrives less than five months after V8.2.",
+  "why": "Real-time preview fundamentally changes the creative loop from write-submit-wait-adjust to live iteration, cutting image generation into a tighter feedback cycle. For product teams using AI image generation, the 53.8% GPU cost increase per image matters — fewer HD generations under the same quota means revisiting usage budgets.",
+  "tryThis": {
+   "text": "Audit your team's Midjourney quota usage under V8.2 and model the cost impact of V9's higher compute per image before switching."
+  },
+  "trend": {
+   "id": "ai-image-generation-race",
+   "label": "AIImageGenerationRace"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · shipped product",
+   "reason": "V9 is live as the default model; features confirmed by multiple outlets and user reports."
+  },
+  "sources": [
+   {
+    "title": "Midjourney V9 launches with real-time preview",
+    "outlet": "KuCoin/ME News",
+    "url": "https://www.kucoin.com/news/flash/midjourney-v9-launches-with-real-time-preview-and-enhanced-editing-features"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261212-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261212-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "ey-survey-99pct-ai-agent-deployments-incidents-41pct-decisions-dec-2026",
+  "headline": "EY survey: 99% of orgs deploying AI agents had incidents",
+  "what": "An EY survey of 1,754 senior leaders found that 99% of organisations using AI agents experienced at least one incident. 41% report agents making material business decisions, yet only 6% have adequate governance controls in place. The gap between agent autonomy and oversight is widening as enterprises scale deployments.",
+  "why": "The 41%-decisions-vs-6%-controls gap is a ticking time bomb for regulated industries. If your agents are making material calls — pricing, underwriting, approvals — without audit trails or kill switches, you are one incident away from a regulatory action. This data gives PMs ammunition to prioritise governance tooling.",
+  "tryThis": {
+   "text": "Map every material decision your AI agents make today and check whether each has a human-in-the-loop override and an audit log — fix the gaps before scaling."
+  },
+  "trend": {
+   "id": "agent-governance-gap",
+   "label": "AgentGovernanceGap"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · attributed survey",
+   "reason": "Survey attributed to EY with specific sample size and methodology, but primary EY source URL could not be verified independently."
+  },
+  "sources": [
+   {
+    "title": "EY survey on AI agent governance",
+    "outlet": "AI Agent Store",
+    "url": "https://www.aiagentstore.ai/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261212-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261212-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "us-officials-discuss-ai-soft-nationalization-classify-research-dec-2026",
+  "headline": "US officials privately discuss AI 'soft nationalisation'",
+  "what": "Per Axios on December 11, national security officials and AI company executives are privately discussing greater federal control of frontier AI development. Options on the table include classifying certain AI research, restricting publication of capabilities findings, and creating government oversight bodies with direct access to lab operations.",
+  "why": "If frontier AI research gets classified, the open-publication norm that lets product teams track what's coming dies overnight. For PMs building on frontier models, this could mean longer lead times on capability information, restricted access to certain model features, and a bifurcated market between cleared and uncleared AI products.",
+  "tryThis": {
+   "text": "Identify which of your product's AI capabilities depend on open research publications and assess the impact if that pipeline goes dark."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AI safety governance"
+  },
+  "real": {
+   "score": 2,
+   "label": "Claim · sourced reporting",
+   "reason": "Based on Axios reporting citing unnamed officials; no official policy proposal or executive order has been issued."
+  },
+  "sources": [
+   {
+    "title": "US officials discuss AI soft nationalization",
+    "outlet": "Unite.AI",
+    "url": "https://www.unite.ai/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261212-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261212-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "goldman-sachs-10pct-junior-hiring-cut-ai-automation-dec-2026",
+  "headline": "Goldman eyes 10% junior hiring cut as AI takes over tasks",
+  "what": "Goldman Sachs is considering reducing junior hiring by roughly 10% as AI tools handle more of the analytical and documentation work traditionally done by entry-level analysts and associates. The move follows a broader pattern of investment banks rethinking headcount as AI coding and research tools mature.",
+  "why": "When a top-tier bank quantifies AI's impact on junior roles, it signals where the enterprise AI ROI is actually landing: not in replacing senior judgment, but in compressing the grunt work that trains the next generation. Product leaders should watch for the second-order effect — a thinner pipeline of trained juniors means more demand for AI tools that can substitute for institutional knowledge transfer.",
+  "tryThis": {
+   "text": "Assess whether your product's onboarding or knowledge-transfer flows assume junior staff availability that AI-driven headcount cuts may erode."
+  },
+  "trend": {
+   "id": "ai-workforce-impact",
+   "label": "AI workforce impact"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Bloomberg report",
+   "reason": "Bloomberg report citing internal Goldman discussions; no official announcement yet."
+  },
+  "sources": [
+   {
+    "title": "Goldman Sachs eyes junior hiring cuts",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261212-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261212-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "raphe-mphibr-200cr-series-c-2-3b-india-first-defence-tech-unicorn-dec-2026",
+  "headline": "Raphe mPhibr raises ₹200 Cr at $2.3B — India's first defence tech unicorn",
+  "what": "Raphe mPhibr, an Indian military UAV manufacturer, has raised ₹200 Cr (~$21.6M) in a Series C round, reaching a $2.3B valuation. This makes it India's first defence technology unicorn. The company builds autonomous unmanned aerial vehicles for the Indian military and has been scaling production under government procurement contracts.",
+  "why": "India's first defence tech unicorn signals that the country's startup ecosystem is diversifying beyond consumer internet and fintech. For product leaders, the defence-tech corridor is creating demand for AI perception, autonomy stacks, and secure communications — capabilities that cross-pollinate into commercial products.",
+  "tryThis": {
+   "text": "If you're building perception or autonomy features, track India's defence procurement pipeline — dual-use technology contracts often come with guaranteed revenue floors."
+  },
+  "trend": {
+   "id": "defense-tech-boom",
+   "label": "DefenseTechBoom"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · multiple reports",
+   "reason": "Reported by multiple Indian tech outlets; valuation and round size consistent across sources."
+  },
+  "sources": [
+   {
+    "title": "India's first defence tech unicorn",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261212-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261212-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "india-startups-410m-week-dec-7-13-87pct-surge-28-deals-dec-2026",
+  "headline": "Indian startups raise $410M in week of Dec 7–13 — up 87%",
+  "what": "Indian startups raised $410M across 28 deals in the week of December 7–13, an 87.3% surge from $219M the prior week. The jump was driven by large rounds including Navi ($100M), slice ($100M), Oolka ($45M), and TBX ($30M). The rebound follows several subdued weeks and signals renewed investor confidence heading into year-end.",
+  "why": "An 87% weekly jump — led by fintech and AI rounds — suggests capital is returning to India's startup ecosystem after a cautious Q4. For product leaders, the signal is that investors are backing companies with clear revenue paths in lending, insurance, and AI infrastructure, not moonshots.",
+  "tryThis": {
+   "text": "Review the top-funded Indian startups this week to identify potential partners, competitors, or acquisition targets entering your space with fresh capital."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "India startup ecosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · tracker data",
+   "reason": "Inc42 weekly funding tracker with named deals and amounts cross-referenced against company announcements."
+  },
+  "sources": [
+   {
+    "title": "Indian startups raise $410M in a week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261212-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261212-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "clearstream-euroclear-european-digital-asset-infrastructure-network-dlt-2027-dec-2026",
+  "headline": "Clearstream and Euroclear to build European digital asset infrastructure by 2027",
+  "what": "Europe's two largest central securities depositories — Clearstream and Euroclear — announced plans to build a joint digital asset infrastructure network using distributed ledger technology. The network targets DLT-based settlement for tokenised bonds and aims to go live by 2027. This follows the DTCC's tokenised collateral pilot with JPMorgan, Goldman, and BlackRock, which has moved from pilot to production with ~40 firms.",
+  "why": "When both European CSDs commit to DLT infrastructure, it's no longer an experiment — it's plumbing. For fintech PMs building in capital markets, settlement, or custody, this means your product roadmap needs a tokenised asset layer within 18 months. The DTCC's parallel move to production validates that tokenised collateral is crossing from proof-of-concept to production rails.",
+  "tryThis": {
+   "text": "Map your product's settlement and custody dependencies — if they touch European bonds or collateral, start scoping DLT integration now for the 2027 deadline."
+  },
+  "trend": {
+   "id": "fintech-charters",
+   "label": "Fintechs become banks"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · announced",
+   "reason": "Clearstream/Euroclear announcement confirmed; DTCC pilot in production with named participants."
+  },
+  "sources": [
+   {
+    "title": "Clearstream and Euroclear digital asset network",
+    "outlet": "The CODEW",
+    "url": "https://www.thecodew.com/"
+   },
+   {
+    "title": "DTCC tokenized stocks pilot with JPMorgan, Goldman",
+    "outlet": "Decrypt",
+    "url": "https://decrypt.co/373571/blackrock-goldman-sachs-jp-morgan-dtcc-tokenized-stocks"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261212-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261212-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-12T12:31:00Z",
+  "dedupeKey": "databricks-genie-financial-services-5-context-engines-2000-fs-customers-dec-2026",
+  "headline": "Databricks launches Genie for Financial Services with 5 Context Engines",
+  "what": "Databricks launched Genie for Financial Services — the first in its 'Genie for Industries' line — available now on Databricks Marketplace. It ships five Context Engines covering credit risk, finance/treasury, AML/KYC, underwriting/actuarial, and investment research. Each engine maps reference financial definitions to a firm's own data via a Genie Code skill. Data partners include S&P, Moody's, MSCI, Nasdaq, and FactSet. Databricks has 2,000+ FS customers including 9 of the top 10 G-SIBs.",
+  "why": "This is Databricks betting that the moat in financial AI isn't the model — it's the ontology. Every bank can rent GPT; what matters is how your firm defines net interest margin and which data it trusts. For fintech PMs, this creates a new competitive axis: firms that map their business logic into structured ontologies will get better AI answers than those that prompt-engineer on top of raw data.",
+  "tryThis": {
+   "text": "Check whether your firm's key financial metrics (NIM, loss ratios, capital adequacy) have formal, queryable definitions — if they live in spreadsheets, that's the gap Genie is targeting."
+  },
+  "trend": {
+   "id": "ai-fintech-convergence",
+   "label": "AI fintech convergence"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · launched product",
+   "reason": "Product launched and available on Databricks Marketplace; named customers (S&P, Aon) confirmed usage."
+  },
+  "sources": [
+   {
+    "title": "Databricks launches Genie for Financial Services",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261212-am-01",
   "topic": "ai",
   "batch": "ai-20261212-am",

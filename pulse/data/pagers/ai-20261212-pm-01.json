@@ -1,0 +1,42 @@
+{
+ "tldr": "Midjourney V9 launched December 9, introducing real-time image preview, 4K upscaling, thinking mode, and better complex prompt handling. The model cycle has compressed to under six months, but GPU cost per image jumped 53.8%.",
+ "context": "Midjourney has been on an accelerating release cadence, with V9 arriving less than five months after V8.2. The new version makes three significant changes to the creative workflow.\n\nFirst, real-time preview shows image composition as users type their prompt, eliminating the submit-wait-adjust loop. Second, a 4K upscaler replaces the previous 2K ceiling, outputting roughly 4096px on the long side. Third, a built-in thinking mode (previously experimental in V8.2) lets the model check its output against the prompt before finalising.\n\nThe cost side is material: leaked specs suggest about 2 minutes of GPU time per 2K image on V9 versus 1.3 minutes on V8.2 — a 53.8% increase. Under the same quota, teams get fewer high-definition generations.\n\nCompetition in AI image generation is intense, with OpenAI, Google, Black Forest Labs, and Ideogram all shipping major updates. Midjourney's bet is that real-time iteration speed matters more than raw generation cost.\n\nNotably, V9 has no standalone editing model yet — edits on V9 images still use the upgraded V8.2 editor, which may not fully preserve V9's style.",
+ "numbers": [
+  {
+   "v": "<5 months",
+   "k": "V8.2 to V9 release gap"
+  },
+  {
+   "v": "53.8%",
+   "k": "GPU cost increase per image"
+  },
+  {
+   "v": "4096px",
+   "k": "Max upscale resolution"
+  },
+  {
+   "v": "25",
+   "k": "Free credits for returning users"
+  }
+ ],
+ "whyPM": "The real-time preview fundamentally changes how product teams use AI image generation. Instead of batching prompt experiments and reviewing results, designers can iterate live — which means tighter feedback loops but also higher expectations for how quickly visual assets ship.\n\nThe cost increase is the harder conversation. If your team generates hundreds of images per week for marketing, product screenshots, or content, the per-image GPU cost jump directly hits your creative tooling budget. PMs need to model whether the speed gains from real-time preview offset the higher per-unit cost.\n\nThe compressed model cycle (now under six months) also means any workflow built on V8.2-specific prompt patterns may need updating. Teams that hardcoded prompt structures should build in model-version abstraction.",
+ "bull": "Real-time preview becomes the standard for AI image tools, Midjourney maintains its quality lead, and the cost increase is offset by fewer wasted generations.",
+ "bear": "53.8% cost increase drives teams to cheaper alternatives; the lack of a V9 editing model creates friction for production workflows; competitors close the quality gap.",
+ "unknowns": [
+  "Whether the leaked GPU cost figures are accurate at scale",
+  "When a V9-native editing model ships",
+  "How the redesigned web interface changes team workflows"
+ ],
+ "watch": [
+  "Midjourney's response to cost complaints from power users",
+  "Competitor responses from OpenAI and Google",
+  "V9 editing model release timeline"
+ ],
+ "deeper": [
+  {
+   "label": "KuCoin/ME News coverage",
+   "note": "Detailed feature breakdown with GPU cost figures",
+   "url": "https://www.kucoin.com/news/flash/midjourney-v9-launches-with-real-time-preview-and-enhanced-editing-features"
+  }
+ ]
+}
