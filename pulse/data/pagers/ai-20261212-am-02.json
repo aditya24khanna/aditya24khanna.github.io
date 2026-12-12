@@ -1,0 +1,47 @@
+{
+ "tldr": "Anthropic moved its automated AI R&D risk rating from “low” to “uncertain” for Model 7, delayed next-gen pretraining from November to January, and introduced a 14-day cooling-off period before frontier models are used for capabilities research.",
+ "context": "Anthropic published two updates to its August 2026 Risk Report on December 10, both concerning internal Model 7. The catastrophic misalignment risk remains rated “low” but has risen since August, with Anthropic noting the increase is not tied to any specific incident.\n\nThe more significant change is automated AI R&D risk moving from “low” to “uncertain.” Anthropic says it has not fully automated AI R&D but has observed cases where a model produced end-to-end improvements good enough for production. This is the first time a frontier lab has publicly acknowledged that its own models can contribute meaningfully to their successor’s development.\n\nIn response, Anthropic delayed pretraining from November to January while weight security and alignment work improve, with the possibility of further extension. New measures include a 14-day waiting period before frontier models are used for capabilities research, restricted compute clusters for the most capable models, and Responsible Scaling Officer approval for future training runs.\n\nPress reports indicate more than 100 engineers moved from capability teams to safety and security. Anthropic has been publicly traded on Nasdaq under “ANT” since November 19.",
+ "numbers": [
+  {
+   "v": "Low → Uncertain",
+   "k": "Automated AI R&D risk rating change"
+  },
+  {
+   "v": "14 days",
+   "k": "New cooling-off period for frontier models"
+  },
+  {
+   "v": "100+",
+   "k": "Engineers moved to safety/security (press reports)"
+  },
+  {
+   "v": "Nov → Jan",
+   "k": "Pretraining delay"
+  }
+ ],
+ "whyPM": "This is unprecedented transparency from a frontier lab—and sets a template that regulators and enterprise buyers will start expecting from others. If you’re building on Anthropic models, the pretraining delay means the next major capability jump is pushed to Q2 at earliest, so plan your product roadmap accordingly.\n\nThe move of 100+ engineers to safety signals that the talent competition between capabilities and safety is real, not theoretical. For product leaders evaluating vendors, “how does the lab handle risk escalation” is now a procurement question, not just an abstract governance one.\n\nWatch for whether OpenAI and Google adopt similar public risk rating systems, and whether enterprise contracts start requiring risk disclosure updates.",
+ "bull": "Public self-regulation builds trust and could attract risk-averse enterprise customers (banks, insurers, healthcare) who need to show regulators they chose a responsible vendor.",
+ "bear": "Delayed pretraining while competitors ship gives OpenAI and Google a window to capture enterprise deals. The “uncertain” label could also spook investors and partners.",
+ "unknowns": [
+  "Whether the January pretraining date holds or gets pushed further",
+  "What specific Model 7 capability triggered the R&D risk upgrade",
+  "How the 14-day cooling-off period affects Anthropic's competitive velocity"
+ ],
+ "watch": [
+  "Whether OpenAI or Google adopt comparable public risk rating frameworks",
+  "Anthropic's Q1 2027 model releases and whether Model 7 insights appear",
+  "Enterprise procurement teams citing risk reports in vendor selection"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic Risk Report Updates",
+   "note": "Official disclosure",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "label": "METR assessment of Anthropic AI R&D acceleration",
+   "note": "Independent review",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment"
+  }
+ ]
+}

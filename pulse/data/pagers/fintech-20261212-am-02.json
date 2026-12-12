@@ -1,0 +1,43 @@
+{
+ "tldr": "Elizabeth Warren, set to chair the Senate Banking Committee in January, told The Verge she plans to pursue criminal liability for AI executives whose models cause financial harm, signalling aggressive oversight of AI-driven fintech.",
+ "context": "Sen. Elizabeth Warren (D-MA), the incoming chair of the Senate Banking Committee, laid out her AI oversight agenda in an interview with The Verge published December 11.\n\nWarren says she will use the committee’s jurisdiction over banking, payments, and consumer finance to rein in AI companies. Her key positions include civil and criminal accountability for executives when their AI models cause harm, and the possibility of prison time for negligent deployment of AI in financial services.\n\nShe has previously introduced the AI Bubble Transparency Act alongside Sen. Blumenthal and called on FSOC to probe financial stability risks from the AI debt bubble. In September, she called for a pause in advanced AI development.\n\nThe Senate Banking Committee oversees banking regulation, securities, insurance, and consumer financial protection. Its jurisdiction covers the agencies (OCC, FDIC, SEC, CFPB) that regulate AI-driven lending, automated underwriting, robo-advisors, and agent-initiated transactions.\n\nThis comes as AI-driven financial products are proliferating: JPMorgan recently opened agentic payment integrations, Walmart launched AI shopping agents with spending limits, and multiple fintech companies use AI for credit decisioning.",
+ "numbers": [
+  {
+   "v": "Jan 2027",
+   "k": "Warren takes committee chair"
+  },
+  {
+   "v": "Criminal",
+   "k": "Liability framework proposed for AI harms"
+  },
+  {
+   "v": "8",
+   "k": "Steps in Warren’s AI plan"
+  }
+ ],
+ "whyPM": "The Senate Banking Committee chair controls the hearing calendar and can issue subpoenas. Warren’s stated priorities—criminal liability, mandatory explainability, and AI bubble risk—will directly affect what AI-driven financial products can and cannot do in the US market.\n\nFor product leaders in fintech, the immediate impact is on AI-driven lending and credit decisioning. If criminal liability attaches to AI models that produce discriminatory lending outcomes, the risk calculus for deploying black-box models in underwriting changes dramatically.\n\nThe timing matters: this comes as agentic payments and AI shopping agents are just hitting the market. Products that launch without robust explainability and audit mechanisms may face retroactive scrutiny.\n\nFor non-US fintech companies (including Indian firms with US ambitions), Warren’s framework will likely set the benchmark that other regulators reference.",
+ "bull": "Clear liability frameworks could actually accelerate responsible AI adoption by giving legal teams a framework to approve deployments, rather than the current uncertainty that stalls projects.",
+ "bear": "Threat of criminal prosecution could have a chilling effect on AI innovation in financial services, pushing talent and products to less regulated jurisdictions.",
+ "unknowns": [
+  "Whether Warren can get bipartisan support for criminal AI liability legislation",
+  "How “causation” would be established between an AI model and financial harm",
+  "Whether the CFPB under the new administration will align with or resist Warren’s agenda"
+ ],
+ "watch": [
+  "Senate Banking Committee hearing calendar for Q1 2027",
+  "Companion legislation from House Financial Services Committee",
+  "Big bank responses: compliance preparations or lobbying pushback"
+ ],
+ "deeper": [
+  {
+   "label": "Elizabeth Warren AI interview",
+   "note": "Full interview with positions",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+  },
+  {
+   "label": "Warren’s 8-step AI plan",
+   "note": "Policy breakdown",
+   "url": "https://fourweekmba.com/ai-warrens-ai-plan-has-8-steps-from-a-new-agency-to-jail-time/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tldr": "The RBI published its voluntary RAAI (Responsible Adoption of AI) guidance, establishing risk-based classification tiers for AI use cases in banking and mandatory response boundaries for AI agents, with graduated oversight requirements.",
+ "context": "The Reserve Bank of India published its Responsible Adoption of AI (RAAI) framework as a formal guidance document, building on earlier conceptual work from its AI Committee report.\n\nThe framework introduces risk-based classification of AI use cases in banking, requiring institutions to categorise their AI deployments by risk level and apply corresponding oversight mechanisms. For agentic AI—AI systems that can take autonomous actions—the guidance requires defined response boundaries with either automated checks or human reviews.\n\nKey elements include model risk management checklists, requirements for AI governance structures within banks, and provisions allowing foreign banks to use their global risk management frameworks as long as they meet Indian standards.\n\nThe guidance is currently voluntary, but RBI Deputy Governor’s recent speeches have signalled that mandatory requirements are likely once the industry has had time to implement the voluntary framework. The RAAI builds on India’s broader AI governance trajectory, which also includes TRAI’s draft AI rules for telecom (currently facing pushback from operators).\n\nThis comes as global regulators increasingly focus on agentic AI: the EU AI Act’s risk-based classification is now in effect, and the US is exploring similar frameworks through the Senate Banking Committee.",
+ "numbers": [
+  {
+   "v": "Voluntary",
+   "k": "Current enforcement status"
+  },
+  {
+   "v": "Risk-based",
+   "k": "Classification approach for AI use cases"
+  },
+  {
+   "v": "FY28",
+   "k": "Expected timeline for mandatory conversion (market expectation)"
+  }
+ ],
+ "whyPM": "This is the regulatory roadmap for AI in Indian banking. The voluntary-to-mandatory pattern is well established with RBI (see: data localisation, digital lending guidelines). Product leaders in Indian fintech should treat this as the final spec, not a suggestion.\n\nThe response boundary requirement for AI agents is particularly significant for insurance and lending products that use automated decision-making. If your bot can approve a claim or trigger a disbursement, the RAAI says it needs predefined limits and fallback mechanisms.\n\nThe provision for foreign banks to use global frameworks is a pragmatic nod to multinational operations, but it also means Indian fintech companies partnering with global banks will need to meet whichever standard is higher.",
+ "bull": "Clear guardrails reduce regulatory uncertainty, making it easier for banks to greenlight AI projects that have been stuck in compliance review.",
+ "bear": "The graduated oversight requirements could add operational cost to AI-driven products, especially for smaller fintechs that lack dedicated compliance teams.",
+ "unknowns": [
+  "Timeline for conversion from voluntary to mandatory",
+  "How the RBI will audit compliance once it becomes mandatory",
+  "Whether IRDAI will adopt a similar framework for insurance"
+ ],
+ "watch": [
+  "RBI monetary policy statements for mandatory conversion signals",
+  "IRDAI parallel guidance on AI in insurance",
+  "Implementation by SBI, HDFC and other large banks as bellwethers"
+ ],
+ "deeper": [
+  {
+   "label": "RBI RAAI Framework",
+   "note": "Official publication",
+   "url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1306"
+  },
+  {
+   "label": "RBI AI risk governance analysis",
+   "note": "Overview",
+   "url": "https://www.varindia.com/news/rbi-unveils-ai-risk-governance-framework"
+  }
+ ]
+}

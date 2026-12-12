@@ -1,0 +1,47 @@
+{
+ "tldr": "Karman Industries raised $320M at a $1.6B valuation for CO2-based data center cooling that uses no water and cuts energy use ~25%. The round was co-led by Interlagos and Riot Ventures.",
+ "context": "Karman Industries, based in Los Angeles, closed a $320M Series B at a $1.6B post-money valuation on December 11. The round was co-led by Interlagos and Riot Ventures.\n\nThe company’s technology uses supercritical CO2 as a coolant instead of water, drawing on techniques originally developed for SpaceX rocket engines. According to the company and independent testing, the system reduces data center cooling energy consumption by approximately 25% while completely eliminating water usage.\n\nWater consumption is becoming a critical constraint for AI data center expansion. A single large data center can consume millions of gallons of water daily, and several proposed campuses have faced community opposition and permitting delays over water usage. Google, Microsoft, and Meta have all disclosed rising water consumption in their sustainability reports.\n\nThe funding will go toward scaling production for hyperscaler deployments. Karman previously raised $20M and has pilot installations running. The company was founded by former SpaceX engineers.\n\nThe $1.6B valuation makes Karman one of the most valuable data center infrastructure startups, joining a cohort that includes companies working on modular nuclear reactors, next-gen batteries, and advanced cooling systems.",
+ "numbers": [
+  {
+   "v": "$320M",
+   "k": "Series B raised"
+  },
+  {
+   "v": "$1.6B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "~25%",
+   "k": "Energy reduction vs water cooling"
+  },
+  {
+   "v": "0",
+   "k": "Water consumption"
+  }
+ ],
+ "whyPM": "Water is the overlooked bottleneck in AI scaling. If your cloud provider can’t get water permits, they can’t build new capacity in your region. A unicorn-valued solution to this problem signals that the market expects water constraints to get worse before they get better.\n\nFor product leaders, the implication is in site selection and capacity planning. Data centers built with waterless cooling can go where water-cooled ones can’t—desert regions with cheap solar, urban areas with strict water regulations—potentially bringing GPU capacity closer to end users.\n\nThe SpaceX engineering pedigree also matters: it suggests the technology has been proven in extreme thermal environments, which builds confidence for hyperscaler deployments.",
+ "bull": "Waterless cooling unlocks new data center locations and removes permitting bottlenecks, accelerating the AI compute buildout in water-stressed regions.",
+ "bear": "CO2-based cooling is unproven at hyperscale. If reliability issues emerge, switching costs are enormous given the custom infrastructure.",
+ "unknowns": [
+  "Which hyperscalers are in deployment or pilot stage",
+  "Cost premium vs traditional water cooling per rack",
+  "Regulatory treatment of supercritical CO2 systems in different jurisdictions"
+ ],
+ "watch": [
+  "Hyperscaler sustainability reports for water consumption trends",
+  "Competing waterless cooling technologies from established HVAC players",
+  "Permitting decisions in water-stressed regions like Arizona and Texas"
+ ],
+ "deeper": [
+  {
+   "label": "Karman Industries raises $320M",
+   "note": "Unite AI coverage",
+   "url": "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/"
+  },
+  {
+   "label": "Using CO2 to cool data centers",
+   "note": "Technical explainer",
+   "url": "https://www.facilitiesdive.com/news/using-carbon-dioxide-to-cool-data-centers-reduces-energy-use-25-karman-in/811441/"
+  }
+ ]
+}

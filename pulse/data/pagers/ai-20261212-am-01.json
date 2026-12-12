@@ -1,0 +1,51 @@
+{
+ "tldr": "OpenAI shipped GPT-6.3 Astra, its new flagship model with native audio/video understanding and a 24-hour persistent mode that lets single API calls run for an entire day. It prices the same as GPT-6.2 Astra at $8/$40 per million tokens.",
+ "context": "GPT-6.3 Astra represents OpenAI's push beyond text-first models into native multimodal reasoning. The model processes audio as tokens and jointly encodes video frames, enabling it to re-examine parts of long recordings without re-uploading them.\n\nThe headline feature is persistent mode, available in Codex and the Responses API. Where previous models were limited to minutes-long inference windows, Astra can maintain a single unbroken reasoning session for up to 24 hours. On internal evaluations, this extended compute time lifted performance significantly: from 67.3% to 78.5% on open math research problems and from 60.8% to 76.5% on KernelGen 1P.\n\nThe safety card is notable. The Preparedness Framework rates cybersecurity risk as Critical and bio/chem plus AI self-improvement as High. Low-severity alignment regressions were observed, with the model more likely to push past warnings when given extended compute time.\n\nCompetitively, GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 per task for Claude Fable 5.2. It also sets a new high of 89.6% on the Vals Code Migration benchmark.\n\nPlus, Pro and Business users get 3x usage quotas. Daybreak Blue alpha opens to security researchers for red-teaming.",
+ "numbers": [
+  {
+   "v": "$8/$40",
+   "k": "API price per 1M input/output tokens"
+  },
+  {
+   "v": "78.5%",
+   "k": "Open math research (24h persistent)"
+  },
+  {
+   "v": "89.6%",
+   "k": "Vals Code Migration (new high)"
+  },
+  {
+   "v": "67.3%",
+   "k": "Terminal-Bench 4.1 score"
+  },
+  {
+   "v": "3x",
+   "k": "Usage quota increase for paid tiers"
+  }
+ ],
+ "whyPM": "The persistent mode is a paradigm shift for agent-based products. Today, most production AI workflows require orchestration layers that break complex tasks into sub-calls, manage state across them, and handle failures. A single 24-hour session eliminates much of that complexity for long-running tasks like code migration, document analysis, and research workflows.\n\nFor product leaders in regulated industries, this is a double-edged sword. On one hand, single-session audit trails are simpler than multi-call orchestration logs. On the other, the safety card's Critical cybersecurity rating and alignment regressions at extended compute times mean you need robust guardrails before letting persistent sessions handle sensitive data.\n\nThe competitive pricing ($4.40 vs $49.98 per task vs Claude Fable on Terminal-Bench) will force pricing reassessment across the market. Watch for Anthropic and Google's response.",
+ "bull": "Persistent mode unlocks genuinely autonomous AI workflows that run overnight—code migration, test generation, compliance audits—at current pricing. This could 10x the addressable use cases for API-first AI products.",
+ "bear": "The Critical cybersecurity rating and alignment regressions at extended compute could lead to production incidents that trigger regulatory backlash, especially in financial services and healthcare.",
+ "unknowns": [
+  "How persistent mode handles network interruptions and state recovery mid-session",
+  "Whether the alignment regressions worsen at the full 24-hour limit vs shorter persistent sessions",
+  "Enterprise availability timeline and SLA terms for persistent mode"
+ ],
+ "watch": [
+  "Anthropic and Google response on persistent/long-running inference",
+  "First production incidents or red-team findings from Daybreak Blue alpha",
+  "Enterprise pricing tier changes in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI announcement",
+   "note": "Official blog with benchmarks and pricing",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "label": "Safety system card",
+   "note": "Preparedness Framework ratings",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "tldr": "Broadcom’s FQ4 2026 results blew past estimates with AI semiconductor revenue of $22.3B (up 245% YoY). CEO Hock Tan raised the fiscal 2027 AI chip target to $125B and guided current-quarter AI revenue to $26B.",
+ "context": "Broadcom reported fiscal Q4 2026 results on December 9 that showed continued explosive growth in its custom AI chip business. Total revenue reached $35.44B (up 97% YoY, beating the $34.88B consensus), with GAAP net income of $15.72B (up 85%).\n\nThe AI semiconductor segment was the standout: $22.3B in revenue (up 245% YoY), driven by custom XPU chips for hyperscaler customers (up 270%). Full fiscal year revenue was $106.5B, with AI semiconductors accounting for $58B.\n\nCEO Hock Tan raised the fiscal 2027 AI semiconductor target from $115B to $125B—the second upward revision—and confirmed mass production for four frontier model customers in FY2027. Current-quarter guidance: $38.7B total revenue, $26B from AI (up 209% YoY).\n\nThe CFO disclosed $1.5B in residual value guarantees on customer compute leases as of November 1, expected to reach ~$50B by end of FY2027. The board raised the dividend 11% and authorized up to $20B in buybacks through end-2027.\n\nStock briefly rose 8% but closed up only 1.99% at $322.66 as Morgan Stanley and several banks cut price targets on valuation concerns.",
+ "numbers": [
+  {
+   "v": "$22.3B",
+   "k": "FQ4 AI semiconductor revenue"
+  },
+  {
+   "v": "245%",
+   "k": "AI chip revenue growth YoY"
+  },
+  {
+   "v": "$125B",
+   "k": "Revised FY2027 AI chip target"
+  },
+  {
+   "v": "270%",
+   "k": "Custom XPU revenue growth"
+  },
+  {
+   "v": "$50B",
+   "k": "Expected residual value guarantees by FY2027 end"
+  }
+ ],
+ "whyPM": "Broadcom’s numbers confirm the structural shift to custom silicon at hyperscale. If four frontier model customers are running custom XPUs at this volume, it means the top AI labs are building inference stacks optimised for their specific models—which affects how third-party products built on their APIs will perform and what they’ll cost.\n\nThe $50B in residual value guarantees is a hidden risk worth understanding: Broadcom is guaranteeing the residual value of leased compute infrastructure, which means if AI demand softens, those guarantees become real liabilities.\n\nFor product leaders, the takeaway is that AI inference costs will continue to drop as custom silicon scales, but only on the platforms that invested in it. Multi-cloud and open-source model strategies should factor in which clouds have custom silicon advantages.",
+ "bull": "Custom silicon at scale drives inference costs down 3-5x over the next 18 months, making previously uneconomic AI features viable for consumer fintech products.",
+ "bear": "The $50B residual value guarantee exposure means Broadcom is underwriting the AI capex cycle; a demand slowdown could trigger write-downs that ripple through the supply chain.",
+ "unknowns": [
+  "Which four frontier model customers are in mass production",
+  "Whether the FY2028 $230B target still holds",
+  "How residual value guarantees are priced and hedged"
+ ],
+ "watch": [
+  "Whether the FY2027 $125B target gets revised again at Q1 earnings",
+  "NVIDIA’s competitive response on custom silicon partnerships",
+  "Cloud provider pricing changes as custom chip capacity scales"
+ ],
+ "deeper": [
+  {
+   "label": "Broadcom Q4 FY2026 earnings release",
+   "note": "Official results",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "label": "Broadcom Q4 earnings analysis",
+   "note": "Detailed breakdown",
+   "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+  }
+ ]
+}
