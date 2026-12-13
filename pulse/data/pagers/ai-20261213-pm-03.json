@@ -1,0 +1,53 @@
+{
+ "tldr": "The bipartisan TRACE Act would require identity verification (KYC) before downloading open-weight AI models above a capability threshold from platforms like Hugging Face and GitHub, targeting models that could be used for weapons development or cyberattacks.",
+ "context": "Representatives Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the Tracking and Restricting AI Critical Exports (TRACE) Act in December 2026. The bill would require platforms hosting open-weight AI models to implement Know Your Customer (KYC) verification for downloads of models exceeding specified capability thresholds.\n\nThe capability thresholds are defined in terms of training compute (measured in FLOP), benchmark performance on specified tasks (including code generation, biological knowledge, and cybersecurity), and parameter count. Models below all thresholds would remain freely downloadable.\n\nThe bill specifically names Hugging Face and GitHub as platforms that would need to implement verification systems, though any platform hosting qualifying models would be covered. Verification would require government-issued ID and would be tracked through a centralized registry maintained by the Commerce Department.\n\nThe bipartisan sponsorship is notable: Gottheimer chairs the Problem Solvers Caucus and Moolenaar chairs the House Select Committee on the Chinese Communist Party. Both have been vocal about AI-related national security risks.\n\nOpen-source advocates and the AI research community have pushed back strongly, arguing the bill would chill academic research, disadvantage US developers relative to foreign competitors who would access models through mirrors and VPNs, and create a surveillance infrastructure for software distribution.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "bipartisan co-sponsors"
+  },
+  {
+   "v": "500K+",
+   "k": "models currently on Hugging Face"
+  },
+  {
+   "v": "0",
+   "k": "current KYC requirements for model downloads"
+  },
+  {
+   "v": "~18M",
+   "k": "monthly Hugging Face users who could be affected"
+  }
+ ],
+ "whyPM": "If you're building with open-weight models, this bill — even if it doesn't pass — signals where regulation is heading. The practical question is: could your model supply chain survive a KYC requirement?\n\nFor product teams: audit your open-weight model dependencies now. How many models would exceed the TRACE threshold? Do you have enterprise agreements with model providers that would bypass download-level KYC? Could you switch to API-based access if downloads become friction-heavy?\n\nThe deeper strategic question: the TRACE Act is part of a broader trend of treating AI models as controlled exports, similar to encryption software in the 1990s. That regime eventually relaxed, but it took years. Plan for a world where model access has procurement-level friction, even if you bet it won't happen.",
+ "bull": "The bill stalls in committee as open-source advocacy groups and tech companies lobby effectively against it, but the KYC-for-models concept enters the policy conversation and shapes future, more targeted regulation.",
+ "bear": "The bill passes in modified form, adding significant friction to open-weight model access in the US, pushing researchers and startups to use offshore mirrors and fragmenting the open-source AI ecosystem along national lines.",
+ "unknowns": [
+  "What specific capability thresholds will the final bill set — will they catch mid-tier models or only frontier?",
+  "How would enforcement work for mirrors, torrents, and academic redistribution?",
+  "Will major platforms comply voluntarily ahead of passage to shape the implementation?"
+ ],
+ "watch": [
+  "Committee markup schedule and amendment proposals",
+  "Hugging Face and GitHub public responses",
+  "Whether the EU proposes similar model-distribution requirements under the AI Act",
+  "Open-source community's organized response"
+ ],
+ "deeper": [
+  {
+   "label": "TRACE Act text",
+   "note": "Bill text and co-sponsor statements",
+   "url": "https://gottheimer.house.gov/trace-act"
+  },
+  {
+   "label": "Open-source AI policy debate",
+   "note": "Analysis of the broader open-weight regulation landscape",
+   "url": "https://thenewstack.io/trace-act-ai-model-distribution-controls/"
+  },
+  {
+   "label": "1990s crypto wars parallel",
+   "note": "Historical context on export controls for software",
+   "url": "https://en.wikipedia.org/wiki/Crypto_Wars"
+  }
+ ]
+}

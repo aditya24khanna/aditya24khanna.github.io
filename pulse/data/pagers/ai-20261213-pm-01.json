@@ -1,0 +1,52 @@
+{
+ "tldr": "OpenAI's Frontiers group published 12 manuscripts claiming AI-assisted proofs of the abc conjecture, extended Riemann hypothesis, and Schanuel's conjecture. The papers include Lean formalizations but have not undergone peer review.",
+ "context": "The abc conjecture, first proposed in 1985, connects the prime factors of three integers and has implications across number theory. Shinichi Mochizuki claimed a proof in 2012 that remains contested. The Riemann hypothesis, one of the Clay Millennium Prize problems, concerns the distribution of prime numbers and has resisted proof for over 160 years.\n\nOpenAI's Frontiers research group, led by Dan Roberts, posted the manuscripts to the openai/math GitHub repository on December 12, 2026. Roberts described the release as a 'transcendent update.' The papers claim to use a combination of transformer-based reasoning and formal verification through the Lean proof assistant.\n\nThis follows OpenAI's earlier claim regarding the smooth 4-dimensional Poincaré conjecture, which faced significant scrutiny from mathematicians who identified gaps in the reasoning. The pattern of announcing unverified results through GitHub rather than traditional peer review channels has drawn criticism from the mathematics community.\n\nThe Lean formalizations are a step toward verifiability — Lean proofs can be mechanically checked — but mathematicians note that formal verification of the full proof chain is a massive undertaking that hasn't been completed.\n\nIf any of these proofs are validated, they would represent the most significant mathematical breakthroughs of the century. However, the gap between 'posted to GitHub' and 'accepted by the mathematics community' remains vast.",
+ "numbers": [
+  {
+   "v": "12",
+   "k": "manuscripts published"
+  },
+  {
+   "v": "3",
+   "k": "major conjectures addressed"
+  },
+  {
+   "v": "160+",
+   "k": "years Riemann hypothesis has been open"
+  },
+  {
+   "v": "0",
+   "k": "peer reviews completed"
+  }
+ ],
+ "whyPM": "For product leaders, this story is less about mathematics and more about vendor credibility. AI labs are increasingly using headline-grabbing research claims as marketing — and the gap between announcement and verification is widening.\n\nThis has direct product implications. If your roadmap depends on AI capabilities that a vendor has announced but not shipped, you're building on the same kind of unverified claim. The lesson from the Poincaré episode: OpenAI's earlier proof claim was walked back significantly after expert review. Build capability assumptions on what's deployed and tested, not what's announced.\n\nMore broadly, this signals that AI-assisted scientific discovery is becoming a competitive battleground for labs. Expect Google DeepMind, Anthropic, and others to counter-announce. For teams evaluating AI vendors: weight published, peer-reviewed results over press releases.",
+ "bull": "One or more proofs are validated by independent mathematicians and Lean verification completes successfully, establishing AI as a genuine tool for mathematical discovery and dramatically increasing the value of frontier reasoning models.",
+ "bear": "The proofs contain fundamental errors similar to previous AI-assisted mathematics claims, reinforcing scepticism about AI labs' research announcements and damaging credibility for legitimate AI-maths collaboration.",
+ "unknowns": [
+  "Will independent mathematicians engage with the proofs or dismiss them as a publicity exercise?",
+  "How complete are the Lean formalizations — do they cover the full proof chain or just selected lemmas?",
+  "Did OpenAI's models genuinely discover novel proof techniques, or did they primarily recombine known approaches?"
+ ],
+ "watch": [
+  "Response from Fields Medal winners and leading number theorists",
+  "Progress on independent Lean verification of the proof chains",
+  "Whether arxiv or any journal accepts the manuscripts for formal review"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI math repo",
+   "note": "GitHub repository with manuscripts and Lean code",
+   "url": "https://github.com/openai/math"
+  },
+  {
+   "label": "AIBriefs Dec 13 digest",
+   "note": "Coverage of the announcement with expert reactions",
+   "url": "https://aibriefs.com/p/december-13-2026"
+  },
+  {
+   "label": "Prior Poincaré claim scrutiny",
+   "note": "Context on OpenAI's earlier maths claim and its reception",
+   "url": "https://the-decoder.com/openai-poincare-conjecture-scrutiny/"
+  }
+ ]
+}
