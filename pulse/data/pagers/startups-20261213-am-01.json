@@ -1,0 +1,52 @@
+{
+ "tldr": "Rogo raised $400M in a Series E at $3.75B, a 5x jump from January. The AI-native operating system for Wall Street has crossed $100M ARR, with General Catalyst leading and major banks as customers.",
+ "context": "Rogo started as a tool built by former junior investment bankers who wanted to automate the grunt work of financial analysis \u2014 data gathering, comparable company analysis, and pitch book assembly. The company has evolved into a full AI operating system for finance, handling workflows across investment banking, equity research, credit analysis, and portfolio management.\n\nThe $400M raise at $3.75B represents a 5x valuation increase from its $750M January round, an extraordinary re-rate even by AI startup standards. General Catalyst led the round, with Bessemer Venture Partners and Kleiner Perkins among the investors.\n\nCrossing $100M ARR is a significant milestone \u2014 it places Rogo in the small club of AI-native companies with real, recurring enterprise revenue at scale. The company reportedly counts most top-20 global investment banks as customers.\n\nRogo's success sits in contrast to OpenAI's enterprise revenue miss. Where OpenAI sells horizontal AI capabilities, Rogo sells workflow-specific automation that directly replaces headcount and hours. The lesson: in regulated industries, domain-specific AI that integrates into existing processes monetises faster than general-purpose AI that requires customers to figure out the integration.\n\nThe valuation also reflects the market's willingness to pay a premium for AI companies with proven enterprise adoption in high-value verticals. Financial services firms pay significantly more per seat than average enterprise software buyers.",
+ "numbers": [
+  {
+   "v": "$400M",
+   "k": "Series E raise"
+  },
+  {
+   "v": "$3.75B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "5x",
+   "k": "Valuation increase since January"
+  },
+  {
+   "v": "$100M+",
+   "k": "Annual recurring revenue"
+  }
+ ],
+ "whyPM": "Rogo is the case study for how to build a defensible AI product in a regulated industry. Three lessons for product leaders:\n\nFirst, replace workflows, don't augment them. Rogo didn't build a co-pilot that sits next to an analyst; it replaced the analyst's end-to-end process. This delivers measurable ROI that justifies premium pricing and fast procurement.\n\nSecond, go deep before going wide. Rogo owns investment banking workflows before expanding to credit and portfolio management. Depth in one domain builds the data moats and institutional trust that horizontal AI can't replicate.\n\nThird, the 5x re-rate in one year shows what happens when you can demonstrate enterprise AI revenue at scale. If you're building vertical AI, your Series B/C pitch should lead with ARR and customer logos, not model benchmarks.",
+ "bull": "Rogo expands beyond finance into adjacent regulated verticals (legal, healthcare administration) with the same workflow-replacement playbook. $100M ARR grows to $300M+ by IPO, justifying a $10B+ valuation.",
+ "bear": "Banks build in-house alternatives as AI tools mature, squeezing Rogo's margins. The 5x re-rate reflects peak AI enthusiasm, and the valuation corrects to 2-3x in a less favourable funding environment. Regulatory scrutiny of AI in financial decision-making creates compliance headwinds.",
+ "unknowns": [
+  "What percentage of Rogo's revenue comes from its top 5 customers?",
+  "How does the product perform on tasks requiring real-time market data vs historical analysis?",
+  "Will Goldman Sachs and JPMorgan build competing internal platforms?"
+ ],
+ "watch": [
+  "Whether Rogo files for an IPO in 2027 at the current valuation trajectory",
+  "Bank-by-bank AI adoption reports from consulting firms",
+  "Competing raises from vertical AI platforms in legal, healthcare, and insurance"
+ ],
+ "deeper": [
+  {
+   "label": "Dealroom overview",
+   "note": "Rogo funding details and metrics",
+   "url": "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/"
+  },
+  {
+   "label": "BVP perspective",
+   "note": "Bessemer's investment thesis on Rogo",
+   "url": "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance"
+  },
+  {
+   "label": "Kleiner Perkins perspective",
+   "note": "KP's view on AI platform for finance",
+   "url": "https://www.kleinerperkins.com/perspectives/rogo-the-ai-platform-for-global-finance/"
+  }
+ ]
+}

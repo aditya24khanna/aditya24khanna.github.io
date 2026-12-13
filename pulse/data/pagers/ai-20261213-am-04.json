@@ -1,0 +1,42 @@
+{
+ "tldr": "OpenAI retired GPT-5, GPT-5-mini, GPT-5-nano, GPT-5-pro, o3, and o3-pro on December 11. API calls to old model IDs now fail with no redirect. Replacement models cost roughly 2.5-3x more per token.",
+ "context": "On December 11, OpenAI shut down six models and their dated snapshots as part of its deprecation schedule. The retired models include the entire GPT-5 family (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro) and the reasoning models o3 and o3-pro.\n\nUnlike previous deprecations where old model IDs were automatically redirected to successors, this time requests to retired IDs simply fail. Applications using hardcoded model IDs broke immediately. OpenAI's deprecation documentation lists the retired models but does not provide a one-click migration path.\n\nThird-party cost trackers estimate that the successor models (GPT-6.3 Astra and its variants) cost approximately 2.5x more for input tokens and 3x more for output tokens compared to the retired GPT-5 family. For high-volume applications, this represents a significant cost increase that may not be offset by quality improvements for all use cases.\n\nThe deprecation comes just one day after OpenAI launched GPT-6.3 Astra, its new flagship model. The timing suggests OpenAI is aggressively consolidating its model lineup to reduce operational complexity and push customers to higher-margin products.\n\nThis is the largest single-day model retirement in OpenAI's history, affecting six model families simultaneously.",
+ "numbers": [
+  {
+   "v": "6",
+   "k": "Models retired simultaneously"
+  },
+  {
+   "v": "~2.5x",
+   "k": "Input token price increase"
+  },
+  {
+   "v": "~3x",
+   "k": "Output token price increase"
+  },
+  {
+   "v": "Dec 11",
+   "k": "Retirement date"
+  }
+ ],
+ "whyPM": "Every model deprecation is a forced migration with real engineering cost and business risk. If you had GPT-5 in production, your application broke on December 11 with no graceful degradation. This is the strongest possible argument for multi-model architectures and vendor-agnostic abstraction layers.\n\nThe 2.5-3x price jump is equally important. If your unit economics were modelled on GPT-5 pricing, they just broke. Product leaders should treat model pricing as a variable cost that can change 2-3x in either direction with 30 days' notice, and build margin buffers accordingly.\n\nThe no-redirect policy is a new precedent. Previous deprecations gave a soft landing; this one didn't. Expect this to be the norm going forward as model generations accelerate.",
+ "bull": "The price increase comes with genuine quality improvements that reduce the number of API calls needed per task, partially offsetting the per-token cost increase. The forced migration pushes the ecosystem to adopt better practices around model abstraction.",
+ "bear": "The abrupt retirement and price increase erode trust in OpenAI as a platform. Developers who built on GPT-5 pricing will seek alternatives, accelerating the shift to open-source or multi-vendor strategies. The 2.5-3x jump may price out cost-sensitive use cases entirely.",
+ "unknowns": [
+  "Will OpenAI offer a migration credit or pricing tier for high-volume GPT-5 customers?",
+  "How many production applications were affected by the no-redirect policy?",
+  "Will the successor models match GPT-5's latency profile for real-time applications?"
+ ],
+ "watch": [
+  "Developer sentiment on Hacker News and Twitter over the next week",
+  "Whether Anthropic or Google offer competitive migration pricing to capture displaced OpenAI customers",
+  "OpenAI's next deprecation announcement for model lifecycle pattern"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI Deprecations",
+   "note": "Official list of retired models and dates",
+   "url": "https://platform.openai.com/docs/deprecations"
+  }
+ ]
+}

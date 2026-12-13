@@ -1,0 +1,52 @@
+{
+ "tldr": "The European Parliament and Council reached a provisional agreement on the digital euro's legal framework. Merchant fees start capped near comparable payment costs, then shift to cost-based. Launch targeted for 2029.",
+ "context": "On December 10, the European Parliament and Council reached a provisional agreement on the legal framework for the digital euro, the ECB's central bank digital currency. This clears a major legislative hurdle and sets the stage for the ECB to begin formal preparation for a potential launch.\n\nThe agreement's key provisions: the digital euro would be legal tender in the eurozone, meaning most merchants would be required to accept it. Basic digital euro accounts and transactions would be free for consumers. Merchant fees would initially be capped at levels comparable to existing payment methods, then transition to a cost-based model.\n\nHolding caps would limit how much digital euro individuals can hold, to prevent bank disintermediation \u2014 the ECB doesn't want people moving all their deposits into digital euro accounts. The specific cap amount is still being negotiated but is expected to be in the range of \u20ac3,000-5,000.\n\nPrivacy provisions are included: offline transactions under a threshold would have cash-like anonymity, while online transactions would be visible to the payment service provider but not to the ECB or merchants.\n\nThe 2029 target date is provisional and subject to the ECB's separate decision on whether to actually issue the digital euro. The legislation creates the framework; the ECB makes the launch decision independently.\n\nThis agreement comes alongside the EU's earlier passage of PSD3/PSR (Payment Services Directive 3 / Payment Services Regulation) and MiCA (Markets in Crypto-Assets), creating a comprehensive digital payments regulatory framework.",
+ "numbers": [
+  {
+   "v": "2029",
+   "k": "Provisional launch target"
+  },
+  {
+   "v": "\u20ac3-5K",
+   "k": "Expected holding cap range"
+  },
+  {
+   "v": "20",
+   "k": "Eurozone countries affected"
+  },
+  {
+   "v": "0",
+   "k": "Consumer fee for basic transactions"
+  }
+ ],
+ "whyPM": "The digital euro, if launched, is the most significant change to European payments infrastructure since SEPA. For product leaders building European payment products, the implications are structural.\n\nFirst, a zero-fee consumer payment rail backed by the ECB competes directly with card networks on merchant economics. If you're building a checkout flow for European merchants, you'll need to integrate digital euro acceptance alongside card and instant payment rails. The fee cap alone will pressure Visa and Mastercard to reduce European interchange.\n\nSecond, the holding cap creates product design constraints. Users can't treat digital euro as a primary deposit account, so you need to design flows that handle the cap gracefully \u2014 automatic sweeps, top-ups, and clear UX around limits.\n\nThird, the privacy model (offline anonymity below a threshold, PSP visibility above) creates opportunities for privacy-aware product differentiation. Products that maximise user privacy within the framework will have a competitive edge with privacy-conscious European consumers.",
+ "bull": "The digital euro launches on schedule in 2029, dramatically reducing payment costs for merchants and creating a new, interoperable payment rail across the eurozone. Card network fees fall. Financial inclusion improves as anyone with a phone gets a free, ECB-backed payment account.",
+ "bear": "The launch slips past 2029 as political, technical, and banking-lobby resistance mounts. Holding caps and merchant mandates create confusion. Banks resist implementation because it cannibalises deposit-based revenue. The digital euro launches as a niche product with limited adoption.",
+ "unknowns": [
+  "Will the ECB actually decide to launch the digital euro, or is this legislation a framework that sits unused?",
+  "What will the final holding cap be, and how will it affect payment product design?",
+  "How will the digital euro interact with the existing SEPA Instant Credit Transfer rail?"
+ ],
+ "watch": [
+  "ECB's formal decision on digital euro issuance, expected mid-2027",
+  "Card network lobbying response and fee adjustments",
+  "Pilot programs and sandbox testing by European banks in 2027-2028"
+ ],
+ "deeper": [
+  {
+   "label": "The Block report",
+   "note": "Agreement details and timeline",
+   "url": "https://theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187"
+  },
+  {
+   "label": "Brussels Times analysis",
+   "note": "Privacy and free services provisions",
+   "url": "https://www.brusselstimes.com/2444630/eu-deal-sets-rules-for-digital-euro-launch-promises-privacy-and-free-services"
+  },
+  {
+   "label": "EU Council timeline",
+   "note": "Official digital euro legislative progress",
+   "url": "https://www.consilium.europa.eu/en/policies/digital-euro/timeline/"
+  }
+ ]
+}

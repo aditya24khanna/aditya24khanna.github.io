@@ -1,0 +1,47 @@
+{
+ "tldr": "Runlayer raised $90M in a Series B at $850M for enterprise AI agent governance, with ICONIQ leading and personal backing from Satya Nadella and Mustafa Suleyman. The company builds guardrails for agentic AI deployments.",
+ "context": "Runlayer builds enterprise infrastructure for governing AI agents \u2014 controlling what agents can access, what actions they can take, audit logging, and approval workflows. As enterprises deploy increasingly autonomous AI agents, the need for a governance layer between the agent and the enterprise's systems has become urgent.\n\nThe $90M Series B was led by ICONIQ Growth, with notable personal investments from Microsoft CEO Satya Nadella and Microsoft AI CEO Mustafa Suleyman. Felicis Ventures, an existing investor from the $30M Series A in June, also participated. The round values Runlayer at $850M.\n\nNadella's personal involvement is strategically significant. Microsoft is simultaneously building its own AI agent platform (Copilot, Agent 365) while backing a third-party governance layer. This suggests Microsoft sees agent governance as a category that benefits from independence \u2014 enterprises may want governance tools that work across multiple AI vendors, not just Microsoft's.\n\nThe timing aligns with a broader wave of enterprise AI governance needs. JPMorgan recently blocked external AI agents from accessing banking credentials while opening agentic payment integrations. The NY DFS issued an RFI on agentic AI in financial services. BPI published seven principles for AI agents accessing bank accounts. The governance gap is real and growing.\n\nRunlayer's $850M valuation on a Series B signals that investors see agent governance as a category-defining opportunity, not just a feature. The comparison is to identity and access management (IAM) companies like Okta, which became essential infrastructure as cloud adoption scaled.",
+ "numbers": [
+  {
+   "v": "$90M",
+   "k": "Series B raise"
+  },
+  {
+   "v": "$850M",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "$30M",
+   "k": "Previous Series A (June 2026)"
+  },
+  {
+   "v": "3x",
+   "k": "Valuation increase in 6 months"
+  }
+ ],
+ "whyPM": "Agent governance is about to become a procurement blocker for enterprise AI deployments. If you're building or deploying AI agents in a regulated industry, your CISO and compliance team will soon require a governance layer that provides access control, audit trails, action approval flows, and kill switches.\n\nNadella backing a third-party governance company is a signal to build for multi-vendor agent environments. Don't assume your enterprise customers will use a single AI vendor's agents \u2014 they'll mix and match, and they'll need governance that works across all of them.\n\nFor product leaders at AI companies: consider whether agent governance should be a first-party feature or a partner integration. Runlayer's rapid growth suggests enterprises prefer independent governance, similar to how they prefer independent identity management (Okta) over vendor-specific IAM.",
+ "bull": "Runlayer becomes the Okta of AI agents \u2014 the default governance layer for every enterprise agentic deployment. The market is massive: every company deploying AI agents needs governance, creating a category worth $10B+ at maturity.",
+ "bear": "Microsoft builds agent governance directly into Agent 365, squeezing third-party players. Enterprises with existing IAM and GRC platforms (Okta, ServiceNow) extend those to cover AI agents without buying a new product. The agent governance market fragments before a winner emerges.",
+ "unknowns": [
+  "How does Runlayer differentiate from governance features built into AI platforms?",
+  "What is the company's current ARR and customer count?",
+  "Will agent governance standards emerge that commoditise the space?"
+ ],
+ "watch": [
+  "Microsoft's Agent 365 governance features roadmap",
+  "Whether Okta, CrowdStrike, or Palo Alto Networks enters AI agent governance",
+  "Regulatory mandates for AI agent governance in financial services and healthcare"
+ ],
+ "deeper": [
+  {
+   "label": "The Next Web coverage",
+   "note": "Details on the raise and Nadella's involvement",
+   "url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella"
+  },
+  {
+   "label": "TechCrunch on Runlayer founders",
+   "note": "Company background and founding team",
+   "url": "https://techcrunch.com/?p=3068049"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "tldr": "Auterion raised $150M in a Series C at $1.75B to scale its open drone operating system. Led by Valor Equity Partners, the company's software runs on 100,000+ drones and positions itself as the Android of autonomous systems.",
+ "context": "Auterion is a Swiss-American company that builds an open-source-based operating system for drones, primarily serving defence and commercial applications. The company's pitch is vendor neutrality: its software runs on drones from multiple manufacturers, breaking the hardware lock-in that has historically fragmented the drone market.\n\nThe $150M Series C values the company at $1.75B, led by Valor Equity Partners with participation from 137 Ventures and existing investors. This follows a $130M raise in September 2025, bringing total funding to over $300M.\n\nThe 100,000-drone deployment figure is significant \u2014 it suggests Auterion has achieved genuine production scale, not just pilot deployments. The company's customers include the US Department of Defense and NATO allies, where interoperability across different drone hardware is a critical requirement.\n\nAuterion's platform play mirrors successful strategies in other hardware markets: Android in smartphones, Windows in PCs. By owning the software layer while letting hardware commoditise, the company captures recurring revenue from software updates, fleet management, and AI-powered autonomy features.\n\nThe defence drone market is in a moment of rapid expansion, driven by lessons from Ukraine showing the decisive role of cheap, autonomous drones in modern warfare. Governments are racing to build drone fleets, and they need software that scales across diverse hardware.",
+ "numbers": [
+  {
+   "v": "$150M",
+   "k": "Series C raise"
+  },
+  {
+   "v": "$1.75B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "100K+",
+   "k": "Drones running Auterion software"
+  },
+  {
+   "v": "$300M+",
+   "k": "Total funding to date"
+  }
+ ],
+ "whyPM": "Auterion is a masterclass in platform strategy for product leaders. The company identified the same pattern that made Android dominant: when hardware is commoditising, owning the software platform captures the most durable value.\n\nFor product leaders in emerging hardware categories \u2014 robotics, IoT, autonomous vehicles \u2014 Auterion's playbook is instructive. The key strategic move was going open-source early to build adoption, then monetising through enterprise features (fleet management, autonomy, compliance) on top of the free base.\n\nThe defence angle is also worth watching. Defence procurement cycles are long but sticky \u2014 once Auterion is embedded in a military's drone fleet management stack, switching costs are enormous. This creates the kind of durable, predictable revenue that commands premium multiples.",
+ "bull": "Auterion becomes the de facto drone OS for NATO countries, creating a monopoly position in a rapidly expanding market. The commercial drone market follows defence adoption. Revenue compounds as the installed base of 100K+ drones generates recurring software fees.",
+ "bear": "Major defence primes (Lockheed, Northrop) build competing drone software platforms with deeper integration into existing military systems. China's DJI maintains dominance in commercial drones with vertically integrated hardware-software. Open-source competitors fork Auterion's base and undercut pricing.",
+ "unknowns": [
+  "What share of revenue comes from defence vs commercial applications?",
+  "How does Auterion's autonomy stack compare to competitors like Shield AI?",
+  "Will the US government mandate a specific drone OS for military use?"
+ ],
+ "watch": [
+  "US DoD drone procurement decisions in 2027",
+  "Whether Auterion expands to ground-based autonomous systems",
+  "Commercial drone regulation changes that could unlock enterprise adoption"
+ ],
+ "deeper": [
+  {
+   "label": "Tech.eu coverage",
+   "note": "Detailed breakdown of the Series C and strategy",
+   "url": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/"
+  },
+  {
+   "label": "DroneXL analysis",
+   "note": "Valuation and deployment details",
+   "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/"
+  }
+ ]
+}

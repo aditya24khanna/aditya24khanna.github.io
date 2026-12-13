@@ -1,0 +1,52 @@
+{
+ "tldr": "The FDIC finalised its GENIUS Act implementation framework, allowing banks to issue payment stablecoins through authorised subsidiaries. Capital, reserve, liquidity, and custody requirements are set. Stablecoin holders get no FDIC deposit insurance.",
+ "context": "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) was signed into law in 2026, creating a federal framework for payment stablecoin issuance. The FDIC's final rule implements the Act's requirements for FDIC-supervised institutions.\n\nThe key provisions: banks can issue payment stablecoins through separately capitalised subsidiaries. Reserves must be held in cash, US Treasuries, or other approved high-quality liquid assets. The subsidiary must maintain capital ratios separate from the parent bank. Customer redemption must be available on demand at par value.\n\nCritically, stablecoin holdings are explicitly excluded from FDIC deposit insurance. This creates a consumer protection gap that issuers must address through disclosure and product design. The rule requires prominent disclosure that stablecoins are not insured deposits.\n\nThe rule follows the OCC's separate guidance allowing national banks to invest in fintech companies through VC funds, and comes alongside the OCC's conditional charter grant to Payward (Kraken) for digital-asset custody.\n\nTogether, these moves represent the most significant regulatory opening for crypto-adjacent banking products since the Trump administration's 2025 executive order on digital assets. For the first time, US banks have a clear regulatory path to issue stablecoins, custody digital assets, and invest in fintech \u2014 all under established banking supervision.",
+ "numbers": [
+  {
+   "v": "Dec 10",
+   "k": "Final rule date"
+  },
+  {
+   "v": "0",
+   "k": "FDIC insurance on stablecoin reserves"
+  },
+  {
+   "v": "100%",
+   "k": "Reserve backing required"
+  },
+  {
+   "v": "On demand",
+   "k": "Redemption at par"
+  }
+ ],
+ "whyPM": "This is the starting gun for bank-issued stablecoins in the US. For fintech product leaders, three things change immediately.\n\nFirst, your bank partners can now issue stablecoins under clear rules. If you're building embedded payments, lending, or treasury management, stablecoin rails offer instant settlement, 24/7 availability, and potentially lower transaction costs than card networks or ACH. Start conversations with your bank partners about their GENIUS Act readiness timeline.\n\nSecond, the no-deposit-insurance carve-out creates a UX design challenge. Consumers expect bank products to be insured. If your product uses bank-issued stablecoins, you must make the uninsured status crystal clear without scaring users away. This is a product design problem, not just a compliance checkbox.\n\nThird, the separate subsidiary requirement means stablecoin operations are ring-fenced from the bank's main balance sheet. This reduces systemic risk but also limits the bank's flexibility. Expect banks to be selective about which stablecoin products they launch first.",
+ "bull": "Bank-issued stablecoins become the dominant payment rail for B2B transactions by 2029, replacing wire transfers and ACH for large-value payments. Consumer adoption follows as wallets integrate stablecoin balances alongside deposit accounts. The US catches up to Asia in real-time digital payments.",
+ "bear": "Banks move slowly due to subsidiary capitalisation costs, and crypto-native stablecoin issuers (Circle, Tether) maintain dominance. The no-insurance disclosure requirement creates consumer confusion and limits retail adoption. State-level rules create a patchwork that fragments the market.",
+ "unknowns": [
+  "Which major US banks will be first to launch stablecoins under the GENIUS Act?",
+  "How will the reserve requirements affect stablecoin economics vs existing issuers?",
+  "Will the EU's MiCA stablecoin framework create interoperability challenges with US-issued stablecoins?"
+ ],
+ "watch": [
+  "JPMorgan, Bank of America, and Wells Fargo stablecoin product announcements",
+  "Circle's response to bank competition in stablecoin issuance",
+  "CFPB guidance on stablecoin consumer disclosures and marketing"
+ ],
+ "deeper": [
+  {
+   "label": "FDIC final rule",
+   "note": "Official FDIC GENIUS Act implementation framework",
+   "url": "https://www.fdic.gov/board/federal-register-notice-genius-act-requirements-and-standards-fdic-supervised-permitted"
+  },
+  {
+   "label": "ABA Banking Journal analysis",
+   "note": "Industry perspective on the final rule",
+   "url": "https://bankingjournal.aba.com/2026/12/fdic-finalizes-its-genius-act-implementation-framework/"
+  },
+  {
+   "label": "American Banker coverage",
+   "note": "Regulatory context and industry reaction",
+   "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules"
+  }
+ ]
+}

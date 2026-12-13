@@ -1,0 +1,47 @@
+{
+ "tldr": "Anthropic joins the Nasdaq 100 index in its annual December reshuffle, effective December 23. CoreWeave exits. This cements Anthropic's transition from AI research lab to institutional-grade platform company.",
+ "context": "The Nasdaq 100 is rebalanced annually in December, adding and removing companies based on market capitalisation and trading volume. Joining the index automatically channels billions in passive fund flows into a company's stock, as every ETF and index fund tracking the Nasdaq 100 must buy shares.\n\nAnthropic went public via direct listing in September 2026 after reaching $4B in annualised revenue. Its inclusion in the Nasdaq 100 within three months of listing is unusually fast, reflecting the market's appetite for pure-play AI infrastructure companies.\n\nCoreWeave's removal is notable in contrast. The GPU cloud provider IPO'd in March 2025 to great fanfare but has struggled with revenue concentration risk (Anthropic was once its largest customer) and margin pressure from hyperscaler competition.\n\nThe other additions and removals in the reshuffle reflect broader market rotation, but the Anthropic-in, CoreWeave-out swap is the headline: the market is rewarding AI model builders over AI infrastructure providers.\n\nFor enterprise buyers, index membership brings analyst coverage, governance scrutiny, and financial transparency that reduce procurement risk. It also makes Anthropic stock available as currency for acquisitions.",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "Companies added to Nasdaq 100"
+  },
+  {
+   "v": "5",
+   "k": "Companies removed"
+  },
+  {
+   "v": "Dec 23",
+   "k": "Effective date"
+  },
+  {
+   "v": "$4B+",
+   "k": "Anthropic annualised revenue"
+  }
+ ],
+ "whyPM": "Index inclusion matters for product leaders in two ways. First, it de-risks Anthropic as a vendor: regulated enterprises that require vendor financial stability assessments now have a much easier path to approving Claude deployments. If you've been fighting procurement objections about AI vendor longevity, this is your ammunition.\n\nSecond, CoreWeave's exit is a signal about where value accrues in the AI stack. The market is saying model and application layers capture more durable value than infrastructure layers, which face hyperscaler competition. For product strategy, this reinforces building differentiated workflows on top of AI, not just reselling compute.\n\nFor Anthropic specifically, the institutional capital inflow creates alignment pressure toward stable, enterprise-friendly product decisions \u2014 fewer breaking API changes, more backward compatibility. Good for builders on the platform.",
+ "bull": "Anthropic's index inclusion attracts institutional capital and analyst coverage that stabilise the company for the long term. Enterprise adoption accelerates as procurement teams get comfortable with a Nasdaq 100 constituent. The stock becomes acquisition currency for strategic tuck-ins.",
+ "bear": "Index inclusion brings quarterly earnings pressure that could push Anthropic toward short-term revenue optimisation over research investment. The passive flow premium inflates the stock relative to fundamentals, creating vulnerability if AI sentiment turns. CoreWeave's exit may foreshadow broader AI infrastructure repricing.",
+ "unknowns": [
+  "How much passive capital will flow into Anthropic stock on December 23?",
+  "Will CoreWeave's removal trigger a broader sell-off in AI infrastructure names?",
+  "Does index inclusion change Anthropic's capital allocation between research and commercial expansion?"
+ ],
+ "watch": [
+  "Anthropic's stock price on and after December 23 \u2014 the passive flow impact",
+  "Whether other AI labs (xAI, Cohere) accelerate IPO plans after seeing the index treatment",
+  "CoreWeave's response \u2014 cost cuts, pivot, or strategic review"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg report",
+   "note": "Original reporting on the Nasdaq 100 reshuffle",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle"
+  },
+  {
+   "label": "Nasdaq 100 methodology",
+   "note": "How the index committee selects additions and removals",
+   "url": "https://www.nasdaq.com/solutions/nasdaq-100"
+  }
+ ]
+}
