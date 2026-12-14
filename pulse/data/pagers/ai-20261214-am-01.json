@@ -1,0 +1,47 @@
+{
+ "tldr": "Google has officially put TensorFlow in maintenance mode after the TF 2.22 release. No new features will be developed. Users are directed to Keras 3, JAX, TorchTPU and LiteRT. The ML framework landscape is consolidating around PyTorch and JAX.",
+ "context": "TensorFlow was Google's flagship ML framework, launched in 2015 as an open-source project that helped democratise deep learning. At its peak, TF commanded roughly 60% of the ML framework market. But PyTorch's researcher-first design and eager execution model steadily eroded TF's share, particularly in academia and research.\n\nThe shift accelerated in 2024-2025 when major ecosystem players began dropping TF support. Hugging Face, the dominant model hub, removed TensorFlow support in January 2026, citing declining usage. Meta's PyTorch had already become the de facto standard for training large language models.\n\nGoogle's response has been to unbundle TF's value. Keras 3 now works as a multi-backend library across TF, PyTorch and JAX. JAX, Google's newer framework, is what DeepMind and Google Brain use internally. TorchTPU bridges PyTorch models to Google's TPU hardware. LiteRT (formerly TensorFlow Lite) handles on-device inference.\n\nTF 2.22 shipped on December 10, 2026 with minor API cleanups and dependency updates. Google's migration guide explicitly states this is the last feature release. Security patches will continue but with no committed end date.\n\nFor enterprises, the migration challenge is real. TF's serving infrastructure (TF Serving, TFX pipelines) is deeply embedded in many production ML systems. The Keras 3 migration path is the least disruptive for model code, but serving and pipeline infrastructure needs rearchitecting.",
+ "numbers": [
+  {
+   "v": "11 years",
+   "k": "TensorFlow's active development span"
+  },
+  {
+   "v": "~60%",
+   "k": "TF peak market share (2019)"
+  },
+  {
+   "v": "Jan 2026",
+   "k": "Hugging Face dropped TF support"
+  },
+  {
+   "v": "Dec 10",
+   "k": "TF 2.22 release date (last feature release)"
+  }
+ ],
+ "whyPM": "If you're a product leader with TF in production, this isn't a surprise but it is a forcing function. The practical question is migration sequencing: model code (Keras 3 path is cleanest), serving infrastructure (the harder part) and pipeline orchestration (TFX alternatives like Kubeflow or custom orchestrators).\n\nThe cost of doing nothing rises fast. As the TF ecosystem thins — fewer StackOverflow answers, fewer third-party integrations, fewer engineers who want to work on it — your maintenance burden goes up while your hiring pool shrinks. Budget 2-3 engineering quarters for a full migration if you have significant TF infrastructure.\n\nFor teams evaluating new ML investments, this simplifies the decision: PyTorch for flexibility and ecosystem breadth, JAX for Google hardware and research-grade work. The multi-framework era is ending.",
+ "bull": "Keras 3's multi-backend design means model code migration is relatively painless. Google's continued security patching gives teams a reasonable runway. The consolidation around fewer frameworks will ultimately reduce ecosystem fragmentation and make hiring easier.",
+ "bear": "Large enterprises with deep TF Serving and TFX pipeline investments face 6-12 month migration projects. Google's patching commitment is open-ended, which means it could end with little notice. Teams that delay may find themselves unable to hire engineers willing to work on legacy TF codebases.",
+ "unknowns": [
+  "How long will Google commit to TF security patches?",
+  "Will TF Serving continue to receive updates separately from the core framework?",
+  "How will Google handle TPU-specific optimisations that currently rely on TF internals?"
+ ],
+ "watch": [
+  "Google's patching cadence for TF 2.22.x — a slowdown signals end-of-life",
+  "Major cloud providers' timeline for deprecating TF-specific serving optimisations",
+  "JAX adoption metrics on Hugging Face and GitHub"
+ ],
+ "deeper": [
+  {
+   "label": "Google's migration guide",
+   "note": "Official guidance on moving from TF to Keras 3, JAX and LiteRT",
+   "url": "https://www.tensorflow.org/guide/migrate"
+  },
+  {
+   "label": "Hugging Face drops TF",
+   "note": "Jan 2026 announcement ending TF model support",
+   "url": "https://huggingface.co/blog/tf-deprecation"
+  }
+ ]
+}

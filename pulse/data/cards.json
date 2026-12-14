@@ -10104,5 +10104,264 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261214-am-01",
+  "topic": "ai",
+  "batch": "ai-20261214-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "google-tensorflow-maintenance-mode-keras3-dec-2026",
+  "headline": "Google puts TensorFlow in maintenance mode after TF 2.22",
+  "what": "Google released TensorFlow 2.22 on December 10, confirming it as the last feature release. The framework now enters maintenance-only mode — security patches and bug fixes only. Google is directing users to Keras 3 (multi-backend), JAX, TorchTPU for TPU workloads, and LiteRT for on-device inference. Hugging Face dropped TensorFlow support in January 2026.",
+  "why": "If your production ML stack still runs on TF, the migration clock is ticking. With Hugging Face already off TF and Google itself steering away, the ecosystem of tutorials, community support and third-party integrations will thin out fast. Product teams need to budget migration effort now — not when the next CVE hits and nobody's patching.",
+  "tryThis": {
+   "text": "Audit your team's TensorFlow dependencies and draft a migration roadmap to Keras 3 or JAX before Q2 2027."
+  },
+  "trend": {
+   "id": "ml-framework-consolidation",
+   "label": "MLFrameworkConsolidation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · shipped release",
+   "reason": "TF 2.22 is live on PyPI and Google's migration guidance is published."
+  },
+  "sources": [
+   {
+    "title": "Google puts TensorFlow in maintenance mode",
+    "outlet": "Emergent.sh",
+    "url": "https://www.emergent.sh/stories/google-tensorflow-maintenance"
+   },
+   {
+    "title": "TensorFlow enters maintenance phase",
+    "outlet": "Silicon Report",
+    "url": "https://siliconreport.com/tensorflow-maintenance-mode"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261214-am-02",
+  "topic": "ai",
+  "batch": "ai-20261214-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "spacex-colossus-3-cochise-county-zoning-50b-dec-2026",
+  "headline": "SpaceX wins zoning for $50B Colossus 3 AI campus in Arizona",
+  "what": "Cochise County supervisors voted 7-2 on December 10-11 to approve zoning for SpaceX's Colossus 3 AI campus. The plan covers 9 buildings across 750 acres, requiring up to 6 GW of power. SpaceX is prepaying $3.6B in grid upgrades and committing to 3,000 construction and 800 permanent jobs. The campus would be the largest AI compute facility in the Western hemisphere.",
+  "why": "A 6 GW single-campus approval resets what 'AI-scale compute' means. For product leaders, this signals that the compute supply constraint isn't going away — it's being solved by hyperscale capital bets that only a handful of companies can make. If your AI roadmap depends on third-party compute, track which providers have actual power and cooling commitments, not just rack space.",
+  "tryThis": {
+   "text": "Map your AI compute contracts against providers with confirmed power capacity — Colossus-scale campuses will set pricing benchmarks."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · government vote",
+   "reason": "Cochise County Board of Supervisors voted 7-2 to approve; multiple local outlets confirm."
+  },
+  "sources": [
+   {
+    "title": "SpaceX wins Colossus 3 zoning in Arizona",
+    "outlet": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/spacex-colossus-3-data-center-arizona/"
+   },
+   {
+    "title": "Cochise County approves SpaceX AI campus",
+    "outlet": "AZ Family",
+    "url": "https://www.azfamily.com/news/cochise-county-spacex-colossus-3/"
+   },
+   {
+    "title": "SpaceX prepays $3.6B in grid upgrades",
+    "outlet": "Construction Review Online",
+    "url": "https://constructionreviewonline.com/news/spacex-colossus-3-arizona-grid/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261214-am-03",
+  "topic": "ai",
+  "batch": "ai-20261214-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "nscale-drops-anyscale-1-65b-deal-cash-crunch-dec-2026",
+  "headline": "Nscale drops $1.65B Anyscale deal as neocloud cash tightens",
+  "what": "Nscale has walked away from its $1.65B acquisition of Anyscale, 134 days after signing. The deal collapsed amid cash-flow pressure and a delayed IPO now pushed to H2 2027. The two companies are exploring a partnership or joint-service arrangement instead. Separately, Bloomberg cut its neocloud capex forecast from $1.27T to $755B.",
+  "why": "This is the clearest signal yet that neocloud financing is tightening. Bloomberg's 41% capex forecast cut means fewer GPU-rich providers will survive, and the ones that do will have pricing power. Product teams relying on neocloud providers for AI inference or training should stress-test their vendor's financial health and have a fallback.",
+  "tryThis": {
+   "text": "Ask your neocloud provider for their latest funding status and contractual commitments — if they can't answer clearly, start qualifying a backup."
+  },
+  "trend": {
+   "id": "ai-capex-bubble",
+   "label": "AI bubble fears"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · sourced reporting",
+   "reason": "Reuters and Sifted confirm the deal termination with named sources."
+  },
+  "sources": [
+   {
+    "title": "Nscale walks away from Anyscale acquisition",
+    "outlet": "Reuters via The Star",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/13/nscale-drops-anyscale-deal"
+   },
+   {
+    "title": "Nscale IPO pushed to H2 2027",
+    "outlet": "Sifted",
+    "url": "https://sifted.eu/articles/nscale-ipo-delay-anyscale"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261214-am-01",
+  "topic": "startups",
+  "batch": "startups-20261214-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "insurancedekho-arbitration-go-digit-204cr-dec-2026",
+  "headline": "InsuranceDekho invokes arbitration against Go Digit, seeks ₹204 Cr",
+  "what": "InsuranceDekho has initiated private arbitration proceedings against Go Digit Insurance, seeking ₹204 crore in unpaid commission dues. The dispute, filed on December 12, centres on distribution commissions from policies sold through InsuranceDekho's platform. Go Digit has not publicly responded.",
+  "why": "This signals growing friction in India's insurance distribution layer. As aggregators scale, commission economics and payment terms become existential. For product leaders in insurtech, this is a reminder to structure distribution agreements with clear SLAs, escalation paths and dispute resolution — before volumes make the numbers worth fighting over.",
+  "tryThis": {
+   "text": "Review your insurer partnership agreements for commission payment SLAs and dispute clauses — a ₹204 Cr claim shows what's at stake."
+  },
+  "trend": {
+   "id": "india-insurance-reform",
+   "label": "IndiaInsuranceReform"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · trade press",
+   "reason": "Inc42 reports the arbitration filing; Go Digit has not responded."
+  },
+  "sources": [
+   {
+    "title": "InsuranceDekho seeks ₹204 Cr from Go Digit via arbitration",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/insurancedekho-arbitration-go-digit-204-crore/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261214-am-02",
+  "topic": "startups",
+  "batch": "startups-20261214-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "india-dot-sim-binding-messaging-apps-jan-2027",
+  "headline": "India mandates SIM binding for WhatsApp, Telegram from January 1",
+  "what": "India's Department of Telecommunications has mandated that messaging apps must enforce SIM-based identity binding for new user registrations starting January 1, 2027. WhatsApp, Telegram and Signal must verify users against active SIM records. Existing users won't be affected immediately, but a phased migration is expected. The move targets fraud, impersonation and terror financing.",
+  "why": "SIM binding creates a hard identity layer under every messaging account, which has major implications for anyone building on messaging rails. Fintech products using WhatsApp for KYC, onboarding or payments will gain a stronger identity signal — but also face new compliance requirements. Startups building on Telegram bots or WhatsApp Business API should check how the mandate affects their onboarding funnels.",
+  "tryThis": {
+   "text": "Check if your WhatsApp Business API onboarding flow passes the SIM-binding requirement and plan for the January 1 deadline."
+  },
+  "trend": {
+   "id": "india-digital-identity",
+   "label": "IndiaDigitalIdentity"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · government mandate",
+   "reason": "DoT directive confirmed by multiple outlets including Deccan Herald and Business Standard."
+  },
+  "sources": [
+   {
+    "title": "DoT mandates SIM binding for messaging apps",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/dot-sim-binding-whatsapp-telegram-january-2027/"
+   },
+   {
+    "title": "SIM card binding for messaging apps from Jan 1",
+    "outlet": "Deccan Herald",
+    "url": "https://www.deccanherald.com/technology/dot-sim-binding-messaging-apps-jan-2027.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261214-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261214-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "boe-cleartoken-clearing-house-authorisation-dec-2026",
+  "headline": "Bank of England authorises ClearToken — first new UK clearing house since 2014",
+  "what": "The Bank of England has authorised ClearToken as a recognised clearing house, making it the first new UK clearing house authorisation in over a decade. ClearToken will offer 24/7 clearing for digital asset derivatives, with operations expected to begin in Q2 2027. The company raised $12.5M earlier this year and counts major crypto market makers among its backers.",
+  "why": "A BoE clearing house authorisation for digital assets is a regulatory green light that changes the risk calculus for institutional digital asset trading in the UK. For fintech product leaders, this means a credible counterparty clearing option is coming — which unlocks new product categories in crypto derivatives, structured products and institutional custody.",
+  "tryThis": {
+   "text": "If you're building institutional crypto products for the UK market, start mapping how ClearToken's Q2 2027 launch changes your product roadmap."
+  },
+  "trend": {
+   "id": "fintech-charters",
+   "label": "Fintechs become banks"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · regulatory authorisation",
+   "reason": "Bank of England authorisation is a matter of public regulatory record."
+  },
+  "sources": [
+   {
+    "title": "ClearToken gets Bank of England clearing house authorisation",
+    "outlet": "FinTech Futures",
+    "url": "https://www.fintechfutures.com/2026/12/cleartoken-boe-clearing-house/"
+   },
+   {
+    "title": "ClearToken authorised for digital asset clearing",
+    "outlet": "Securities Finance Times",
+    "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/cleartoken-boe-authorisation"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261214-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261214-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-14T08:01:00Z",
+  "dedupeKey": "hsbc-pauses-non-essential-tech-changes-cybersecurity-dec-2026",
+  "headline": "HSBC freezes non-essential tech changes over cybersecurity concerns",
+  "what": "HSBC Group CIO Stuart Riley issued an internal memo on December 8 directing all business lines to pause non-essential technology changes. The freeze is described as a precautionary measure — no specific incident was cited. The directive covers code deployments, infrastructure changes and third-party integrations. Essential security patches and regulatory-mandated changes are exempt.",
+  "why": "When a $3T-asset bank freezes tech changes without a named incident, it usually means the threat intelligence picture has changed. For fintech product leaders working with banks, this is a reminder that your deployment windows are only as open as your bank partner's risk appetite. It also signals that cyber risk is moving up the priority stack at the board level in global banking.",
+  "tryThis": {
+   "text": "Check whether your bank integration partners have similar change freezes in place — and build that possibility into your Q1 release planning."
+  },
+  "trend": {
+   "id": "fintech-cyber-risk",
+   "label": "FintechCyberRisk"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · internal memo reported",
+   "reason": "Internal memo reported by digit.fyi and cross-referenced by American Banker; HSBC hasn't denied."
+  },
+  "sources": [
+   {
+    "title": "HSBC freezes non-essential tech changes",
+    "outlet": "digit.fyi",
+    "url": "https://digit.fyi/hsbc-tech-change-freeze-cybersecurity/"
+   },
+   {
+    "title": "HSBC precautionary tech pause",
+    "outlet": "Fintech News Singapore",
+    "url": "https://fintechnews.sg/hsbc-tech-freeze-december-2026/"
+   }
+  ],
+  "hasPager": true
  }
 ]

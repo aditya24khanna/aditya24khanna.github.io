@@ -102,9 +102,9 @@
   "topic": "ai",
   "label": "AI bubble fears",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
   "summary": "Nscale pauses campus construction and pushes IPO as neocloud financing tightens.",
   "cardIds": [
    "ai-20261121-pm-02",
@@ -112,7 +112,8 @@
    "fintech-20261127-pm-01",
    "ai-20261204-pm-02",
    "ai-20261205-am-02",
-   "startups-20261212-am-03"
+   "startups-20261212-am-03",
+   "ai-20261214-am-03"
   ]
  },
  {
@@ -235,9 +236,9 @@
   "topic": "fintech",
   "label": "Fintechs become banks",
   "status": "rising",
-  "mentions": 10,
+  "mentions": 11,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
   "summary": "Clearstream and Euroclear to build European digital asset infrastructure by 2027; tokenised securities move to production rails.",
   "cardIds": [
    "fintech-20261121-pm-03",
@@ -249,7 +250,8 @@
    "fintech-20261209-pm-02",
    "fintech-20261211-pm-01",
    "fintech-20261211-pm-02",
-   "fintech-20261212-pm-01"
+   "fintech-20261212-pm-01",
+   "fintech-20261214-am-01"
   ]
  },
  {
@@ -270,9 +272,9 @@
   "topic": "ai",
   "label": "AIInfraBuildout",
   "status": "rising",
-  "mentions": 11,
+  "mentions": 12,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
   "summary": "Karman Industries raises $320M for waterless data center cooling at $1.6B valuation.",
   "cardIds": [
    "ai-20261126-am-02",
@@ -285,7 +287,8 @@
    "startups-20261207-am-01",
    "ai-20261209-am-02",
    "ai-20261211-pm-01",
-   "startups-20261212-am-02"
+   "startups-20261212-am-02",
+   "ai-20261214-am-02"
   ]
  },
  {
@@ -341,13 +344,14 @@
   "id": "fintech-cyber-risk",
   "topic": "fintech",
   "label": "FintechCyberRisk",
-  "status": "fading",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
   "summary": "Financial infrastructure is under increasing cyber pressure. FinCEN, the US system for tracking financial crimes, was breached in the same wave as intelligence agencies, raising questions about AML system resilience.",
   "cardIds": [
-   "fintech-20261126-am-02"
+   "fintech-20261126-am-02",
+   "fintech-20261214-am-02"
   ]
  },
  {
@@ -928,14 +932,15 @@
  {
   "id": "india-insurance-reform",
   "label": "IndiaInsuranceReform",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-03T02:52:09Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
   "status": "rising",
   "summary": "IRDAI forms expert committee to review sweeping distribution reforms. December 31 deadline for recommendations means commission caps and Bima Sugam routing could arrive as early as January 2027.",
   "cardIds": [
    "fintech-20261201-pm-02",
-   "fintech-20261203-am-01"
+   "fintech-20261203-am-01",
+   "startups-20261214-am-01"
   ]
  },
  {
@@ -1350,6 +1355,32 @@
   "summary": "Fed, OCC, FDIC finalise Basel III overhaul with estimated 4.1% aggregate capital cut for largest banks, freeing lending capacity.",
   "cardIds": [
    "fintech-20261213-am-03"
+  ]
+ },
+ {
+  "id": "ml-framework-consolidation",
+  "topic": "ai",
+  "label": "MLFrameworkConsolidation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-14T08:01:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "summary": "Google puts TensorFlow in maintenance mode after TF 2.22, directing users to Keras 3, JAX and LiteRT.",
+  "cardIds": [
+   "ai-20261214-am-01"
+  ]
+ },
+ {
+  "id": "india-digital-identity",
+  "topic": "startups",
+  "label": "IndiaDigitalIdentity",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-14T08:01:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "summary": "India's DoT mandates SIM-based identity binding for messaging apps from January 1, 2027.",
+  "cardIds": [
+   "startups-20261214-am-02"
   ]
  }
 ]

@@ -1,0 +1,56 @@
+{
+ "tldr": "SpaceX secured zoning approval for Colossus 3, a $50B AI campus in Cochise County, Arizona. The facility would span 750 acres, 9 buildings and up to 6 GW of power — the largest AI compute campus in the Western hemisphere.",
+ "context": "SpaceX's Colossus programme represents Elon Musk's bet that AI infrastructure will be a trillion-dollar market. Colossus 1 in Memphis, Tennessee was the first campus, built in partnership with xAI. Colossus 2 expanded the Memphis footprint. Colossus 3 in Arizona would be the largest yet.\n\nThe Cochise County Board of Supervisors voted 7-2 on December 10-11 after months of community debate. Key concerns included water usage in the arid climate, grid strain and industrial truck traffic. SpaceX addressed these by committing to $3.6B in prepaid grid upgrades, dry-cooling technology (reducing water use by 90% vs traditional data centres), and 3,000 construction plus 800 permanent jobs.\n\nThe 6 GW power requirement is staggering — roughly equivalent to 6 nuclear reactors or the entire electricity consumption of a country like Croatia. SpaceX plans to source power from a mix of natural gas, solar and potentially its own Starlink-connected microgrids. Arizona's deregulated energy market and abundant solar resources make it attractive.\n\nThe $50B total investment figure includes buildings, power infrastructure, cooling systems and GPU procurement. At current GPU prices, 6 GW could power approximately 2 million Nvidia B200 GPUs — enough to train multiple frontier models simultaneously.\n\nThis comes as Bloomberg cut its neocloud capex forecast from $1.27T to $755B, suggesting the market is bifurcating between hyperscalers who can build at this scale and smaller providers facing financing headwinds.",
+ "numbers": [
+  {
+   "v": "$50B",
+   "k": "Total planned investment"
+  },
+  {
+   "v": "750 acres",
+   "k": "Campus footprint"
+  },
+  {
+   "v": "6 GW",
+   "k": "Peak power capacity"
+  },
+  {
+   "v": "$3.6B",
+   "k": "SpaceX prepaid grid upgrades"
+  },
+  {
+   "v": "7-2",
+   "k": "County supervisor vote"
+  },
+  {
+   "v": "3,800",
+   "k": "Jobs (3,000 construction + 800 permanent)"
+  }
+ ],
+ "whyPM": "The Colossus 3 approval accelerates the concentration of AI compute among a small number of hyperscale operators. For product leaders, this has three implications.\n\nFirst, compute pricing: campuses at this scale achieve dramatically lower per-GPU costs through bulk power purchasing and custom cooling. If you're negotiating GPU-hour pricing with smaller providers, benchmark against what hyperscalers will offer once these facilities come online (likely late 2028).\n\nSecond, geographic concentration: having multiple gigawatt-scale campuses creates a new category of infrastructure risk. If your AI workloads run on a single provider with one or two mega-campuses, your blast radius in a grid event is enormous. Diversify your compute geography.\n\nThird, the talent signal: 800 permanent jobs at a single AI campus means SpaceX is building an in-house AI ops capability. This will compete for the same infrastructure talent that cloud providers and enterprises are hiring.",
+ "bull": "If SpaceX executes, Colossus 3 could lower AI training costs by 30-50% at scale, making frontier model development accessible to more organisations. The $3.6B grid prepayment model could become a template for responsible hyperscale development.",
+ "bear": "6 GW of power demand in rural Arizona strains grid infrastructure far beyond what prepayments cover. Construction timelines for projects this size routinely slip 2-3 years. If the neocloud capex correction deepens, demand for this much compute may not materialise by the time it's built.",
+ "unknowns": [
+  "What is the construction timeline and when would the first buildings come online?",
+  "Who are the anchor tenants beyond SpaceX/xAI?",
+  "How will water usage be managed in one of the driest regions in the US?",
+  "What GPU generation will the campus be designed for?"
+ ],
+ "watch": [
+  "SpaceX breaking ground and construction permit filings",
+  "Arizona utility commission proceedings on the 6 GW power allocation",
+  "Whether other hyperscalers announce competing gigawatt-scale campuses"
+ ],
+ "deeper": [
+  {
+   "label": "Cochise County zoning vote",
+   "note": "Coverage of the 7-2 approval vote",
+   "url": "https://www.azfamily.com/news/cochise-county-spacex-colossus-3/"
+  },
+  {
+   "label": "Bloomberg neocloud forecast cut",
+   "note": "Capex forecast reduced from $1.27T to $755B",
+   "url": "https://www.bloomberg.com/news/articles/neocloud-capex-forecast"
+  }
+ ]
+}

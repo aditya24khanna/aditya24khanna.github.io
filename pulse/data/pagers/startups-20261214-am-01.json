@@ -1,0 +1,43 @@
+{
+ "tldr": "InsuranceDekho has filed private arbitration against Go Digit Insurance seeking ₹204 crore in unpaid commission dues. The dispute signals growing tension in India's insurance distribution layer as aggregators scale.",
+ "context": "InsuranceDekho is one of India's largest online insurance distribution platforms, backed by Goldman Sachs, TVS Capital and Investcorp. The company aggregates policies from multiple insurers and earns commissions on each sale. It reported gross written premium of approximately ₹4,000 crore in FY26.\n\nGo Digit General Insurance, backed by Virat Kohli and Prem Watsa's Fairfax group, went public in May 2024. The company has been one of the fastest-growing general insurers in India, particularly in motor and health insurance. Go Digit's IPO valued it at approximately ₹26,000 crore.\n\nThe ₹204 crore arbitration claim, filed on December 12, relates to commissions on policies distributed through InsuranceDekho's platform. The specifics of the dispute — whether it's about rate disagreements, payment delays or volume-tier calculations — haven't been disclosed.\n\nThis is not an isolated event. India's insurance distribution landscape is under pressure from IRDAI's ongoing distribution reforms. The regulator's expert committee, with a December 31 deadline, is reviewing commission structures, Bima Sugam routing and aggregator licensing. InsuranceDekho's arbitration filing suggests it wants to resolve outstanding dues before any regulatory changes alter the commission landscape.\n\nFor context, ₹204 crore represents roughly 5% of InsuranceDekho's annual GWP and would be material to its unit economics.",
+ "numbers": [
+  {
+   "v": "₹204 Cr",
+   "k": "Arbitration claim amount"
+  },
+  {
+   "v": "~₹4,000 Cr",
+   "k": "InsuranceDekho FY26 GWP"
+  },
+  {
+   "v": "Dec 12",
+   "k": "Arbitration filing date"
+  },
+  {
+   "v": "Dec 31",
+   "k": "IRDAI distribution reform deadline"
+  }
+ ],
+ "whyPM": "This dispute exposes the fragility of commission-based distribution models in Indian insurance. For product leaders in insurtech, there are two angles.\n\nFirst, distribution economics: as aggregators scale past ₹1,000 crore in GWP, the absolute commission amounts become large enough to fight over. A ₹204 crore claim is not a billing dispute — it's an existential commercial disagreement. Product teams building distribution platforms need ironclad commission reconciliation systems with real-time visibility for both sides.\n\nSecond, regulatory timing: the IRDAI's December 31 distribution reform deadline means commission structures could change in weeks. Any product roadmap that depends on current commission rates needs a contingency plan. If Bima Sugam routing becomes mandatory, the aggregator's value proposition shifts from distribution to customer experience and claims support.",
+ "bull": "Private arbitration suggests both parties want to resolve this without regulatory attention. InsuranceDekho's willingness to file shows it has confidence in its contractual position. Resolution could set precedent for cleaner aggregator-insurer commercial terms.",
+ "bear": "If this dispute becomes public and contentious, it could scare other insurers away from aggregator partnerships. IRDAI might use this as evidence that the distribution layer needs heavier regulation. Go Digit's stock could face pressure if the ₹204 crore claim is validated.",
+ "unknowns": [
+  "What specific commission terms are in dispute?",
+  "Are other insurers involved in similar disputes with InsuranceDekho?",
+  "How will IRDAI's distribution reforms affect the arbitration outcome?",
+  "Will Go Digit disclose the dispute in its next quarterly filing?"
+ ],
+ "watch": [
+  "Go Digit's next quarterly filing for any arbitration disclosure",
+  "IRDAI distribution reform committee recommendations (due Dec 31)",
+  "Other aggregator-insurer disputes that may surface"
+ ],
+ "deeper": [
+  {
+   "label": "Inc42 on the arbitration",
+   "note": "First report on the ₹204 Cr claim",
+   "url": "https://inc42.com/buzz/insurancedekho-arbitration-go-digit-204-crore/"
+  }
+ ]
+}

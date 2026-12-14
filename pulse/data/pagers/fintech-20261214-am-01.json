@@ -1,0 +1,48 @@
+{
+ "tldr": "The Bank of England has authorised ClearToken as a recognised clearing house — the first new UK clearing house authorisation in over a decade. ClearToken will offer 24/7 digital asset derivative clearing starting Q2 2027.",
+ "context": "ClearToken was founded in 2021 by Esin Alev, a former LCH and DTCC executive, to solve counterparty risk in crypto trading. The company raised $12.5M in a 2026 round backed by crypto market makers and traditional financial infrastructure investors.\n\nThe Bank of England's authorisation as a recognised clearing house (RCH) is the UK's highest-tier regulatory approval for clearing infrastructure. The last new RCH authorisation was in 2014. This places ClearToken alongside LCH, ICE Clear Europe and other established clearing houses in the UK regulatory framework.\n\nClearToken's model is built for digital assets: 24/7 operations (traditional clearing houses shut on weekends), real-time margin calculation, and support for crypto derivatives including perpetual futures, options and structured products. The company uses a hybrid model combining traditional novation (becoming the counterparty to both sides of a trade) with blockchain-based settlement.\n\nThe authorisation comes as the UK positions itself as a global hub for regulated digital asset activity. The FCA's recent tokenisation roadmap, the digital securities sandbox and Project Athena (tokenised markets pilot) are all part of this push.\n\nFor institutional investors, the absence of regulated clearing has been a primary barrier to crypto derivative trading. Without a clearing house, every trade carries bilateral counterparty risk — which became painfully clear during the FTX collapse when counterparty exposure was opaque and unmanaged.\n\nClearToken plans to begin operations in Q2 2027, initially covering BTC and ETH derivatives with plans to expand to tokenised securities.",
+ "numbers": [
+  {
+   "v": "10+ years",
+   "k": "Since last UK clearing house authorisation"
+  },
+  {
+   "v": "$12.5M",
+   "k": "ClearToken's latest funding"
+  },
+  {
+   "v": "Q2 2027",
+   "k": "Planned operations start"
+  },
+  {
+   "v": "24/7",
+   "k": "Clearing hours (vs weekday-only traditional)"
+  }
+ ],
+ "whyPM": "This authorisation is a structural unlock for institutional crypto product development in the UK.\n\nFor fintech product leaders, the immediate implication is that regulated crypto derivatives — options, futures, structured products — become viable for institutional distribution in the UK market. If you're building trading, custody or brokerage products for institutional clients, ClearToken's launch changes your product roadmap.\n\nThe 24/7 clearing model is also worth watching as a precedent. Traditional markets run on business-day settlement cycles. If ClearToken proves that round-the-clock clearing works at scale, it creates pressure on traditional clearing houses to extend hours — which would benefit any product built on real-time settlement.\n\nThe regulatory signal matters too: the BoE's willingness to authorise a new clearing house specifically for digital assets shows that the UK's crypto regulatory framework is moving from policy to infrastructure. Build accordingly.",
+ "bull": "ClearToken's authorisation could make London the global centre for regulated institutional crypto derivatives. The 24/7 model, if proven, sets a new standard for clearing infrastructure. Early movers building on ClearToken's rails gain a structural advantage.",
+ "bear": "The digital asset derivatives market may not generate enough volume to sustain a standalone clearing house. Traditional clearing houses (LCH, CME) may add crypto clearing themselves, commoditising ClearToken's niche. Regulatory risk remains — the BoE could impose additional requirements that slow the Q2 2027 launch.",
+ "unknowns": [
+  "What margin requirements will the BoE impose for digital asset clearing?",
+  "Which institutional trading firms have committed to using ClearToken?",
+  "Will ClearToken's authorisation be passported into the EU?",
+  "What default fund contributions will clearing members need?"
+ ],
+ "watch": [
+  "ClearToken's clearing member onboarding and launch announcements",
+  "Whether LCH or ICE announce competing digital asset clearing services",
+  "BoE's margin and capital rules for digital asset clearing"
+ ],
+ "deeper": [
+  {
+   "label": "FinTech Futures on ClearToken",
+   "note": "Coverage of the BoE authorisation",
+   "url": "https://www.fintechfutures.com/2026/12/cleartoken-boe-clearing-house/"
+  },
+  {
+   "label": "Securities Finance Times",
+   "note": "Industry analysis of the authorisation",
+   "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/cleartoken-boe-authorisation"
+  }
+ ]
+}
