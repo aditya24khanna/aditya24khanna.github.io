@@ -1,5 +1,185 @@
 [
  {
+  "id": "ai-20261214-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261214-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T12:31:00Z",
+  "dedupeKey": "south-korea-ai-for-all-launch-51m-free-agents-dec-2026",
+  "headline": "South Korea Launches Free AI Agents for 51 Million Citizens",
+  "what": "South Korea's Ministry of Science and ICT launches three government-backed AI agent services on December 15, making domestic AI freely available to all 51 million citizens. SK Telecom (A.Dot All), KT (Eeum Cube) and Kakao (Doctor TalkTalk) will offer chat and agentic tools linked to government systems, with KTX train booking as the first integrated public service.",
+  "why": "This is the first national-scale deployment of free AI agents to an entire population, with government subsidies propping up domestic models against GPT and Gemini. If it works, other governments will replicate it — and product teams building consumer AI in regulated markets will face a new competitor: the state.",
+  "tryThis": {
+   "text": "Map which of your product's support or utility workflows could plug into a government AI agent marketplace if your country follows South Korea's model."
+  },
+  "trend": {
+   "id": "sovereign-ai-agents",
+   "label": "SovereignAIAgents"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · government announcement",
+   "reason": "Korean government press event and ministry statements confirm the December 15 launch."
+  },
+  "sources": [
+   {
+    "title": "AI agents developed under gov't-led project unveiled",
+    "outlet": "Korea Herald",
+    "url": "https://koreaherald.com/article/10969022"
+   },
+   {
+    "title": "South Korea to roll out public AI services nationwide",
+    "outlet": "Light Reading",
+    "url": "https://lightreading.com/ai-machine-learning/south-korea-to-roll-out-public-ai-services-nationwide"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261214-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261214-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-14T12:31:00Z",
+  "dedupeKey": "nvidia-nanolize-open-source-codebase-shrink-coding-agents-dec-2026",
+  "headline": "NVIDIA Open-Sources Nanolize to Shrink Codebases for AI Coding Agents",
+  "what": "NVIDIA Labs released Nanolize under Apache 2.0, a framework that uses coding agents to rebuild Git repositories as smaller nano versions while keeping frozen tests passing. Across 23 published repos, source tokens dropped 45% on average for Python and 58% for multi-language projects, with llama.cpp shrinking 94.8%.",
+  "why": "Coding agents burn tokens — and money — scanning large repos. Nanolize addresses this directly: a 45–58% token reduction means your AI coding bill roughly halves while agent accuracy stays intact. This makes agentic coding viable on larger codebases and tips the economics further toward AI-assisted development.",
+  "tryThis": {
+   "text": "Run Nanolize on your largest internal repo and measure the token-cost drop for your coding agent workflows before committing to a provider price tier."
+  },
+  "trend": {
+   "id": "ai-coding-tools",
+   "label": "AICodingTools"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · open-source release",
+   "reason": "Published on GitHub under NVlabs with paper on arXiv (2612.10354)."
+  },
+  "sources": [
+   {
+    "title": "NVIDIA's Nanolize Shrinks Codebases by 94.8%",
+    "outlet": "AlphaSignal",
+    "url": "https://alphasignal.ai/repo/nvidia-s-nanolize-shrinks-codebases-by-94-8-so-ai-agents-work-faster"
+   },
+   {
+    "title": "Nanolize paper",
+    "outlet": "arXiv",
+    "url": "https://alphaxiv.org/abs/2612.10354"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261214-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261214-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T12:31:00Z",
+  "dedupeKey": "confirmtkt-cofounders-exit-ixigo-train-business-bootstrap-dec-2026",
+  "headline": "ConfirmTkt Co-Founders Exit ixigo to Bootstrap New Venture Outside Travel",
+  "what": "ConfirmTkt co-founders Dinesh Kumar Kotha (CEO) and Sripad Vaidya (COO) will step down from ixigo's train business on February 26, 2027, following a Le Travenues Technology board meeting on December 8. They plan to bootstrap a new business outside travel using their own capital until product-market fit.",
+  "why": "This signals founder restlessness inside acqui-hired teams. ixigo acquired ConfirmTkt, but the founders are leaving to build independently — a pattern that will repeat as more India startups exit via acquisition rather than IPO, and acquired founders hit their earn-out cliffs.",
+  "tryThis": {
+   "text": "If you've acquired a team recently, audit whether your founders' earn-out timelines are approaching and whether key-person retention plans are in place."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company filing",
+   "reason": "Le Travenues Technology board meeting on December 8 confirmed the exits, reported by YourStory."
+  },
+  "sources": [
+   {
+    "title": "ConfirmTkt founders to bootstrap new venture after ixigo exit",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261214-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261214-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-14T12:31:00Z",
+  "dedupeKey": "hkma-fps-unionpay-qr-launch-40-markets-100m-merchants-dec-2026",
+  "headline": "Hong Kong's FPS Goes Global via UnionPay QR — 100M+ Merchants in 40+ Markets",
+  "what": "The Hong Kong Monetary Authority and UnionPay International launched FPS x UnionPay QR payment on December 14, letting Hong Kong bank and e-wallet users scan UnionPay QR codes and pay instantly from their accounts at over 100 million merchants across 40+ markets including mainland China, South Korea, Malaysia and Indonesia. Nine institutions participate at launch.",
+  "why": "This is a template for how domestic instant-payment rails go international without building new bilateral corridors. Instead of negotiating country-by-country, HKMA plugged into UnionPay's existing merchant network. Any product leader building cross-border payments should study this overlay architecture.",
+  "tryThis": {
+   "text": "Assess whether your payment product's domestic rail has an equivalent overlay opportunity — a global network whose merchant acceptance you could ride instead of building your own."
+  },
+  "trend": {
+   "id": "cross-border-payments-infra",
+   "label": "CrossBorderPaymentsInfra"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · central bank press release",
+   "reason": "HKMA official press release dated December 11 confirms the December 14 launch."
+  },
+  "sources": [
+   {
+    "title": "HKMA and UnionPay International launch FPS x UnionPay QR payment service",
+    "outlet": "HKMA",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261211-3/"
+   },
+   {
+    "title": "HKMA's FPS to link up with UnionPay for global payments",
+    "outlet": "South China Morning Post",
+    "url": "https://scmp.com/business/article/3377729/hkmas-faster-payment-system-link-unionpay-global-payments-monday"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261214-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261214-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-14T12:31:00Z",
+  "dedupeKey": "japan-41-bank-tokenised-deposit-pilot-live-jan-2027-dcjpy",
+  "headline": "Japan's 41-Bank Tokenised Deposit Pilot Goes Live in January 2027",
+  "what": "Forty-one Japanese banks will begin live blockchain-based transfers of tokenised deposits in January 2027, coordinated by GMO Aozora Net Bank with DeCurret DCP and ABeam Consulting. The pilot, selected by Japan's FSA under its Payment Innovation Project, tests both a lead-bank settlement model and a stablecoin model for the interbank leg, targeting 24/365 real-time gross settlement.",
+  "why": "Japan is building production infrastructure for tokenised deposits at a scale no other country has attempted — 41 banks in a coordinated pilot, not a sandbox experiment. If the settlement model works, it sets a template for how traditional banks can offer 24/7 real-time transfers without requiring a central bank digital currency.",
+  "tryThis": {
+   "text": "Track which settlement model (lead-bank vs stablecoin) the Japan pilot validates — your own tokenisation strategy should lean toward whichever proves operationally simpler at scale."
+  },
+  "trend": {
+   "id": "fintech-charters",
+   "label": "FintechsBeccomeBanks"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · press reports",
+   "reason": "Details sourced from Nikkei via PaymentExpert and CCN; FSA selection confirmed but pilot start date not independently verified."
+  },
+  "sources": [
+   {
+    "title": "Japan's 41-bank tokenised deposit pilot goes live in January",
+    "outlet": "PaymentExpert",
+    "url": "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
+   },
+   {
+    "title": "Japan to Launch Tokenized Deposit Pilot With 41 Banks",
+    "outlet": "CCN",
+    "url": "https://www.ccn.com/news/crypto/japan-tokenized-deposit-pilot-41-banks/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261212-pm-01",
   "topic": "ai",
   "batch": "ai-20261212-pm",

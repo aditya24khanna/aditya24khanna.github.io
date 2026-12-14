@@ -1,0 +1,47 @@
+{
+ "tldr": "Hong Kong's FPS now connects to UnionPay's merchant network, enabling instant QR payments at over 100 million merchants across 40+ markets from December 14.",
+ "context": "The Hong Kong Monetary Authority (HKMA) and UnionPay International jointly launched the FPS x UnionPay QR payment service on December 14, 2026. The service allows Hong Kong users to scan UnionPay QR codes at merchants in over 40 markets — including mainland China, Macao, South Korea, Malaysia and Indonesia — and pay instantly from their bank or e-wallet accounts.\n\nNine financial institutions participate at launch. The service works through existing bank and e-wallet apps, requiring no new app installation. Users scan a UnionPay or partner-network QR code, and the payment settles through FPS in Hong Kong dollars, with currency conversion handled by the participating institution.\n\nThe integration is significant because it leverages UnionPay's existing merchant acceptance network — over 100 million merchants — rather than building new bilateral payment corridors. This contrasts with India's approach of negotiating UPI linkages country by country (Singapore, UAE, etc.).\n\nHong Kong Financial Secretary Paul Chan had previewed the service in November, calling it a step toward making Hong Kong a hub for cross-border digital payments.",
+ "numbers": [
+  {
+   "v": "100M+",
+   "k": "merchants accessible"
+  },
+  {
+   "v": "40+",
+   "k": "markets covered"
+  },
+  {
+   "v": "9",
+   "k": "participating institutions"
+  },
+  {
+   "v": "14 Dec",
+   "k": "launch date"
+  }
+ ],
+ "whyPM": "This is an overlay model for cross-border payments: rather than building new rails or negotiating bilateral agreements, HKMA plugged its domestic instant payment system into an existing global acceptance network. The result is day-one access to 100 million merchants across 40 markets.\n\nFor product leaders in payments, the lesson is architectural. UPI's bilateral approach (India-Singapore, India-UAE) is thorough but slow — each corridor takes months of regulatory negotiation. The UnionPay overlay approach trades depth of integration for breadth of reach. If your product needs cross-border acceptance fast, finding an existing network to ride is cheaper than building one.",
+ "bull": "The service drives significant cross-border payment volume, other domestic payment systems (UPI, PayNow, PromptPay) negotiate similar UnionPay overlays, and QR-based cross-border payments become the default for Asian travel and commerce.",
+ "bear": "Currency conversion fees and FX margins make the service uncompetitive with cash or cards for most transactions, usage stays limited to tech-savvy travellers, and merchant awareness of the new QR acceptance remains low.",
+ "unknowns": [
+  "What FX margins and fees will participating institutions charge, and how do they compare to card-based alternatives?",
+  "Will mainland China merchants see FPS-originated payments differently from domestic UnionPay payments?",
+  "How quickly will HKMA expand the participating institution list beyond the initial nine?"
+ ],
+ "watch": [
+  "Transaction volume data from HKMA in the first quarter after launch",
+  "Whether India's NPCI negotiates a similar UnionPay overlay for UPI",
+  "Expansion of the service to additional markets beyond the initial 40+"
+ ],
+ "deeper": [
+  {
+   "label": "HKMA press release",
+   "note": "Official announcement with participating institutions",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261211-3/"
+  },
+  {
+   "label": "SCMP coverage",
+   "note": "Market context and competitive analysis",
+   "url": "https://scmp.com/business/article/3377729/hkmas-faster-payment-system-link-unionpay-global-payments-monday"
+  }
+ ]
+}

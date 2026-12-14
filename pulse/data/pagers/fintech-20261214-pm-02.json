@@ -1,0 +1,51 @@
+{
+ "tldr": "Forty-one Japanese banks will begin live blockchain-based transfers of tokenised deposits in January 2027, the largest coordinated tokenised deposit pilot globally.",
+ "context": "The pilot is coordinated by GMO Aozora Net Bank, with DeCurret DCP and ABeam Consulting as leads. Japan's Financial Services Agency (FSA) selected the project in April 2026 as the third initiative under its Payment Innovation Project.\n\nFull-scale verification began in August 2026, when 43 companies had joined the consortium. The pilot tests blockchain-based transfers between customers and the interbank settlement behind them. Each participating bank opens a token account at GMO Aozora, which acts as the coordinating node.\n\nA distinctive feature is the dual-track approach: the pilot tests both a lead-bank model (where GMO Aozora Net Bank settles on behalf of participants) and a stablecoin model for the interbank leg. Both aim at 24/365 real-time gross settlement — the ability to settle any transaction, any time, with finality.\n\nSo far, only GMO Aozora and Hokkoku Bank have commercialised tokenised deposits in Japan. The three megabanks (MUFG, Mizuho, SMBC) remain at concept stage, though they participated in the Bank of Japan's separate Project Agora exercise in July, which processed transactions worth about 800,000 Swiss francs across 17 scenarios and six currencies.\n\nThe Japanese government may release formal tokenised-deposit policy guidance in January alongside the pilot launch.",
+ "numbers": [
+  {
+   "v": "41",
+   "k": "banks in pilot"
+  },
+  {
+   "v": "43",
+   "k": "companies in consortium"
+  },
+  {
+   "v": "Jan 2027",
+   "k": "live phase start"
+  },
+  {
+   "v": "24/365",
+   "k": "target settlement availability"
+  },
+  {
+   "v": "2",
+   "k": "settlement models tested"
+  }
+ ],
+ "whyPM": "Japan's approach to tokenised deposits is notable for its scale and pragmatism. Rather than waiting for a CBDC (the digital yen is still in study phase), Japanese banks are building a production-grade tokenised deposit system using existing banking licences.\n\nThe dual-track testing is the key design decision. By running both a lead-bank and a stablecoin settlement model in parallel, the pilot will generate real data on which approach is simpler, cheaper and more reliable — data that every other country's tokenisation effort will reference. For product leaders in payments or banking infrastructure, the January results will be the most important signal on tokenised deposit architecture since Singapore's Project Guardian.",
+ "bull": "The pilot succeeds, Japan issues formal tokenised-deposit regulations in Q1 2027, the megabanks join, and Japan becomes the reference implementation for tokenised deposit infrastructure globally.",
+ "bear": "Interoperability between 41 banks proves harder than expected, settlement latency exceeds targets, and the pilot stalls in a 'successful experiment' phase without commercialisation.",
+ "unknowns": [
+  "Which of the 41 banks will participate in the live phase versus observation mode?",
+  "Will the FSA issue formal regulations alongside the pilot, or wait for results?",
+  "How will the pilot handle cross-bank dispute resolution for tokenised transfers?"
+ ],
+ "watch": [
+  "January 2027 pilot launch and initial transaction data",
+  "Whether the lead-bank or stablecoin model is selected for scale-up",
+  "FSA policy guidance on tokenised deposits expected in January"
+ ],
+ "deeper": [
+  {
+   "label": "PaymentExpert coverage",
+   "note": "Pilot structure and participant details",
+   "url": "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
+  },
+  {
+   "label": "CCN report",
+   "note": "Bank of Japan context and Project Agora details",
+   "url": "https://www.ccn.com/news/crypto/japan-tokenized-deposit-pilot-41-banks/"
+  }
+ ]
+}

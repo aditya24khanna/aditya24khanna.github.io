@@ -1,0 +1,56 @@
+{
+ "tldr": "South Korea becomes the first country to offer free, government-backed AI agents to its entire population of 51 million, launching December 15 through three domestic consortia led by SK Telecom, KT and Kakao.",
+ "context": "South Korea's 'AI for All' program, announced in July 2026, is the centrepiece of the government's strategy to ensure domestic AI models compete with global services from OpenAI, Google and Meta. The program provides financial support and GPU resources to three consortia.\n\nSK Telecom's A.Dot All runs on its own foundation model. KT's Eeum Cube is accessible by phone call, text message and KT's Genie TV IPTV service, lowering the barrier for less tech-savvy users. Kakao's Doctor TalkTalk is built on Kakao's model and LG AI Research's EXAONE, integrated into KakaoTalk — the country's dominant messaging app with over 90% penetration.\n\nThe first integrated public service is KTX high-speed train ticket booking, with Korail opening its booking API to all three consortia. Future integrations include tax consultation, official certificates and patent information. MSIT Minister Bae Kyung-hoon stated the service reaches roughly 90% or more of the performance of paid foreign AI services.\n\nThe competitive pressure is real. Meta's Muse reportedly passed 460,000 daily active users just four days after its Korean launch, and local competitor Pickle crossed 1.2 million users. The government's bet is that domestic models embedded in government services can hold ground against global incumbents.\n\nPresident Lee Jae Myung called the launch 'a bold challenge' in a video address, framing it as both an industrial policy and a public service initiative.",
+ "numbers": [
+  {
+   "v": "51M",
+   "k": "citizens covered"
+  },
+  {
+   "v": "3",
+   "k": "consortia (SKT, KT, Kakao)"
+  },
+  {
+   "v": "~90%",
+   "k": "claimed performance vs paid foreign AI"
+  },
+  {
+   "v": "460K",
+   "k": "Meta Muse DAU in 4 days (Korea)"
+  },
+  {
+   "v": "1.2M",
+   "k": "Pickle users (local competitor)"
+  }
+ ],
+ "whyPM": "This is the first real test of whether a government can subsidise domestic AI agents into mass adoption against well-funded global alternatives. For product leaders in regulated markets, the implications are direct.\n\nFirst, distribution via messaging apps (KakaoTalk) and telecom channels (phone, SMS, IPTV) means these agents reach users who would never download a standalone AI app. If your product competes in a market where the government offers a free alternative baked into the dominant messaging platform, your acquisition cost just went up.\n\nSecond, the government API integrations (train booking, tax, certificates) create a moat that private AI companies cannot replicate without regulatory access. This is the playbook: use government services as exclusive content to drive adoption of domestic models. India's UPI ecosystem shows how powerful government-backed digital infrastructure can be once it reaches scale.",
+ "bull": "The program catalyses a domestic AI ecosystem, Korean models improve rapidly through massive user feedback, and the government expands API integrations to create a comprehensive digital government layer that becomes a model for other nations.",
+ "bear": "Users try the services once, find them inferior to ChatGPT or Gemini, and default back to foreign alternatives. The 90% performance claim proves optimistic for complex tasks, and the program becomes an expensive subsidy with low engagement.",
+ "unknowns": [
+  "What usage metrics will the government publish, and how will they define success?",
+  "Will the KTX booking API integration extend to other government and commercial services, and on what timeline?",
+  "How will data governance work — will user conversations be stored, and under what privacy framework?"
+ ],
+ "watch": [
+  "DAU/MAU figures for each of the three services after the first 30 days",
+  "Whether other APAC governments (India, Japan, Indonesia) announce similar programs",
+  "Quality gap between Korean domestic models and GPT/Gemini on Korean-language tasks"
+ ],
+ "deeper": [
+  {
+   "label": "Korea Herald coverage",
+   "note": "Detailed reporting on the December 14 unveiling event",
+   "url": "https://koreaherald.com/article/10969022"
+  },
+  {
+   "label": "Light Reading analysis",
+   "note": "Service details and competitive context",
+   "url": "https://lightreading.com/ai-machine-learning/south-korea-to-roll-out-public-ai-services-nationwide"
+  },
+  {
+   "label": "KEIA analysis",
+   "note": "Policy analysis of South Korea's universal AI strategy",
+   "url": "https://keia.org/analysis/why-south-korea-is-giving-51-million-people-unlimited-ai/"
+  }
+ ]
+}

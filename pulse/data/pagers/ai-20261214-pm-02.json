@@ -1,0 +1,56 @@
+{
+ "tldr": "NVIDIA Labs open-sourced Nanolize, a framework that uses coding agents to rebuild Git repositories as smaller versions while preserving functionality, achieving 45–58% average token reductions across 23 repos.",
+ "context": "AI coding agents work by reading repository source code, understanding it, and making changes. The larger the codebase, the more tokens the agent consumes — and the higher the cost and latency. Nanolize addresses this by asking a coding agent to rebuild an entire repository from scratch as a 'nano' version that passes the same tests with far fewer source tokens.\n\nThe framework uses four isolated roles: a controller that orchestrates the process, a test designer that creates frozen behavioural tests, an author that writes the nano version, and a verifier that runs the tests. Crucially, the author never sees the tests, preventing the agent from gaming the evaluation.\n\nResults across 23 published nano repos show Python-only rewrites averaging 45% token reduction, while multi-language projects averaged 58%. The most dramatic result was llama.cpp, which shrank 94.8%. On detectron2, downstream agent token use fell 36.5% for understanding tasks and 24.2% for modification tasks, while all 222 behaviour checks passed.\n\nThe project is released under Apache 2.0 on GitHub (NVlabs/nanolize) with an accompanying paper on arXiv.",
+ "numbers": [
+  {
+   "v": "45%",
+   "k": "avg Python token reduction"
+  },
+  {
+   "v": "58%",
+   "k": "avg multi-language token reduction"
+  },
+  {
+   "v": "94.8%",
+   "k": "llama.cpp max reduction"
+  },
+  {
+   "v": "23",
+   "k": "nano repos published"
+  },
+  {
+   "v": "222",
+   "k": "behaviour checks passed (detectron2)"
+  }
+ ],
+ "whyPM": "The economics of AI coding agents are dominated by token costs. If your engineering team uses Copilot, Cursor, Devin or similar tools on large codebases, the token bill scales with repo size. Nanolize offers a way to compress the input without losing the information the agent needs.\n\nFor product leaders managing AI tool budgets, this is a lever. A 45% average reduction in source tokens translates roughly to a 45% reduction in per-query cost for tasks that require full-repo context. At scale — say, 100 engineers each running 50 agent queries a day — that saving compounds into real money.",
+ "bull": "Nanolize becomes standard preprocessing for AI coding workflows, dramatically lowering the cost of agentic coding and making it viable for even the largest enterprise codebases. NVIDIA integrates it into its enterprise AI platform.",
+ "bear": "The nano versions lose semantic information that matters for edge-case modifications, leading to agent errors that are hard to debug. Teams find the upfront cost of building and maintaining nano repos outweighs the per-query savings.",
+ "unknowns": [
+  "How does Nanolize handle rapidly evolving codebases — does the nano version need rebuilding after every significant merge?",
+  "What is the compute cost of building a nano repo versus the token savings over its useful life?",
+  "Will coding agent providers integrate Nanolize natively, or will it remain a DIY preprocessing step?"
+ ],
+ "watch": [
+  "Whether GitHub Copilot, Cursor or other coding agent providers adopt Nanolize or similar compression",
+  "Community benchmarks on repos beyond the initial 23",
+  "NVIDIA's next moves in the coding agent toolchain"
+ ],
+ "deeper": [
+  {
+   "label": "AlphaSignal coverage",
+   "note": "Overview of Nanolize results and architecture",
+   "url": "https://alphasignal.ai/repo/nvidia-s-nanolize-shrinks-codebases-by-94-8-so-ai-agents-work-faster"
+  },
+  {
+   "label": "arXiv paper",
+   "note": "Full research paper with methodology",
+   "url": "https://alphaxiv.org/abs/2612.10354"
+  },
+  {
+   "label": "GitHub repo",
+   "note": "Source code and documentation",
+   "url": "https://github.com/NVlabs/nanolize"
+  }
+ ]
+}

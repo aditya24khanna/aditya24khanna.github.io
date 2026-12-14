@@ -236,10 +236,10 @@
   "topic": "fintech",
   "label": "Fintechs become banks",
   "status": "rising",
-  "mentions": 11,
+  "mentions": 12,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "Clearstream and Euroclear to build European digital asset infrastructure by 2027; tokenised securities move to production rails.",
+  "lastSeen": "2026-12-14T12:31:00Z",
+  "summary": "Japan's 41-bank tokenised deposit pilot goes live January 2027, testing lead-bank and stablecoin settlement models at unprecedented scale.",
   "cardIds": [
    "fintech-20261121-pm-03",
    "fintech-20261128-am-01",
@@ -251,7 +251,8 @@
    "fintech-20261211-pm-01",
    "fintech-20261211-pm-02",
    "fintech-20261212-pm-01",
-   "fintech-20261214-am-01"
+   "fintech-20261214-am-01",
+   "fintech-20261214-pm-02"
   ]
  },
  {
@@ -602,10 +603,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 9,
+  "mentions": 10,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "summary": "Indian startups raise $410M in Dec 7-13 week, an 87% surge driven by fintech and AI rounds.",
+  "lastSeen": "2026-12-14T12:31:00Z",
+  "summary": "ConfirmTkt co-founders exit ixigo to bootstrap outside travel, signalling acqui-hire churn in India's startup ecosystem.",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -615,7 +616,8 @@
    "startups-20261208-pm-02",
    "startups-20261209-am-02",
    "startups-20261209-pm-02",
-   "startups-20261212-pm-02"
+   "startups-20261212-pm-02",
+   "startups-20261214-pm-01"
   ]
  },
  {
@@ -678,16 +680,17 @@
  {
   "id": "cross-border-payments-infra",
   "label": "CrossBorderPaymentsInfra",
-  "mentions": 4,
+  "mentions": 5,
   "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "summary": "Adyen rolls out Wero (EPI's A2A payment method with 75M consumers) to first e-commerce merchants in Germany. Account-to-account checkout now live at scale.",
+  "lastSeen": "2026-12-14T12:31:00Z",
+  "summary": "HKMA launches FPS x UnionPay QR payments across 40+ markets and 100M+ merchants, using overlay architecture instead of bilateral corridors.",
   "cardIds": [
    "fintech-20261128-pm-02",
    "fintech-20261202-pm-01",
    "fintech-20261204-pm-02",
-   "fintech-20261205-pm-02"
+   "fintech-20261205-pm-02",
+   "fintech-20261214-pm-01"
   ],
   "topic": "fintech"
  },
@@ -972,16 +975,17 @@
  {
   "id": "ai-coding-tools",
   "label": "AICodingTools",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-08T02:55:55.987146Z",
+  "lastSeen": "2026-12-14T12:31:00Z",
   "cardIds": [
    "ai-20261206-pm-04",
    "ai-20261207-am-04",
-   "ai-20261208-am-02"
+   "ai-20261208-am-02",
+   "ai-20261214-pm-02"
   ],
   "status": "rising",
-  "summary": "GitHub ships Copilot Fusion GA, claiming #1 coding agent at one-third the cost. Agents now start 40% of PRs on GitHub."
+  "summary": "NVIDIA open-sources Nanolize to shrink codebases 45–58% for AI coding agents, cutting token costs."
  },
  {
   "id": "ai-consumer-regulation",
@@ -1381,6 +1385,19 @@
   "summary": "India's DoT mandates SIM-based identity binding for messaging apps from January 1, 2027.",
   "cardIds": [
    "startups-20261214-am-02"
+  ]
+ },
+ {
+  "id": "sovereign-ai-agents",
+  "topic": "ai",
+  "label": "SovereignAIAgents",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-14T12:31:00Z",
+  "lastSeen": "2026-12-14T12:31:00Z",
+  "summary": "South Korea launches free government-backed AI agents for 51M citizens through SK Telecom, KT and Kakao, the first national-scale public AI service.",
+  "cardIds": [
+   "ai-20261214-pm-01"
   ]
  }
 ]
