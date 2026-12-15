@@ -1,0 +1,50 @@
+{
+ "tldr": "OpenAI launched Skydive, a voice-controlled computer-use agent for Mac that lets ChatGPT Pro users automate desktop workflows with natural language. Early benchmarks show it executing multi-step tasks up to 26× faster than previous computer-use approaches.",
+ "context": "Computer-use agents have been a hot research area since Anthropic's Claude computer use and OpenAI's earlier Operator product. However, most implementations were slow, error-prone, and limited to simple browser-based tasks.\n\nSkydive represents a significant leap: it operates at the OS level on macOS, controlling any application — not just browsers. Users speak commands like 'file my last three expense receipts' or 'update this spreadsheet with today's sales numbers,' and Skydive executes the full workflow autonomously.\n\nThe 26× speed improvement comes from a combination of a purpose-built vision model for screen understanding and a new action-planning architecture that parallelises steps where possible. OpenAI claims sub-second reaction times for routine desktop operations.\n\nCurrently available only to Pro subscribers ($200/month), Skydive is macOS-only. Windows support is reportedly in development. The system includes safety guardrails: it asks for confirmation before destructive actions (deleting files, sending emails) and maintains an audit log of all actions taken.\n\nThe launch comes as the computer-use agent space heats up, with Anthropic, Google, and several startups all racing to ship reliable desktop automation.",
+ "numbers": [
+  {
+   "v": "26×",
+   "k": "Speed improvement over previous computer-use"
+  },
+  {
+   "v": "$200/mo",
+   "k": "ChatGPT Pro subscription required"
+  },
+  {
+   "v": "macOS",
+   "k": "Platform (Windows in development)"
+  }
+ ],
+ "whyPM": "Skydive isn't just another AI demo — it's a shipped product that paying users are already using to automate real desktop workflows. For product leaders, this has two immediate implications.\n\nFirst, internal tooling ROI calculations just changed. If a voice-controlled agent can file expenses, update trackers, and navigate enterprise apps at 26× speed, the business case for custom internal tools weakens. PMs should evaluate which internal workflows could be replaced by agent-driven automation rather than purpose-built tools.\n\nSecond, any product with a desktop interface now needs to think about agent-compatibility. If Skydive (or its competitors) can control your app via screen reading, your UI becomes an API — whether you designed it that way or not. PMs should proactively build agent-friendly interfaces rather than waiting for agents to reverse-engineer their UX.",
+ "bull": "Computer-use agents become the dominant interface for desktop productivity within 18 months. Skydive's macOS advantage gives OpenAI a head start, and enterprise customers start replacing internal tools with agent-driven workflows at scale.",
+ "bear": "Reliability issues surface at scale — edge cases in complex apps, security concerns from enterprises, and macOS-only limitation slow adoption. Competing approaches (API-first agents, browser-only agents) prove more practical for most workflows.",
+ "unknowns": [
+  "What is the actual error rate on complex multi-step workflows in production?",
+  "When will Windows support launch, and will enterprise IT departments allow it?",
+  "How does Skydive handle authentication and security in enterprise environments?",
+  "What's the latency and cost per workflow at scale?"
+ ],
+ "watch": [
+  "Anthropic and Google's response — expect competing computer-use launches within weeks",
+  "Enterprise adoption signals: IT department policies on agent-controlled desktops",
+  "Windows support timeline from OpenAI",
+  "User reports on reliability and edge cases in production workflows"
+ ],
+ "deeper": [
+  {
+   "label": "CNBC Coverage",
+   "note": "Detailed launch report with hands-on impressions",
+   "url": "https://www.cnbc.com/2026/12/14/openai-launches-skydive-voice-computer-use-mac.html"
+  },
+  {
+   "label": "The Verge Hands-on",
+   "note": "In-depth review of Skydive capabilities",
+   "url": "https://www.theverge.com/2026/12/14/openai-skydive-hands-on"
+  },
+  {
+   "label": "VentureBeat Analysis",
+   "note": "Technical breakdown of the 26× speed claim",
+   "url": "https://venturebeat.com/2026/12/14/openai-skydive-computer-use/"
+  }
+ ]
+}

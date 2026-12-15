@@ -1,0 +1,49 @@
+{
+ "tldr": "The European Parliament and Council reached a provisional agreement on the digital euro framework, with consumer rollout expected around 2029. Merchant fees will be capped initially, potentially disrupting interchange-dependent business models across Europe.",
+ "context": "The digital euro has been in development since the ECB launched its investigation phase in October 2021. After years of research, prototyping, and political negotiation, the legislative framework has now cleared its most significant hurdle.\n\nThe provisional agreement establishes key design principles: the digital euro will be legal tender, available to all eurozone residents, usable offline, and free for basic use. Merchant fees will be capped during the initial rollout period and transition to cost-based pricing — a significant departure from the interchange model that funds card networks.\n\nThe ECB must still make a formal issuance decision, which is expected in 2027. If approved, the development and rollout would take approximately two years, putting consumer availability around 2029.\n\nThe agreement was contentious. Banks worried about deposit flight — if consumers can hold digital euros directly with the ECB, they might move savings out of commercial bank deposits. The compromise includes holding limits (expected around €3,000) to mitigate this risk.\n\nFor the payments industry, the digital euro represents the most significant structural change since SEPA. If merchant fees are truly near-zero, the revenue model that underpins card schemes, issuing banks, and payment processors in Europe faces fundamental disruption.\n\nThe UK, post-Brexit, is pursuing its own digital pound project on a separate timeline. India's e-Rupee pilot has been running since 2022 but with limited adoption.",
+ "numbers": [
+  {
+   "v": "2029",
+   "k": "Provisional consumer rollout"
+  },
+  {
+   "v": "450M",
+   "k": "Eurozone population"
+  },
+  {
+   "v": "~€3,000",
+   "k": "Expected holding limit"
+  },
+  {
+   "v": "Near-zero",
+   "k": "Merchant fee target"
+  }
+ ],
+ "whyPM": "This is the most consequential fintech regulation of the year for anyone with European exposure. A CBDC with capped merchant fees directly threatens interchange revenue — the economic engine behind card schemes, issuing banks, and many fintech business models.\n\nFor PMs building payment products, the 2029 timeline gives you about 2.5 years to adapt. That sounds long, but payment infrastructure changes are slow to implement. Start modelling now: what happens to your unit economics if 15-20% of transaction volume shifts to digital euro rails with near-zero fees?\n\nThe €3,000 holding limit is a constraint worth watching. It means the digital euro is designed for payments, not savings — which limits its disruptive impact on bank deposits but concentrates its impact squarely on the payments layer where most fintech products operate.",
+ "bull": "The digital euro launches on time, achieves rapid adoption via mandate and merchant incentives, and creates a new zero-cost payment rail that enables innovative fintech products. Early movers who build for digital euro rails gain a cost advantage.",
+ "bear": "The ECB delays its issuance decision, the €3,000 holding limit limits utility, and merchants stick with established card rails despite higher fees. The digital euro becomes a niche product like the e-Rupee.",
+ "unknowns": [
+  "Will the ECB formally decide to issue in 2027?",
+  "What will the exact merchant fee caps be?",
+  "How will offline functionality work at scale?",
+  "Will holding limits be adjusted after launch?"
+ ],
+ "watch": [
+  "ECB formal issuance decision timeline",
+  "Merchant and bank industry lobbying on fee caps",
+  "Digital euro pilot results and technology partner selection",
+  "Competitive CBDC timelines (UK digital pound, India e-Rupee)"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech Analysis",
+   "note": "Detailed breakdown of the agreement",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-d4e"
+  },
+  {
+   "label": "ECB Digital Euro",
+   "note": "Official project page",
+   "url": "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html"
+  }
+ ]
+}

@@ -10543,5 +10543,286 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261215-am-01",
+  "topic": "ai",
+  "batch": "ai-20261215-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "openai-skydive-voice-computer-use-mac-dec-2026",
+  "headline": "OpenAI ships Skydive: voice-controlled computer use on Mac",
+  "what": "OpenAI rolled out Skydive to ChatGPT Pro subscribers, letting users control their Mac with natural-language voice commands. The system handles multi-step desktop workflows — filing expenses, editing spreadsheets, navigating apps — up to 26× faster than OpenAI's earlier computer-use agent. It currently runs on macOS only.",
+  "why": "Computer-use agents just went from demo to daily driver. If voice-driven desktop automation reaches the speed OpenAI claims, it reshapes how PMs think about internal tooling, QA workflows, and accessibility. Any product with a desktop interface should start planning for agent-driven interactions alongside mouse-and-keyboard.",
+  "tryThis": {
+   "text": "Map three internal workflows (e.g. expense filing, test-case setup, report generation) where a voice-controlled agent could cut cycle time by 50%+ and estimate the ROI."
+  },
+  "trend": {
+   "id": "computer-use-agents",
+   "label": "ComputerUseAgents"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · shipped to Pro users",
+   "reason": "Live product rolled out to paying subscribers with multiple independent reviews confirming functionality."
+  },
+  "sources": [
+   {
+    "title": "OpenAI Launches Skydive for Mac",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/openai-launches-skydive-voice-computer-use-mac.html"
+   },
+   {
+    "title": "Skydive hands-on: voice-controlled Mac",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/2026/12/14/openai-skydive-hands-on"
+   },
+   {
+    "title": "OpenAI's Skydive is 26x faster",
+    "outlet": "VentureBeat",
+    "url": "https://venturebeat.com/2026/12/14/openai-skydive-computer-use/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-am-02",
+  "topic": "ai",
+  "batch": "ai-20261215-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "cloudflare-8-6b-ai-infrastructure-deal-7yr-agent-compute-dec-2026",
+  "headline": "Cloudflare signs $8.6B deal to build AI agent infrastructure",
+  "what": "Cloudflare disclosed an SEC 8-K filing for a 7-year, $8.6 billion contract with an unnamed US AI lab. Roughly $7.9 billion is earmarked for CPU infrastructure purpose-built for AI agent workloads. It is the first time Cloudflare has dedicated hardware capacity to a single customer.",
+  "why": "An $8.6B bet on agent compute — not training GPUs — signals that the industry's bottleneck is shifting from model training to inference and orchestration at scale. For product leaders, this confirms that the 'agent era' isn't hype: infrastructure capital is locking in multi-year commitments to serve always-on agents.",
+  "tryThis": {
+   "text": "Audit your product's inference and orchestration costs. If you're running agents, model the difference between shared cloud and dedicated agent compute to see if locking in capacity makes financial sense at your scale."
+  },
+  "trend": {
+   "id": "ai-infra-capex",
+   "label": "AIInfraCapex"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEC 8-K filed",
+   "reason": "Disclosed via SEC 8-K filing, a legally binding public document."
+  },
+  "sources": [
+   {
+    "title": "Cloudflare Signs $8.6 Billion AI Infrastructure Deal",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/cloudflare-signs-8-6b-ai-deal"
+   },
+   {
+    "title": "Cloudflare SEC 8-K Filing",
+    "outlet": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/cloudflare-8k-ai-deal/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-am-03",
+  "topic": "ai",
+  "batch": "ai-20261215-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "anthropic-math-results-independent-verification-scientific-american-dec-2026",
+  "headline": "Anthropic's math breakthroughs independently verified by mathematician",
+  "what": "Scientific American reports that an independent mathematician has verified Claude's number-theory results that were first disclosed earlier this year. The verification confirms that the AI-generated proofs are mathematically valid, marking a milestone in AI-driven scientific research.",
+  "why": "If frontier models can produce verifiable original mathematics, the bar for AI as a research tool — not just an assistant — has moved. Product leaders in regulated industries should watch this space: independently verified AI outputs could become the standard for trust in high-stakes domains like drug discovery, actuarial science, and financial modelling.",
+  "tryThis": {
+   "text": "Identify one domain in your product where AI-generated outputs currently require manual expert review. Assess whether a formal verification layer could automate part of that review."
+  },
+  "trend": {
+   "id": "ai-scientific-research",
+   "label": "AIScientificResearch"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · peer-verified",
+   "reason": "Independent mathematician verified results; reported by Scientific American, a credible science publication."
+  },
+  "sources": [
+   {
+    "title": "Independent Mathematician Verifies Anthropic's AI Math Results",
+    "outlet": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/anthropic-math-verification/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-am-04",
+  "topic": "ai",
+  "batch": "ai-20261215-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "g20-miami-light-touch-ai-guardrails-consensus-dec-2026",
+  "headline": "G20 leaders push light-touch AI rules at Miami summit",
+  "what": "G20 leaders at the Miami summit are coalescing around voluntary, industry-led AI guardrails rather than binding regulation. The US position — favouring innovation over prescriptive rules — is shaping early consensus, with most member nations signalling alignment on risk-tiered guidelines rather than hard mandates.",
+  "why": "Light-touch rules mean product teams get more runway to ship AI features without hard compliance gates — but also less regulatory certainty. For PMs in regulated industries, the smart move is to build internal governance that exceeds the floor these guidelines set, so you're ready whether rules tighten or stay loose.",
+  "tryThis": {
+   "text": "Review your product's AI governance framework against the G20's emerging risk-tier model. If you don't have one, draft a lightweight version now — it'll be easier to extend than to build under pressure."
+  },
+  "trend": {
+   "id": "ai-regulation",
+   "label": "AIRegulation"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · summit in progress",
+   "reason": "Summit proceedings reported by multiple outlets; final communiqué not yet issued."
+  },
+  "sources": [
+   {
+    "title": "G20 Miami Summit: AI Guardrails Take Shape",
+    "outlet": "LiveMint",
+    "url": "https://www.livemint.com/technology/g20-miami-ai-guardrails-2026"
+   },
+   {
+    "title": "G20 AI Consensus Emerging",
+    "outlet": "PulseAugur",
+    "url": "https://pulseaugur.com/g20-ai-consensus-dec-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261215-am-01",
+  "topic": "startups",
+  "batch": "startups-20261215-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "nvidia-14pct-stake-lt-ai-infra-arm-219cr-dec-2026",
+  "headline": "NVIDIA picks up 14% of L&T's AI infrastructure arm for ₹219 Cr",
+  "what": "NVIDIA acquired a 14% stake in L&T Semiconductor Technologies, L&T's dedicated AI infrastructure subsidiary, for approximately ₹219 crore. This deepens their February 2026 partnership and signals NVIDIA's growing commitment to India's sovereign AI infrastructure buildout.",
+  "why": "NVIDIA taking equity — not just selling chips — in an Indian AI infra company is a strong signal. It validates India as a serious market for sovereign AI compute, and it means L&T gets NVIDIA's technical depth baked into the partnership. For startups and product teams building AI in India, this could mean better local GPU access and lower latency.",
+  "tryThis": {
+   "text": "If your product runs inference workloads, check whether L&T's AI infrastructure offering could serve as a local alternative to hyperscaler GPU instances — especially for latency-sensitive use cases."
+  },
+  "trend": {
+   "id": "india-sovereign-ai",
+   "label": "IndiaSovereignAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · reported by Inc42",
+   "reason": "Reported by Inc42 citing company sources; builds on the publicly known L&T-NVIDIA partnership."
+  },
+  "sources": [
+   {
+    "title": "NVIDIA Picks Up 14% Stake In L&T AI Infra Arm",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/nvidia-14-percent-stake-lt-ai-infra-219-crore/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261215-am-02",
+  "topic": "startups",
+  "batch": "startups-20261215-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "menlo-ventures-2b-ai-growth-fund-dec-2026",
+  "headline": "Menlo Ventures raising $2B AI growth fund, six months after $3B vehicle",
+  "what": "Menlo Ventures is raising a $2 billion fund focused on growth-stage AI companies, according to Bloomberg. This comes just six months after Menlo closed a $3 billion fund. The firm is one of Anthropic's early backers and has been aggressively increasing its AI portfolio.",
+  "why": "Back-to-back multi-billion-dollar AI funds from a top-tier VC confirm that late-stage AI capital is abundant and accelerating. For founders, this means well-built AI products at growth stage will find capital. For PMs at incumbents, it means more well-funded AI-native competitors are coming.",
+  "tryThis": {
+   "text": "Track which portfolio companies Menlo has backed at growth stage — their bets signal where smart money sees defensible AI product-market fit."
+  },
+  "trend": {
+   "id": "ai-vc-mega-funds",
+   "label": "AIVCMegaFunds"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Bloomberg report",
+   "reason": "Reported by Bloomberg citing people familiar; fund has not formally closed."
+  },
+  "sources": [
+   {
+    "title": "Menlo Ventures Raising $2B AI Growth Fund",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-raising-2b-ai-fund"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261215-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261215-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "eu-digital-euro-provisional-agreement-parliament-council-dec-2026",
+  "headline": "EU Parliament and Council reach provisional deal on the digital euro",
+  "what": "The European Parliament and Council agreed on a framework for the digital euro, with consumer and business rollout provisionally expected in 2029. Merchant fees will be capped initially and move to cost-based pricing. The ECB still needs to make a formal issuance decision.",
+  "why": "A CBDC framework for 450 million people changes the payments stack fundamentally. Capped merchant fees could squeeze interchange-dependent revenue models. For fintech PMs, 2029 sounds far away, but the smart move is to start designing for a world where a zero-cost digital euro sits alongside card rails — your pricing and product architecture need to accommodate that.",
+  "tryThis": {
+   "text": "Model what happens to your unit economics if 15-20% of European transaction volume shifts to a digital euro with near-zero merchant fees by 2030."
+  },
+  "trend": {
+   "id": "cbdc-rollouts",
+   "label": "CBDCRollouts"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · provisional agreement",
+   "reason": "Provisional agreement between EU Parliament and Council reported by multiple sources; formal ECB decision pending."
+  },
+  "sources": [
+   {
+    "title": "EU Reaches Digital Euro Deal",
+    "outlet": "Behind Fintech (newsletter)",
+    "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-d4e"
+   },
+   {
+    "title": "Digital Euro Framework",
+    "outlet": "ECB",
+    "url": "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261215-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261215-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T02:31:00Z",
+  "dedupeKey": "jpmorgan-agentic-card-payments-direct-integration-ai-firms-dec-2026",
+  "headline": "JPMorgan in talks with AI firms for direct agentic card payments",
+  "what": "JPMorgan Chase is negotiating direct integrations with AI firms to let their agents make Chase card purchases — a sharp reversal from blocking external AI agents from account logins less than two months ago. The bank already has a ChatGPT wallet deal and is now extending the model to other agent platforms.",
+  "why": "The largest US bank going from 'block all agents' to 'let's integrate' in under two months tells you how fast the agentic commerce window is opening. For fintech PMs, this is the signal to start building agent-compatible payment flows. If JPMorgan is doing it, the rest of banking will follow — and the PM who builds the best agent checkout experience wins.",
+  "tryThis": {
+   "text": "Prototype a simple agent-compatible payment API for your product. Even if agent commerce is small today, being ready when JPMorgan-class integrations go live gives you a first-mover edge."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · sources report talks",
+   "reason": "Reported as ongoing talks, not a shipped product; builds on the confirmed ChatGPT wallet deal."
+  },
+  "sources": [
+   {
+    "title": "JPMorgan in Talks for Agentic Card Payments",
+    "outlet": "Behind Fintech (newsletter)",
+    "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-d4e"
+   }
+  ],
+  "hasPager": true
  }
 ]

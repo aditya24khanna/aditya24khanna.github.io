@@ -121,13 +121,14 @@
   "topic": "ai",
   "label": "Computer-use agents go mainstream",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-11-28T12:49:49Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
   "summary": "Cross-platform benchmark for computer-use agents establishes standardised evaluation across six operating systems",
   "cardIds": [
    "ai-20261121-pm-03",
-   "ai-20261128-pm-01"
+   "ai-20261128-pm-01",
+   "ai-20261215-am-01"
   ]
  },
  {
@@ -193,9 +194,9 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 18,
+  "mentions": 19,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-13T12:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
   "summary": "US banks shift AI agent liability to customers; PayPal brings BNPL to Apple Pay via virtual cards.",
   "cardIds": [
    "fintech-20261121-pm-01",
@@ -215,7 +216,8 @@
    "fintech-20261210-pm-02",
    "fintech-20261211-pm-03",
    "fintech-20261213-pm-01",
-   "fintech-20261213-pm-02"
+   "fintech-20261213-pm-02",
+   "fintech-20261215-am-02"
   ]
  },
  {
@@ -1399,5 +1401,77 @@
   "cardIds": [
    "ai-20261214-pm-01"
   ]
+ },
+ {
+  "id": "ai-infra-capex",
+  "label": "AIInfraCapex",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-02"
+  ],
+  "summary": "Tracking developments in AIInfraCapex"
+ },
+ {
+  "id": "ai-scientific-research",
+  "label": "AIScientificResearch",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-03"
+  ],
+  "summary": "Tracking developments in AIScientificResearch"
+ },
+ {
+  "id": "ai-regulation",
+  "label": "AIRegulation",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-04"
+  ],
+  "summary": "Tracking developments in AIRegulation"
+ },
+ {
+  "id": "india-sovereign-ai",
+  "label": "IndiaSovereignAI",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "startups-20261215-am-01"
+  ],
+  "summary": "Tracking developments in IndiaSovereignAI"
+ },
+ {
+  "id": "ai-vc-mega-funds",
+  "label": "AIVCMegaFunds",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "startups-20261215-am-02"
+  ],
+  "summary": "Tracking developments in AIVCMegaFunds"
+ },
+ {
+  "id": "cbdc-rollouts",
+  "label": "CBDCRollouts",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "fintech-20261215-am-01"
+  ],
+  "summary": "Tracking developments in CBDCRollouts"
  }
 ]
