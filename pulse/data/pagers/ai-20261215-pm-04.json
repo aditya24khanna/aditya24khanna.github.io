@@ -1,0 +1,49 @@
+{
+ "tldr": "The bipartisan Frontier Model Visibility Act, introduced December 14, would require closed-source frontier model makers to report quarterly to Commerce, which could issue 30-day cease-and-desist orders. Open-weight models are exempt.",
+ "context": "The US has struggled to pass comprehensive federal AI legislation throughout 2025 and 2026, with efforts split between state laws (181 AI laws passed across states in 2026 alone) and multiple competing federal proposals. The Frontier Model Visibility Act, introduced by Senators Jim Banks (R-Indiana) and Andy Kim (D-New Jersey), is notable for its bipartisan sponsorship in a deeply polarised Congress.\n\nThe bill targets only closed-source frontier models—a deliberate scope limitation that exempts open-weight releases like Meta's Llama, DeepSeek's V4 family, and Qwen. This suggests the sponsors see transparency (the ability to inspect weights and architecture) as a sufficient safeguard for open models.\n\nThe key enforcement mechanism is a 30-day cease-and-desist power for the Department of Commerce. This is significantly stronger than previous proposals, which typically called for voluntary reporting or post-hoc audits. A 30-day halt on a frontier model could force downstream applications to fail or switch providers.\n\nThe quarterly reporting requirement means model providers would need to disclose capabilities, safety testing results, and deployment details to Commerce on an ongoing basis—not just at launch.\n\nThis bill arrives in a week when Microsoft's Brad Smith asked Congress to finish AI safety legislation in H1 2027, and Senator Hawley introduced a separate bill to ban AI chip and research exports to China. The legislative pipeline is getting crowded.",
+ "numbers": [
+  {
+   "v": "30 days",
+   "k": "Maximum cease-and-desist duration"
+  },
+  {
+   "v": "Quarterly",
+   "k": "Reporting cadence to Commerce"
+  },
+  {
+   "v": "181",
+   "k": "State AI laws passed in 2026"
+  },
+  {
+   "v": "2",
+   "k": "Bipartisan sponsors (1 R, 1 D)"
+  }
+ ],
+ "whyPM": "If you build on a closed-source frontier model (GPT, Claude, Gemini), this bill—if enacted—introduces a new category of regulatory risk: your AI provider could be ordered to halt service for 30 days. That's not a theoretical risk; it's a concrete scenario you need a contingency plan for.\n\nThe open-weight exemption is the most product-relevant detail. It creates a regulatory incentive to build on open-weight models or at least maintain the ability to switch to them. If your stack is locked into a single closed-source provider, this bill gives you one more reason to invest in model-agnostic architecture.\n\nFor product leaders in regulated industries (banking, insurance, healthcare), this bill may actually be welcome: a federal standard could preempt the patchwork of 181 state laws, simplifying compliance. But the 30-day shutdown power is a blunt instrument that could cause more disruption than the risks it's meant to address.",
+ "bull": "The bill establishes a sensible federal floor, preempting the state-by-state patchwork. Commerce uses the reporting mechanism to build institutional expertise, and the cease-and-desist power is never actually exercised because the reporting creates enough transparency to prevent problems.",
+ "bear": "The cease-and-desist power is used politically or prematurely, disrupting production AI systems across thousands of companies. The open-weight exemption drives model development offshore or underground, as providers release weights to avoid regulation regardless of safety readiness.",
+ "unknowns": [
+  "Whether the bill will advance through committee (most AI bills have stalled)",
+  "How 'frontier model' would be defined in the final text (compute threshold, capability threshold, or both)",
+  "Whether the open-weight exemption would survive lobbying from companies that don't open-source",
+  "How the 30-day cease-and-desist would interact with existing contracts and SLAs"
+ ],
+ "watch": [
+  "Committee hearing schedule and markup timeline",
+  "Reactions from OpenAI, Anthropic, Google (the companies most affected)",
+  "Whether companion legislation emerges in the House",
+  "Industry coalition formation (for or against)"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg Government coverage",
+   "note": "Analysis of the bill's provisions",
+   "url": "https://news.bgov.com/bloomberg-government-news/frontier-ai-models-subject-to-federal-oversight-under-house-bill"
+  },
+  {
+   "label": "CSIS federal AI framework analysis",
+   "note": "Comparison of federal and state approaches",
+   "url": "https://www.csis.org/analysis/toward-federal-framework-lessons-state-and-international-frontier-ai-regulation"
+  }
+ ]
+}

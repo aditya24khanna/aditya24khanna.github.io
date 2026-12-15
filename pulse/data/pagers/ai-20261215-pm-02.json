@@ -1,0 +1,57 @@
+{
+ "tldr": "Perplexity closed a funding round at $35B valuation (up 75% from $20B in September), with Nvidia investing. Enterprise revenue is 48% of the mix, and 74% of the platform's quadrillion-plus tokens this year were on agent tasks.",
+ "context": "Perplexity has emerged as the leading AI-native search company, competing with Google's search business by combining real-time web retrieval with large language model reasoning. Founded in 2022 by ex-Google and ex-OpenAI researchers, the company has raised multiple rounds in rapid succession.\n\nThe $35 billion valuation represents a 75% increase from the $20 billion round closed just three months earlier in September 2026. Before that, Perplexity was valued at $18 billion in July 2025. This pace of valuation growth is unusual even by AI-era standards.\n\nThe enterprise revenue disclosure is particularly notable. At 48% of the mix, enterprise is approaching parity with consumer—suggesting that Perplexity is successfully selling to businesses, not just individuals. The company has positioned itself as a research and analysis tool for knowledge workers.\n\nThe token volume statistic—over a quadrillion tokens year-to-date, with 74% on agent tasks—reveals how the product's usage has shifted. Perplexity is no longer primarily a search engine people type queries into; it's an infrastructure layer that AI agents call programmatically.\n\nNvidia's participation as an investor adds a strategic dimension. Nvidia has been investing across the AI stack, and backing Perplexity suggests they see AI-native search as a durable category, not a feature that frontier model providers will commoditise.",
+ "numbers": [
+  {
+   "v": "$35B",
+   "k": "Current valuation"
+  },
+  {
+   "v": "$20B",
+   "k": "Previous valuation (Sep 2026)"
+  },
+  {
+   "v": "48%",
+   "k": "Enterprise share of revenue"
+  },
+  {
+   "v": "1Q+",
+   "k": "Tokens processed YTD (quadrillion+)"
+  },
+  {
+   "v": "74%",
+   "k": "Token share from agent tasks"
+  },
+  {
+   "v": "75%",
+   "k": "Valuation increase in 3 months"
+  }
+ ],
+ "whyPM": "Two numbers matter most for product leaders. First, the 74% agent-task share tells you that the future of search isn't people typing queries—it's AI agents making API calls. If you're building products that need real-time information retrieval, you should be thinking about agent-native search APIs, not traditional search widgets.\n\nSecond, the enterprise revenue split at 48% suggests that AI search is becoming a category companies budget for, not just a consumer app employees use on their own. If your team is using Perplexity informally today, there may be an opportunity to standardise and get better pricing.\n\nThe valuation trajectory also matters as a market signal. At $35B, Perplexity is valued higher than many established SaaS companies. This signals that investors believe AI-native search is a standalone category, not a feature that Google or OpenAI will absorb.",
+ "bull": "Perplexity becomes the default search API for AI agents, capturing a durable wedge between model providers (who don't crawl the web well) and traditional search engines (who don't reason well). Enterprise revenue crosses 60% by mid-2027, and the company reaches profitability on the back of high-margin API contracts.",
+ "bear": "Google's Gemini Agent and OpenAI's search capabilities commoditise real-time retrieval, squeezing Perplexity's margins. The $35B valuation proves to be the peak, and the next round is flat or down as the AI funding cycle cools.",
+ "unknowns": [
+  "Exact revenue figures (not disclosed)",
+  "Whether the 74% agent-task share is by token volume, API calls, or revenue",
+  "Profitability timeline and burn rate",
+  "Terms of the round (equity dilution, liquidation preferences)"
+ ],
+ "watch": [
+  "Whether Perplexity files for IPO in H1 2027 (given the valuation trajectory)",
+  "Google and OpenAI competitive responses in agentic search",
+  "Enterprise customer count and retention metrics if disclosed",
+  "Whether Nvidia's investment includes compute credits or infrastructure partnerships"
+ ],
+ "deeper": [
+  {
+   "label": "Fast Company profile",
+   "note": "In-depth look at Perplexity's business model evolution",
+   "url": "https://www.fastcompany.com/91600914/maybe-we-were-wrong-about-perplexity"
+  },
+  {
+   "label": "Perplexity financials",
+   "note": "CB Insights funding history",
+   "url": "https://www.cbinsights.com/company/perplexity-ai/financials"
+  }
+ ]
+}

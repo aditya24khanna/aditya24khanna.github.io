@@ -164,10 +164,10 @@
   "topic": "startups",
   "label": "Agent infrastructure boom",
   "status": "rising",
-  "mentions": 18,
+  "mentions": 19,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "summary": "OpenAI GPT-6.3 Astra ships persistent mode, enabling 24-hour unbroken agent sessions.",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "summary": "Infrastructure companies enabling AI agent deployment at scale attracting large funding rounds.",
   "cardIds": [
    "startups-20261121-pm-03",
    "startups-20261126-am-02",
@@ -186,7 +186,8 @@
    "startups-20261209-pm-03",
    "startups-20261211-pm-02",
    "startups-20261211-pm-03",
-   "ai-20261212-am-01"
+   "ai-20261212-am-01",
+   "ai-20261215-pm-02"
   ]
  },
  {
@@ -194,10 +195,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 19,
+  "mentions": 21,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "summary": "US banks shift AI agent liability to customers; PayPal brings BNPL to Apple Pay via virtual cards.",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "summary": "AI agents initiating and completing financial transactions on behalf of humans.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -217,7 +218,9 @@
    "fintech-20261211-pm-03",
    "fintech-20261213-pm-01",
    "fintech-20261213-pm-02",
-   "fintech-20261215-am-02"
+   "fintech-20261215-am-02",
+   "fintech-20261215-pm-01",
+   "fintech-20261215-pm-02"
   ]
  },
  {
@@ -275,10 +278,10 @@
   "topic": "ai",
   "label": "AIInfraBuildout",
   "status": "rising",
-  "mentions": 12,
+  "mentions": 13,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "Karman Industries raises $320M for waterless data center cooling at $1.6B valuation.",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "summary": "Capital flowing into AI data-centre infrastructure, networking, cooling and compute.",
   "cardIds": [
    "ai-20261126-am-02",
    "ai-20261128-am-01",
@@ -291,7 +294,8 @@
    "ai-20261209-am-02",
    "ai-20261211-pm-01",
    "startups-20261212-am-02",
-   "ai-20261214-am-02"
+   "ai-20261214-am-02",
+   "startups-20261215-pm-01"
   ]
  },
  {
@@ -1473,5 +1477,53 @@
    "fintech-20261215-am-01"
   ],
   "summary": "Tracking developments in CBDCRollouts"
+ },
+ {
+  "id": "open-weight-coding-agents",
+  "label": "OpenWeightCodingAgents",
+  "summary": "Open-weight models competing with proprietary frontier models on coding and agentic benchmarks.",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "cardIds": [
+   "ai-20261215-pm-01"
+  ]
+ },
+ {
+  "id": "ai-public-markets",
+  "label": "AIPublicMarkets",
+  "summary": "AI companies entering public markets; IPOs, lock-up expirations, and index inclusions shaping sector valuations.",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "cardIds": [
+   "ai-20261215-pm-03"
+  ]
+ },
+ {
+  "id": "ai-federal-regulation",
+  "label": "AIFederalRegulation",
+  "summary": "Federal AI regulation efforts in the US, including bills targeting frontier model oversight and safety.",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "cardIds": [
+   "ai-20261215-pm-04"
+  ]
+ },
+ {
+  "id": "ai-commerce-infra",
+  "label": "AICommerceInfra",
+  "summary": "AI-native infrastructure for cross-border commerce, logistics and compliance.",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "cardIds": [
+   "startups-20261215-pm-02"
+  ]
  }
 ]

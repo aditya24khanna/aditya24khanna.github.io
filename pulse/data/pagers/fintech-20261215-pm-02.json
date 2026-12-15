@@ -1,0 +1,36 @@
+{
+ "tldr": "Japanese fintech SmartBank launched the OneBank AI Card, a virtual yen prepaid card built for AI agents (like Meta's Muse) with human-set spending caps and transaction controls.",
+ "context": "SmartBank is a Japanese fintech that offers budgeting and spending tools. The OneBank AI Card is positioned as the first card product designed from scratch for AI agents to use, rather than adapting an existing consumer card.\n\nThe product works like this: a human user sets spending caps and merchant-category restrictions, then issues a virtual prepaid card that an AI agent can use. The agent (SmartBank mentions Meta's Muse as a compatible agent) can make purchases within those limits without needing per-transaction approval from the human.\n\nThis is a different authorisation model from Alipay's approach. Where Ant requires biometric verification for each transaction, SmartBank pre-authorises spending within limits—more like a corporate card with preset controls. The human sets the rules; the agent operates within them.\n\nThe prepaid structure is deliberate. Unlike a credit or debit card, a prepaid card has a fixed balance—the worst case is the agent spends the entire loaded amount, not the human's full bank balance. This is a natural risk-containment mechanism.\n\nThe launch comes as multiple players are exploring agent payment instruments. OpenAI launched a ChatGPT Wallet with Amex, Visa and Mastercard in November. Visa has reported 50,000 agent-initiated transactions per week in US pilots. The industry is converging on a consensus that agents need dedicated payment instruments, not just access to the human's regular card.\n\nSmartBank's approach is currently Japan-only and yen-denominated, limiting its immediate market. But the design pattern—a prepaid card with agent-specific controls—is exportable.",
+ "numbers": [
+  {
+   "v": "1",
+   "k": "Card type (virtual yen prepaid)"
+  },
+  {
+   "v": "Meta Muse",
+   "k": "Compatible AI agent (named)"
+  }
+ ],
+ "whyPM": "The design question every payments product leader is wrestling with: how do you let an AI agent spend money on behalf of a human? SmartBank's answer is one of the cleaner ones: a dedicated prepaid card with preset limits.\n\nThis is worth studying because it separates three decisions that are usually bundled: (1) the human decides HOW MUCH the agent can spend (by loading the prepaid card), (2) the human decides WHERE the agent can spend (by setting merchant-category restrictions), and (3) the agent decides WHAT to buy within those constraints.\n\nFor product leaders building in payments, lending or insurance, the agent-card pattern has implications beyond shopping. Insurance claims could be settled to an agent-controlled card. Loan disbursements could be directed to purpose-limited agent cards. Business expense management could use agent cards with department-specific limits.\n\nThe prepaid structure also solves the liability question that has stalled agentic payments in many markets: if the agent overspends, the loss is capped at the prepaid balance, not the customer's credit line or bank account.",
+ "bull": "Agent-specific prepaid cards become a standard product category, with every major issuer offering one by mid-2027. SmartBank licenses its technology to larger card issuers and becomes the infrastructure behind agent payments globally.",
+ "bear": "The product stays niche because AI agents don't yet need their own cards—tokenisation of existing cards works well enough. SmartBank's Japan-only focus limits its ability to set the global standard, and US issuers build competing products from scratch.",
+ "unknowns": [
+  "Number of cards issued and transaction volume",
+  "Whether other AI agents beyond Meta's Muse are supported",
+  "SmartBank's revenue model (interchange, fees, or platform licensing)",
+  "Regulatory treatment of agent-held prepaid cards by Japan's FSA"
+ ],
+ "watch": [
+  "Whether SmartBank expands beyond Japan",
+  "Similar product launches from US/EU card issuers",
+  "FSA or JFSA guidance on AI agent financial instruments",
+  "Whether the prepaid-cap model is adopted by other agent payment products"
+ ],
+ "deeper": [
+  {
+   "label": "What The FinTech newsletter",
+   "note": "Asia fintech roundup with SmartBank details",
+   "url": "https://whatthefintech.substack.com/p/what-the-fintech-196-14-dec-2026"
+  }
+ ]
+}

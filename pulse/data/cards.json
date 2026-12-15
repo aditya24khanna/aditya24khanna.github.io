@@ -1,5 +1,296 @@
 [
  {
+  "id": "ai-20261215-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261215-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "deepseek-v41-flash-1214-swe-sweep-13pct-osworld-83pct-dec-2026",
+  "headline": "DeepSeek V4.1 Flash 1214 tops coding benchmarks, undercuts rivals on price",
+  "what": "DeepSeek released a point update to its V4.1 Flash model on December 14. It scores 13.1% on SWE-sweep (ahead of GPT-6.2 Sol at 11.6%) and 83.3% on OSWorld V2.1, with Terminal-Bench jumping from 39.2% to 61.1%. Users report roughly 2x speed and 32x lower cost than comparable models on code-analysis tasks.",
+  "why": "An open-weight model beating the top proprietary model on agentic coding benchmarks reshapes build-vs-buy math for anyone running AI-assisted engineering at scale. The dramatic cost advantage could shift coding-agent infrastructure toward self-hosted open-weight stacks.",
+  "tryThis": {
+   "text": "Benchmark V4.1 Flash 1214 against your current coding-agent provider on a representative internal task; if quality holds, run a cost comparison to size the savings."
+  },
+  "trend": {
+   "id": "open-weight-coding-agents",
+   "label": "OpenWeightCodingAgents"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · vendor changelog + independent benchmarks",
+   "reason": "DeepSeek published the update on its API changelog; SWE-sweep and OSWorld scores are from independent benchmark runners."
+  },
+  "sources": [
+   {
+    "title": "DeepSeek V4.1 Flash 1214 API changelog",
+    "outlet": "DeepSeek",
+    "url": "https://api-docs.deepseek.com/news/news260910"
+   },
+   {
+    "title": "AI News Dec 15: DeepSeek Flash 1214 Tops SWE-Sweep",
+    "outlet": "wpnews",
+    "url": "https://wpnews.pro/news/ai-news-december-15-2026-deepseek-flash-1214-tops-swe-sweep-at-13-1-google-and"
+   },
+   {
+    "title": "AI Daily Digest Dec 15",
+    "outlet": "GitHub/diclogic",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/244"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261215-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "perplexity-35b-valuation-nvidia-enterprise-48pct-revenue-dec-2026",
+  "headline": "Perplexity closes round at $35B valuation; enterprise is now 48% of revenue",
+  "what": "Perplexity closed a funding round at a $35 billion valuation, up from $20 billion in September, with Nvidia among the investors. CEO Aravind Srinivas disclosed that enterprise now accounts for 48% of revenue, and the platform processed over a quadrillion tokens year-to-date, with 74% of them on agent tasks.",
+  "why": "The 75% valuation jump in three months and the enterprise revenue mix signal that AI search is graduating from consumer novelty to enterprise infrastructure. The 74% agent-task share shows how fast agentic workflows are eating traditional search volume.",
+  "tryThis": {
+   "text": "Review whether your team’s research and analysis workflows could shift to an agentic search tool; estimate the time savings against current manual search patterns."
+  },
+  "trend": {
+   "id": "agent-infra-boom",
+   "label": "AgentInfraBoom"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · CEO statements via TechCrunch",
+   "reason": "Valuation and revenue split come from CEO statements reported by TechCrunch; independent financial filings have not been published."
+  },
+  "sources": [
+   {
+    "title": "AI News Dec 15",
+    "outlet": "wpnews",
+    "url": "https://wpnews.pro/news/ai-news-december-15-2026-deepseek-flash-1214-tops-swe-sweep-at-13-1-google-and"
+   },
+   {
+    "title": "Perplexity AI profile",
+    "outlet": "Fast Company",
+    "url": "https://www.fastcompany.com/91600914/maybe-we-were-wrong-about-perplexity"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261215-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "anthropic-303m-share-lockup-expiry-dec-15-26-9b-dec-2026",
+  "headline": "Anthropic’s first lock-up expires today: 303M shares worth ~$27B become sellable",
+  "what": "Anthropic’s first major post-IPO lock-up expired on December 15, making up to 303 million shares (174M Class A + 129M Class N) eligible to trade. At recent prices, the batch is worth roughly $26.9 billion. This is the first of 23 staggered release dates running through February 2027, covering about 1.63 billion shares total.",
+  "why": "The staggered unlock structure limits single-day supply shock, but the total overhang—over 15x the IPO float—will test whether institutional demand can absorb the supply. For product leaders at AI-first companies, Anthropic’s post-IPO stock performance is a bellwether for the AI sector’s access to capital.",
+  "tryThis": {
+   "text": "Track Anthropic’s trading volume and price action this week to gauge market appetite for AI-sector equity; it may signal how easily AI startups can raise or exit in 2027."
+  },
+  "trend": {
+   "id": "ai-public-markets",
+   "label": "AIPublicMarkets"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · IPO prospectus + exchange data",
+   "reason": "Lock-up dates and share counts are from the IPO prospectus; multiple financial outlets confirm the December 15 date."
+  },
+  "sources": [
+   {
+    "title": "Anthropic 303M share unlock December 15",
+    "outlet": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+   },
+   {
+    "title": "Anthropic Nasdaq-100 entry analysis",
+    "outlet": "HackerNoon",
+    "url": "https://hackernoon.com/anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the-supply-overhang"
+   },
+   {
+    "title": "Anthropic to join Nasdaq-100",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/ai-story/anthropic-to-join-nasdaq-100-after-record-breaking-ipo"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261215-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261215-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "frontier-model-visibility-act-banks-kim-bipartisan-quarterly-reporting-dec-2026",
+  "headline": "Bipartisan Frontier Model Visibility Act would give Commerce 30-day model shutdown power",
+  "what": "Senators Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced the Frontier Model Visibility Act on December 14. The bill targets closed-source frontier models only, requiring quarterly reporting to the Department of Commerce and giving Commerce the power to issue a 30-day cease-and-desist order on any model it deems a risk.",
+  "why": "This is the first bipartisan federal bill with an explicit shutdown mechanism for AI models. Product leaders building on proprietary frontier models need to watch whether this advances—a 30-day halt could disrupt production systems. The exemption for open-weight models may accelerate the shift toward self-hosted stacks.",
+  "tryThis": {
+   "text": "Map which of your production AI features depend on a single closed-source provider; draft a contingency plan for a 30-day interruption, including fallback to an open-weight alternative."
+  },
+  "trend": {
+   "id": "ai-federal-regulation",
+   "label": "AIFederalRegulation"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · senator press release",
+   "reason": "Bill text comes from Senator Banks’ press release; it is a proposed bill, not enacted law."
+  },
+  "sources": [
+   {
+    "title": "AI Daily Digest Dec 15",
+    "outlet": "GitHub/diclogic",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/244"
+   },
+   {
+    "title": "Frontier AI oversight House bill",
+    "outlet": "Bloomberg Government",
+    "url": "https://news.bgov.com/bloomberg-government-news/frontier-ai-models-subject-to-federal-oversight-under-house-bill"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261215-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261215-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "netbox-labs-85m-series-c-lead-edge-cisco-ibm-grafana-dec-2026",
+  "headline": "NetBox Labs raises $85M Series C with Cisco, IBM, Grafana and Schneider backing",
+  "what": "NetBox Labs, the company behind the open-source network automation platform NetBox, closed an $85 million Series C led by Lead Edge Capital on December 13. Strategic investors include Cisco, IBM, Grafana Labs, Schneider Electric (SE Ventures), Comcast and Wipro. Total funding has reached $140 million.",
+  "why": "Infrastructure automation is becoming the backbone of AI-scale deployments—the strategic investor list (Cisco, IBM, Schneider) signals that network automation is now a must-have, not a nice-to-have, for data-center buildouts. The open-source-to-enterprise playbook continues to attract late-stage capital.",
+  "tryThis": {
+   "text": "If your infrastructure team manages network configs manually or with scripts, evaluate NetBox as the system of record; the open-source tier is free to trial."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company announcement",
+   "reason": "NetBox Labs announced the round directly; investor participation confirmed by Lead Edge Capital."
+  },
+  "sources": [
+   {
+    "title": "Startup Funding Watch Dec 15",
+    "outlet": "The CODEW",
+    "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-15-2026.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261215-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261215-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "hiccup-42m-balderton-bek-ai-global-commerce-infrastructure-dec-2026",
+  "headline": "Hiccup raises $42M from Balderton and Bek for AI-powered global commerce",
+  "what": "London and Istanbul-based Hiccup raised $42 million in an early-stage round co-led by Balderton Capital and Bek Ventures on December 13. The company builds AI-powered infrastructure for cross-border commerce, handling logistics, compliance and payments across markets.",
+  "why": "Cross-border commerce infrastructure is a whitespace where AI can compress what used to take large ops teams. Balderton leading signals European VC conviction that AI-native commerce infra can scale globally from non-US hubs.",
+  "tryThis": {
+   "text": "If you operate or plan cross-border product distribution, map your current logistics and compliance stack; AI-native alternatives like Hiccup may cut setup time for new markets."
+  },
+  "trend": {
+   "id": "ai-commerce-infra",
+   "label": "AICommerceInfra"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Axios report",
+   "reason": "Round details reported by Axios; company has not yet published its own announcement."
+  },
+  "sources": [
+   {
+    "title": "Startup Funding Watch Dec 15",
+    "outlet": "The CODEW",
+    "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-15-2026.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261215-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261215-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "ant-lingguang-alipay-ai-pay-16-merchants-agent-ordering-dec-2026",
+  "headline": "Ant’s Lingguang assistant connects to Alipay AI Pay—agents can now order from 16 merchant apps",
+  "what": "Ant Group’s Lingguang AI assistant now connects to Alipay AI Pay, enabling AI agents to place orders and make payments across 16 merchant mini-programs including Luckin Coffee, KFC and Starbucks. Each transaction requires biometric or password verification before the agent can complete payment.",
+  "why": "This is one of the first live implementations of end-to-end agentic commerce at scale: an AI agent discovers, orders and pays, with the human only approving the payment. The biometric-check design pattern—agent acts, human authorises—is becoming the emerging standard for high-trust agent transactions.",
+  "tryThis": {
+   "text": "Study Alipay’s agent-payment authorisation flow as a reference architecture; if you’re building agent-initiated transactions, the biometric-gate pattern balances autonomy with fraud control."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Sina Finance + China Fintech",
+   "reason": "Reported by Sina Finance and China Fintech with screenshots of the live integration; Alipay AI Pay was previously announced by Ant Group."
+  },
+  "sources": [
+   {
+    "title": "What The FinTech #196",
+    "outlet": "Medhy Souidi / Substack",
+    "url": "https://whatthefintech.substack.com/p/what-the-fintech-196-14-dec-2026"
+   },
+   {
+    "title": "Alipay AI payment infrastructure",
+    "outlet": "Alipay/BusinessWire",
+    "url": "https://www.businesswire.com/news/home/20260213770962/en/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261215-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261215-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-15T12:38:53Z",
+  "dedupeKey": "smartbank-onebank-ai-card-virtual-yen-prepaid-ai-agents-dec-2026",
+  "headline": "SmartBank launches OneBank AI Card—a virtual prepaid card designed for AI agents",
+  "what": "Japanese fintech SmartBank launched the OneBank AI Card, a virtual yen prepaid card built specifically for AI agents such as Meta’s Muse to use on behalf of their human owners. The card includes spending caps and transaction controls that the human sets, allowing the agent to make purchases within predefined limits.",
+  "why": "This may be the first card product designed from scratch for AI-agent use. As agentic commerce grows, the payment rails need agent-native instruments with built-in guardrails. SmartBank’s approach—spend caps set by the human, card issued to the agent—is a template other issuers will study.",
+  "tryThis": {
+   "text": "If you’re building agent-initiated payment flows, evaluate whether a dedicated agent card with preset limits is simpler than tokenising a user’s existing card for agent access."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · single outlet",
+   "reason": "Reported by a single Chinese fintech outlet; no English-language confirmation or SmartBank press release found yet."
+  },
+  "sources": [
+   {
+    "title": "What The FinTech #196",
+    "outlet": "Medhy Souidi / Substack",
+    "url": "https://whatthefintech.substack.com/p/what-the-fintech-196-14-dec-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261214-pm-01",
   "topic": "ai",
   "batch": "ai-20261214-pm",

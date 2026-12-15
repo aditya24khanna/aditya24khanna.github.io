@@ -1,0 +1,40 @@
+{
+ "tldr": "NetBox Labs raised $85M Series C led by Lead Edge Capital, with strategic backing from Cisco, IBM, Grafana Labs, Schneider Electric, Comcast and Wipro. Total funding is now $140M.",
+ "context": "NetBox Labs is the commercial company behind NetBox, the most widely used open-source network automation platform. NetBox serves as a source of truth for network infrastructure—tracking IP addresses, devices, circuits, cables and connections across data centres and cloud environments.\n\nThe $85 million Series C closed on December 13, led by Lead Edge Capital, a growth-stage investor known for backing developer-tools companies. The strategic investor list reads like a who's-who of infrastructure: Cisco (the dominant network hardware vendor), IBM (hybrid cloud), Grafana Labs (observability), Schneider Electric (data-centre power and cooling), Comcast (network operator) and Wipro (IT services).\n\nThe open-source NetBox project has a large community of contributors and is used by thousands of organisations. The commercial offering, NetBox Cloud, adds enterprise features like role-based access, automation workflows and integrations with Cisco, Juniper and Palo Alto hardware.\n\nThe timing aligns with the AI data-centre buildout. As hyperscalers and neoclouds race to deploy GPU clusters, the network infrastructure connecting those clusters is becoming a critical bottleneck. Network automation—knowing exactly what's connected where and automating configuration changes—is essential for managing these environments at scale.\n\nTotal funding has reached $140 million, suggesting a valuation in the $500M-$1B range (typical for a growth-stage infrastructure software company at this fundraising level).",
+ "numbers": [
+  {
+   "v": "$85M",
+   "k": "Series C amount"
+  },
+  {
+   "v": "$140M",
+   "k": "Total funding"
+  },
+  {
+   "v": "6",
+   "k": "Strategic investors (Cisco, IBM, Grafana, Schneider, Comcast, Wipro)"
+  }
+ ],
+ "whyPM": "Network automation may not be the sexiest category, but it's the plumbing that makes AI infrastructure work. If you're a product leader at a company deploying AI at scale, your infrastructure team is probably already using NetBox or something like it.\n\nThe strategic investor list tells a story: the companies that build, operate and service data-centre networks are all investing in the tool that automates managing those networks. This is a strong signal that network automation is moving from 'nice-to-have DevOps tool' to 'critical infrastructure layer.'\n\nFor founders and investors watching the AI infra stack, this round validates the picks-and-shovels thesis: the companies enabling AI deployments (not just building AI models) are attracting serious capital at reasonable valuations.",
+ "bull": "AI data-centre buildout drives 3-5x growth in NetBox's enterprise customer base over 18 months. The company becomes the default network source-of-truth for AI infrastructure, with Cisco and IBM embedding it into their management consoles.",
+ "bear": "The AI data-centre buildout slows as hyperscalers consolidate spending. Cisco or IBM decides to build competing network automation tools in-house, leveraging their strategic investment to understand NetBox's architecture before competing.",
+ "unknowns": [
+  "Valuation (not disclosed)",
+  "Revenue and growth rate",
+  "Competitive positioning vs Cisco's own network management tools",
+  "Whether the open-source community will grow or fragment as the company commercialises"
+ ],
+ "watch": [
+  "Whether NetBox signs deals with hyperscalers building AI clusters",
+  "Product announcements at CES 2027 or similar events",
+  "Any acquisition interest from Cisco or IBM (both invested in this round)",
+  "Open-source project activity and community growth metrics"
+ ],
+ "deeper": [
+  {
+   "label": "The CODEW funding roundup",
+   "note": "Full context on the round with investor details",
+   "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-15-2026.html"
+  }
+ ]
+}

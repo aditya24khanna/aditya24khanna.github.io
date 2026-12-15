@@ -1,0 +1,62 @@
+{
+ "tldr": "DeepSeek's V4.1 Flash 1214 update tops SWE-sweep at 13.1% and OSWorld V2.1 at 83.3%, beating GPT-6.2 Sol on coding benchmarks while costing roughly 32x less per token.",
+ "context": "DeepSeek has been steadily closing the gap with proprietary frontier models throughout 2026. The original V4.1 Flash launched in September as a lightweight, cost-efficient alternative to DeepSeek's own V4 Pro. The December 14 point update (tagged '1214') appears to be a fine-tuning or alignment update rather than a new base model.\n\nThe SWE-sweep benchmark measures a model's ability to autonomously fix real software bugs from GitHub issues. At 13.1%, V4.1 Flash 1214 leads GPT-6.2 Sol (11.6%) and both Claude 5.5 variants. Terminal-Bench, which tests command-line task completion, jumped from 39.2% to 61.1%—a 56% relative improvement. OSWorld V2.1, which tests computer-use capabilities, reached 83.3%.\n\nThe cost dimension may matter more than the benchmark scores. Users on Hacker News report roughly 2x faster inference and 32x lower cost than comparable proprietary models on code-analysis tasks. Third-party hosts on OpenRouter reportedly serve it at about a tenth of DeepSeek's own API price, with over 400 billion tokens routed through OpenRouter within hours of release.\n\nThe model's weights are released under an MIT license and reportedly need about 614 GB of VRAM for self-hosting, putting it within reach of well-resourced engineering teams.\n\nThis release lands in a week where OpenAI shipped Skydive (computer-use on Mac), Google launched Gemini Agent for personal accounts, and all three companies are competing on agentic coding capabilities.",
+ "numbers": [
+  {
+   "v": "13.1%",
+   "k": "SWE-sweep score (vs 11.6% GPT-6.2 Sol)"
+  },
+  {
+   "v": "83.3%",
+   "k": "OSWorld V2.1 score"
+  },
+  {
+   "v": "61.1%",
+   "k": "Terminal-Bench (up from 39.2%)"
+  },
+  {
+   "v": "~32x",
+   "k": "Cost advantage over comparable proprietary models"
+  },
+  {
+   "v": "400B+",
+   "k": "Tokens routed via OpenRouter in first hours"
+  },
+  {
+   "v": "614 GB",
+   "k": "Estimated VRAM for self-hosting"
+  }
+ ],
+ "whyPM": "For product leaders running AI-assisted engineering, this changes the cost calculus fundamentally. If an open-weight model matches or beats the best proprietary model on coding tasks at 1/32nd the cost, the economics of building an internal coding-agent stack shift dramatically.\n\nThe practical question is whether benchmark performance translates to your specific codebase. SWE-sweep tests on public GitHub repos; your internal code may have different patterns, dependencies and conventions. But the gap is now narrow enough that a weekend pilot can tell you whether switching saves money without losing quality.\n\nThe broader signal: the proprietary moat in coding agents is eroding fast. Product leaders should build their AI engineering stacks to be model-agnostic, so they can swap providers as the cost-quality frontier moves.",
+ "bull": "Open-weight coding agents reach parity with proprietary ones, collapsing inference costs by 10-30x for engineering teams. Self-hosted stacks become the default for companies with security or compliance constraints, and the resulting cost savings accelerate AI adoption in engineering orgs that were on the fence.",
+ "bear": "Benchmark scores don't translate to real-world codebases; teams that switch find higher error rates, more hallucinated code and longer debugging cycles. DeepSeek's MIT-licensed weights get used by malicious actors to generate exploit code at scale, triggering regulatory backlash against open-weight releases.",
+ "unknowns": [
+  "Whether the 13.1% SWE-sweep score holds up on private/proprietary codebases",
+  "DeepSeek's sustainability at these price points (potential loss-leader pricing)",
+  "Whether the December 14 update reflects a new training approach or just better RLHF tuning",
+  "Impact of US export controls on DeepSeek's ability to maintain this pace"
+ ],
+ "watch": [
+  "Independent benchmarks on private codebases from enterprise users",
+  "DeepSeek API pricing changes in the next 30 days",
+  "OpenAI and Anthropic response—whether they cut coding-agent pricing",
+  "Enterprise adoption data from OpenRouter and other third-party hosts"
+ ],
+ "deeper": [
+  {
+   "label": "DeepSeek API changelog",
+   "note": "Official release notes for V4.1 Flash 1214",
+   "url": "https://api-docs.deepseek.com/news/news260910"
+  },
+  {
+   "label": "SWE-sweep leaderboard",
+   "note": "Independent benchmark tracking agentic coding performance",
+   "url": "https://wpnews.pro/news/ai-news-december-15-2026-deepseek-flash-1214-tops-swe-sweep-at-13-1-google-and"
+  },
+  {
+   "label": "DeepSeek V4.1 Flash launch (Sep 2026)",
+   "note": "Background on the original V4.1 Flash release",
+   "url": "https://deepseek.com/en/news/deepseek-v4-1-flash/"
+  }
+ ]
+}
