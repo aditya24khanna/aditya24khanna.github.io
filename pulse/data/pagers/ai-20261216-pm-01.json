@@ -1,0 +1,47 @@
+{
+ "tldr": "NVIDIA open-sourced Nemotron 3.5 Decision, an 8B-parameter model for AI agent routing and safety classification, with ~18ms median latency in fast mode. It's the first open-weight model purpose-built for the routing-and-guardrails layer of agent stacks.",
+ "context": "AI agents increasingly operate in multi-model architectures where a lightweight classifier decides which downstream model handles a query and whether the input is safe. Until now, this routing layer was either built in-house (expensive) or rented from API providers like OpenAI's moderation endpoint or Anthropic's constitutional filters (vendor lock-in).\n\nNemotron 3.5 Decision runs in two modes: a fast mode optimised for latency-critical routing (~18ms median) and an accurate mode for higher-stakes classification. The model was trained on NVIDIA's proprietary safety taxonomy and can classify inputs across categories including toxicity, PII exposure, jailbreak attempts and policy violations.\n\nThe release follows NVIDIA's broader strategy of open-sourcing infrastructure models (Nemotron 4 for coding, Nanolize for codebase compression) while keeping its compute moat intact. By commoditising the software layer, NVIDIA drives more workloads onto its hardware.\n\nFor comparison, existing open-weight safety classifiers like Meta's LlamaGuard are larger (7B+) and not optimised for routing. Commercial alternatives from Pangram and Goodfire focus on content detection rather than query routing. Nemotron 3.5 Decision is the first to combine both in a single model.\n\nThe permissive licence (Apache 2.0 equivalent) means teams can fine-tune it on their own safety taxonomies without revenue-sharing or usage restrictions.",
+ "numbers": [
+  {
+   "v": "8B",
+   "k": "Parameters"
+  },
+  {
+   "v": "~18ms",
+   "k": "Median latency (fast mode)"
+  },
+  {
+   "v": "2",
+   "k": "Operating modes (fast/accurate)"
+  },
+  {
+   "v": "Apache 2.0",
+   "k": "Licence type"
+  }
+ ],
+ "whyPM": "If you're building an AI product in a regulated industry \u2014 insurance, lending, healthcare \u2014 the safety and routing layer is a compliance surface, not just an engineering convenience. Every query that reaches the wrong model or bypasses a content filter is a potential regulatory incident.\n\nNemotron 3.5 Decision changes the economics of this layer. At 18ms latency and zero per-call API cost (you host it), the model eliminates the trade-off between safety coverage and user experience. You can classify every single query without adding perceptible latency.\n\nThe open-weight nature also matters for auditability. Regulators in India (RBI's RAAI guidelines) and the EU (AI Act) increasingly want to see how safety decisions are made. An open model you can inspect and fine-tune is easier to defend than a black-box API.",
+ "bull": "Nemotron 3.5 Decision becomes the default routing layer for agent stacks, similar to how NGINX became the default reverse proxy. NVIDIA's hardware moat ensures they benefit regardless of which downstream models win.",
+ "bear": "The model's safety taxonomy reflects NVIDIA's priorities, not yours. Fine-tuning on domain-specific taxonomies may require more data and compute than teams expect, and the 8B size means it's not truly edge-deployable on mobile.",
+ "unknowns": [
+  "How does accuracy compare to commercial alternatives like Pangram and Goodfire on domain-specific safety tasks?",
+  "What's the fine-tuning cost for regulated-industry taxonomies (e.g. insurance, healthcare)?",
+  "Will NVIDIA maintain the model or treat it as a one-time release?"
+ ],
+ "watch": [
+  "Adoption metrics on Hugging Face (downloads, fine-tuned variants)",
+  "Whether competing labs release their own open-weight routing models",
+  "Integration announcements from agent platforms (LangChain, CrewAI, AutoGen)"
+ ],
+ "deeper": [
+  {
+   "label": "NVIDIA Developer Blog",
+   "note": "Full model card, benchmarks and deployment guide",
+   "url": "https://developer.nvidia.com/blog/nemotron-3-5-decision/"
+  },
+  {
+   "label": "Hugging Face Model Page",
+   "note": "Weights, tokenizer and example code",
+   "url": "https://huggingface.co/nvidia/nemotron-3-5-decision"
+  }
+ ]
+}

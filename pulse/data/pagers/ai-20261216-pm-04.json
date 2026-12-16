@@ -1,0 +1,42 @@
+{
+ "tldr": "Apple activated Apple Intelligence in mainland China on December 15, using Alibaba's Qwen model for Siri, Writing Tools and Visual Intelligence. It's the first market where Apple Intelligence runs entirely on a domestic third-party model.",
+ "context": "Apple Intelligence launched globally in mid-2026 powered by Apple's own on-device models and OpenAI's GPT for cloud tasks. China was a notable holdout due to data localisation requirements, AI licensing rules and the government's preference for domestic model providers.\n\nThe Alibaba partnership was rumoured since mid-2026 but only confirmed with the December 15 launch. Qwen (\u901a\u4e49\u5343\u95ee) is Alibaba's flagship model family, with Qwen4-35B recently released as a competitive open-weight model. For the Apple integration, Alibaba provides a customised version that meets Apple's privacy and performance requirements.\n\nThe technical architecture differs from Apple's global setup: in China, all cloud AI processing routes through Alibaba Cloud's data centres in mainland China, with no data leaving the country. Siri queries, Writing Tools suggestions and Visual Intelligence results are all processed domestically.\n\nThis is strategically significant for Apple: China is its second-largest market by revenue (~$70B annually), and iPhone sales there have been declining amid competition from Huawei and local brands. Apple Intelligence was meant to be a differentiator, but the delay in China risked further market share loss.\n\nFor Alibaba, this is a validation of Qwen's commercial readiness and a massive distribution win \u2014 hundreds of millions of iPhone users in China will interact with Qwen through Siri.",
+ "numbers": [
+  {
+   "v": "~70B",
+   "k": "Apple's annual China revenue ($)"
+  },
+  {
+   "v": "Dec 15",
+   "k": "Launch date"
+  },
+  {
+   "v": "3",
+   "k": "Features (Siri, Writing Tools, Visual Intelligence)"
+  },
+  {
+   "v": "100%",
+   "k": "Domestic processing (no data export)"
+  }
+ ],
+ "whyPM": "Apple just created a template for entering AI-regulated markets: find a local model partner, run everything domestically, and ship with the same product surface. For product leaders in India, Southeast Asia and the Middle East \u2014 markets with emerging AI regulations \u2014 this is the playbook.\n\nThe implications for India are direct: when (not if) India mandates local AI processing for consumer products, the question becomes which domestic model provider gets the Apple/Google distribution deal. That's a $100B+ market opportunity for whoever builds the model that meets both regulatory and product requirements.\n\nFor fintech specifically, this validates the approach of using different model backends in different markets while maintaining a unified product experience \u2014 exactly what insurance, lending and payments products will need as AI regulation fragments globally.",
+ "bull": "The Alibaba-Apple deal triggers a wave of similar partnerships across Asia and the Middle East, creating a 'local model partner' market worth tens of billions. Apple Intelligence becomes a distribution channel for regional AI champions.",
+ "bear": "The Qwen-powered features underperform Apple's global models, creating a two-tier user experience that damages the Apple Intelligence brand. Chinese regulators demand deeper integration, complicating Apple's privacy commitments.",
+ "unknowns": [
+  "How does Qwen's performance in Apple Intelligence compare to OpenAI's in other markets?",
+  "Will other markets (India, UAE, EU) demand similar local model arrangements?",
+  "Does this create a precedent for Apple to swap model backends by market?"
+ ],
+ "watch": [
+  "User reviews and benchmarks comparing China vs. global Apple Intelligence quality",
+  "India's AI regulation timeline and local model readiness",
+  "Whether Google follows with similar local model partnerships for Android AI"
+ ],
+ "deeper": [
+  {
+   "label": "South China Morning Post coverage",
+   "note": "Launch details and Alibaba confirmation",
+   "url": "https://www.scmp.com/tech/big-tech/article/3295012/apple-intelligence-china-alibaba-qwen"
+  }
+ ]
+}

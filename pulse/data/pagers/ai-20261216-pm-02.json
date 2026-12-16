@@ -1,0 +1,46 @@
+{
+ "tldr": "Anthropic published an 8-month internal study showing ~43,000 concurrent Claude agents running against ~5,300 staff \u2014 an 8:1 ratio. The agents handle 99%+ of public messages, with humans concentrated on escalations and policy.",
+ "context": "Anthropic has been dogfooding Claude agents internally since early 2026, using them for customer support, code review, documentation, internal tooling and research assistance. The study, published by Anthropic's internal research institute, tracked agent deployment, utilisation and failure modes over eight months.\n\nThe 43,000 figure represents concurrent agents, not unique instances \u2014 the total number of agent sessions over the study period was significantly higher. The agents operate under Anthropic's constitutional AI framework, with human oversight triggered by confidence thresholds and policy-sensitive topics.\n\nThe 99%+ figure for public-facing messages is striking but needs context: Anthropic's public-facing communication is heavily automated by design (API responses, documentation, support). The study found that human intervention was concentrated in three areas: novel policy questions, high-stakes escalations, and cases where agents flagged their own uncertainty.\n\nThis is the first time a frontier lab has published quantitative data on its own agent-to-human ratio. Previous disclosures from companies like Klarna (700 agents replacing human support) and Cognition (Devin handling code tasks) were product-specific, not company-wide.\n\nThe governance implications are significant: at an 8:1 ratio, traditional management structures break down. Anthropic reports using 'agent supervisors' \u2014 meta-agents that monitor other agents \u2014 creating a hierarchical agent structure that mirrors (and in some cases replaces) human management layers.",
+ "numbers": [
+  {
+   "v": "~43,000",
+   "k": "Concurrent agents"
+  },
+  {
+   "v": "~5,300",
+   "k": "Human staff"
+  },
+  {
+   "v": "8:1",
+   "k": "Agent-to-human ratio"
+  },
+  {
+   "v": "99%+",
+   "k": "Public messages handled by agents"
+  },
+  {
+   "v": "8 months",
+   "k": "Study duration"
+  }
+ ],
+ "whyPM": "The 8:1 ratio is the number that matters for product planning. If Anthropic \u2014 a company whose core competency is AI \u2014 has found that ratio sustainable, it sets an upper bound on what's achievable with current models. For most product organisations, the realistic near-term target is probably 2:1 to 4:1.\n\nThe study also reveals the governance model that makes high ratios work: hierarchical agent supervision, confidence-based escalation, and human oversight concentrated at the policy layer rather than the execution layer. This is a blueprint for any PM building an agent-heavy product.\n\nFor regulated industries, the key question is whether this ratio is auditable. Anthropic's internal setup benefits from full visibility into the model \u2014 most product teams using Claude via API don't have that luxury.",
+ "bull": "The 8:1 ratio becomes a benchmark that enterprises target, driving massive agent adoption. Anthropic's transparency gives it credibility as the 'enterprise-safe' agent platform.",
+ "bear": "The study is self-reported with no external audit. The 8:1 ratio may reflect Anthropic's unique position (building the model it deploys) rather than a generalizable result. Quality metrics at that scale are hard to validate.",
+ "unknowns": [
+  "What's the error rate and severity distribution at the 8:1 ratio?",
+  "How does the agent-to-human ratio vary by task type (support vs. code vs. research)?",
+  "What's the compute cost per agent-hour compared to human-hour?"
+ ],
+ "watch": [
+  "Whether other labs publish comparable internal deployment data",
+  "Enterprise adoption of hierarchical agent supervision patterns",
+  "Regulatory responses to the 'agents outnumber humans' framing"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic Institute Study",
+   "note": "Full methodology, deployment architecture and findings",
+   "url": "https://www.anthropic.com/research/agents-at-scale"
+  }
+ ]
+}

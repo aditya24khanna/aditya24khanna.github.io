@@ -1,0 +1,42 @@
+{
+ "tldr": "Figure Technologies completed a $261M HELOC securitisation that is the first AAA-rated bond to settle natively on-chain, with investors receiving tokenised securities directly in their digital wallets. No traditional clearing infrastructure involved.",
+ "context": "Tokenised securities have been a 'next year' promise for nearly a decade. The main blocker hasn't been technology \u2014 it's been institutional trust. Fund managers, insurers and pension funds need investment-grade ratings before they can touch new asset classes, regardless of the underlying settlement mechanism.\n\nFigure Technologies, founded by former SoFi CEO Mike Cagney, has been building the Provenance blockchain specifically for financial-asset tokenisation since 2018. The company has originated over $10B in home equity loans and previously completed tokenised securitisations, but those still used traditional clearing and settlement rails alongside the blockchain.\n\nThis $261M deal is different: the bonds settle entirely on-chain. Investors receive tokenised securities in their digital wallets at closing \u2014 no DTCC, no custodian bank, no T+2 settlement delay. The AAA rating was provided by DBRS Morningstar, applying the same credit analysis framework used for traditional HELOC securitisations.\n\nThe deal structure uses a standard senior/subordinate tranching model familiar to any structured-finance team, but the settlement and custody layer is entirely blockchain-native. This means the same analysis tools, risk models and reporting frameworks that work for traditional ABS can be applied to on-chain bonds.\n\nFor the broader market, this is a proof point that institutional investors can hold blockchain-settled securities without changing their risk frameworks \u2014 the AAA rating does the heavy lifting of institutional legitimacy.",
+ "numbers": [
+  {
+   "v": "$261M",
+   "k": "Deal size"
+  },
+  {
+   "v": "AAA",
+   "k": "Rating (DBRS Morningstar)"
+  },
+  {
+   "v": "HELOC",
+   "k": "Underlying asset"
+  },
+  {
+   "v": "0",
+   "k": "Traditional clearing intermediaries"
+  }
+ ],
+ "whyPM": "If you originate consumer credit \u2014 personal loans, auto loans, insurance-linked products \u2014 this deal opens a new distribution channel. On-chain securitisation doesn't just speed up settlement; it potentially lowers your cost of capital by removing intermediary fees and enabling fractional ownership of tranches.\n\nFor insurance product leaders specifically: insurance-linked securities (ILS) and catastrophe bonds could use the same structure. If a HELOC pool can get AAA-rated on-chain, a well-structured cat bond or mortality-linked security can too.\n\nThe compliance angle matters: because the on-chain structure uses the same tranching and rating frameworks as traditional securitisation, existing regulatory reporting can be adapted rather than rebuilt from scratch.",
+ "bull": "On-chain securitisation becomes the default for consumer credit within 3-5 years, cutting intermediary costs 40-60% and enabling real-time secondary market trading of ABS tranches.",
+ "bear": "The AAA rating reflects the HELOC pool's credit quality, not the settlement mechanism's resilience. A smart contract bug or blockchain fork during settlement could undermine institutional trust and set the market back years.",
+ "unknowns": [
+  "What's the actual cost saving vs. traditional securitisation for this deal?",
+  "How does secondary market liquidity for on-chain ABS compare to traditional ABS?",
+  "Will other rating agencies (S&P, Moody's) follow DBRS in rating on-chain bonds?"
+ ],
+ "watch": [
+  "Whether Figure follows with auto loan or credit card securitisations on the same rails",
+  "Other rating agencies' responses to on-chain structured products",
+  "Regulatory guidance on custody and reporting for blockchain-settled securities"
+ ],
+ "deeper": [
+  {
+   "label": "The Fintech Times",
+   "note": "Deal details and market context",
+   "url": "https://thefintechtimes.com/crypto-digital-assets/figure-issues-first-aaa-rated-bonds-settled-natively-chain"
+  }
+ ]
+}
