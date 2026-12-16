@@ -1,0 +1,47 @@
+{
+ "tldr": "Oracle's Q2 FY27 results reveal a cloud infrastructure business growing at 146% year-over-year, with $42 billion in new deals and a novel revenue stream: reselling GPU capacity that Microsoft abandoned at a 12% premium.",
+ "context": "Oracle has spent the last two years repositioning itself as a serious cloud infrastructure player, initially through its partnership with NVIDIA and later through aggressive data centre buildouts. The company was an unlikely beneficiary of the GPU scarcity era, offering bare-metal GPU instances that appealed to AI startups priced out of AWS and Azure.\n\nThe Q2 FY27 earnings report confirms this bet is paying off. Cloud infrastructure revenue hit new highs, driven by both organic growth and an unusual source: GPU capacity that Microsoft had reserved but chose not to deploy. Oracle disclosed it has been reselling this surplus capacity at a 12% premium over its standard rates.\n\nThe $42 billion in new cloud deals represents Oracle's largest quarterly booking ever. Major customers include several AI labs and a growing roster of enterprise clients migrating from on-premises setups. Oracle's cloud margins remain below AWS but are improving as utilisation rates climb.\n\nThe GPU resale strategy is particularly notable. As hyperscalers over-ordered during the 2024-2025 GPU rush, some are now returning or subletting capacity they don't need. Oracle has positioned itself as a secondary market for this hardware, effectively arbitraging the gap between contract prices and spot demand.\n\nAnalysts note that Oracle's cloud growth rate, while impressive, is partly a function of its small base compared to AWS, Azure and GCP. The company's total cloud revenue remains a fraction of the Big Three. However, its willingness to serve as a flexible, competitively priced alternative is carving out a defensible niche.",
+ "numbers": [
+  {
+   "v": "146%",
+   "k": "Cloud infra revenue YoY growth"
+  },
+  {
+   "v": "~$42B",
+   "k": "New cloud deals signed in Q2"
+  },
+  {
+   "v": "12%",
+   "k": "Premium on resold GPU capacity"
+  },
+  {
+   "v": "$14.1B",
+   "k": "Total quarterly revenue"
+  }
+ ],
+ "whyPM": "Oracle's earnings reveal something that matters more than the headline number: the GPU compute market is developing a secondary layer. When one hyperscaler's surplus becomes another provider's revenue stream, the pricing dynamics for AI inference and training shift.\n\nFor product leaders running AI workloads, this means your cloud negotiation leverage is increasing. Oracle, Lambda, CoreWeave and others are competing not just on price but on availability and flexibility. If you're locked into a single cloud provider for GPU compute, this is evidence that multi-cloud strategies are becoming not just possible but economically rational.\n\nThe $42B in bookings also signals that enterprise AI adoption is real at scale — these are committed contracts, not pilots. If you're building AI products for enterprise buyers, the infrastructure budget is there. The question is whether your product can demonstrate ROI that justifies a share of that spend.",
+ "bull": "Oracle becomes the de facto secondary market for GPU compute, its cloud margins converge with the Big Three, and it captures 10-15% of the AI infrastructure market within two years.",
+ "bear": "GPU oversupply accelerates as demand normalises, Oracle's premium evaporates, and its cloud growth rate decelerates sharply as the arbitrage window closes.",
+ "unknowns": [
+  "How much of the $42B in bookings is committed spend versus options?",
+  "Will Microsoft and other hyperscalers reclaim subletting capacity as their own demand grows?",
+  "What is Oracle's GPU utilisation rate compared to AWS and Azure?"
+ ],
+ "watch": [
+  "Oracle's cloud infrastructure margins over the next two quarters",
+  "Whether other hyperscalers formalise GPU resale or secondary markets",
+  "GPU spot pricing trends on Lambda, CoreWeave and Oracle"
+ ],
+ "deeper": [
+  {
+   "label": "Oracle Q2 FY27 Earnings",
+   "note": "Full earnings release and investor presentation",
+   "url": "https://www.oracle.com/investor/"
+  },
+  {
+   "label": "CNBC Coverage",
+   "note": "Analysis of Oracle's cloud infrastructure surge",
+   "url": "https://www.cnbc.com/"
+  }
+ ]
+}

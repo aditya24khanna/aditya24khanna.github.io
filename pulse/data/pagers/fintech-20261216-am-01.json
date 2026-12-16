@@ -1,0 +1,47 @@
+{
+ "tldr": "The EU Parliament's plenary session is voting PSD3 and the Payment Services Regulation (PSR) into law, shifting fraud liability to banks, mandating impersonation-fraud refunds and requiring an open-banking consent dashboard — the biggest European payments overhaul since PSD2.",
+ "context": "PSD3 (Payment Services Directive 3) and PSR (Payment Services Regulation) represent the European Union's comprehensive overhaul of its payments regulatory framework. PSD2, enacted in 2018, created the foundations for open banking in Europe. PSD3/PSR builds on that foundation with significant expansions.\n\nThe ECON (Economic and Monetary Affairs) committee of the European Parliament approved both texts by overwhelming margins — 45-2 for PSD3 and 43-2 for PSR — clearing the path for the plenary vote during the December 14-17 session in Strasbourg.\n\nKey provisions of PSR (which, as a Regulation, applies directly across all EU member states without national transposition):\n\n1. Fraud liability framework: Banks and payment service providers will bear liability for certain types of authorised push-payment (APP) fraud. This is a significant shift from current rules where the customer typically bears the loss.\n\n2. Impersonation-fraud refund rules: Specific provisions require refunds for victims of impersonation scams, where fraudsters pretend to be the victim's bank or a government agency.\n\n3. Open banking consent dashboard: All account-servicing PSPs must provide customers with a centralised dashboard showing which third-party providers have access to their data, with the ability to revoke access.\n\n4. PSR applies 21 months after publication in the Official Journal, meaning most provisions will take effect in late 2028 or early 2029.\n\nFor the payments industry, PSR is transformative because it's a Regulation, not a Directive — it doesn't require national transposition, which means consistent rules across all 27 EU member states from day one.",
+ "numbers": [
+  {
+   "v": "45-2, 43-2",
+   "k": "ECON committee approval votes"
+  },
+  {
+   "v": "21 months",
+   "k": "PSR application period after OJ publication"
+  },
+  {
+   "v": "27",
+   "k": "EU member states covered uniformly"
+  },
+  {
+   "v": "Late 2028",
+   "k": "Earliest likely application date"
+  }
+ ],
+ "whyPM": "PSR changes the economics of payments fraud prevention in Europe. When banks bear the liability for APP fraud and impersonation scams, every fraud loss becomes a P&L hit, not a customer complaint. This will drive massive investment in real-time fraud detection, identity verification and customer communication — all areas where product teams will need to build or buy solutions.\n\nThe consent dashboard mandate is equally important for product leaders in open banking. Today, most consumers have no idea which third-party providers access their bank data. A mandatory dashboard creates transparency but also friction — consumers may revoke access to services they don't recognise. If your business depends on open-banking data access, you need a consent-management strategy that keeps users engaged and informed.\n\nThe 21-month implementation window sounds long but isn't. For compliance, product and engineering teams, the clock starts at OJ publication. If you're a PSP, bank or TPP operating in Europe, start mapping PSR obligations to product changes now.",
+ "bull": "PSR drives a wave of innovation in fraud prevention and open banking, Europe becomes the gold standard for payments regulation, and compliant fintechs gain competitive advantages over slower incumbents.",
+ "bear": "The fraud-liability shift creates moral hazard (customers become less careful), compliance costs squeeze smaller PSPs out of the market, and the consent dashboard causes a wave of consent revocations that damages the open-banking ecosystem.",
+ "unknowns": [
+  "Will the plenary vote produce any amendments to the ECON-approved text?",
+  "How will the fraud-liability framework interact with existing national fraud-reimbursement schemes (like the UK's)?",
+  "What is the expected compliance cost for a mid-size PSP?"
+ ],
+ "watch": [
+  "Plenary vote outcome and any amendments",
+  "Official Journal publication date (starts the 21-month clock)",
+  "EBA guidance on PSR implementation details"
+ ],
+ "deeper": [
+  {
+   "label": "EU Parliament PSD3/PSR",
+   "note": "Legislative texts and committee reports",
+   "url": "https://www.europarl.europa.eu/"
+  },
+  {
+   "label": "FintechWeekly analysis",
+   "note": "Coverage of ECON approval and plenary schedule",
+   "url": "https://fintechweekly.com/"
+  }
+ ]
+}

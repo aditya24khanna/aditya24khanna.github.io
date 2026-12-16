@@ -1,0 +1,38 @@
+{
+ "tldr": "Speechmatics has launched Melia, a multilingual speech-to-text model covering 55+ languages with native code-switching support at $0.12 per audio hour — a potential game-changer for products serving multilingual markets.",
+ "context": "Speechmatics, a UK-based speech recognition company, has launched Melia — a new multilingual STT model that supports over 55 languages with native code-switching. Code-switching is the practice of alternating between languages within a single conversation or even a single sentence, common in markets like India (Hindi-English), North Africa (Arabic-French) and Southeast Asia.\n\nMost existing STT systems require the user to specify the language upfront, or they switch between language models at utterance boundaries. Melia handles mixed-language speech within a single utterance, without requiring manual language tagging. This is a significant technical achievement that addresses a real-world pain point.\n\nThe pricing at $0.12 per audio hour undercuts most competitors. For comparison, major cloud STT services typically charge $0.016-$0.024 per 15 seconds ($3.84-$5.76 per hour) for standard models, though prices vary widely depending on features, accuracy requirements and volume discounts.\n\nSpeechmatics has historically focused on enterprise customers — call centres, media companies and legal transcription services. Melia appears targeted at the same segments but with a particular emphasis on markets where code-switching is prevalent.\n\nThe launch comes as competition in the STT space intensifies. Cohere recently launched Transcribe 2 for open-source ASR, Google shipped Gemini 3.5 Transcribe for 93 languages, and Whisper derivatives continue to improve on the open-source side.",
+ "numbers": [
+  {
+   "v": "55+",
+   "k": "Languages supported"
+  },
+  {
+   "v": "$0.12/hr",
+   "k": "Pricing per audio hour"
+  },
+  {
+   "v": "Native",
+   "k": "Code-switching support (no manual tagging)"
+  }
+ ],
+ "whyPM": "If your product serves multilingual markets — and if you're in India, the Middle East or Southeast Asia, it almost certainly does — Melia solves a problem your users have been working around. Hindi-English code-switching is the default in Indian professional communication. Arabic-French is standard in North Africa. Tagalog-English is the norm in the Philippines.\n\nCurrent STT solutions force users into a single language mode or produce garbled transcripts at language boundaries. This creates real product friction: support calls are mis-transcribed, voice search fails, and analytics on call recordings miss context. Melia's approach of handling code-switching natively, combined with aggressive pricing, makes it worth evaluating for any voice-enabled product.\n\nThe $0.12/hr price point also changes the economics of STT at scale. If you're processing millions of hours of audio (call centres, content moderation, compliance recording), this pricing could cut your STT costs by 90% or more compared to major cloud providers.",
+ "bull": "Melia's code-switching accuracy proves best-in-class in production, and Speechmatics captures significant share in India, MENA and SEA markets where existing solutions struggle with multilingual input.",
+ "bear": "Google and AWS quickly match code-switching capabilities in their own STT services, making Speechmatics' pricing advantage the only differentiator — and that's a race to the bottom.",
+ "unknowns": [
+  "What is Melia's word error rate on code-switched speech compared to Whisper and Google STT?",
+  "Does the $0.12/hr pricing scale to enterprise volumes or is it an introductory rate?",
+  "How does Melia handle three-way code-switching (e.g., Hindi-English-Marathi)?"
+ ],
+ "watch": [
+  "Independent benchmarks comparing Melia's accuracy on code-switched datasets",
+  "Google's and AWS's response in pricing and multilingual capabilities",
+  "Adoption by Indian and Southeast Asian enterprises in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "Speechmatics Melia",
+   "note": "Official product page and documentation",
+   "url": "https://www.speechmatics.com/"
+  }
+ ]
+}

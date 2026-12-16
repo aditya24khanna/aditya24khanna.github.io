@@ -1,0 +1,42 @@
+{
+ "tldr": "The OCC has opened applications for stablecoin issuer charters under the GENIUS Act, with existing issuers facing a January 18, 2027, deadline to file — the first concrete regulatory step in bringing stablecoins under federal banking oversight.",
+ "context": "The Office of the Comptroller of the Currency (OCC) has taken the first operational step under the GENIUS Act framework by opening applications for stablecoin issuer charters. This follows the FDIC's finalisation of its own GENIUS Act rules earlier in December.\n\nThe GENIUS Act, passed in 2026, established a federal framework for stablecoin regulation in the United States. It gives the OCC authority to charter and supervise stablecoin issuers as a new category of national bank, with specific requirements for reserves, capital, consumer protection and anti-money-laundering compliance.\n\nThe January 18, 2027, deadline is significant: existing stablecoin issuers — including Circle (USDC), Paxos (USDP, PYUSD) and others — must file applications by that date or face potential enforcement action. This effectively forces every major stablecoin issuer into a formal regulatory relationship with federal banking regulators.\n\nThe OCC charter comes with both benefits and obligations. Benefits include federal pre-emption of state money-transmitter laws (simplifying multi-state operations), access to the Federal Reserve's payment system and a credibility boost from federal supervision. Obligations include bank-level capital requirements, regular examinations, BSA/AML compliance and potentially higher operating costs.\n\nThis development follows a series of regulatory moves in December 2026: the FDIC finalised its GENIUS Act stablecoin rules, Kraken's Payward received an OCC national trust charter, and multiple regulators have been building the operational infrastructure for stablecoin supervision.",
+ "numbers": [
+  {
+   "v": "Jan 18, 2027",
+   "k": "Filing deadline for existing issuers"
+  },
+  {
+   "v": "nr-occ-2026-115",
+   "k": "OCC news release number"
+  },
+  {
+   "v": "Federal",
+   "k": "Charter type (pre-empts state MTLs)"
+  },
+  {
+   "v": "GENIUS Act",
+   "k": "Legislative framework"
+  }
+ ],
+ "whyPM": "This is the moment stablecoins become regulated banking infrastructure. The OCC charter means that stablecoin issuers will operate under the same supervisory framework as national banks — with all the compliance obligations and credibility benefits that entails.\n\nFor fintech product leaders, the implications are concrete. If your product uses stablecoins for payments, settlements or treasury management, your issuer partners are about to become federally regulated entities. This changes risk profiles, due diligence requirements and partnership dynamics.\n\nThe January 18 deadline creates urgency. If a stablecoin issuer you depend on doesn't file — or files and is rejected — you need a contingency plan. If they do file and are chartered, you can build with higher confidence in the regulatory durability of the stablecoin rail.\n\nFor product leaders considering stablecoin integration, the OCC charter reduces regulatory risk significantly. A federally chartered stablecoin issuer is a more defensible partner in a compliance review than an unregulated one.",
+ "bull": "Federal chartering accelerates enterprise adoption of stablecoin payments, and within 18 months stablecoins become a standard settlement rail alongside ACH and wires, with 10x growth in B2B transaction volume.",
+ "bear": "The compliance burden of federal chartering drives up costs for stablecoin issuers, some smaller issuers exit the market, and the regulatory overhead slows innovation compared to less-regulated jurisdictions.",
+ "unknowns": [
+  "Will all major issuers (Circle, Paxos) meet the January 18 deadline?",
+  "What capital requirements will the OCC impose on chartered stablecoin issuers?",
+  "How will state regulators respond to federal pre-emption of their oversight?"
+ ],
+ "watch": [
+  "Applications filed by January 18 — who files and who doesn't",
+  "OCC guidance on specific capital and reserve requirements for stablecoin charters",
+  "Enterprise and institutional adoption of OCC-chartered stablecoin rails"
+ ],
+ "deeper": [
+  {
+   "label": "OCC News Release",
+   "note": "Official announcement of stablecoin issuer applications",
+   "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+  }
+ ]
+}

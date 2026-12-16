@@ -1,0 +1,47 @@
+{
+ "tldr": "Doppel has raised $150 million at a $1.25 billion valuation to defend both humans and AI agents against social engineering attacks — phishing, impersonation and fraud — marking agent security as a unicorn-stage category.",
+ "context": "Doppel was founded to combat digital impersonation and social engineering using AI-driven detection. The company's platform identifies phishing sites, deepfake impersonations and business email compromise attempts by analysing patterns across email, messaging and web surfaces.\n\nWith this Series D, Doppel has expanded its scope to include AI agents as both defenders and targets. As enterprises deploy agents that read email, browse the web, approve transactions and interact with external systems, those agents become vulnerable to the same social engineering tactics used against humans — and potentially more so, since agents may lack the contextual judgment to detect sophisticated manipulation.\n\nThe round was led by 9Yards Capital, with participation from existing investors. At $1.25 billion, Doppel joins a growing cohort of agent-security unicorns alongside Zenity (acquired by F5 for ~$700M in December), Formal ($35M for agent access control) and Conduct ($100M Series B for AI safety).\n\nThe timing aligns with mounting evidence that agent security is a real and growing problem. An EY survey earlier this month found that 99% of AI agent deployments had experienced at least one security incident. The FBI has warned of live AI-agent cyberattacks, and Microsoft disclosed a state-sponsored attack that exploited its agent framework.\n\nDoppel's approach — using AI to defend AI — is conceptually clean but raises recursive questions about arms races. If agents can be fooled by sophisticated phishing, can another AI reliably catch it? The company's $1.25B valuation suggests investors think so.",
+ "numbers": [
+  {
+   "v": "$150M",
+   "k": "Series D raise"
+  },
+  {
+   "v": "$1.25B",
+   "k": "Post-money valuation"
+  },
+  {
+   "v": "99%",
+   "k": "AI agent deployments with incidents (EY)"
+  },
+  {
+   "v": "Series D",
+   "k": "Round stage"
+  }
+ ],
+ "whyPM": "If you're deploying AI agents in production — particularly agents that handle external communications, financial transactions or customer data — Doppel's round is a signal that you need a security strategy specifically for agents, not just for humans.\n\nThe attack surface for agents is different from traditional software. An agent that reads email can be phished. An agent that browses the web can be directed to malicious sites. An agent that processes payments can be manipulated into authorising fraudulent transactions. Traditional security tooling — firewalls, WAFs, endpoint protection — doesn't cover these vectors.\n\nFor product leaders in regulated industries (fintech, insurance, healthcare), this is doubly important. Regulators are starting to ask about agent-specific controls — the RBI's RAAI guidance, the FCA's licensing hints, New York's probe into agentic AI risks. Having a defensible agent-security architecture isn't optional.",
+ "bull": "Doppel becomes the category leader in agent security, achieving $200M+ ARR within 18 months as enterprise agent deployments scale and procurement teams mandate agent-specific security tooling.",
+ "bear": "The major cloud providers bundle agent-security features into their platforms (Azure Defender, AWS GuardDuty), commoditising Doppel's core value proposition before it achieves scale.",
+ "unknowns": [
+  "What is Doppel's current ARR and growth rate?",
+  "How does Doppel's detection accuracy compare to in-house solutions from major cloud providers?",
+  "Will enterprise buyers consolidate agent security into their existing SIEM/SOAR stacks?"
+ ],
+ "watch": [
+  "Whether AWS, Azure or GCP announce native agent-security features",
+  "Regulatory guidance specifically requiring agent-level security controls",
+  "Doppel's customer count and use-case expansion over the next two quarters"
+ ],
+ "deeper": [
+  {
+   "label": "Doppel funding",
+   "note": "Round details from crosswalk.to",
+   "url": "https://crosswalk.to/"
+  },
+  {
+   "label": "EY AI agent incident survey",
+   "note": "99% of agent deployments had incidents",
+   "url": "https://www.ey.com/"
+  }
+ ]
+}

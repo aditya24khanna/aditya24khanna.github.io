@@ -1,0 +1,42 @@
+{
+ "tldr": "Matsuya Ginza, a prominent Tokyo department store, has begun accepting USDC and JPYC stablecoin payments via wallet barcodes in a pilot with JCB, Digital Garage and Canal Payment Service, running through February 2027.",
+ "context": "Matsuya Ginza, one of Tokyo's historic department stores, has launched a stablecoin payment pilot in partnership with Digital Garage (a Japanese fintech infrastructure company), JCB (Japan's domestic card network) and Canal Payment Service.\n\nShoppers can pay using USDC (the US dollar stablecoin issued by Circle) or JPYC (a yen-denominated stablecoin) by scanning a wallet barcode at the point of sale. The pilot began December 14 and runs through February 28, 2027.\n\nThe pilot is notable for several reasons. First, Matsuya Ginza is not a crypto-native merchant — it's a mainstream luxury retail location, making this a test of stablecoin adoption with traditional shoppers. Second, JCB's involvement means the payment is processed through existing card-network infrastructure, suggesting a hybrid model where stablecoin settlement can coexist with traditional payment rails.\n\nJapan has been among the more progressive developed nations in creating regulatory frameworks for stablecoins and digital payments. The country's Payment Services Act was amended to accommodate stablecoin issuance, and several banks have been exploring yen-denominated stablecoins.\n\nThe pilot follows Japan's broader 41-bank tokenised deposit project (starting January 2027) and multiple stablecoin initiatives across Asia. It sits alongside the Matsuya Ginza location's history as an early adopter of payment innovations in Japan.\n\nDigital Garage, which operates the DG Financial Technology business, has been building payment infrastructure for Japanese merchants for over a decade. Its involvement lends operational credibility to the pilot.",
+ "numbers": [
+  {
+   "v": "Dec 14 – Feb 28",
+   "k": "Pilot duration"
+  },
+  {
+   "v": "USDC, JPYC",
+   "k": "Stablecoins accepted"
+  },
+  {
+   "v": "JCB",
+   "k": "Card network partner"
+  },
+  {
+   "v": "Wallet barcode",
+   "k": "Payment method at POS"
+  }
+ ],
+ "whyPM": "This pilot tests whether stablecoins can work at the point of sale in a mainstream retail environment — not at a crypto conference, not at a tech-forward chain, but at a department store where shoppers expect a frictionless payment experience.\n\nFor payments product leaders, the key question is merchant economics. If Matsuya sees lower transaction costs (stablecoin settlement can be cheaper than card interchange), faster settlement times and no chargebacks, the pilot could prove the business case for stablecoin POS payments.\n\nJCB's role as a bridge between stablecoin wallets and existing POS infrastructure is particularly interesting. If card networks can process stablecoin payments alongside traditional card payments, the merchant doesn't need new hardware — just a software update. This dramatically lowers the adoption barrier.\n\nFor product leaders building payment experiences in Asia, watch the pilot results carefully. Japan is often a leading indicator for payment innovation adoption across the region.",
+ "bull": "The pilot shows lower costs and faster settlement than card payments, Matsuya extends the programme permanently, and other Japanese retailers follow — triggering a stablecoin POS wave across Asia.",
+ "bear": "Consumer adoption is negligible (too few shoppers have stablecoin wallets), the settlement economics don't beat existing card interchange, and the pilot quietly ends in February without expansion.",
+ "unknowns": [
+  "What percentage of Matsuya shoppers have USDC or JPYC wallets?",
+  "What is the per-transaction cost comparison between stablecoin and card payments for Matsuya?",
+  "Will the pilot data be published or kept confidential?"
+ ],
+ "watch": [
+  "Transaction volume and basket-size data from the pilot",
+  "JCB's plans for broader stablecoin payment support across its network",
+  "Japan's 41-bank tokenised deposit pilot launching in January 2027"
+ ],
+ "deeper": [
+  {
+   "label": "Digital Garage announcement",
+   "note": "Official press release on the Matsuya Ginza pilot",
+   "url": "https://www.garage.co.jp/en/"
+  }
+ ]
+}

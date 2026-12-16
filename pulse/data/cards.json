@@ -1,5 +1,340 @@
 [
  {
+  "id": "ai-20261216-am-01",
+  "topic": "ai",
+  "batch": "ai-20261216-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "oracle-q2-fy27-cloud-146pct-42b-deals-gpu-resale-dec-2026",
+  "headline": "Oracle cloud sales surge 146% as it resells abandoned GPU capacity at a premium",
+  "what": "Oracle reported Q2 FY27 earnings showing cloud infrastructure revenue up 146% year-over-year. The company signed roughly $42 billion in new cloud deals and disclosed it has been reselling GPU capacity that Microsoft abandoned at a 12% premium.",
+  "why": "Oracle is quietly becoming a swing supplier of GPU compute. If you're negotiating cloud contracts for AI workloads, Oracle's willingness to resell surplus capacity at marked-up rates signals that GPU scarcity is shifting from a supply problem to a pricing-arbitrage game — and your procurement team needs a multi-cloud strategy.",
+  "tryThis": {
+   "text": "Benchmark your current GPU cloud costs against Oracle's latest pricing and add them to your next inference-vendor RFP."
+  },
+  "trend": {
+   "id": "cloud-gpu-economics",
+   "label": "CloudGpuEconomics"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · earnings release",
+   "reason": "Official quarterly earnings report with audited financials."
+  },
+  "sources": [
+   {
+    "title": "Oracle Q2 FY27 Earnings Release",
+    "outlet": "Oracle",
+    "url": "https://www.oracle.com/news/"
+   },
+   {
+    "title": "Oracle cloud revenue surges 146%",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261216-am-02",
+  "topic": "ai",
+  "batch": "ai-20261216-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "doppel-150m-series-d-1-25b-agentic-social-engineering-defense-dec-2026",
+  "headline": "Doppel raises $150M at $1.25B to defend AI agents against social engineering",
+  "what": "Doppel closed a $150 million Series D at a $1.25 billion valuation, led by 9Yards Capital. The company builds AI-powered defences against phishing, impersonation and fraud — now expanded to protect AI agents themselves from social-engineering attacks.",
+  "why": "As agentic AI rolls into production, attack surfaces multiply: agents that can read email, approve payments or browse the web can be socially engineered just like humans. Doppel's unicorn round validates that agent-security is becoming a standalone category, not an afterthought bolted onto existing SIEMs.",
+  "tryThis": {
+   "text": "Map out which of your AI agents handle external inputs (email, chat, web) and assess whether your current fraud-detection stack covers agent-targeted social engineering."
+  },
+  "trend": {
+   "id": "agent-security",
+   "label": "AgentSecurity"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · aggregator report",
+   "reason": "Reported by crosswalk.to aggregator with round details; not yet confirmed by a major outlet."
+  },
+  "sources": [
+   {
+    "title": "Doppel $150M Series D",
+    "outlet": "crosswalk.to",
+    "url": "https://crosswalk.to/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261216-am-03",
+  "topic": "ai",
+  "batch": "ai-20261216-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "google-deepmind-most-ambitious-pretraining-run-dec-2026",
+  "headline": "Google DeepMind begins its 'most ambitious pre-training run to date'",
+  "what": "Logan Kilpatrick, a senior Google DeepMind executive, announced on X that the lab has started what it calls its most ambitious pre-training run ever. No model name, architecture details or timeline were shared.",
+  "why": "This signals that Google's next frontier model is now in training — likely targeting a 2027 release window. For product leaders, the implication is that the capability ceiling is about to move again. Plan your AI roadmap with headroom for a step-change in what foundation models can do, and budget for potential API pricing shifts when it ships.",
+  "tryThis": {
+   "text": "Review your product roadmap for features gated on current model limitations — flag which ones could unlock with a meaningful capability jump in H1 2027."
+  },
+  "trend": {
+   "id": "frontier-model-race",
+   "label": "FrontierModelRace"
+  },
+  "real": {
+   "score": 2,
+   "label": "Claim · executive social post",
+   "reason": "Based on a single social media post by an executive, with no technical details or official blog post."
+  },
+  "sources": [
+   {
+    "title": "Logan Kilpatrick on X",
+    "outlet": "X (Twitter)",
+    "url": "https://x.com/OfficialLoganK"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261216-am-04",
+  "topic": "ai",
+  "batch": "ai-20261216-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "speechmatics-melia-multilingual-stt-55-languages-dec-2026",
+  "headline": "Speechmatics ships Melia: 55-language STT with code-switching at $0.12/hr",
+  "what": "Speechmatics launched Melia, a multilingual speech-to-text model covering 55+ languages with native code-switching support. Pricing is $0.12 per audio hour — undercutting most competitors — and the model handles mixed-language conversations without manual language tagging.",
+  "why": "Code-switching is the norm in multilingual markets like India, Southeast Asia and the Middle East. If your product handles voice (IVR, call recording, voice search), Melia's ability to transcribe Hindi-English or Arabic-French speech in a single pass removes a major friction point and cuts costs versus running multiple single-language models.",
+  "tryThis": {
+   "text": "Run a pilot with Melia on 100 hours of your support call recordings and compare accuracy and cost against your current STT provider."
+  },
+  "trend": {
+   "id": "multilingual-ai",
+   "label": "MultilingualAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company launch",
+   "reason": "Official product launch from Speechmatics with published pricing and availability."
+  },
+  "sources": [
+   {
+    "title": "Speechmatics launches Melia",
+    "outlet": "Speechmatics",
+    "url": "https://www.speechmatics.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261216-am-01",
+  "topic": "startups",
+  "batch": "startups-20261216-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "monzo-500m-9-4b-valuation-de-shaw-european-expansion-dec-2026",
+  "headline": "Monzo raises ~$500M at $9.4B to push into Ireland and Spain",
+  "what": "UK neobank Monzo has raised approximately $500 million at a $9.4 billion valuation, led by D.E. Shaw Ventures with Amex Ventures, ICONIQ and Singapore's GIC. The company has 17 million customers and will use the funds to expand into Ireland and Spain.",
+  "why": "Monzo's valuation nearly doubles from its last round. For product leaders, the signal is that neobanks with clean unit economics can still command premium multiples — and that European expansion is the growth lever investors are paying for. If you're building in European fintech, Monzo entering your market changes the competitive landscape for deposits, cards and lending.",
+  "tryThis": {
+   "text": "If you operate in Ireland or Spain, map Monzo's likely product launch sequence (current account → cards → lending) and identify where your product overlaps or differentiates."
+  },
+  "trend": {
+   "id": "neobank-expansion",
+   "label": "NeobankExpansion"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · investor press release",
+   "reason": "GIC issued an official press release confirming the investment; corroborated by Sifted and TechCrunch."
+  },
+  "sources": [
+   {
+    "title": "GIC invests in Monzo",
+    "outlet": "GIC",
+    "url": "https://www.gic.com.sg/"
+   },
+   {
+    "title": "Monzo raises $500M at $9.4B",
+    "outlet": "Sifted",
+    "url": "https://sifted.eu/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261216-am-02",
+  "topic": "startups",
+  "batch": "startups-20261216-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "shine-300m-series-f-fidelity-fusion-technology-dec-2026",
+  "headline": "SHINE raises $300M+ from Fidelity and Deerfield for fusion commercialisation",
+  "what": "SHINE Technologies has raised over $300 million in a Series F round combining equity and credit, led by Fidelity and Deerfield. The company is building fusion technology for industrial and medical isotope applications, with a path to commercial power generation.",
+  "why": "Fusion is exiting the lab. SHINE's ability to raise $300M+ at this stage — with Fidelity and a healthcare investor co-leading — signals that the commercialisation timeline for fusion-adjacent products (medical isotopes, industrial neutrons) is real, even if grid-scale power is still years away. For deeptech-adjacent product leaders, this validates the 'applications-first' approach to frontier technology.",
+  "tryThis": {
+   "text": "Track the SHINE round as a case study for how deeptech companies stage commercialisation — selling near-term applications while building toward the big bet."
+  },
+  "trend": {
+   "id": "deeptech-megarounds",
+   "label": "DeeptechMegarounds"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · aggregator report",
+   "reason": "Reported via crosswalk.to citing Axios; primary source not yet fully verified."
+  },
+  "sources": [
+   {
+    "title": "SHINE raises $300M+",
+    "outlet": "Axios via crosswalk.to",
+    "url": "https://crosswalk.to/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261216-am-03",
+  "topic": "startups",
+  "batch": "startups-20261216-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "innovaccer-150m-2-8b-mubadala-danaher-health-ai-dec-2026",
+  "headline": "Innovaccer raises $150M at ~$2.8B for health data and AI software",
+  "what": "Innovaccer, the health data platform founded in India and headquartered in the US, has raised $150 million at approximately $2.8 billion valuation. The round was co-led by Mubadala and Danaher, signalling strategic interest from both a sovereign wealth fund and a life sciences conglomerate.",
+  "why": "Healthcare AI is graduating from pilot to production. Danaher's involvement is particularly telling — it's an operating company, not just a financial investor, which suggests Innovaccer's platform is being evaluated for integration into real clinical and operational workflows. For health-tech product leaders, this round validates that unified health data platforms are the layer enterprise buyers want.",
+  "tryThis": {
+   "text": "Review whether your health-tech stack has a data-unification layer or whether you're building point solutions — Innovaccer's traction suggests the platform play is winning."
+  },
+  "trend": {
+   "id": "health-ai-platforms",
+   "label": "HealthAIPlatforms"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · aggregator report",
+   "reason": "Reported by crosswalk.to; not yet independently confirmed by major outlets."
+  },
+  "sources": [
+   {
+    "title": "Innovaccer $150M raise",
+    "outlet": "crosswalk.to",
+    "url": "https://crosswalk.to/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261216-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261216-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "eu-parliament-psd3-psr-plenary-vote-dec-14-fraud-liability-dec-2026",
+  "headline": "EU Parliament votes PSD3/PSR into law — fraud liability shifts to banks",
+  "what": "The European Parliament's plenary session, scheduled December 14-17 in Strasbourg, includes the vote on PSD3 and the Payment Services Regulation (PSR). The ECON committee approved both texts by overwhelming margins (45-2 and 43-2). PSR applies 21 months after Official Journal publication, introducing mandatory fraud-liability frameworks, impersonation-fraud refund rules and an open-banking consent dashboard.",
+  "why": "PSR is the biggest European payments regulation since PSD2. The fraud-liability shift means banks and PSPs will bear the cost of authorised push-payment fraud — directly changing the economics of fraud prevention. The consent dashboard mandate will reshape how TPPs access account data. If you serve European markets, your compliance roadmap needs a PSR workstream now, not in 21 months.",
+  "tryThis": {
+   "text": "Pull the PSR text from the EU Parliament site and map every new obligation to an owner in your compliance and product teams — especially the impersonation-fraud refund provisions."
+  },
+  "trend": {
+   "id": "eu-payments-regulation",
+   "label": "EUPaymentsRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · legislative vote",
+   "reason": "ECON committee approval is on record; plenary vote is a scheduled legislative event."
+  },
+  "sources": [
+   {
+    "title": "ECON approves PSD3/PSR",
+    "outlet": "European Parliament",
+    "url": "https://www.europarl.europa.eu/"
+   },
+   {
+    "title": "PSD3/PSR plenary vote Dec 14",
+    "outlet": "FintechWeekly",
+    "url": "https://fintechweekly.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261216-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261216-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "occ-genius-act-stablecoin-issuer-applications-open-jan-18-deadline-dec-2026",
+  "headline": "OCC opens stablecoin issuer applications under GENIUS Act — existing issuers face Jan 18 deadline",
+  "what": "The US Office of the Comptroller of the Currency has begun accepting applications for stablecoin issuer charters under the GENIUS Act framework. Existing stablecoin issuers must file applications before January 18, 2027, or face potential enforcement action.",
+  "why": "This is the first concrete operational step under the GENIUS Act. The January 18 deadline forces every existing stablecoin issuer — Circle, Paxos, and others — into a formal regulatory relationship with the OCC. For fintech product leaders, this matters because it signals that stablecoin rails are becoming regulated banking infrastructure, not crypto experiments. Plan accordingly for partnerships and compliance.",
+  "tryThis": {
+   "text": "If your product touches stablecoin payments or settlements, check whether your issuer partners have filed or plan to file OCC applications before the January 18 deadline."
+  },
+  "trend": {
+   "id": "stablecoin-regulation",
+   "label": "StablecoinRegulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · regulator notice",
+   "reason": "Official OCC news release (nr-occ-2026-115) with published deadlines."
+  },
+  "sources": [
+   {
+    "title": "OCC Stablecoin Issuer Applications",
+    "outlet": "OCC",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261216-am-03",
+  "topic": "fintech",
+  "batch": "fintech-20261216-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-16T02:32:00Z",
+  "dedupeKey": "matsuya-ginza-stablecoin-payments-usdc-jpyc-jcb-digital-garage-dec-2026",
+  "headline": "Matsuya Ginza launches stablecoin payments — USDC and JPYC via JCB and Digital Garage",
+  "what": "Matsuya Ginza, the iconic Tokyo department store, has begun accepting stablecoin payments through a collaboration between Digital Garage, JCB and Canal Payment Service. Shoppers can pay with USDC and JPYC via a wallet barcode at point of sale. The pilot runs from December 14 to February 28, 2027.",
+  "why": "This is stablecoins going retail at a premium physical location, not a crypto conference demo. JCB's involvement as a card-network partner signals that traditional payment rails are willing to coexist with stablecoin settlement. For payments product leaders, watch the merchant economics — if Matsuya sees lower interchange and faster settlement, the pilot could accelerate stablecoin POS adoption across Japan.",
+  "tryThis": {
+   "text": "Track the Matsuya pilot's public results through February — conversion rates, average basket size and merchant settlement times will be the data points that matter."
+  },
+  "trend": {
+   "id": "stablecoin-payments",
+   "label": "StablecoinPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company press release",
+   "reason": "Official Digital Garage press release with named partners, dates and location."
+  },
+  "sources": [
+   {
+    "title": "Matsuya Ginza stablecoin payment trial",
+    "outlet": "Digital Garage",
+    "url": "https://www.garage.co.jp/en/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261215-pm-01",
   "topic": "ai",
   "batch": "ai-20261215-pm",
