@@ -1,0 +1,38 @@
+{
+ "tldr": "Kyndryl launched an AI-powered cybersecurity service using Anthropic's Claude Mythos model, targeting the gap between enterprises deploying AI (84%) and those prepared for AI-era cyberattacks (26%).",
+ "context": "Kyndryl, spun off from IBM's managed infrastructure services in 2021, has been rebuilding its identity around AI-augmented IT operations. Partnering with Anthropic for a cybersecurity service is its most visible AI play to date.\n\nThe Claude Mythos model — Anthropic's frontier offering — is being used as the reasoning engine inside Kyndryl's existing security operations team. This isn't a standalone AI product; it's AI augmenting human analysts, which is the deployment pattern regulators prefer.\n\nThe 84% vs. 26% statistic (enterprises deploying AI vs. those prepared for AI-era attacks) comes from Kyndryl's own research but aligns with industry surveys. The gap is real: most enterprises adopted AI for productivity without upgrading their security posture to handle AI-specific threats.\n\nThis launch coincides with DeepMind's Gemini Titanium release, suggesting a broader industry shift toward AI-native cybersecurity. The market is moving from 'AI as a feature in security tools' to 'AI as the foundation of security operations'.",
+ "numbers": [
+  {
+   "v": "84%",
+   "k": "Enterprises deploying AI beyond pilots"
+  },
+  {
+   "v": "26%",
+   "k": "Enterprises prepared for AI-era cyberattacks"
+  },
+  {
+   "v": "58pts",
+   "k": "Readiness gap"
+  }
+ ],
+ "whyPM": "The 84% vs. 26% gap is the number to bring to your next security review. If your company has deployed AI in production (likely yes), the question is whether your security posture has kept pace. This gap is exactly where regulators will focus next.\n\nFor fintech product leaders specifically: RBI and IRDAI are increasing scrutiny on cybersecurity frameworks. An AI-powered security service from a managed-infrastructure provider like Kyndryl represents a new category of vendor that sits between your internal SOC team and your security tooling. It's worth evaluating whether this managed-AI-security model reduces your compliance burden.\n\nThe Anthropic partnership also sets a precedent for which frontier models get embedded in enterprise security stacks. Product leaders should track which model providers win these partnerships — it determines who has access to your threat data.",
+ "bull": "AI-native security services close the readiness gap. Kyndryl-Anthropic becomes a template for managed AI security, and enterprises with these services demonstrably reduce breach rates. Regulators start requiring AI-augmented threat detection.",
+ "bear": "Managed AI security adds cost without materially improving outcomes. Claude Mythos generates false positives at scale, overwhelming analysts. The 84/26 gap persists because the problem is organisational, not technological.",
+ "unknowns": [
+  "What's the pricing model for Kyndryl's AI security service?",
+  "How does Anthropic handle the data privacy implications of a frontier model inside a SOC?",
+  "Will competing managed-services providers partner with other frontier labs?"
+ ],
+ "watch": [
+  "Kyndryl AI security service customer wins in regulated industries",
+  "Anthropic enterprise partnership expansion",
+  "Regulatory guidance on AI-augmented cybersecurity requirements"
+ ],
+ "deeper": [
+  {
+   "label": "YourStory Report",
+   "note": "Service launch and partnership details",
+   "url": "https://yourstory.com/2026/12/kyndryl-anthropic-ai-cybersecurity"
+  }
+ ]
+}

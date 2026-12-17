@@ -1,0 +1,34 @@
+{
+ "tldr": "Anthropic named Arm as a co-developer of the Model Hardware Standard (MHS), an open-source spec for AI agents connecting to physical equipment. HHMI Janelia is the other co-developer.",
+ "context": "The Model Hardware Standard addresses a gap in the AI agent ecosystem: while agents can interact with software via APIs, there's no standard for how they connect to physical hardware — lab instruments, industrial sensors, manufacturing equipment.\n\nAnthropic initiated MHS as an open-source project. Adding Arm — the company whose chip architectures power most of the world's embedded and IoT devices — gives the standard credibility in the hardware world.\n\nArm's 'Device Connect' contribution focuses on small-chip integration, meaning the standard could work on resource-constrained devices, not just powerful servers. This matters for edge AI and IoT deployments.\n\nHHMI Janelia, a biomedical research campus, brings the lab-automation use case. This suggests MHS is initially targeting scientific instruments — microscopes, sequencers, spectrometers — before moving to industrial applications.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "Co-developers (Anthropic, Arm, HHMI Janelia)"
+  },
+  {
+   "v": "Open-source",
+   "k": "Licence model"
+  }
+ ],
+ "whyPM": "If you're building products that involve hardware — IoT devices, medical instruments, industrial sensors, consumer electronics — MHS could become the standard your agents use to control and query those devices.\n\nArm's involvement is the key signal. Arm architectures power the vast majority of embedded chips. If Device Connect becomes part of Arm's standard reference designs, MHS adoption could happen by default in new hardware, not by explicit integration.\n\nFor product leaders in regulated industries (health-tech, manufacturing), an open standard for agent-hardware communication also simplifies compliance. Instead of defending a proprietary integration to regulators, you point to a published spec with industry backing.",
+ "bull": "MHS becomes the de facto standard for agent-hardware communication. Arm embeds Device Connect in its reference designs. Within 2 years, most new IoT and lab hardware ships MHS-compatible, and AI agents can safely control physical systems at scale.",
+ "bear": "Standards adoption is slow. Hardware manufacturers stick with proprietary protocols. MHS becomes an academic exercise while real-world agent-hardware integration happens through one-off API wrappers. The 'USB-C of agents' never materialises.",
+ "unknowns": [
+  "When will the first MHS-compatible hardware ship?",
+  "Will major industrial automation companies (Siemens, Honeywell) join as co-developers?",
+  "How does MHS handle safety-critical operations (e.g., stopping a machine)?"
+ ],
+ "watch": [
+  "MHS spec draft release date",
+  "Additional co-developers joining the standard",
+  "First commercial products implementing MHS"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic Announcement",
+   "note": "MHS details and co-developer info",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  }
+ ]
+}

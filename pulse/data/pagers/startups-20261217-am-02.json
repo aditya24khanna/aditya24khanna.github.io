@@ -1,0 +1,42 @@
+{
+ "tldr": "All Purpose, a four-month-old startup, raised $180M at a $1B+ valuation to build AI agent teams for enterprises and government. NEA led the Series A.",
+ "context": "All Purpose is building an orchestration layer for AI agents — not individual bots, but coordinated teams of specialised agents that handle complex enterprise workflows. Think of it as a 'manager agent' that assigns tasks to specialist agents and coordinates their outputs.\n\nThe $1B+ valuation at four months old is exceptional even by AI-era standards. It reflects both the team's pedigree (details thin, but NEA's conviction suggests strong founders) and the perceived size of the enterprise agent market.\n\nThe government customer angle is notable. Government agencies are among the largest potential buyers of agent orchestration because their workflows are complex, rule-heavy, and labour-intensive — exactly where multi-agent systems should excel.\n\nNEA leading both this round and Goodfire's suggests a coherent thesis: invest in the picks-and-shovels layer of the agent economy — the safety tools (Goodfire) and the orchestration tools (All Purpose) — rather than betting on any single agent application.",
+ "numbers": [
+  {
+   "v": "$180M",
+   "k": "Total raised across rounds"
+  },
+  {
+   "v": "$1B+",
+   "k": "Valuation"
+  },
+  {
+   "v": "4 months",
+   "k": "Company age"
+  },
+  {
+   "v": "NEA",
+   "k": "Series A lead"
+  }
+ ],
+ "whyPM": "Agent orchestration is becoming a category. If your enterprise deploys multiple AI agents — a customer-service bot, an internal ops agent, a data-analysis agent — the question of 'who coordinates them?' is answered either by your engineering team (expensive) or by a platform like All Purpose.\n\nThe speed of the raise signals urgency. Enterprises are deploying agents faster than their internal teams can manage them. Product leaders should evaluate whether their current agent deployments would benefit from an orchestration layer, before the coordination overhead becomes a bottleneck.\n\nThe government angle is a leading indicator. If multi-agent orchestration works for government compliance workflows, it'll work for regulated fintech and insurance workflows too.",
+ "bull": "Multi-agent orchestration becomes the default enterprise deployment pattern. All Purpose captures the market early and becomes essential infrastructure. The $1B valuation looks cheap in retrospect.",
+ "bear": "Agent orchestration is a feature, not a product. Major cloud providers (AWS, Azure, GCP) build orchestration into their agent platforms. All Purpose's moat evaporates before it can build one.",
+ "unknowns": [
+  "Who are the founders and what's their track record?",
+  "Which government agencies are early customers?",
+  "How does All Purpose's orchestration differ from existing frameworks like LangGraph or CrewAI?"
+ ],
+ "watch": [
+  "All Purpose's first named enterprise or government customers",
+  "Cloud provider agent-orchestration announcements",
+  "Competing multi-agent orchestration startups"
+ ],
+ "deeper": [
+  {
+   "label": "TheNextWeb Report",
+   "note": "Raise details and product description",
+   "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams"
+  }
+ ]
+}

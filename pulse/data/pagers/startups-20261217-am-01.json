@@ -1,0 +1,38 @@
+{
+ "tldr": "Goodfire raised a $200M Series C at a $2.1B valuation for AI interpretability. NEA led the round. The company was previously one of OpenAI's independent model auditors.",
+ "context": "Goodfire has positioned itself at the intersection of AI safety and enterprise tooling. Its core technology — mechanistic interpretability — lets users see which internal features of a model activate for a given output, moving beyond black-box explanations.\n\nThe company was previously one of OpenAI's independent model auditors, giving it credibility and access to frontier models. This relationship likely provided training data and expertise that competitors lack.\n\nThe $2.1B valuation for an interpretability company would have been unthinkable two years ago. It reflects the growing regulatory and enterprise demand for AI explainability — from the EU AI Act to sector-specific regulators in finance and healthcare.\n\nNEA's lead signals deep conviction. The same firm led All Purpose's round in the same period, suggesting a thesis around 'AI infrastructure that makes agents safe and manageable'.",
+ "numbers": [
+  {
+   "v": "$200M",
+   "k": "Series C raise"
+  },
+  {
+   "v": "$2.1B",
+   "k": "Valuation"
+  },
+  {
+   "v": "NEA",
+   "k": "Lead investor"
+  }
+ ],
+ "whyPM": "Interpretability is moving from 'nice to have' to 'required for compliance.' If you're deploying AI in finance, insurance, or healthcare, regulators are starting to ask 'can you explain why the model made this decision?' Goodfire-class tools are what you'll use to answer.\n\nThe valuation also signals a market forming. Product leaders should expect interpretability to become a standard layer in their AI stack — not an afterthought bolted on before an audit, but a continuous monitoring tool like APM for ML models.\n\nFor product leaders evaluating AI governance: start by asking your ML team whether they can explain any single model decision in terms a regulator would accept. If not, interpretability tooling belongs on your procurement radar.",
+ "bull": "Interpretability becomes a compliance requirement globally. Goodfire's first-mover advantage and OpenAI relationship give it a durable moat. The company becomes the 'Datadog of AI safety'.",
+ "bear": "Interpretability stays a research curiosity. Regulators accept simpler explanations (feature importance, SHAP values). Goodfire's $2.1B valuation proves unsustainable against cheaper alternatives.",
+ "unknowns": [
+  "What's Goodfire's annual recurring revenue?",
+  "How does its interpretability approach scale to trillion-parameter models?",
+  "Will other labs (Anthropic, DeepMind) build in-house alternatives?"
+ ],
+ "watch": [
+  "EU AI Act interpretability requirements timeline",
+  "Goodfire enterprise customer announcements",
+  "Competing interpretability startups and their funding"
+ ],
+ "deeper": [
+  {
+   "label": "Semafor Report",
+   "note": "Round details and valuation",
+   "url": "https://www.semafor.com/article/12/16/2026/goodfire-200m-series-c"
+  }
+ ]
+}

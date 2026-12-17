@@ -1,162 +1,392 @@
 [
  {
-  "id": "ai-governance-risk",
-  "topic": "ai",
-  "label": "AI governance risk",
-  "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-12-05T02:52:00Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "NVIDIA files delayed 10-Q with 11 risk factors, material weakness, $1 CEO salary and $118B in neocloud commitments. Governance and China export exposure are material risks.",
-  "cardIds": [
-   "ai-20261205-am-01",
-   "ai-20261210-pm-02"
-  ]
- },
- {
-  "id": "post-quantum-migration",
-  "topic": "ai",
-  "label": "Post-quantum migration",
-  "status": "rising",
-  "mentions": 5,
-  "firstSeen": "2026-12-04T02:52:00Z",
-  "lastSeen": "2026-12-10T02:50:00Z",
-  "summary": "RBI Q-SAFE committee mandates banks adopt post-quantum cryptography by 2029 with vendor CBOM from FY28. Only 33% of financial entities have a cryptographic inventory.",
-  "cardIds": [
-   "ai-20261204-am-01",
-   "ai-20261206-pm-01",
-   "ai-20261208-am-01",
-   "ai-20261209-pm-03",
-   "fintech-20261210-am-01"
-  ]
- },
- {
-  "id": "ai-security-consolidation",
-  "topic": "ai",
-  "label": "AI security consolidation",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-06T12:49:00.935289Z",
-  "summary": "Large funding rounds and acquisitions consolidate the AI security tooling market.",
-  "cardIds": [
-   "ai-20261127-pm-01",
-   "fintech-20261204-am-01",
-   "startups-20261206-pm-01"
-  ]
- },
- {
-  "id": "ai-enterprise-privacy",
-  "topic": "ai",
-  "label": "AI enterprise privacy",
-  "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Enterprise AI privacy is moving from policy promises to cryptographic guarantees. OpenAI's Private Inference uses hardware enclaves so customers can verify what code handles their data, potentially unlocking regulated industries.",
-  "cardIds": [
-   "ai-20261127-pm-04",
-   "ai-20261203-pm-03"
-  ]
- },
- {
-  "id": "ai-agent-threats",
-  "topic": "ai",
-  "label": "AI agent threats",
-  "status": "rising",
-  "mentions": 6,
-  "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "OpenAI turns Codex into coordinated vulnerability response tool, starting with NemesIIS .NET RCE flaw. AI-found vulnerabilities compress the discovery-to-exploitation timeline.",
-  "cardIds": [
-   "startups-20261127-pm-02",
-   "ai-20261128-am-04",
-   "ai-20261205-am-03",
-   "ai-20261206-am-03",
-   "ai-20261206-pm-02",
-   "ai-20261210-pm-04"
-  ]
- },
- {
-  "id": "ai-frontier-maths",
-  "topic": "ai",
-  "label": "AI does frontier maths",
-  "status": "rising",
-  "mentions": 8,
-  "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-13T12:31:00Z",
-  "summary": "OpenAI publishes 12 manuscripts claiming proofs of abc conjecture, Riemann hypothesis, and Schanuel's conjecture \u2014 unverified.",
-  "cardIds": [
-   "ai-20261121-pm-01",
-   "ai-20261127-pm-02",
-   "ai-20261204-am-02",
-   "ai-20261206-am-01",
-   "ai-20261207-am-02",
-   "ai-20261209-pm-01",
-   "ai-20261211-am-03",
-   "ai-20261213-pm-01"
-  ]
- },
- {
-  "id": "ai-capex-bubble",
-  "topic": "ai",
-  "label": "AI bubble fears",
-  "status": "rising",
-  "mentions": 7,
-  "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "Nscale pauses campus construction and pushes IPO as neocloud financing tightens.",
-  "cardIds": [
-   "ai-20261121-pm-02",
-   "startups-20261127-pm-01",
-   "fintech-20261127-pm-01",
-   "ai-20261204-pm-02",
-   "ai-20261205-am-02",
-   "startups-20261212-am-03",
-   "ai-20261214-am-03"
-  ]
- },
- {
   "id": "computer-use-agents",
   "topic": "ai",
   "label": "Computer-use agents go mainstream",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "summary": "Cross-platform benchmark for computer-use agents establishes standardised evaluation across six operating systems",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Agents that manage and edit their own context for multi-step tasks",
   "cardIds": [
    "ai-20261121-pm-03",
    "ai-20261128-pm-01",
-   "ai-20261215-am-01"
+   "ai-20261215-am-01",
+   "ai-20261217-am-04"
   ]
  },
  {
-  "id": "ai-megarounds",
-  "topic": "startups",
-  "label": "AI megarounds",
-  "status": "fading",
-  "mentions": 1,
+  "id": "agentic-payments",
+  "topic": "fintech",
+  "label": "Agentic payments",
+  "status": "rising",
+  "mentions": 22,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-11-21T19:20:00Z",
-  "summary": "Capital is concentrating in a few very large AI bets. For everyone else, the bar for a raise is proof of revenue, and competing for AI talent against $5B war chests gets harder.",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Human verification and authentication layers for AI agent transactions",
   "cardIds": [
-   "startups-20261121-pm-01"
+   "fintech-20261121-pm-01",
+   "fintech-20261126-am-01",
+   "fintech-20261127-am-02",
+   "fintech-20261127-pm-02",
+   "startups-20261128-pm-01",
+   "fintech-20261128-pm-01",
+   "fintech-20261129-pm-01",
+   "fintech-20261202-pm-02",
+   "fintech-20261204-am-02",
+   "fintech-20261205-pm-03",
+   "fintech-20261206-am-01",
+   "fintech-20261206-pm-02",
+   "fintech-20261206-pm-03",
+   "fintech-20261210-pm-01",
+   "fintech-20261210-pm-02",
+   "fintech-20261211-pm-03",
+   "fintech-20261213-pm-01",
+   "fintech-20261213-pm-02",
+   "fintech-20261215-am-02",
+   "fintech-20261215-pm-01",
+   "fintech-20261215-pm-02",
+   "fintech-20261217-am-03"
   ]
  },
  {
-  "id": "india-funding-winter",
-  "topic": "startups",
-  "label": "India's funding winter",
+  "id": "ai-hardware-capital",
+  "topic": "ai",
+  "label": "AIHardwareCapital",
+  "status": "rising",
+  "mentions": 7,
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Massive capital flows into semiconductor manufacturing and advanced chip fabs",
+  "cardIds": [
+   "startups-20261126-am-01",
+   "startups-20261201-am-01",
+   "startups-20261202-pm-01",
+   "startups-20261203-pm-01",
+   "ai-20261205-pm-02",
+   "ai-20261212-am-04",
+   "ai-20261217-am-03"
+  ]
+ },
+ {
+  "id": "fintech-cyber-risk",
+  "topic": "fintech",
+  "label": "FintechCyberRisk",
   "status": "rising",
   "mentions": 3,
-  "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-11-30T02:50:00Z",
-  "summary": "Indian founders are raising in a drought while global AI rounds balloon. Expect slower hiring, longer runways, more down rounds, and more acqui-hire and partnership offers to land on your desk.",
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "AI-powered cybersecurity services for regulated financial institutions",
   "cardIds": [
-   "startups-20261121-pm-02",
-   "startups-20261129-am-01",
-   "startups-20261130-am-01"
+   "fintech-20261126-am-02",
+   "fintech-20261214-am-02",
+   "fintech-20261217-am-01"
+  ]
+ },
+ {
+  "id": "india-startup-ecosystem",
+  "topic": "startups",
+  "label": "India startup ecosystem",
+  "status": "rising",
+  "mentions": 13,
+  "firstSeen": "2026-11-28T02:52:44Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "India startup ecosystem developments including seed-stage AI funding",
+  "cardIds": [
+   "startups-20261128-am-02",
+   "startups-20261129-pm-02",
+   "startups-20261203-am-01",
+   "startups-20261204-pm-02",
+   "startups-20261208-am-01",
+   "startups-20261208-pm-02",
+   "startups-20261209-am-02",
+   "startups-20261209-pm-02",
+   "startups-20261212-pm-02",
+   "startups-20261214-pm-01",
+   "startups-20261216-pm-01",
+   "startups-20261216-pm-02",
+   "startups-20261217-am-03"
+  ]
+ },
+ {
+  "id": "india-lending-digitisation",
+  "label": "IndiaLendingDigitisation",
+  "mentions": 2,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "status": "rising",
+  "summary": "Digital lending expansion into India's Tier-2/3 cities",
+  "cardIds": [
+   "startups-20261201-pm-01",
+   "fintech-20261217-am-02"
+  ]
+ },
+ {
+  "id": "india-deeptech-funding",
+  "label": "IndiaDeeptechFunding",
+  "mentions": 4,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "status": "rising",
+  "summary": "Dedicated deeptech venture capital emerging in India",
+  "cardIds": [
+   "startups-20261201-pm-02",
+   "startups-20261205-am-02",
+   "startups-20261205-pm-01",
+   "startups-20261217-am-04"
+  ],
+  "topic": "startups"
+ },
+ {
+  "id": "ai-coding-tools",
+  "label": "AICodingTools",
+  "mentions": 5,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "cardIds": [
+   "ai-20261206-pm-04",
+   "ai-20261207-am-04",
+   "ai-20261208-am-02",
+   "ai-20261214-pm-02",
+   "ai-20261217-am-02"
+  ],
+  "status": "rising",
+  "summary": "Consolidation in AI coding tools market through M&A"
+ },
+ {
+  "id": "agentic-enterprise",
+  "topic": "ai",
+  "label": "Agentic enterprise",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Multi-agent orchestration platforms for enterprise workflows",
+  "cardIds": [
+   "ai-20261210-pm-01",
+   "ai-20261211-am-01",
+   "ai-20261216-pm-02",
+   "startups-20261217-am-02"
+  ]
+ },
+ {
+  "id": "agent-security",
+  "label": "AgentSecurity",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Frontier models purpose-built for cybersecurity vulnerability discovery",
+  "cardIds": [
+   "ai-20261216-am-02",
+   "ai-20261217-am-01"
+  ]
+ },
+ {
+  "id": "agent-safety-infra",
+  "topic": "ai",
+  "label": "AgentSafetyInfra",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-12-16T12:31:00Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "AI interpretability and safety tooling attracting large-scale funding",
+  "cardIds": [
+   "ai-20261216-pm-01",
+   "startups-20261217-am-01"
+  ]
+ },
+ {
+  "id": "agent-safety-standards",
+  "topic": "ai",
+  "label": "AgentSafetyStandards",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-17T02:41:14.249930Z",
+  "lastSeen": "2026-12-17T02:41:14.249930Z",
+  "summary": "Open standards for AI agent-to-hardware communication",
+  "cardIds": [
+   "ai-20261217-am-05"
+  ]
+ },
+ {
+  "id": "fintech-charters",
+  "topic": "fintech",
+  "label": "Fintechs become banks",
+  "status": "rising",
+  "mentions": 13,
+  "firstSeen": "2026-11-21T19:20:00Z",
+  "lastSeen": "2026-12-16T12:31:00Z",
+  "summary": "Figure completes first AAA-rated on-chain bond ($261M HELOCs), settling natively in digital wallets with no traditional clearing.",
+  "cardIds": [
+   "fintech-20261121-pm-03",
+   "fintech-20261128-am-01",
+   "fintech-20261205-am-01",
+   "fintech-20261206-pm-01",
+   "fintech-20261207-am-01",
+   "fintech-20261209-am-01",
+   "fintech-20261209-pm-02",
+   "fintech-20261211-pm-01",
+   "fintech-20261211-pm-02",
+   "fintech-20261212-pm-01",
+   "fintech-20261214-am-01",
+   "fintech-20261214-pm-02",
+   "fintech-20261216-pm-01"
+  ]
+ },
+ {
+  "id": "agent-safety-testing",
+  "topic": "ai",
+  "label": "AgentSafetyTesting",
+  "status": "rising",
+  "mentions": 6,
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-16T12:31:00Z",
+  "summary": "METR monitorability study: 13 models, 27 monitors, 1.64M observations show monitors can't clearly outpace agent concealment through Opus 5.",
+  "cardIds": [
+   "ai-20261126-am-03",
+   "ai-20261129-am-01",
+   "ai-20261201-am-02",
+   "ai-20261202-am-01",
+   "ai-20261208-pm-03",
+   "ai-20261216-pm-03"
+  ]
+ },
+ {
+  "id": "ai-export-controls",
+  "topic": "startups",
+  "label": "AI export controls",
+  "status": "rising",
+  "mentions": 14,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-16T12:31:00Z",
+  "summary": "Apple Intelligence launches in China with Alibaba Qwen, validating local model partnerships for AI-regulated markets.",
+  "cardIds": [
+   "ai-20261126-pm-03",
+   "ai-20261127-pm-03",
+   "ai-20261129-pm-02",
+   "ai-20261130-am-01",
+   "ai-20261201-am-04",
+   "ai-20261202-pm-01",
+   "startups-20261205-pm-03",
+   "ai-20261208-am-03",
+   "ai-20261209-pm-04",
+   "ai-20261211-pm-02",
+   "ai-20261211-pm-03",
+   "ai-20261212-am-03",
+   "ai-20261213-pm-03",
+   "ai-20261216-pm-04"
+  ]
+ },
+ {
+  "id": "stablecoin-regulation",
+  "topic": "fintech",
+  "label": "Stablecoin regulation",
+  "status": "rising",
+  "mentions": 3,
+  "firstSeen": "2026-12-13T02:31:00Z",
+  "lastSeen": "2026-12-16T12:31:00Z",
+  "summary": "Circle applies for Brazil VASP licence to offer USDC directly to Brazilian fintechs and exchanges.",
+  "cardIds": [
+   "fintech-20261213-am-01",
+   "fintech-20261216-am-02",
+   "fintech-20261216-pm-02"
+  ]
+ },
+ {
+  "id": "cloud-gpu-economics",
+  "label": "CloudGpuEconomics",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "GPU compute pricing and cloud infrastructure economics shift as hyperscalers create secondary markets for surplus capacity.",
+  "cardIds": [
+   "ai-20261216-am-01"
+  ]
+ },
+ {
+  "id": "frontier-model-race",
+  "label": "FrontierModelRace",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "Competition intensifies among AI labs to train and ship the next generation of frontier foundation models.",
+  "cardIds": [
+   "ai-20261216-am-03"
+  ]
+ },
+ {
+  "id": "multilingual-ai",
+  "label": "MultilingualAI",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "AI models with native multilingual and code-switching capabilities reshape products for diverse markets.",
+  "cardIds": [
+   "ai-20261216-am-04"
+  ]
+ },
+ {
+  "id": "neobank-expansion",
+  "label": "NeobankExpansion",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "Profitable neobanks raise at premium valuations to expand across geographies and product lines.",
+  "cardIds": [
+   "startups-20261216-am-01"
+  ]
+ },
+ {
+  "id": "deeptech-megarounds",
+  "label": "DeeptechMegarounds",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "Deeptech companies raise large rounds by staging commercialisation through near-term applications.",
+  "cardIds": [
+   "startups-20261216-am-02"
+  ]
+ },
+ {
+  "id": "health-ai-platforms",
+  "label": "HealthAIPlatforms",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "Health data platforms attract strategic capital as healthcare AI moves from point solutions to infrastructure.",
+  "cardIds": [
+   "startups-20261216-am-03"
+  ]
+ },
+ {
+  "id": "eu-payments-regulation",
+  "label": "EUPaymentsRegulation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "EU payments regulation evolves with PSD3/PSR, shifting fraud liability and strengthening open banking.",
+  "cardIds": [
+   "fintech-20261216-am-01"
+  ]
+ },
+ {
+  "id": "stablecoin-payments",
+  "label": "StablecoinPayments",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-16T02:32:00Z",
+  "summary": "Stablecoin payments move from crypto-native to mainstream retail, with card networks bridging legacy infrastructure.",
+  "cardIds": [
+   "fintech-20261216-am-03"
   ]
  },
  {
@@ -191,90 +421,6 @@
   ]
  },
  {
-  "id": "agentic-payments",
-  "topic": "fintech",
-  "label": "Agentic payments",
-  "status": "rising",
-  "mentions": 21,
-  "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "summary": "AI agents initiating and completing financial transactions on behalf of humans.",
-  "cardIds": [
-   "fintech-20261121-pm-01",
-   "fintech-20261126-am-01",
-   "fintech-20261127-am-02",
-   "fintech-20261127-pm-02",
-   "startups-20261128-pm-01",
-   "fintech-20261128-pm-01",
-   "fintech-20261129-pm-01",
-   "fintech-20261202-pm-02",
-   "fintech-20261204-am-02",
-   "fintech-20261205-pm-03",
-   "fintech-20261206-am-01",
-   "fintech-20261206-pm-02",
-   "fintech-20261206-pm-03",
-   "fintech-20261210-pm-01",
-   "fintech-20261210-pm-02",
-   "fintech-20261211-pm-03",
-   "fintech-20261213-pm-01",
-   "fintech-20261213-pm-02",
-   "fintech-20261215-am-02",
-   "fintech-20261215-pm-01",
-   "fintech-20261215-pm-02"
-  ]
- },
- {
-  "id": "finance-ops-ai",
-  "topic": "fintech",
-  "label": "AI for finance ops",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-11-21T19:20:00Z",
-  "summary": "Investors are backing AI that does finance work (spend control, analyst grunt work), not another consumer app. Expect enterprise buyers to compare your workflows against agent-first tools.",
-  "cardIds": [
-   "fintech-20261121-pm-02"
-  ]
- },
- {
-  "id": "fintech-charters",
-  "topic": "fintech",
-  "label": "Fintechs become banks",
-  "status": "rising",
-  "mentions": 13,
-  "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Figure completes first AAA-rated on-chain bond ($261M HELOCs), settling natively in digital wallets with no traditional clearing.",
-  "cardIds": [
-   "fintech-20261121-pm-03",
-   "fintech-20261128-am-01",
-   "fintech-20261205-am-01",
-   "fintech-20261206-pm-01",
-   "fintech-20261207-am-01",
-   "fintech-20261209-am-01",
-   "fintech-20261209-pm-02",
-   "fintech-20261211-pm-01",
-   "fintech-20261211-pm-02",
-   "fintech-20261212-pm-01",
-   "fintech-20261214-am-01",
-   "fintech-20261214-pm-02",
-   "fintech-20261216-pm-01"
-  ]
- },
- {
-  "id": "ai-bio-design",
-  "topic": "ai",
-  "label": "AIBioDesign",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-11-26T02:35:00Z",
-  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step \u2014 where designs are tested in physical experiments \u2014 is now producing positive results, closing the gap between AI output and testable science.",
-  "cardIds": [
-   "ai-20261126-am-01"
-  ]
- },
- {
   "id": "ai-infra-buildout",
   "topic": "ai",
   "label": "AIInfraBuildout",
@@ -300,393 +446,124 @@
   ]
  },
  {
-  "id": "agent-safety-testing",
-  "topic": "ai",
-  "label": "AgentSafetyTesting",
-  "status": "rising",
-  "mentions": 6,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "METR monitorability study: 13 models, 27 monitors, 1.64M observations show monitors can't clearly outpace agent concealment through Opus 5.",
-  "cardIds": [
-   "ai-20261126-am-03",
-   "ai-20261129-am-01",
-   "ai-20261201-am-02",
-   "ai-20261202-am-01",
-   "ai-20261208-pm-03",
-   "ai-20261216-pm-03"
-  ]
- },
- {
-  "id": "ai-self-improvement",
-  "topic": "ai",
-  "label": "AISelfImprovement",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-03T02:52:09Z",
-  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round \u2014 the largest ever \u2014 puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
-  "cardIds": [
-   "ai-20261126-am-04",
-   "ai-20261203-am-01"
-  ]
- },
- {
-  "id": "ai-hardware-capital",
-  "topic": "ai",
-  "label": "AIHardwareCapital",
-  "status": "rising",
-  "mentions": 6,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "summary": "Broadcom AI chip revenue triples, raises FY2027 forecast to $125B.",
-  "cardIds": [
-   "startups-20261126-am-01",
-   "startups-20261201-am-01",
-   "startups-20261202-pm-01",
-   "startups-20261203-pm-01",
-   "ai-20261205-pm-02",
-   "ai-20261212-am-04"
-  ]
- },
- {
-  "id": "fintech-cyber-risk",
-  "topic": "fintech",
-  "label": "FintechCyberRisk",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "Financial infrastructure is under increasing cyber pressure. FinCEN, the US system for tracking financial crimes, was breached in the same wave as intelligence agencies, raising questions about AML system resilience.",
-  "cardIds": [
-   "fintech-20261126-am-02",
-   "fintech-20261214-am-02"
-  ]
- },
- {
-  "id": "agent-security-standards",
-  "topic": "ai",
-  "label": "Agent security standards",
-  "status": "rising",
-  "mentions": 4,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "summary": "China-linked hackers reportedly used Artex AI tool in automated attacks against CIA, FBI, USDA and 200+ organisations. Offensive AI agents now operating at nation-state scale.",
-  "cardIds": [
-   "ai-20261126-pm-01",
-   "ai-20261128-pm-02",
-   "ai-20261201-pm-04",
-   "ai-20261205-pm-03"
-  ]
- },
- {
-  "id": "agent-commerce",
-  "topic": "ai",
-  "label": "Agent commerce",
-  "status": "rising",
-  "mentions": 9,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-11T12:50:00Z",
-  "summary": "AI agents gaining distribution on consumer surfaces, with Apple opening HomeView to third-party AI assistants.",
-  "cardIds": [
-   "ai-20261126-pm-02",
-   "startups-20261128-am-01",
-   "ai-20261129-pm-01",
-   "startups-20261130-pm-01",
-   "ai-20261203-am-03",
-   "ai-20261207-am-03",
-   "ai-20261208-pm-02",
-   "ai-20261210-am-02",
-   "ai-20261211-pm-04"
-  ]
- },
- {
-  "id": "ai-export-controls",
-  "topic": "startups",
-  "label": "AI export controls",
-  "status": "rising",
-  "mentions": 14,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Apple Intelligence launches in China with Alibaba Qwen, validating local model partnerships for AI-regulated markets.",
-  "cardIds": [
-   "ai-20261126-pm-03",
-   "ai-20261127-pm-03",
-   "ai-20261129-pm-02",
-   "ai-20261130-am-01",
-   "ai-20261201-am-04",
-   "ai-20261202-pm-01",
-   "startups-20261205-pm-03",
-   "ai-20261208-am-03",
-   "ai-20261209-pm-04",
-   "ai-20261211-pm-02",
-   "ai-20261211-pm-03",
-   "ai-20261212-am-03",
-   "ai-20261213-pm-03",
-   "ai-20261216-pm-04"
-  ]
- },
- {
-  "id": "on-device-ai",
-  "topic": "startups",
-  "label": "On-device AI",
-  "status": "rising",
-  "mentions": 4,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "summary": "Ixana enters mass production for Wi-R chips that use the human body as a communication channel for AI wearables. Total funding $19M.",
-  "cardIds": [
-   "ai-20261126-pm-04",
-   "ai-20261203-pm-02",
-   "ai-20261205-am-04",
-   "startups-20261205-pm-02"
-  ]
- },
- {
-  "id": "ai-data-liability",
-  "topic": "startups",
-  "label": "AI data liability",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-02T02:51:36.643258Z",
-  "summary": "Data-use unbundling gains momentum. Google will separate AI training opt-out from search personalisation after advocacy pressure, setting a precedent for other platforms to decouple data use from core product features.",
-  "cardIds": [
-   "startups-20261126-pm-01",
-   "ai-20261202-am-02"
-  ]
- },
- {
-  "id": "ai-workforce-impact",
-  "topic": "startups",
-  "label": "AI workforce impact",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "summary": "Goldman Sachs considers 10% junior hiring cut as AI tools handle entry-level analytical work.",
-  "cardIds": [
-   "startups-20261126-pm-02",
-   "ai-20261212-pm-04"
-  ]
- },
- {
-  "id": "fintech-bank-partnerships",
-  "topic": "fintech",
-  "label": "Fintech-bank partnerships",
+  "id": "open-weight-coding-agents",
+  "label": "OpenWeightCodingAgents",
+  "summary": "Open-weight models competing with proprietary frontier models on coding and agentic benchmarks.",
+  "mentions": 1,
   "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-26T12:45:00Z",
-  "summary": "US regulators are building infrastructure to make bank-fintech partnerships easier: a new vendor-vetting council backed by the FDIC and state regulators could standardise assessments and cut onboarding friction.",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
   "cardIds": [
-   "fintech-20261126-pm-01",
-   "fintech-20261203-pm-01"
+   "ai-20261215-pm-01"
   ]
  },
  {
-  "id": "open-banking-credit",
-  "topic": "fintech",
-  "label": "Open banking meets credit",
-  "status": "fading",
+  "id": "ai-public-markets",
+  "label": "AIPublicMarkets",
+  "summary": "AI companies entering public markets; IPOs, lock-up expirations, and index inclusions shaping sector valuations.",
   "mentions": 1,
-  "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-11-26T12:45:00Z",
-  "summary": "Credit bureaux are absorbing open banking data rather than being disrupted by it. Experian's UK Cashflow Data Bureau combines permissioned income data with traditional credit files, potentially reaching a third more borrowers.",
-  "cardIds": [
-   "fintech-20261126-pm-02"
-  ]
- },
- {
-  "id": "ai-builds-ai",
-  "topic": "ai",
-  "label": "AI builds AI",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% \u2014 the strongest evidence yet that AI can do critical systems work, not just prototyping.",
-  "cardIds": [
-   "ai-20261127-am-01"
-  ]
- },
- {
-  "id": "model-lifecycle-compression",
-  "topic": "ai",
-  "label": "Model lifecycle compression",
-  "status": "rising",
-  "mentions": 4,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-30T02:50:00Z",
-  "summary": "Flagship AI models are being replaced in under six months. OpenAI's GPT-5.6 lasted five months before GPT-6.2 Sol replaced it, forcing teams to build migration plans into their product roadmaps.",
-  "cardIds": [
-   "ai-20261127-am-02",
-   "ai-20261128-am-03",
-   "ai-20261130-am-03",
-   "ai-20261130-am-04"
-  ]
- },
- {
-  "id": "ai-data-infrastructure",
-  "topic": "ai",
-  "label": "AI data infrastructure",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "New infrastructure is emerging to give AI agents access to historical and temporal data. Epochal's Time Portal archives 1 trillion web pages across 30 years, targeting forecasting and backtesting use cases.",
-  "cardIds": [
-   "ai-20261127-am-03"
-  ]
- },
- {
-  "id": "humanoid-factory-deployment",
-  "topic": "ai",
-  "label": "Humanoid factory deployment",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "summary": "BFL acquires mimic robotics, expanding foundation models into physical AI and manufacturing.",
-  "cardIds": [
-   "ai-20261127-am-04",
-   "ai-20261130-am-02",
-   "startups-20261212-am-01"
-  ]
- },
- {
-  "id": "ai-customer-agents",
-  "topic": "startups",
-  "label": "AI customer agents",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI agents are replacing traditional customer service, with outcome-based pricing models challenging per-seat SaaS. Sierra's $30B valuation on $400M ARR shows the market believes agents will own this layer.",
-  "cardIds": [
-   "startups-20261127-am-01"
-  ]
- },
- {
-  "id": "ai-funding-concentration",
-  "topic": "startups",
-  "label": "AI funding concentration",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "AI startups captured 47% of all VC funding in November 2026 \u2014 $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
-  "cardIds": [
-   "startups-20261127-am-02"
-  ]
- },
- {
-  "id": "india-fintech-ipo",
-  "topic": "fintech",
-  "label": "India fintech IPO",
-  "status": "fading",
-  "mentions": 1,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-11-27T02:45:00Z",
-  "summary": "PhonePe's $15B IPO will be the first public test of whether UPI-first platforms can be valued like banks. The prospectus will reveal whether cross-selling lending and insurance to 650M users actually generates revenue.",
-  "cardIds": [
-   "fintech-20261127-am-01"
-  ]
- },
- {
-  "id": "sovereign-ai-compute",
-  "topic": "ai",
-  "label": "Sovereign AI compute",
   "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "India's sovereign AI push gains momentum as Soket AI raises $27M seed from IndiaAI Mission to build domestic foundation models, following Canada's C$1B compute fund as another national bet on domestic AI capability.",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
   "cardIds": [
-   "ai-20261128-am-02",
-   "startups-20261205-am-01"
+   "ai-20261215-pm-03"
   ]
  },
  {
-  "id": "india-startup-ecosystem",
-  "topic": "startups",
-  "label": "India startup ecosystem",
-  "status": "rising",
-  "mentions": 12,
-  "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Three ex-Peak XV MDs launch Mettle Capital with $335M India fund; Nykaa acquires 82\u00b0East at sub-1x revenue.",
-  "cardIds": [
-   "startups-20261128-am-02",
-   "startups-20261129-pm-02",
-   "startups-20261203-am-01",
-   "startups-20261204-pm-02",
-   "startups-20261208-am-01",
-   "startups-20261208-pm-02",
-   "startups-20261209-am-02",
-   "startups-20261209-pm-02",
-   "startups-20261212-pm-02",
-   "startups-20261214-pm-01",
-   "startups-20261216-pm-01",
-   "startups-20261216-pm-02"
-  ]
- },
- {
-  "id": "india-payments-regulation",
-  "topic": "fintech",
-  "label": "India payments regulation",
-  "status": "rising",
-  "mentions": 5,
-  "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "NPCI likely to defer UPI 30% market cap deadline again amid unresolved MDR uncertainty, keeping PhonePe and Google Pay above the cap while the payments economics debate continues.",
-  "cardIds": [
-   "fintech-20261128-am-02",
-   "fintech-20261129-am-01",
-   "fintech-20261130-am-01",
-   "fintech-20261202-am-01",
-   "fintech-20261205-am-02"
-  ]
- },
- {
-  "id": "ai-transparency-compliance",
-  "label": "AITransparencyCompliance",
-  "mentions": 3,
-  "status": "rising",
-  "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-04T02:52:00Z",
-  "summary": "Pangram's $50M Series A from a16z for AI content detection (text, image, video) with Substack and NewsGuard as customers brings detection infrastructure to production scale, alongside EU AI Act transparency requirements.",
-  "cardIds": [
-   "ai-20261128-pm-03",
-   "fintech-20261201-am-01",
-   "ai-20261204-am-04"
-  ]
- },
- {
-  "id": "open-weight-multimodal",
-  "label": "OpenWeightMultimodal",
-  "mentions": 3,
-  "status": "rising",
-  "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-08T12:51:41Z",
-  "summary": "Mistral's 1.2B multimodal embedding model claims to beat 4B rivals on retrieval, pushing the efficiency frontier for open-weight multimodal search and RAG infrastructure.",
-  "cardIds": [
-   "ai-20261128-pm-04",
-   "ai-20261202-am-04",
-   "ai-20261208-pm-01"
-  ]
- },
- {
-  "id": "payments-consolidation",
-  "label": "PaymentsConsolidation",
+  "id": "ai-federal-regulation",
+  "label": "AIFederalRegulation",
+  "summary": "Federal AI regulation efforts in the US, including bills targeting frontier model oversight and safety.",
   "mentions": 1,
-  "status": "fading",
-  "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-11-28T12:49:49Z",
-  "summary": "PE-driven consolidation in payment processing as firms seek to extract margin from high-volume infrastructure",
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
   "cardIds": [
-   "startups-20261128-pm-02"
+   "ai-20261215-pm-04"
   ]
+ },
+ {
+  "id": "ai-commerce-infra",
+  "label": "AICommerceInfra",
+  "summary": "AI-native infrastructure for cross-border commerce, logistics and compliance.",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T12:43:10Z",
+  "lastSeen": "2026-12-15T12:43:10Z",
+  "cardIds": [
+   "startups-20261215-pm-02"
+  ]
+ },
+ {
+  "id": "ai-infra-capex",
+  "label": "AIInfraCapex",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-02"
+  ],
+  "summary": "Tracking developments in AIInfraCapex"
+ },
+ {
+  "id": "ai-scientific-research",
+  "label": "AIScientificResearch",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-03"
+  ],
+  "summary": "Tracking developments in AIScientificResearch"
+ },
+ {
+  "id": "ai-regulation",
+  "label": "AIRegulation",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "ai-20261215-am-04"
+  ],
+  "summary": "Tracking developments in AIRegulation"
+ },
+ {
+  "id": "india-sovereign-ai",
+  "label": "IndiaSovereignAI",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "startups-20261215-am-01"
+  ],
+  "summary": "Tracking developments in IndiaSovereignAI"
+ },
+ {
+  "id": "ai-vc-mega-funds",
+  "label": "AIVCMegaFunds",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "startups-20261215-am-02"
+  ],
+  "summary": "Tracking developments in AIVCMegaFunds"
+ },
+ {
+  "id": "cbdc-rollouts",
+  "label": "CBDCRollouts",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-15T02:31:00Z",
+  "lastSeen": "2026-12-15T02:31:00Z",
+  "cardIds": [
+   "fintech-20261215-am-01"
+  ],
+  "summary": "Tracking developments in CBDCRollouts"
  },
  {
   "id": "cross-border-payments-infra",
@@ -706,150 +583,96 @@
   "topic": "fintech"
  },
  {
-  "id": "ai-reliability-gap",
+  "id": "sovereign-ai-agents",
   "topic": "ai",
-  "label": "AIReliabilityGap",
-  "status": "fading",
+  "label": "SovereignAIAgents",
+  "status": "new",
   "mentions": 1,
-  "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-11-29T02:50:00Z",
-  "summary": "AI models show significant gaps between peak benchmark scores and consistent repeated performance. DeepMind's study found that models scoring high on one-shot tests fail when asked for consecutive correct answers.",
+  "firstSeen": "2026-12-14T12:31:00Z",
+  "lastSeen": "2026-12-14T12:31:00Z",
+  "summary": "South Korea launches free government-backed AI agents for 51M citizens through SK Telecom, KT and Kakao, the first national-scale public AI service.",
   "cardIds": [
-   "ai-20261129-am-02"
+   "ai-20261214-pm-01"
   ]
  },
  {
-  "id": "open-weight-medical-ai",
+  "id": "ai-capex-bubble",
   "topic": "ai",
-  "label": "OpenWeightMedicalAI",
+  "label": "AI bubble fears",
   "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-11-29T12:51:51Z",
-  "summary": "Open-weight medical AI models gaining scale and permissive licensing",
+  "mentions": 7,
+  "firstSeen": "2026-11-21T17:35:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "summary": "Nscale pauses campus construction and pushes IPO as neocloud financing tightens.",
   "cardIds": [
-   "ai-20261129-am-03",
-   "ai-20261129-pm-04"
+   "ai-20261121-pm-02",
+   "startups-20261127-pm-01",
+   "fintech-20261127-pm-01",
+   "ai-20261204-pm-02",
+   "ai-20261205-am-02",
+   "startups-20261212-am-03",
+   "ai-20261214-am-03"
   ]
  },
  {
-  "id": "ai-platform-wars",
+  "id": "india-insurance-reform",
+  "label": "IndiaInsuranceReform",
+  "mentions": 3,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "status": "rising",
+  "summary": "IRDAI forms expert committee to review sweeping distribution reforms. December 31 deadline for recommendations means commission caps and Bima Sugam routing could arrive as early as January 2027.",
+  "cardIds": [
+   "fintech-20261201-pm-02",
+   "fintech-20261203-am-01",
+   "startups-20261214-am-01"
+  ]
+ },
+ {
+  "id": "ml-framework-consolidation",
   "topic": "ai",
-  "label": "AIPlatformWars",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-12-02T02:51:36.643258Z",
-  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides \u2014 AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
+  "label": "MLFrameworkConsolidation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-14T08:01:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "summary": "Google puts TensorFlow in maintenance mode after TF 2.22, directing users to Keras 3, JAX and LiteRT.",
   "cardIds": [
-   "ai-20261129-am-04",
-   "ai-20261202-am-03"
+   "ai-20261214-am-01"
   ]
  },
  {
-  "id": "stablecoin-mainstream",
-  "topic": "fintech",
-  "label": "StablecoinMainstream",
-  "status": "rising",
-  "mentions": 4,
-  "firstSeen": "2026-11-29T02:50:00Z",
-  "lastSeen": "2026-12-09T12:51:45Z",
-  "summary": "Fed Vice Chair Bowman warns the Fed may miss the GENIUS Act January deadline for stablecoin rules, while stablecoin payments hit $482B in the first nine months of 2026.",
+  "id": "india-digital-identity",
+  "topic": "startups",
+  "label": "IndiaDigitalIdentity",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-14T08:01:00Z",
+  "lastSeen": "2026-12-14T08:01:00Z",
+  "summary": "India's DoT mandates SIM-based identity binding for messaging apps from January 1, 2027.",
   "cardIds": [
-   "fintech-20261129-am-02",
-   "fintech-20261205-pm-01",
-   "fintech-20261207-am-02",
-   "fintech-20261209-pm-01"
+   "startups-20261214-am-02"
   ]
  },
  {
-  "id": "ai-legal-friction",
-  "label": "AILegalFriction",
-  "mentions": 1,
-  "status": "fading",
-  "firstSeen": "2026-11-29T12:51:51Z",
-  "lastSeen": "2026-11-29T12:51:51Z",
-  "cardIds": [
-   "ai-20261129-pm-03"
-  ],
-  "summary": "AI-generated content overwhelming legal and government intake systems"
- },
- {
-  "id": "fintech-megarounds",
-  "label": "FintechMegarounds",
-  "mentions": 1,
-  "status": "fading",
-  "firstSeen": "2026-11-29T12:51:51Z",
-  "lastSeen": "2026-11-29T12:51:51Z",
-  "cardIds": [
-   "startups-20261129-pm-01"
-  ],
-  "summary": "Large late-stage fintech rounds signalling renewed investor confidence"
- },
- {
-  "id": "agent-regulation",
-  "label": "AgentRegulation",
-  "mentions": 4,
+  "id": "ai-frontier-maths",
+  "topic": "ai",
+  "label": "AI does frontier maths",
   "status": "rising",
-  "firstSeen": "2026-11-29T12:51:51Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
+  "mentions": 8,
+  "firstSeen": "2026-11-21T17:35:00Z",
+  "lastSeen": "2026-12-13T12:31:00Z",
+  "summary": "OpenAI publishes 12 manuscripts claiming proofs of abc conjecture, Riemann hypothesis, and Schanuel's conjecture — unverified.",
   "cardIds": [
-   "fintech-20261129-pm-02",
-   "fintech-20261206-am-02",
-   "fintech-20261208-pm-01",
-   "fintech-20261212-am-01"
-  ],
-  "summary": "RBI publishes RAAI voluntary guidance with risk classification and agent response boundaries."
- },
- {
-  "id": "ai-model-deprecation-churn",
-  "label": "ModelDeprecationChurn",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-11-30T12:51:25Z",
-  "lastSeen": "2026-11-30T12:51:25Z",
-  "cardIds": [
-   "ai-20261130-pm-01"
-  ],
-  "summary": "Accelerating pace of AI model deprecations forcing migration cycles across the industry."
- },
- {
-  "id": "ai-gateway-routing",
-  "label": "AIGatewayRouting",
-  "mentions": 2,
-  "status": "new",
-  "firstSeen": "2026-11-30T12:51:25Z",
-  "lastSeen": "2026-12-09T02:50:00Z",
-  "cardIds": [
-   "ai-20261130-pm-02",
-   "ai-20261209-am-01"
-  ],
-  "summary": "LiteLLM raises $24.7M from Kleiner Perkins for open-source AI gateway routing to 140+ providers, as model deprecation cycles accelerate."
- },
- {
-  "id": "ai-ma-consolidation",
-  "label": "AIMAConsolidation",
-  "mentions": 2,
-  "status": "rising",
-  "firstSeen": "2026-11-30T12:51:25Z",
-  "lastSeen": "2026-12-01T02:50:00Z",
-  "cardIds": [
-   "startups-20261130-pm-02",
-   "startups-20261201-am-02"
-  ],
-  "summary": "Wave of AI-related M&A as platform companies acquire AI startups for teams, products and capabilities."
- },
- {
-  "id": "ai-risk-infrastructure",
-  "label": "AIRiskInfrastructure",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-11-30T12:51:25Z",
-  "lastSeen": "2026-11-30T12:51:25Z",
-  "cardIds": [
-   "fintech-20261130-pm-01"
-  ],
-  "summary": "AI-powered risk infrastructure for lending and financial services: unified credit, fraud and compliance platforms."
+   "ai-20261121-pm-01",
+   "ai-20261127-pm-02",
+   "ai-20261204-am-02",
+   "ai-20261206-am-01",
+   "ai-20261207-am-02",
+   "ai-20261209-pm-01",
+   "ai-20261211-am-03",
+   "ai-20261213-pm-01"
+  ]
  },
  {
   "id": "ai-safety-governance",
@@ -874,225 +697,6 @@
   ]
  },
  {
-  "id": "ai-benchmarking-shift",
-  "topic": "ai",
-  "label": "AI benchmarking shift",
-  "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-01T02:50:00Z",
-  "summary": "Labs moving toward fundamental metrics like perplexity as task-specific AI benchmarks saturate and face gaming concerns.",
-  "cardIds": [
-   "ai-20261201-am-03",
-   "ai-20261203-pm-01"
-  ]
- },
- {
-  "id": "open-weight-enterprise-ai",
-  "label": "OpenWeightEnterpriseAI",
-  "mentions": 4,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-08T02:55:55.987146Z",
-  "status": "rising",
-  "summary": "Open-weight models now trail frontier by just 2-5 months at 10x lower cost. Amazon's Ergo at $1/$3 per million tokens and Hugging Face's data showing open models handle one-third of agent requests push the open-weight enterprise case further.",
-  "cardIds": [
-   "ai-20261201-pm-01",
-   "ai-20261203-am-02",
-   "ai-20261203-am-04",
-   "ai-20261208-am-04"
-  ]
- },
- {
-  "id": "india-lending-digitisation",
-  "label": "IndiaLendingDigitisation",
-  "mentions": 1,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-01T12:51:02Z",
-  "status": "new",
-  "summary": "Indian startups digitise secured lending using DPI rails and AI credit assessment",
-  "cardIds": [
-   "startups-20261201-pm-01"
-  ]
- },
- {
-  "id": "india-deeptech-funding",
-  "label": "IndiaDeeptechFunding",
-  "mentions": 3,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-05T12:51:29Z",
-  "status": "rising",
-  "summary": "Premji Invest closes $1.5B Fund V for AI, semiconductors, robotics and life sciences. Largest India-focused deep-tech fund of 2026.",
-  "cardIds": [
-   "startups-20261201-pm-02",
-   "startups-20261205-am-02",
-   "startups-20261205-pm-01"
-  ],
-  "topic": "startups"
- },
- {
-  "id": "india-rate-tightening",
-  "label": "IndiaRateTightening",
-  "mentions": 3,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-04T12:51:43Z",
-  "status": "rising",
-  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 \u2014 the largest single move in this cycle \u2014 calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
-  "cardIds": [
-   "fintech-20261201-pm-01",
-   "fintech-20261202-am-02",
-   "fintech-20261204-pm-01"
-  ]
- },
- {
-  "id": "india-insurance-reform",
-  "label": "IndiaInsuranceReform",
-  "mentions": 3,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "status": "rising",
-  "summary": "IRDAI forms expert committee to review sweeping distribution reforms. December 31 deadline for recommendations means commission caps and Bima Sugam routing could arrive as early as January 2027.",
-  "cardIds": [
-   "fintech-20261201-pm-02",
-   "fintech-20261203-am-01",
-   "startups-20261214-am-01"
-  ]
- },
- {
-  "id": "agent-enterprise-platform",
-  "topic": "ai",
-  "label": "AgentEnterprisePlatform",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-12-04T12:51:43Z",
-  "lastSeen": "2026-12-08T12:51:41Z",
-  "summary": "Salesforce ships Agent Identity and Agent Memory, establishing platform-level identity and context primitives for enterprise AI agent fleets.",
-  "cardIds": [
-   "ai-20261204-pm-01",
-   "startups-20261208-pm-01"
-  ]
- },
- {
-  "id": "open-weight-governance",
-  "label": "OpenWeightGovernance",
-  "mentions": 1,
-  "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-06T12:49:00.935289Z",
-  "cardIds": [
-   "ai-20261206-pm-03"
-  ],
-  "status": "new",
-  "summary": "AI labs formalise policies for when to release \u2014 and when to withhold \u2014 open-weight model releases based on capability thresholds."
- },
- {
-  "id": "ai-coding-tools",
-  "label": "AICodingTools",
-  "mentions": 4,
-  "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-14T12:31:00Z",
-  "cardIds": [
-   "ai-20261206-pm-04",
-   "ai-20261207-am-04",
-   "ai-20261208-am-02",
-   "ai-20261214-pm-02"
-  ],
-  "status": "rising",
-  "summary": "NVIDIA open-sources Nanolize to shrink codebases 45\u201358% for AI coding agents, cutting token costs."
- },
- {
-  "id": "ai-consumer-regulation",
-  "label": "AIConsumerRegulation",
-  "mentions": 3,
-  "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "cardIds": [
-   "ai-20261206-pm-05",
-   "ai-20261209-pm-05",
-   "fintech-20261212-am-02"
-  ],
-  "status": "rising",
-  "summary": "Elizabeth Warren signals criminal liability for AI executives as incoming Senate Banking chair."
- },
- {
-  "id": "defense-tech-boom",
-  "label": "DefenseTechBoom",
-  "mentions": 3,
-  "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "cardIds": [
-   "startups-20261206-pm-02",
-   "startups-20261209-am-01",
-   "startups-20261212-pm-01"
-  ],
-  "status": "rising",
-  "summary": "India's Raphe mPhibr becomes the country's first defence tech unicorn at $2.3B valuation."
- },
- {
-  "id": "china-chip-independence",
-  "topic": "ai",
-  "label": "ChinaChipIndependence",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-07T02:50:47Z",
-  "lastSeen": "2026-12-07T02:50:47Z",
-  "summary": "MiniMax M4 runs on Huawei Ascend 950DT, the first competitive frontier model designed for Chinese domestic chips without Nvidia silicon.",
-  "cardIds": [
-   "ai-20261207-am-01"
-  ]
- },
- {
-  "id": "open-model-inference-race",
-  "topic": "ai",
-  "label": "Open-model inference race",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-07T12:48:05Z",
-  "summary": "Competition intensifies to make open-weight LLM inference faster and cheaper, with new engines and hardware optimisations challenging proprietary API dominance.",
-  "cardIds": [
-   "ai-20261207-pm-01"
-  ]
- },
- {
-  "id": "defence-ai-agents",
-  "topic": "ai",
-  "label": "Defence AI agents",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-07T12:48:05Z",
-  "summary": "Defence-tech startups build AI agent orchestration platforms for military operations, pushing reliability and explainability standards that will transfer to enterprise.",
-  "cardIds": [
-   "ai-20261207-pm-02"
-  ]
- },
- {
-  "id": "india-tech-ipo-wave",
-  "topic": "startups",
-  "label": "India tech IPO wave",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-10T02:50:00Z",
-  "summary": "Atomberg Technologies opens \u20b91,329 Cr IPO on Dec 11, becoming the first consumer-tech hardware listing in India this cycle, adding to the tech IPO wave.",
-  "cardIds": [
-   "startups-20261207-pm-01",
-   "startups-20261210-am-01"
-  ]
- },
- {
-  "id": "india-fintech-gen-z",
-  "topic": "startups",
-  "label": "India fintech Gen Z",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-07T12:48:05Z",
-  "summary": "A new wave of Indian fintech platforms targets Gen Z investors with multi-asset, small-ticket, mobile-first investing experiences.",
-  "cardIds": [
-   "startups-20261207-pm-02"
-  ]
- },
- {
   "id": "india-fintech-ipo-wave",
   "topic": "fintech",
   "label": "India fintech IPO wave",
@@ -1108,139 +712,6 @@
    "startups-20261210-pm-01",
    "startups-20261211-pm-01",
    "startups-20261213-pm-01"
-  ]
- },
- {
-  "id": "ai-image-generation",
-  "topic": "ai",
-  "label": "AIImageGeneration",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-10T02:50:00Z",
-  "lastSeen": "2026-12-10T02:50:00Z",
-  "summary": "Google ships Nano Banana 3 with editable layers, 8K upscale and transparent backgrounds across Gemini, Search and Workspace, commoditising professional image editing.",
-  "cardIds": [
-   "ai-20261210-am-01"
-  ]
- },
- {
-  "id": "ai-physics-simulation",
-  "topic": "ai",
-  "label": "AIPhysicsSimulation",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-10T02:50:00Z",
-  "lastSeen": "2026-12-10T02:50:00Z",
-  "summary": "TCS deploys Mistral's Crashtral, a 1.5B physics foundation model for crash simulation, as the first systems integrator to productise physics-specialised AI.",
-  "cardIds": [
-   "ai-20261210-am-03"
-  ]
- },
- {
-  "id": "agentic-enterprise",
-  "topic": "ai",
-  "label": "Agentic enterprise",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Anthropic publishes 8-month study showing 43K concurrent agents outnumbering 5,300 staff, with 99%+ public messages handled by agents.",
-  "cardIds": [
-   "ai-20261210-pm-01",
-   "ai-20261211-am-01",
-   "ai-20261216-pm-02"
-  ]
- },
- {
-  "id": "ai-fintech-convergence",
-  "topic": "startups",
-  "label": "AI fintech convergence",
-  "status": "new",
-  "mentions": 2,
-  "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "summary": "Databricks launches Genie for Financial Services with 5 Context Engines, positioning ontology as the AI moat in finance.",
-  "cardIds": [
-   "startups-20261210-pm-02",
-   "fintech-20261212-pm-02"
-  ]
- },
- {
-  "id": "a2a-payments-growth",
-  "topic": "fintech",
-  "label": "A2A payments growth",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "Fiserv launches real-time Pay by Bank for Walmart via NOW Network, with a bank-revenue model that addresses the key commercial barrier to A2A payments in the US.",
-  "cardIds": [
-   "fintech-20261210-pm-03"
-  ]
- },
- {
-  "id": "india-ipo-wave",
-  "topic": "startups",
-  "label": "IndiaIPOWave",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-11T02:50:00Z",
-  "lastSeen": "2026-12-11T02:50:00Z",
-  "summary": "Indian tech IPO pipeline reopening\u2014PRISM listing, institutional anchor demand, valuation resets.",
-  "cardIds": [
-   "startups-20261211-am-01"
-  ]
- },
- {
-  "id": "india-credit-cycle",
-  "topic": "startups",
-  "label": "IndiaCreditCycle",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-11T02:50:00Z",
-  "lastSeen": "2026-12-11T02:50:00Z",
-  "summary": "India's credit cycle turning\u2014microfinance delinquency falling, newer loan vintages performing better.",
-  "cardIds": [
-   "startups-20261211-am-02"
-  ]
- },
- {
-  "id": "india-fintech-regulation",
-  "topic": "fintech",
-  "label": "IndiaFintechRegulation",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-11T02:50:00Z",
-  "lastSeen": "2026-12-11T02:50:00Z",
-  "summary": "RBI tightening fintech regulation\u2014lending rate transparency, APR disclosure mandates, digital lending compliance.",
-  "cardIds": [
-   "fintech-20261211-am-01"
-  ]
- },
- {
-  "id": "ai-image-generation-race",
-  "topic": "ai",
-  "label": "AIImageGenerationRace",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-12T12:31:00Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "summary": "Midjourney V9 ships real-time preview and 4K upscaler",
-  "cardIds": [
-   "ai-20261212-pm-01"
-  ]
- },
- {
-  "id": "agent-governance-gap",
-  "topic": "ai",
-  "label": "AgentGovernanceGap",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-12T12:31:00Z",
-  "lastSeen": "2026-12-12T12:31:00Z",
-  "summary": "EY survey: 99% of orgs deploying AI agents had incidents",
-  "cardIds": [
-   "ai-20261212-pm-02"
   ]
  },
  {
@@ -1335,21 +806,6 @@
   ]
  },
  {
-  "id": "stablecoin-regulation",
-  "topic": "fintech",
-  "label": "Stablecoin regulation",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-12-13T02:31:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Circle applies for Brazil VASP licence to offer USDC directly to Brazilian fintechs and exchanges.",
-  "cardIds": [
-   "fintech-20261213-am-01",
-   "fintech-20261216-am-02",
-   "fintech-20261216-pm-02"
-  ]
- },
- {
   "id": "cbdc-rollout",
   "topic": "fintech",
   "label": "CBDC rollout",
@@ -1376,283 +832,851 @@
   ]
  },
  {
-  "id": "ml-framework-consolidation",
-  "topic": "ai",
-  "label": "MLFrameworkConsolidation",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-14T08:01:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "Google puts TensorFlow in maintenance mode after TF 2.22, directing users to Keras 3, JAX and LiteRT.",
-  "cardIds": [
-   "ai-20261214-am-01"
-  ]
- },
- {
-  "id": "india-digital-identity",
+  "id": "ai-workforce-impact",
   "topic": "startups",
-  "label": "IndiaDigitalIdentity",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-14T08:01:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "India's DoT mandates SIM-based identity binding for messaging apps from January 1, 2027.",
+  "label": "AI workforce impact",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Goldman Sachs considers 10% junior hiring cut as AI tools handle entry-level analytical work.",
   "cardIds": [
-   "startups-20261214-am-02"
+   "startups-20261126-pm-02",
+   "ai-20261212-pm-04"
   ]
  },
  {
-  "id": "sovereign-ai-agents",
+  "id": "defense-tech-boom",
+  "label": "DefenseTechBoom",
+  "mentions": 3,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "cardIds": [
+   "startups-20261206-pm-02",
+   "startups-20261209-am-01",
+   "startups-20261212-pm-01"
+  ],
+  "status": "rising",
+  "summary": "India's Raphe mPhibr becomes the country's first defence tech unicorn at $2.3B valuation."
+ },
+ {
+  "id": "ai-fintech-convergence",
+  "topic": "startups",
+  "label": "AI fintech convergence",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Databricks launches Genie for Financial Services with 5 Context Engines, positioning ontology as the AI moat in finance.",
+  "cardIds": [
+   "startups-20261210-pm-02",
+   "fintech-20261212-pm-02"
+  ]
+ },
+ {
+  "id": "ai-image-generation-race",
   "topic": "ai",
-  "label": "SovereignAIAgents",
+  "label": "AIImageGenerationRace",
   "status": "new",
   "mentions": 1,
-  "firstSeen": "2026-12-14T12:31:00Z",
-  "lastSeen": "2026-12-14T12:31:00Z",
-  "summary": "South Korea launches free government-backed AI agents for 51M citizens through SK Telecom, KT and Kakao, the first national-scale public AI service.",
+  "firstSeen": "2026-12-12T12:31:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "Midjourney V9 ships real-time preview and 4K upscaler",
   "cardIds": [
-   "ai-20261214-pm-01"
+   "ai-20261212-pm-01"
   ]
  },
  {
-  "id": "ai-infra-capex",
-  "label": "AIInfraCapex",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "ai-20261215-am-02"
-  ],
-  "summary": "Tracking developments in AIInfraCapex"
- },
- {
-  "id": "ai-scientific-research",
-  "label": "AIScientificResearch",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "ai-20261215-am-03"
-  ],
-  "summary": "Tracking developments in AIScientificResearch"
- },
- {
-  "id": "ai-regulation",
-  "label": "AIRegulation",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "ai-20261215-am-04"
-  ],
-  "summary": "Tracking developments in AIRegulation"
- },
- {
-  "id": "india-sovereign-ai",
-  "label": "IndiaSovereignAI",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "startups-20261215-am-01"
-  ],
-  "summary": "Tracking developments in IndiaSovereignAI"
- },
- {
-  "id": "ai-vc-mega-funds",
-  "label": "AIVCMegaFunds",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "startups-20261215-am-02"
-  ],
-  "summary": "Tracking developments in AIVCMegaFunds"
- },
- {
-  "id": "cbdc-rollouts",
-  "label": "CBDCRollouts",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T02:31:00Z",
-  "lastSeen": "2026-12-15T02:31:00Z",
-  "cardIds": [
-   "fintech-20261215-am-01"
-  ],
-  "summary": "Tracking developments in CBDCRollouts"
- },
- {
-  "id": "open-weight-coding-agents",
-  "label": "OpenWeightCodingAgents",
-  "summary": "Open-weight models competing with proprietary frontier models on coding and agentic benchmarks.",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T12:43:10Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "cardIds": [
-   "ai-20261215-pm-01"
-  ]
- },
- {
-  "id": "ai-public-markets",
-  "label": "AIPublicMarkets",
-  "summary": "AI companies entering public markets; IPOs, lock-up expirations, and index inclusions shaping sector valuations.",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T12:43:10Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "cardIds": [
-   "ai-20261215-pm-03"
-  ]
- },
- {
-  "id": "ai-federal-regulation",
-  "label": "AIFederalRegulation",
-  "summary": "Federal AI regulation efforts in the US, including bills targeting frontier model oversight and safety.",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T12:43:10Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "cardIds": [
-   "ai-20261215-pm-04"
-  ]
- },
- {
-  "id": "ai-commerce-infra",
-  "label": "AICommerceInfra",
-  "summary": "AI-native infrastructure for cross-border commerce, logistics and compliance.",
-  "mentions": 1,
-  "status": "new",
-  "firstSeen": "2026-12-15T12:43:10Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "cardIds": [
-   "startups-20261215-pm-02"
-  ]
- },
- {
-  "id": "cloud-gpu-economics",
-  "label": "CloudGpuEconomics",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "GPU compute pricing and cloud infrastructure economics shift as hyperscalers create secondary markets for surplus capacity.",
-  "cardIds": [
-   "ai-20261216-am-01"
-  ]
- },
- {
-  "id": "agent-security",
-  "label": "AgentSecurity",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "AI agent security becomes a standalone category as social engineering attacks target autonomous AI systems.",
-  "cardIds": [
-   "ai-20261216-am-02"
-  ]
- },
- {
-  "id": "frontier-model-race",
-  "label": "FrontierModelRace",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Competition intensifies among AI labs to train and ship the next generation of frontier foundation models.",
-  "cardIds": [
-   "ai-20261216-am-03"
-  ]
- },
- {
-  "id": "multilingual-ai",
-  "label": "MultilingualAI",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "AI models with native multilingual and code-switching capabilities reshape products for diverse markets.",
-  "cardIds": [
-   "ai-20261216-am-04"
-  ]
- },
- {
-  "id": "neobank-expansion",
-  "label": "NeobankExpansion",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Profitable neobanks raise at premium valuations to expand across geographies and product lines.",
-  "cardIds": [
-   "startups-20261216-am-01"
-  ]
- },
- {
-  "id": "deeptech-megarounds",
-  "label": "DeeptechMegarounds",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Deeptech companies raise large rounds by staging commercialisation through near-term applications.",
-  "cardIds": [
-   "startups-20261216-am-02"
-  ]
- },
- {
-  "id": "health-ai-platforms",
-  "label": "HealthAIPlatforms",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Health data platforms attract strategic capital as healthcare AI moves from point solutions to infrastructure.",
-  "cardIds": [
-   "startups-20261216-am-03"
-  ]
- },
- {
-  "id": "eu-payments-regulation",
-  "label": "EUPaymentsRegulation",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "EU payments regulation evolves with PSD3/PSR, shifting fraud liability and strengthening open banking.",
-  "cardIds": [
-   "fintech-20261216-am-01"
-  ]
- },
- {
-  "id": "stablecoin-payments",
-  "label": "StablecoinPayments",
-  "status": "new",
-  "mentions": 1,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Stablecoin payments move from crypto-native to mainstream retail, with card networks bridging legacy infrastructure.",
-  "cardIds": [
-   "fintech-20261216-am-03"
-  ]
- },
- {
-  "id": "agent-safety-infra",
+  "id": "agent-governance-gap",
   "topic": "ai",
-  "label": "AgentSafetyInfra",
+  "label": "AgentGovernanceGap",
   "status": "new",
   "mentions": 1,
-  "firstSeen": "2026-12-16T12:31:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "NVIDIA open-sources Nemotron 3.5 Decision, an 8B agent routing and safety model at 18ms latency, commoditising the guardrails layer.",
+  "firstSeen": "2026-12-12T12:31:00Z",
+  "lastSeen": "2026-12-12T12:31:00Z",
+  "summary": "EY survey: 99% of orgs deploying AI agents had incidents",
   "cardIds": [
-   "ai-20261216-pm-01"
+   "ai-20261212-pm-02"
+  ]
+ },
+ {
+  "id": "humanoid-factory-deployment",
+  "topic": "ai",
+  "label": "Humanoid factory deployment",
+  "status": "rising",
+  "mentions": 3,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-12-12T02:50:00Z",
+  "summary": "BFL acquires mimic robotics, expanding foundation models into physical AI and manufacturing.",
+  "cardIds": [
+   "ai-20261127-am-04",
+   "ai-20261130-am-02",
+   "startups-20261212-am-01"
+  ]
+ },
+ {
+  "id": "agent-regulation",
+  "label": "AgentRegulation",
+  "mentions": 4,
+  "status": "rising",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-12-12T02:50:00Z",
+  "cardIds": [
+   "fintech-20261129-pm-02",
+   "fintech-20261206-am-02",
+   "fintech-20261208-pm-01",
+   "fintech-20261212-am-01"
+  ],
+  "summary": "RBI publishes RAAI voluntary guidance with risk classification and agent response boundaries."
+ },
+ {
+  "id": "ai-consumer-regulation",
+  "label": "AIConsumerRegulation",
+  "mentions": 3,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-12T02:50:00Z",
+  "cardIds": [
+   "ai-20261206-pm-05",
+   "ai-20261209-pm-05",
+   "fintech-20261212-am-02"
+  ],
+  "status": "rising",
+  "summary": "Elizabeth Warren signals criminal liability for AI executives as incoming Senate Banking chair."
+ },
+ {
+  "id": "agent-commerce",
+  "topic": "ai",
+  "label": "Agent commerce",
+  "status": "rising",
+  "mentions": 9,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-11T12:50:00Z",
+  "summary": "AI agents gaining distribution on consumer surfaces, with Apple opening HomeView to third-party AI assistants.",
+  "cardIds": [
+   "ai-20261126-pm-02",
+   "startups-20261128-am-01",
+   "ai-20261129-pm-01",
+   "startups-20261130-pm-01",
+   "ai-20261203-am-03",
+   "ai-20261207-am-03",
+   "ai-20261208-pm-02",
+   "ai-20261210-am-02",
+   "ai-20261211-pm-04"
+  ]
+ },
+ {
+  "id": "india-ipo-wave",
+  "topic": "startups",
+  "label": "IndiaIPOWave",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "Indian tech IPO pipeline reopening—PRISM listing, institutional anchor demand, valuation resets.",
+  "cardIds": [
+   "startups-20261211-am-01"
+  ]
+ },
+ {
+  "id": "india-credit-cycle",
+  "topic": "startups",
+  "label": "IndiaCreditCycle",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "India's credit cycle turning—microfinance delinquency falling, newer loan vintages performing better.",
+  "cardIds": [
+   "startups-20261211-am-02"
+  ]
+ },
+ {
+  "id": "india-fintech-regulation",
+  "topic": "fintech",
+  "label": "IndiaFintechRegulation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-11T02:50:00Z",
+  "lastSeen": "2026-12-11T02:50:00Z",
+  "summary": "RBI tightening fintech regulation—lending rate transparency, APR disclosure mandates, digital lending compliance.",
+  "cardIds": [
+   "fintech-20261211-am-01"
+  ]
+ },
+ {
+  "id": "ai-governance-risk",
+  "topic": "ai",
+  "label": "AI governance risk",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-12-05T02:52:00Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "NVIDIA files delayed 10-Q with 11 risk factors, material weakness, $1 CEO salary and $118B in neocloud commitments. Governance and China export exposure are material risks.",
+  "cardIds": [
+   "ai-20261205-am-01",
+   "ai-20261210-pm-02"
+  ]
+ },
+ {
+  "id": "ai-agent-threats",
+  "topic": "ai",
+  "label": "AI agent threats",
+  "status": "rising",
+  "mentions": 6,
+  "firstSeen": "2026-11-27T12:47:58Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "OpenAI turns Codex into coordinated vulnerability response tool, starting with NemesIIS .NET RCE flaw. AI-found vulnerabilities compress the discovery-to-exploitation timeline.",
+  "cardIds": [
+   "startups-20261127-pm-02",
+   "ai-20261128-am-04",
+   "ai-20261205-am-03",
+   "ai-20261206-am-03",
+   "ai-20261206-pm-02",
+   "ai-20261210-pm-04"
+  ]
+ },
+ {
+  "id": "a2a-payments-growth",
+  "topic": "fintech",
+  "label": "A2A payments growth",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-10T12:45:00Z",
+  "summary": "Fiserv launches real-time Pay by Bank for Walmart via NOW Network, with a bank-revenue model that addresses the key commercial barrier to A2A payments in the US.",
+  "cardIds": [
+   "fintech-20261210-pm-03"
+  ]
+ },
+ {
+  "id": "post-quantum-migration",
+  "topic": "ai",
+  "label": "Post-quantum migration",
+  "status": "rising",
+  "mentions": 5,
+  "firstSeen": "2026-12-04T02:52:00Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "RBI Q-SAFE committee mandates banks adopt post-quantum cryptography by 2029 with vendor CBOM from FY28. Only 33% of financial entities have a cryptographic inventory.",
+  "cardIds": [
+   "ai-20261204-am-01",
+   "ai-20261206-pm-01",
+   "ai-20261208-am-01",
+   "ai-20261209-pm-03",
+   "fintech-20261210-am-01"
+  ]
+ },
+ {
+  "id": "india-tech-ipo-wave",
+  "topic": "startups",
+  "label": "India tech IPO wave",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "Atomberg Technologies opens ₹1,329 Cr IPO on Dec 11, becoming the first consumer-tech hardware listing in India this cycle, adding to the tech IPO wave.",
+  "cardIds": [
+   "startups-20261207-pm-01",
+   "startups-20261210-am-01"
+  ]
+ },
+ {
+  "id": "ai-image-generation",
+  "topic": "ai",
+  "label": "AIImageGeneration",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T02:50:00Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "Google ships Nano Banana 3 with editable layers, 8K upscale and transparent backgrounds across Gemini, Search and Workspace, commoditising professional image editing.",
+  "cardIds": [
+   "ai-20261210-am-01"
+  ]
+ },
+ {
+  "id": "ai-physics-simulation",
+  "topic": "ai",
+  "label": "AIPhysicsSimulation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-10T02:50:00Z",
+  "lastSeen": "2026-12-10T02:50:00Z",
+  "summary": "TCS deploys Mistral's Crashtral, a 1.5B physics foundation model for crash simulation, as the first systems integrator to productise physics-specialised AI.",
+  "cardIds": [
+   "ai-20261210-am-03"
+  ]
+ },
+ {
+  "id": "stablecoin-mainstream",
+  "topic": "fintech",
+  "label": "StablecoinMainstream",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-11-29T02:50:00Z",
+  "lastSeen": "2026-12-09T12:51:45Z",
+  "summary": "Fed Vice Chair Bowman warns the Fed may miss the GENIUS Act January deadline for stablecoin rules, while stablecoin payments hit $482B in the first nine months of 2026.",
+  "cardIds": [
+   "fintech-20261129-am-02",
+   "fintech-20261205-pm-01",
+   "fintech-20261207-am-02",
+   "fintech-20261209-pm-01"
+  ]
+ },
+ {
+  "id": "ai-gateway-routing",
+  "label": "AIGatewayRouting",
+  "mentions": 2,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-12-09T02:50:00Z",
+  "cardIds": [
+   "ai-20261130-pm-02",
+   "ai-20261209-am-01"
+  ],
+  "summary": "LiteLLM raises $24.7M from Kleiner Perkins for open-source AI gateway routing to 140+ providers, as model deprecation cycles accelerate."
+ },
+ {
+  "id": "open-weight-multimodal",
+  "label": "OpenWeightMultimodal",
+  "mentions": 3,
+  "status": "rising",
+  "firstSeen": "2026-11-28T12:49:49Z",
+  "lastSeen": "2026-12-08T12:51:41Z",
+  "summary": "Mistral's 1.2B multimodal embedding model claims to beat 4B rivals on retrieval, pushing the efficiency frontier for open-weight multimodal search and RAG infrastructure.",
+  "cardIds": [
+   "ai-20261128-pm-04",
+   "ai-20261202-am-04",
+   "ai-20261208-pm-01"
+  ]
+ },
+ {
+  "id": "agent-enterprise-platform",
+  "topic": "ai",
+  "label": "AgentEnterprisePlatform",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-12-04T12:51:43Z",
+  "lastSeen": "2026-12-08T12:51:41Z",
+  "summary": "Salesforce ships Agent Identity and Agent Memory, establishing platform-level identity and context primitives for enterprise AI agent fleets.",
+  "cardIds": [
+   "ai-20261204-pm-01",
+   "startups-20261208-pm-01"
+  ]
+ },
+ {
+  "id": "open-weight-enterprise-ai",
+  "label": "OpenWeightEnterpriseAI",
+  "mentions": 4,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-08T02:55:55.987146Z",
+  "status": "rising",
+  "summary": "Open-weight models now trail frontier by just 2-5 months at 10x lower cost. Amazon's Ergo at $1/$3 per million tokens and Hugging Face's data showing open models handle one-third of agent requests push the open-weight enterprise case further.",
+  "cardIds": [
+   "ai-20261201-pm-01",
+   "ai-20261203-am-02",
+   "ai-20261203-am-04",
+   "ai-20261208-am-04"
+  ]
+ },
+ {
+  "id": "open-model-inference-race",
+  "topic": "ai",
+  "label": "Open-model inference race",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Competition intensifies to make open-weight LLM inference faster and cheaper, with new engines and hardware optimisations challenging proprietary API dominance.",
+  "cardIds": [
+   "ai-20261207-pm-01"
+  ]
+ },
+ {
+  "id": "defence-ai-agents",
+  "topic": "ai",
+  "label": "Defence AI agents",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "Defence-tech startups build AI agent orchestration platforms for military operations, pushing reliability and explainability standards that will transfer to enterprise.",
+  "cardIds": [
+   "ai-20261207-pm-02"
+  ]
+ },
+ {
+  "id": "india-fintech-gen-z",
+  "topic": "startups",
+  "label": "India fintech Gen Z",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T12:48:05Z",
+  "lastSeen": "2026-12-07T12:48:05Z",
+  "summary": "A new wave of Indian fintech platforms targets Gen Z investors with multi-asset, small-ticket, mobile-first investing experiences.",
+  "cardIds": [
+   "startups-20261207-pm-02"
+  ]
+ },
+ {
+  "id": "china-chip-independence",
+  "topic": "ai",
+  "label": "ChinaChipIndependence",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-07T02:50:47Z",
+  "lastSeen": "2026-12-07T02:50:47Z",
+  "summary": "MiniMax M4 runs on Huawei Ascend 950DT, the first competitive frontier model designed for Chinese domestic chips without Nvidia silicon.",
+  "cardIds": [
+   "ai-20261207-am-01"
+  ]
+ },
+ {
+  "id": "ai-security-consolidation",
+  "topic": "ai",
+  "label": "AI security consolidation",
+  "status": "rising",
+  "mentions": 3,
+  "firstSeen": "2026-11-27T12:47:58Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "summary": "Large funding rounds and acquisitions consolidate the AI security tooling market.",
+  "cardIds": [
+   "ai-20261127-pm-01",
+   "fintech-20261204-am-01",
+   "startups-20261206-pm-01"
+  ]
+ },
+ {
+  "id": "open-weight-governance",
+  "label": "OpenWeightGovernance",
+  "mentions": 1,
+  "firstSeen": "2026-12-06T12:49:00.935289Z",
+  "lastSeen": "2026-12-06T12:49:00.935289Z",
+  "cardIds": [
+   "ai-20261206-pm-03"
+  ],
+  "status": "new",
+  "summary": "AI labs formalise policies for when to release — and when to withhold — open-weight model releases based on capability thresholds."
+ },
+ {
+  "id": "agent-security-standards",
+  "topic": "ai",
+  "label": "Agent security standards",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-05T12:51:29Z",
+  "summary": "China-linked hackers reportedly used Artex AI tool in automated attacks against CIA, FBI, USDA and 200+ organisations. Offensive AI agents now operating at nation-state scale.",
+  "cardIds": [
+   "ai-20261126-pm-01",
+   "ai-20261128-pm-02",
+   "ai-20261201-pm-04",
+   "ai-20261205-pm-03"
+  ]
+ },
+ {
+  "id": "on-device-ai",
+  "topic": "startups",
+  "label": "On-device AI",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-05T12:51:29Z",
+  "summary": "Ixana enters mass production for Wi-R chips that use the human body as a communication channel for AI wearables. Total funding $19M.",
+  "cardIds": [
+   "ai-20261126-pm-04",
+   "ai-20261203-pm-02",
+   "ai-20261205-am-04",
+   "startups-20261205-pm-02"
+  ]
+ },
+ {
+  "id": "sovereign-ai-compute",
+  "topic": "ai",
+  "label": "Sovereign AI compute",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-11-28T02:52:44Z",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "India's sovereign AI push gains momentum as Soket AI raises $27M seed from IndiaAI Mission to build domestic foundation models, following Canada's C$1B compute fund as another national bet on domestic AI capability.",
+  "cardIds": [
+   "ai-20261128-am-02",
+   "startups-20261205-am-01"
+  ]
+ },
+ {
+  "id": "india-payments-regulation",
+  "topic": "fintech",
+  "label": "India payments regulation",
+  "status": "rising",
+  "mentions": 5,
+  "firstSeen": "2026-11-28T02:52:44Z",
+  "lastSeen": "2026-12-05T02:52:00Z",
+  "summary": "NPCI likely to defer UPI 30% market cap deadline again amid unresolved MDR uncertainty, keeping PhonePe and Google Pay above the cap while the payments economics debate continues.",
+  "cardIds": [
+   "fintech-20261128-am-02",
+   "fintech-20261129-am-01",
+   "fintech-20261130-am-01",
+   "fintech-20261202-am-01",
+   "fintech-20261205-am-02"
+  ]
+ },
+ {
+  "id": "india-rate-tightening",
+  "label": "IndiaRateTightening",
+  "mentions": 3,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-04T12:51:43Z",
+  "status": "rising",
+  "summary": "RBI MPC hikes repo rate 50bps to 6% on December 4 — the largest single move in this cycle — calls inflation a 'silent killer' and signals extended pause. FPI reforms rolled out alongside.",
+  "cardIds": [
+   "fintech-20261201-pm-01",
+   "fintech-20261202-am-02",
+   "fintech-20261204-pm-01"
+  ]
+ },
+ {
+  "id": "ai-transparency-compliance",
+  "label": "AITransparencyCompliance",
+  "mentions": 3,
+  "status": "rising",
+  "firstSeen": "2026-11-28T12:49:49Z",
+  "lastSeen": "2026-12-04T02:52:00Z",
+  "summary": "Pangram's $50M Series A from a16z for AI content detection (text, image, video) with Substack and NewsGuard as customers brings detection infrastructure to production scale, alongside EU AI Act transparency requirements.",
+  "cardIds": [
+   "ai-20261128-pm-03",
+   "fintech-20261201-am-01",
+   "ai-20261204-am-04"
+  ]
+ },
+ {
+  "id": "ai-self-improvement",
+  "topic": "ai",
+  "label": "AISelfImprovement",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-03T02:52:09Z",
+  "summary": "Recursive self-improvement moves from theory to funded venture. Discovery Loop's $1.2B seed round — the largest ever — puts four of Google's most accomplished AI researchers behind the thesis that AI can meaningfully accelerate its own development.",
+  "cardIds": [
+   "ai-20261126-am-04",
+   "ai-20261203-am-01"
+  ]
+ },
+ {
+  "id": "ai-data-liability",
+  "topic": "startups",
+  "label": "AI data liability",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "Data-use unbundling gains momentum. Google will separate AI training opt-out from search personalisation after advocacy pressure, setting a precedent for other platforms to decouple data use from core product features.",
+  "cardIds": [
+   "startups-20261126-pm-01",
+   "ai-20261202-am-02"
+  ]
+ },
+ {
+  "id": "ai-platform-wars",
+  "topic": "ai",
+  "label": "AIPlatformWars",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-11-29T02:50:00Z",
+  "lastSeen": "2026-12-02T02:51:36.643258Z",
+  "summary": "AWS enters the productivity suite fight with Quick Docs, Sheets and Slides — AI-native tools co-located with enterprise data, challenging Google Workspace and Microsoft 365.",
+  "cardIds": [
+   "ai-20261129-am-04",
+   "ai-20261202-am-03"
+  ]
+ },
+ {
+  "id": "ai-ma-consolidation",
+  "label": "AIMAConsolidation",
+  "mentions": 2,
+  "status": "rising",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-12-01T02:50:00Z",
+  "cardIds": [
+   "startups-20261130-pm-02",
+   "startups-20261201-am-02"
+  ],
+  "summary": "Wave of AI-related M&A as platform companies acquire AI startups for teams, products and capabilities."
+ },
+ {
+  "id": "ai-benchmarking-shift",
+  "topic": "ai",
+  "label": "AI benchmarking shift",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-12-01T02:50:00Z",
+  "lastSeen": "2026-12-01T02:50:00Z",
+  "summary": "Labs moving toward fundamental metrics like perplexity as task-specific AI benchmarks saturate and face gaming concerns.",
+  "cardIds": [
+   "ai-20261201-am-03",
+   "ai-20261203-pm-01"
+  ]
+ },
+ {
+  "id": "ai-model-deprecation-churn",
+  "label": "ModelDeprecationChurn",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "ai-20261130-pm-01"
+  ],
+  "summary": "Accelerating pace of AI model deprecations forcing migration cycles across the industry."
+ },
+ {
+  "id": "ai-risk-infrastructure",
+  "label": "AIRiskInfrastructure",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-11-30T12:51:25Z",
+  "lastSeen": "2026-11-30T12:51:25Z",
+  "cardIds": [
+   "fintech-20261130-pm-01"
+  ],
+  "summary": "AI-powered risk infrastructure for lending and financial services: unified credit, fraud and compliance platforms."
+ },
+ {
+  "id": "india-funding-winter",
+  "topic": "startups",
+  "label": "India's funding winter",
+  "status": "rising",
+  "mentions": 3,
+  "firstSeen": "2026-11-21T19:20:00Z",
+  "lastSeen": "2026-11-30T02:50:00Z",
+  "summary": "Indian founders are raising in a drought while global AI rounds balloon. Expect slower hiring, longer runways, more down rounds, and more acqui-hire and partnership offers to land on your desk.",
+  "cardIds": [
+   "startups-20261121-pm-02",
+   "startups-20261129-am-01",
+   "startups-20261130-am-01"
+  ]
+ },
+ {
+  "id": "model-lifecycle-compression",
+  "topic": "ai",
+  "label": "Model lifecycle compression",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-30T02:50:00Z",
+  "summary": "Flagship AI models are being replaced in under six months. OpenAI's GPT-5.6 lasted five months before GPT-6.2 Sol replaced it, forcing teams to build migration plans into their product roadmaps.",
+  "cardIds": [
+   "ai-20261127-am-02",
+   "ai-20261128-am-03",
+   "ai-20261130-am-03",
+   "ai-20261130-am-04"
+  ]
+ },
+ {
+  "id": "open-weight-medical-ai",
+  "topic": "ai",
+  "label": "OpenWeightMedicalAI",
+  "status": "rising",
+  "mentions": 2,
+  "firstSeen": "2026-11-29T02:50:00Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "summary": "Open-weight medical AI models gaining scale and permissive licensing",
+  "cardIds": [
+   "ai-20261129-am-03",
+   "ai-20261129-pm-04"
+  ]
+ },
+ {
+  "id": "ai-legal-friction",
+  "label": "AILegalFriction",
+  "mentions": 1,
+  "status": "fading",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "cardIds": [
+   "ai-20261129-pm-03"
+  ],
+  "summary": "AI-generated content overwhelming legal and government intake systems"
+ },
+ {
+  "id": "fintech-megarounds",
+  "label": "FintechMegarounds",
+  "mentions": 1,
+  "status": "fading",
+  "firstSeen": "2026-11-29T12:51:51Z",
+  "lastSeen": "2026-11-29T12:51:51Z",
+  "cardIds": [
+   "startups-20261129-pm-01"
+  ],
+  "summary": "Large late-stage fintech rounds signalling renewed investor confidence"
+ },
+ {
+  "id": "ai-reliability-gap",
+  "topic": "ai",
+  "label": "AIReliabilityGap",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-29T02:50:00Z",
+  "lastSeen": "2026-11-29T02:50:00Z",
+  "summary": "AI models show significant gaps between peak benchmark scores and consistent repeated performance. DeepMind's study found that models scoring high on one-shot tests fail when asked for consecutive correct answers.",
+  "cardIds": [
+   "ai-20261129-am-02"
+  ]
+ },
+ {
+  "id": "payments-consolidation",
+  "label": "PaymentsConsolidation",
+  "mentions": 1,
+  "status": "fading",
+  "firstSeen": "2026-11-28T12:49:49Z",
+  "lastSeen": "2026-11-28T12:49:49Z",
+  "summary": "PE-driven consolidation in payment processing as firms seek to extract margin from high-volume infrastructure",
+  "cardIds": [
+   "startups-20261128-pm-02"
+  ]
+ },
+ {
+  "id": "ai-enterprise-privacy",
+  "topic": "ai",
+  "label": "AI enterprise privacy",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-11-27T12:47:58Z",
+  "lastSeen": "2026-11-27T12:47:58Z",
+  "summary": "Enterprise AI privacy is moving from policy promises to cryptographic guarantees. OpenAI's Private Inference uses hardware enclaves so customers can verify what code handles their data, potentially unlocking regulated industries.",
+  "cardIds": [
+   "ai-20261127-pm-04",
+   "ai-20261203-pm-03"
+  ]
+ },
+ {
+  "id": "ai-builds-ai",
+  "topic": "ai",
+  "label": "AI builds AI",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-27T02:45:00Z",
+  "summary": "AI models are writing production code for their own infrastructure. Anthropic's Claude wrote 80% of its own API rewrite, cutting CPU use 70% — the strongest evidence yet that AI can do critical systems work, not just prototyping.",
+  "cardIds": [
+   "ai-20261127-am-01"
+  ]
+ },
+ {
+  "id": "ai-data-infrastructure",
+  "topic": "ai",
+  "label": "AI data infrastructure",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-27T02:45:00Z",
+  "summary": "New infrastructure is emerging to give AI agents access to historical and temporal data. Epochal's Time Portal archives 1 trillion web pages across 30 years, targeting forecasting and backtesting use cases.",
+  "cardIds": [
+   "ai-20261127-am-03"
+  ]
+ },
+ {
+  "id": "ai-customer-agents",
+  "topic": "startups",
+  "label": "AI customer agents",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-27T02:45:00Z",
+  "summary": "AI agents are replacing traditional customer service, with outcome-based pricing models challenging per-seat SaaS. Sierra's $30B valuation on $400M ARR shows the market believes agents will own this layer.",
+  "cardIds": [
+   "startups-20261127-am-01"
+  ]
+ },
+ {
+  "id": "ai-funding-concentration",
+  "topic": "startups",
+  "label": "AI funding concentration",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-27T02:45:00Z",
+  "summary": "AI startups captured 47% of all VC funding in November 2026 — $49.9B across 513 deals. Capital concentration is reshaping the startup ecosystem, squeezing non-AI companies.",
+  "cardIds": [
+   "startups-20261127-am-02"
+  ]
+ },
+ {
+  "id": "india-fintech-ipo",
+  "topic": "fintech",
+  "label": "India fintech IPO",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-11-27T02:45:00Z",
+  "summary": "PhonePe's $15B IPO will be the first public test of whether UPI-first platforms can be valued like banks. The prospectus will reveal whether cross-selling lending and insurance to 650M users actually generates revenue.",
+  "cardIds": [
+   "fintech-20261127-am-01"
+  ]
+ },
+ {
+  "id": "fintech-bank-partnerships",
+  "topic": "fintech",
+  "label": "Fintech-bank partnerships",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-11-26T12:45:00Z",
+  "summary": "US regulators are building infrastructure to make bank-fintech partnerships easier: a new vendor-vetting council backed by the FDIC and state regulators could standardise assessments and cut onboarding friction.",
+  "cardIds": [
+   "fintech-20261126-pm-01",
+   "fintech-20261203-pm-01"
+  ]
+ },
+ {
+  "id": "open-banking-credit",
+  "topic": "fintech",
+  "label": "Open banking meets credit",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-26T12:45:00Z",
+  "lastSeen": "2026-11-26T12:45:00Z",
+  "summary": "Credit bureaux are absorbing open banking data rather than being disrupted by it. Experian's UK Cashflow Data Bureau combines permissioned income data with traditional credit files, potentially reaching a third more borrowers.",
+  "cardIds": [
+   "fintech-20261126-pm-02"
+  ]
+ },
+ {
+  "id": "ai-bio-design",
+  "topic": "ai",
+  "label": "AIBioDesign",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-11-26T02:35:00Z",
+  "summary": "AI models are designing functional biological molecules from first principles. The wet-lab validation step — where designs are tested in physical experiments — is now producing positive results, closing the gap between AI output and testable science.",
+  "cardIds": [
+   "ai-20261126-am-01"
+  ]
+ },
+ {
+  "id": "ai-megarounds",
+  "topic": "startups",
+  "label": "AI megarounds",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-21T19:20:00Z",
+  "lastSeen": "2026-11-21T19:20:00Z",
+  "summary": "Capital is concentrating in a few very large AI bets. For everyone else, the bar for a raise is proof of revenue, and competing for AI talent against $5B war chests gets harder.",
+  "cardIds": [
+   "startups-20261121-pm-01"
+  ]
+ },
+ {
+  "id": "finance-ops-ai",
+  "topic": "fintech",
+  "label": "AI for finance ops",
+  "status": "fading",
+  "mentions": 1,
+  "firstSeen": "2026-11-21T19:20:00Z",
+  "lastSeen": "2026-11-21T19:20:00Z",
+  "summary": "Investors are backing AI that does finance work (spend control, analyst grunt work), not another consumer app. Expect enterprise buyers to compare your workflows against agent-first tools.",
+  "cardIds": [
+   "fintech-20261121-pm-02"
   ]
  }
 ]

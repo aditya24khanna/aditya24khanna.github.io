@@ -1,0 +1,51 @@
+{
+ "tldr": "Samsung is investing up to $133B in its Taylor, Texas campus, adding three 2nm fabs. Tesla is the anchor customer with a $16.5B chip deal through 2033. Mass production of 2nm chips is targeted for 2027.",
+ "context": "Samsung has been building its Taylor, Texas campus as its primary US semiconductor manufacturing hub. The expansion to $133B — up from earlier estimates around $40B — reflects both increased CHIPS Act incentives and the exploding demand for advanced chips driven by AI workloads.\n\nThe three new fabs will produce 2nm chips, putting Samsung in direct competition with TSMC's planned Arizona fabs. Samsung has historically trailed TSMC in advanced-node yield rates, so the 2027 mass-production target is ambitious.\n\nTesla's $16.5B anchor deal suggests the chips are optimised for autonomous driving and robotics inference, not just general-purpose compute. This creates a new Samsung-Tesla vertical that could compete with Nvidia's automotive chip dominance.\n\nThe land reservation for up to 11 plants signals a 15-20 year horizon. Samsung is betting that US-based manufacturing will remain economically viable (via subsidies) and strategically necessary (via export controls) for decades.",
+ "numbers": [
+  {
+   "v": "$133B",
+   "k": "Total investment in Taylor, Texas"
+  },
+  {
+   "v": "3",
+   "k": "New 2nm fabs"
+  },
+  {
+   "v": "11",
+   "k": "Total plant capacity (land reserved)"
+  },
+  {
+   "v": "$16.5B",
+   "k": "Tesla anchor deal through 2033"
+  },
+  {
+   "v": "2027",
+   "k": "2nm mass production target"
+  }
+ ],
+ "whyPM": "For product leaders whose roadmaps depend on advanced silicon — edge AI, on-device inference, automotive — Samsung's $133B bet changes the supply landscape. A second source of 2nm chips (alongside TSMC) reduces single-supplier risk and may eventually bring prices down.\n\nThe Tesla deal is particularly telling. At $16.5B through 2033, it suggests Samsung is offering competitive pricing to win anchor customers. Product leaders in adjacent verticals (IoT, robotics, consumer electronics) should use this as leverage in their own chip procurement negotiations.\n\nThe 2027 timeline matters: if Samsung hits it, 2nm chips become available for products shipping in 2028. Product leaders should start architecture planning for 2nm-class silicon now if they haven't already.",
+ "bull": "Samsung hits 2027 targets, creates a credible alternative to TSMC at advanced nodes, and the Tesla deal proves the economics work. US chip manufacturing becomes genuinely competitive, reducing geopolitical supply risk.",
+ "bear": "Samsung's historical yield problems at advanced nodes persist. The 2027 target slips to 2029. The $133B becomes a sunk cost propped up by subsidies, and TSMC maintains its monopoly on cutting-edge production.",
+ "unknowns": [
+  "What are Samsung's current 2nm yield rates in R&D?",
+  "How much of the $133B is contingent on additional CHIPS Act funding?",
+  "Will other anchor customers beyond Tesla be announced?"
+ ],
+ "watch": [
+  "Samsung 2nm yield rate announcements",
+  "CHIPS Act funding allocation updates",
+  "TSMC Arizona fab timeline comparisons"
+ ],
+ "deeper": [
+  {
+   "label": "CNBC Coverage",
+   "note": "Investment and Tesla deal details",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-investment.html"
+  },
+  {
+   "label": "Samsung Newsroom",
+   "note": "Official announcement",
+   "url": "https://news.samsung.com/global/taylor-campus-expansion"
+  }
+ ]
+}

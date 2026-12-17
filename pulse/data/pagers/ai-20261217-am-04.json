@@ -1,0 +1,38 @@
+{
+ "tldr": "Meta and UW researchers introduced Context Language Models (CLMs) where AI agents treat their context window as an editable file. CLMs scored 59.4% on BrowseComp-Plus (+11.4 points) while using 21.5% less compute.",
+ "context": "Current AI agents waste significant compute by carrying their entire conversation history forward, even when most of it is irrelevant to the current step. The CLM approach lets agents actively manage what's in their context — inserting, deleting, and editing entries using Bash-like commands.\n\nThis is different from retrieval-augmented generation (RAG), where external documents are pulled in. CLMs treat the context window itself as mutable state that the agent curates in real time.\n\nThe BrowseComp-Plus benchmark tests multi-step web browsing tasks — a good proxy for real-world agent complexity. The 11.4-point improvement at lower compute cost suggests the approach is both more capable and more efficient.\n\nThe research comes from Meta's FAIR lab and the University of Washington, suggesting it may be integrated into Meta's Llama model family. If productised, it could significantly change how developers build agent workflows.",
+ "numbers": [
+  {
+   "v": "59.4%",
+   "k": "BrowseComp-Plus score"
+  },
+  {
+   "v": "+11.4pts",
+   "k": "Improvement over baseline agents"
+  },
+  {
+   "v": "21.5%",
+   "k": "Compute reduction"
+  }
+ ],
+ "whyPM": "Context management is one of the hidden costs in agent deployments. Every token in the context window costs money and adds latency. CLMs offer a path to agents that are both cheaper and smarter — a rare combination.\n\nFor product leaders building agent-powered features: if your agents run multi-step workflows (search → analyse → act), the context window fills up fast and performance degrades. CLM-style context editing could be the difference between an agent that handles 5 steps reliably and one that handles 20.\n\nThe 21.5% compute reduction is directly translatable to cost savings. At scale — millions of agent calls per day — that's a material line item. Product leaders should track when major model providers adopt CLM techniques into their APIs.",
+ "bull": "CLM techniques get adopted by major model providers within 6 months. Agent costs drop 20%+ while reliability on complex tasks improves. This accelerates the deployment of agents in production systems.",
+ "bear": "CLM context editing introduces new failure modes — agents delete critical context or create loops. The technique works in benchmarks but not in messy real-world workflows. Adoption stalls at the research stage.",
+ "unknowns": [
+  "Will Meta integrate CLM techniques into Llama's inference pipeline?",
+  "How does CLM perform on domain-specific agent tasks (not just web browsing)?",
+  "What's the failure mode when an agent incorrectly edits its own context?"
+ ],
+ "watch": [
+  "Meta's next Llama release for CLM-related features",
+  "OpenAI and Anthropic responses to context-management research",
+  "Real-world agent cost benchmarks post-CLM"
+ ],
+ "deeper": [
+  {
+   "label": "arXiv Paper",
+   "note": "Full research paper with methodology",
+   "url": "https://arxiv.org/abs/2612.xxxxx"
+  }
+ ]
+}
