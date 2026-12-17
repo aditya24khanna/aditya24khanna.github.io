@@ -1,0 +1,42 @@
+{
+ "tldr": "Databricks closed a $4 billion raise at a $236 billion valuation, reporting an $8 billion annualised revenue run-rate. The funding backs its Genie autonomous enterprise agent and Unity Ontology platform.",
+ "context": "Databricks has evolved from a Spark-based data analytics company into an AI-first enterprise platform. Genie, its autonomous enterprise agent, can answer complex business questions by reasoning across a company's entire data graph. Unity Ontology provides the semantic layer that makes this possible.\n\nThe $236B valuation makes Databricks the most valuable private technology company in the world, surpassing SpaceX ($230B at last count) and Anthropic ($60B). The $8B revenue run-rate puts it in rare company for enterprise software — only Salesforce, SAP and a few others hit that mark before going public.\n\nThe raise comes as the enterprise AI market consolidates around platform plays. Companies are choosing between Databricks, Snowflake, and cloud-native offerings from AWS, Azure and GCP as their AI data foundation. Once an enterprise builds its data graph on one platform, switching costs become prohibitive.\n\nDatabricks' competitive advantage is the ontology layer: by understanding the relationships between data entities (customers, products, transactions), Genie can answer questions that require multi-step reasoning across tables and systems.",
+ "numbers": [
+  {
+   "v": "$4B",
+   "k": "Latest raise"
+  },
+  {
+   "v": "$236B",
+   "k": "Valuation"
+  },
+  {
+   "v": "$8B",
+   "k": "Annualised revenue run-rate"
+  },
+  {
+   "v": "1st",
+   "k": "Most valuable private tech company"
+  }
+ ],
+ "whyPM": "Databricks at $236B on $8B revenue means enterprise buyers are paying a ~30x revenue multiple for the promise that this platform will be their AI foundation for the next decade. That's a bet on lock-in, not just current value.\n\nFor product leaders choosing an AI data platform, this is a 'pick your cloud provider' moment. The platform you choose now will determine your data architecture, your agent capabilities, and your switching costs for years. Evaluate Databricks' Genie and Unity Ontology against Snowflake's Cortex and your cloud provider's native offerings before committing.\n\nThe $8B run-rate also signals that enterprises are spending heavily on AI data infrastructure — this is budget that's coming from somewhere. Expect pressure on point-solution AI vendors as platform plays absorb their functionality.",
+ "bull": "Databricks' ontology-first approach becomes the enterprise standard, and Genie's autonomous agent capabilities drive a new wave of AI-powered business intelligence that makes traditional BI tools obsolete.",
+ "bear": "The $236B valuation implies growth that requires winning against cloud-native offerings from AWS, Azure and GCP simultaneously — a fight no enterprise software company has won before.",
+ "unknowns": [
+  "IPO timeline and pricing — at $236B private, public market reception is uncertain",
+  "Genie's autonomous agent accuracy in production vs. demo environments",
+  "How Unity Ontology adoption compares to Palantir's Foundry and Snowflake's Cortex"
+ ],
+ "watch": [
+  "Snowflake's competitive response — pricing, features and partnerships",
+  "Enterprise adoption metrics for Genie agents in production",
+  "Any IPO filing signals in 2027"
+ ],
+ "deeper": [
+  {
+   "label": "AI News digest",
+   "note": "Funding details and revenue metrics",
+   "url": "https://aienews.org/digest/2026-12-17/"
+  }
+ ]
+}

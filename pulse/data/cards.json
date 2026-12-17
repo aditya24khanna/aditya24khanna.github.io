@@ -1,5 +1,303 @@
 [
  {
+  "id": "ai-20261217-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261217-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "anthropic-seeks-17b-nvidia-chip-financing-apollo-blackstone-dec-2026",
+  "headline": "Anthropic in talks for $17B to buy Nvidia chips",
+  "what": "Bloomberg reports Anthropic is negotiating with Apollo, Blackstone and Goldman Sachs to raise roughly $17 billion for Nvidia GPU purchases. This would be the first transaction under a $500 billion chip-financing partnership Nvidia announced earlier this year.",
+  "why": "A single customer locking in $17B of compute signals that frontier-model training costs have entered a new bracket. For product leaders, it means the big labs will have capacity advantages that are hard to match — and that compute-as-a-service pricing may tighten as chips get spoken for before they ship.",
+  "tryThis": {
+   "text": "Stress-test your GPU procurement pipeline: map committed vs. spot capacity for the next 12 months and flag any single-vendor concentration above 60%."
+  },
+  "trend": {
+   "id": "ai-infra-buildout",
+   "label": "AIInfraBuildout"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Bloomberg sources",
+   "reason": "Bloomberg cites people familiar; no official confirmation from Anthropic or Nvidia yet."
+  },
+  "sources": [
+   {
+    "title": "Anthropic Seeks $17 Billion for Nvidia Chips",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261217-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261217-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "google-gemini-live-duplex-1-simultaneous-multimodal-dec-2026",
+  "headline": "Google ships Gemini Live Duplex 1 — sees, listens and speaks at once",
+  "what": "DeepMind released two new models: Gemini Live Duplex 1, which processes live camera or screen video while simultaneously listening and speaking, and Gemini Live 1, optimised for production voice agents. Both are testable in Google AI Studio.",
+  "why": "Full-duplex multimodal interaction (see + hear + speak concurrently) closes the last gap between AI assistants and a human co-pilot sitting beside you. Product leaders building support, onboarding or field-service tools now have a model that can watch a user's screen or camera while talking them through a workflow — no more 'describe what you see.'",
+  "tryThis": {
+   "text": "Prototype one high-volume support flow where the agent watches the customer's screen and talks them through a fix, then compare CSAT and handle time against your current text-only bot."
+  },
+  "trend": {
+   "id": "computer-use-agents",
+   "label": "Computer-use agents go mainstream"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · DeepMind blog",
+   "reason": "Published on DeepMind's official blog with AI Studio access."
+  },
+  "sources": [
+   {
+    "title": "Introducing Gemini Live Duplex 1 and Gemini Live 1",
+    "outlet": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261217-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261217-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "google-1b-ftc-settlement-ai-in-schools-opt-out-dec-2026",
+  "headline": "Google pays $1B to settle FTC probe over AI in schools",
+  "what": "Google agreed to a $1 billion settlement with the FTC after regulators found the company pushed Gemini features into school accounts too aggressively. Schools and parents can now use Google Search without AI features, including for children's accounts. Google had reversed a November plan that would have let schools ban AI while keeping Search.",
+  "why": "The largest AI-related regulatory fine yet sets a precedent: shipping AI features that touch minors without clear opt-outs is now a billion-dollar risk. Any product leader building for education, family or under-18 audiences should treat mandatory opt-out controls as a compliance baseline, not a nice-to-have.",
+  "tryThis": {
+   "text": "Audit your product for AI features that could reach users under 18 — verify that each has a one-click opt-out and that defaults are off for student or child accounts."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AI safety governance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · FT, SiliconAngle, Guardian",
+   "reason": "Reported by FT, SiliconAngle and The Guardian with settlement details."
+  },
+  "sources": [
+   {
+    "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools",
+    "outlet": "SiliconAngle",
+    "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/"
+   },
+   {
+    "title": "Google AI settlement: schools",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261217-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261217-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "four-states-sue-ai-companies-mandatory-safety-oversight-dec-2026",
+  "headline": "Four states sue AI labs for mandatory independent safety oversight",
+  "what": "A coalition of four states led by New Mexico filed suit in federal court against OpenAI, Anthropic, Google and Meta, seeking a court order requiring the companies to submit to mandatory independent safety oversight. The suit alleges the labs are deploying frontier models without adequate safeguards.",
+  "why": "State-level litigation is opening a second front beyond federal regulation. If a court mandates independent safety oversight, it could force structural changes — dedicated safety boards, third-party audits, deployment gates — that ripple through every company building on these models. Product leaders should track this as a potential compliance layer.",
+  "tryThis": {
+   "text": "Review your model vendor contracts for clauses covering regulatory-mandated safety changes — if the vendor is forced to add deployment gates, what does your SLA say about downstream latency or availability?"
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AI safety governance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · NYT",
+   "reason": "Reported by the New York Times with case details."
+  },
+  "sources": [
+   {
+    "title": "States Led by New Mexico Sue AI Companies Over Safety",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261217-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261217-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "physical-intelligence-1-5b-20-6b-robot-ai-avenir-lux-dec-2026",
+  "headline": "Physical Intelligence raises $1.5B+ at $20.6B for robot AI",
+  "what": "Physical Intelligence closed a round exceeding $1.5 billion led by Avenir and Lux Capital, valuing the robot AI company at $20.6 billion. The company has now raised over $3.5 billion in total. Reuters and SiliconAngle confirmed the round.",
+  "why": "Robot AI crossing the $20B valuation threshold signals investors believe general-purpose robotic intelligence is no longer a research bet — it's a platform play. For product leaders in logistics, manufacturing or field operations, this is the clearest sign yet that robot-as-a-service offerings will accelerate.",
+  "tryThis": {
+   "text": "Identify your three most labour-intensive physical workflows and estimate the unit economics of a robot-assisted version at current pricing signals from Agility and Physical Intelligence."
+  },
+  "trend": {
+   "id": "humanoid-factory-deployment",
+   "label": "Humanoid factory deployment"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Reuters",
+   "reason": "Reuters confirmed the raise and valuation."
+  },
+  "sources": [
+   {
+    "title": "Physical Intelligence raises more than $1.5B",
+    "outlet": "Reuters",
+    "url": "https://www.reuters.com/technology/physical-intelligence-raises-funding/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261217-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261217-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "cyera-1b-series-h-20b-ai-data-security-dec-2026",
+  "headline": "Cyera raises $1B Series H at $20B to police AI agents' data access",
+  "what": "Data security platform Cyera closed a $1 billion Series H at a $20 billion valuation, up from $12 billion in June. The company has now raised $1.4 billion this year as enterprises race to secure data flowing through AI agents and LLM pipelines.",
+  "why": "Every AI agent deployment creates new data-exposure vectors — agents reading, writing and moving sensitive data at machine speed. Cyera's valuation doubling in six months shows the market believes data-security-for-AI is an infrastructure category, not a feature. Product leaders deploying agents in regulated industries should budget for this layer.",
+  "tryThis": {
+   "text": "Map every data source your AI agents can access today — classify each by sensitivity tier and check whether your DLP tooling covers agent-initiated reads and writes, not just human ones."
+  },
+  "trend": {
+   "id": "agent-security",
+   "label": "AgentSecurity"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · BusinessWire, TNW",
+   "reason": "Confirmed by BusinessWire and The Next Web with valuation details."
+  },
+  "sources": [
+   {
+    "title": "Cyera has now raised $1.4bn this year to police AI agents",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/cyera-400m-goldman-sachs-series-g-extension"
+   },
+   {
+    "title": "Startup Funding News: Cyera, Terray",
+    "outlet": "TechNWZ",
+    "url": "https://technwz.com/startup-funding-news-cyera-terray/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261217-pm-03",
+  "topic": "startups",
+  "batch": "startups-20261217-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "databricks-4b-raise-236b-valuation-8b-revenue-run-rate-dec-2026",
+  "headline": "Databricks raises $4B at $236B, reports $8B revenue run-rate",
+  "what": "Databricks closed a $4 billion raise at a $236 billion valuation, funding its Genie autonomous enterprise agent and Unity Ontology platform. The company disclosed an $8 billion annualised revenue run-rate, making it one of the most valuable private technology companies globally.",
+  "why": "Databricks at $236B cements the data-platform-plus-AI-agent stack as the enterprise standard. The $8B run-rate on agent and ontology products means enterprises are paying at scale for AI that understands their data graph. Product leaders choosing an AI data platform are now choosing a long-term vendor that may be harder to leave than a cloud provider.",
+  "tryThis": {
+   "text": "Compare your current data platform's agent and ontology capabilities against Databricks Genie — if switching cost is already high, evaluate whether your existing vendor's roadmap matches the same trajectory."
+  },
+  "trend": {
+   "id": "agentic-enterprise",
+   "label": "Agentic enterprise"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · AI news digest",
+   "reason": "Reported across AI news sites; official press release not yet independently verified by this edition."
+  },
+  "sources": [
+   {
+    "title": "AI Daily Digest December 17, 2026",
+    "outlet": "AI News",
+    "url": "https://aienews.org/digest/2026-12-17/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261217-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261217-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "boe-final-framework-systemic-stablecoin-40b-cap-reserves-dec-2026",
+  "headline": "Bank of England finalises systemic stablecoin rules: £40B cap, 30% central bank reserves",
+  "what": "The Bank of England published its final supervisory framework for systemic sterling stablecoins. Each issuer faces a £40 billion issuance cap, must hold at least 30% of reserves in non-interest-bearing central bank deposits, guarantee 24-hour redemption, and cannot pay interest to holders.",
+  "why": "These rules set the template other regulators will study. The £40B cap and 30% BoE-deposit requirement squeeze issuer margins — the example in the framework implies a maximum gross return of about 2.8% at a 4% yield. Fintech product leaders eyeing stablecoin-based payments or treasury products in the UK now have hard constraints to design around.",
+  "tryThis": {
+   "text": "Model the unit economics of a sterling stablecoin payment product under the new reserve rules — does the 2.8% gross margin leave room for interchange, compliance and profit after the 30% BoE deposit requirement?"
+  },
+  "trend": {
+   "id": "stablecoin-regulation",
+   "label": "Stablecoin regulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Bank of England",
+   "reason": "Published as a final Bank of England supervisory framework."
+  },
+  "sources": [
+   {
+    "title": "Behind Fintech Daily: 16 December 2026",
+    "outlet": "Behind Fintech",
+    "url": "https://behindfintech.substack.com/p/behind-fintech-daily-16-december"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261217-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261217-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-17T12:45:17.309813Z",
+  "dedupeKey": "fincfriends-393cr-debt-rupee-redee-digital-lending-india-dec-2026",
+  "headline": "FincFriends raises ₹393 Cr in debt to scale RupeeRedee digital lending",
+  "what": "Gurugram-based NBFC FincFriends raised ₹393 crore in term loans and NCDs over the past year, with another ₹183 crore in committed credit lines. The company operates the RupeeRedee digital lending platform, targeting underserved borrowers in India's Tier-2 and Tier-3 cities.",
+  "why": "Debt capital at this scale for a digital NBFC signals that institutional lenders are comfortable with digital-first underwriting in smaller cities. For fintech product leaders in India's lending space, it validates that the unit economics of small-ticket digital loans can attract wholesale funding — the key bottleneck for scaling.",
+  "tryThis": {
+   "text": "Benchmark your cost of debt against FincFriends' disclosed terms — if you are an NBFC or co-lending partner, check whether your NCD pricing reflects the current risk appetite for digital lending assets."
+  },
+  "trend": {
+   "id": "india-lending-digitisation",
+   "label": "IndiaLendingDigitisation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · YourStory",
+   "reason": "Reported by YourStory with company confirmation."
+  },
+  "sources": [
+   {
+    "title": "FincFriends raises Rs 393 Cr in debt",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261217-am-01",
   "topic": "ai",
   "batch": "ai-20261217-am",

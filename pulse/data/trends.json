@@ -4,15 +4,143 @@
   "topic": "ai",
   "label": "Computer-use agents go mainstream",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "summary": "Agents that manage and edit their own context for multi-step tasks",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Google DeepMind ships Gemini Live Duplex 1, enabling simultaneous camera/screen video, audio input and speech output in a single end-to-end model.",
   "cardIds": [
    "ai-20261121-pm-03",
    "ai-20261128-pm-01",
    "ai-20261215-am-01",
-   "ai-20261217-am-04"
+   "ai-20261217-am-04",
+   "ai-20261217-pm-02"
+  ]
+ },
+ {
+  "id": "india-lending-digitisation",
+  "label": "IndiaLendingDigitisation",
+  "mentions": 3,
+  "firstSeen": "2026-12-01T12:51:02Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "status": "rising",
+  "summary": "FincFriends raises ₹393 Cr in institutional debt for RupeeRedee digital lending in Tier-2/3 Indian cities.",
+  "cardIds": [
+   "startups-20261201-pm-01",
+   "fintech-20261217-am-02",
+   "fintech-20261217-pm-02"
+  ]
+ },
+ {
+  "id": "agentic-enterprise",
+  "topic": "ai",
+  "label": "Agentic enterprise",
+  "status": "rising",
+  "mentions": 5,
+  "firstSeen": "2026-12-10T12:45:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Databricks raises $4B at $236B with $8B revenue run-rate, funding its Genie autonomous enterprise agent and Unity Ontology platform.",
+  "cardIds": [
+   "ai-20261210-pm-01",
+   "ai-20261211-am-01",
+   "ai-20261216-pm-02",
+   "startups-20261217-am-02",
+   "startups-20261217-pm-03"
+  ]
+ },
+ {
+  "id": "agent-security",
+  "label": "AgentSecurity",
+  "status": "rising",
+  "mentions": 3,
+  "firstSeen": "2026-12-16T02:32:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Cyera raises $1B Series H at $20B, up from $12B in June, as enterprises race to secure data flowing through AI agents.",
+  "cardIds": [
+   "ai-20261216-am-02",
+   "ai-20261217-am-01",
+   "startups-20261217-pm-02"
+  ]
+ },
+ {
+  "id": "stablecoin-regulation",
+  "topic": "fintech",
+  "label": "Stablecoin regulation",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-12-13T02:31:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Bank of England finalises systemic stablecoin framework with £40B issuance cap and 30% central bank reserve requirement.",
+  "cardIds": [
+   "fintech-20261213-am-01",
+   "fintech-20261216-am-02",
+   "fintech-20261216-pm-02",
+   "fintech-20261217-pm-01"
+  ]
+ },
+ {
+  "id": "ai-infra-buildout",
+  "topic": "ai",
+  "label": "AIInfraBuildout",
+  "status": "rising",
+  "mentions": 14,
+  "firstSeen": "2026-11-26T02:35:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Anthropic seeks $17B from Apollo, Blackstone and Goldman Sachs for Nvidia GPU purchases — the first deal under a $500B chip-financing partnership.",
+  "cardIds": [
+   "ai-20261126-am-02",
+   "ai-20261128-am-01",
+   "ai-20261130-pm-03",
+   "ai-20261201-pm-02",
+   "ai-20261202-pm-02",
+   "ai-20261204-am-03",
+   "ai-20261205-pm-01",
+   "startups-20261207-am-01",
+   "ai-20261209-am-02",
+   "ai-20261211-pm-01",
+   "startups-20261212-am-02",
+   "ai-20261214-am-02",
+   "startups-20261215-pm-01",
+   "ai-20261217-pm-01"
+  ]
+ },
+ {
+  "id": "ai-safety-governance",
+  "topic": "ai",
+  "label": "AI safety governance",
+  "status": "rising",
+  "mentions": 12,
+  "firstSeen": "2026-12-01T02:50:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Google pays $1B FTC settlement for pushing AI into schools without opt-outs; four states sue frontier labs for mandatory independent safety oversight.",
+  "cardIds": [
+   "ai-20261201-am-01",
+   "ai-20261205-pm-04",
+   "ai-20261206-am-02",
+   "ai-20261208-pm-04",
+   "ai-20261209-pm-02",
+   "ai-20261210-pm-03",
+   "ai-20261211-am-02",
+   "ai-20261212-am-02",
+   "ai-20261212-pm-03",
+   "ai-20261213-pm-02",
+   "ai-20261217-pm-03",
+   "ai-20261217-pm-04"
+  ]
+ },
+ {
+  "id": "humanoid-factory-deployment",
+  "topic": "ai",
+  "label": "Humanoid factory deployment",
+  "status": "rising",
+  "mentions": 4,
+  "firstSeen": "2026-11-27T02:45:00Z",
+  "lastSeen": "2026-12-17T12:45:17.309813Z",
+  "summary": "Physical Intelligence raises $1.5B+ at $20.6B, the highest valuation ever for a robotics AI company.",
+  "cardIds": [
+   "ai-20261127-am-04",
+   "ai-20261130-am-02",
+   "startups-20261212-am-01",
+   "startups-20261217-pm-01"
   ]
  },
  {
@@ -109,19 +237,6 @@
   ]
  },
  {
-  "id": "india-lending-digitisation",
-  "label": "IndiaLendingDigitisation",
-  "mentions": 2,
-  "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "status": "rising",
-  "summary": "Digital lending expansion into India's Tier-2/3 cities",
-  "cardIds": [
-   "startups-20261201-pm-01",
-   "fintech-20261217-am-02"
-  ]
- },
- {
   "id": "india-deeptech-funding",
   "label": "IndiaDeeptechFunding",
   "mentions": 4,
@@ -152,35 +267,6 @@
   ],
   "status": "rising",
   "summary": "Consolidation in AI coding tools market through M&A"
- },
- {
-  "id": "agentic-enterprise",
-  "topic": "ai",
-  "label": "Agentic enterprise",
-  "status": "rising",
-  "mentions": 4,
-  "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "summary": "Multi-agent orchestration platforms for enterprise workflows",
-  "cardIds": [
-   "ai-20261210-pm-01",
-   "ai-20261211-am-01",
-   "ai-20261216-pm-02",
-   "startups-20261217-am-02"
-  ]
- },
- {
-  "id": "agent-security",
-  "label": "AgentSecurity",
-  "status": "rising",
-  "mentions": 2,
-  "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "summary": "Frontier models purpose-built for cybersecurity vulnerability discovery",
-  "cardIds": [
-   "ai-20261216-am-02",
-   "ai-20261217-am-01"
-  ]
  },
  {
   "id": "agent-safety-infra",
@@ -276,21 +362,6 @@
    "ai-20261212-am-03",
    "ai-20261213-pm-03",
    "ai-20261216-pm-04"
-  ]
- },
- {
-  "id": "stablecoin-regulation",
-  "topic": "fintech",
-  "label": "Stablecoin regulation",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-12-13T02:31:00Z",
-  "lastSeen": "2026-12-16T12:31:00Z",
-  "summary": "Circle applies for Brazil VASP licence to offer USDC directly to Brazilian fintechs and exchanges.",
-  "cardIds": [
-   "fintech-20261213-am-01",
-   "fintech-20261216-am-02",
-   "fintech-20261216-pm-02"
   ]
  },
  {
@@ -418,31 +489,6 @@
    "startups-20261211-pm-03",
    "ai-20261212-am-01",
    "ai-20261215-pm-02"
-  ]
- },
- {
-  "id": "ai-infra-buildout",
-  "topic": "ai",
-  "label": "AIInfraBuildout",
-  "status": "rising",
-  "mentions": 13,
-  "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-15T12:43:10Z",
-  "summary": "Capital flowing into AI data-centre infrastructure, networking, cooling and compute.",
-  "cardIds": [
-   "ai-20261126-am-02",
-   "ai-20261128-am-01",
-   "ai-20261130-pm-03",
-   "ai-20261201-pm-02",
-   "ai-20261202-pm-02",
-   "ai-20261204-am-03",
-   "ai-20261205-pm-01",
-   "startups-20261207-am-01",
-   "ai-20261209-am-02",
-   "ai-20261211-pm-01",
-   "startups-20261212-am-02",
-   "ai-20261214-am-02",
-   "startups-20261215-pm-01"
   ]
  },
  {
@@ -675,28 +721,6 @@
   ]
  },
  {
-  "id": "ai-safety-governance",
-  "topic": "ai",
-  "label": "AI safety governance",
-  "status": "rising",
-  "mentions": 10,
-  "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-13T12:31:00Z",
-  "summary": "Newsom signs Executive Order N-16-26 capping recursive AI self-improvement in California.",
-  "cardIds": [
-   "ai-20261201-am-01",
-   "ai-20261205-pm-04",
-   "ai-20261206-am-02",
-   "ai-20261208-pm-04",
-   "ai-20261209-pm-02",
-   "ai-20261210-pm-03",
-   "ai-20261211-am-02",
-   "ai-20261212-am-02",
-   "ai-20261212-pm-03",
-   "ai-20261213-pm-02"
-  ]
- },
- {
   "id": "india-fintech-ipo-wave",
   "topic": "fintech",
   "label": "India fintech IPO wave",
@@ -897,21 +921,6 @@
   "summary": "EY survey: 99% of orgs deploying AI agents had incidents",
   "cardIds": [
    "ai-20261212-pm-02"
-  ]
- },
- {
-  "id": "humanoid-factory-deployment",
-  "topic": "ai",
-  "label": "Humanoid factory deployment",
-  "status": "rising",
-  "mentions": 3,
-  "firstSeen": "2026-11-27T02:45:00Z",
-  "lastSeen": "2026-12-12T02:50:00Z",
-  "summary": "BFL acquires mimic robotics, expanding foundation models into physical AI and manufacturing.",
-  "cardIds": [
-   "ai-20261127-am-04",
-   "ai-20261130-am-02",
-   "startups-20261212-am-01"
   ]
  },
  {

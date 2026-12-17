@@ -1,0 +1,42 @@
+{
+ "tldr": "Cyera closed a $1 billion Series H at $20 billion, up from $12 billion in June. The AI-native data security platform has now raised $1.4 billion in 2026 as enterprises scramble to secure data flowing through AI agents.",
+ "context": "Cyera's platform maps and classifies an enterprise's entire data estate — across cloud, SaaS, on-prem and AI pipelines — then enforces security policies in real time. The company's growth has been driven by a simple thesis: AI agents access data at machine speed, and existing DLP tools built for human workflows can't keep up.\n\nThe valuation nearly doubling in six months (from $12B to $20B) reflects the urgency. Every enterprise deploying AI agents faces a new attack surface: agents with broad data access, moving information between systems faster than security teams can monitor.\n\nCyera competes with Varonis, BigID and Securiti, but its AI-native approach — built for agent-to-agent data flows rather than retrofitted from human-centric DLP — has resonated with enterprises already deep into agent deployments.\n\nThe $1.4B raised in a single year is unusual even by AI standards. It signals that investors see data-security-for-AI as a must-have infrastructure layer, not an optional add-on.",
+ "numbers": [
+  {
+   "v": "$1B",
+   "k": "Series H"
+  },
+  {
+   "v": "$20B",
+   "k": "Valuation (up from $12B)"
+  },
+  {
+   "v": "$1.4B",
+   "k": "Raised in 2026"
+  },
+  {
+   "v": "67%",
+   "k": "Valuation increase in 6 months"
+  }
+ ],
+ "whyPM": "If you're deploying AI agents in a regulated industry, data security is no longer optional — it's the layer that determines whether your compliance team signs off on the deployment. Cyera's growth validates that enterprises are budgeting 10-15% of their AI spend on data security.\n\nProduct leaders should think of data security for AI agents the way they think of authentication for web apps: a non-negotiable infrastructure component that needs to be architected in from day one, not bolted on after a breach.\n\nThe competitive landscape is consolidating fast. If you're evaluating AI data security vendors, the window to negotiate favourable terms is narrowing as these companies gain pricing power.",
+ "bull": "AI data security becomes a $50B+ market as every enterprise agent deployment requires a security layer, and Cyera's early lead compounds through network effects in data classification.",
+ "bear": "Cloud providers (AWS, Azure, GCP) bundle AI data security into their platforms for free, commoditising the category and squeezing standalone vendors' margins.",
+ "unknowns": [
+  "Revenue and growth rate — the company hasn't disclosed financials",
+  "Whether the $20B valuation is sustainable at current multiples",
+  "How Cyera's pricing model scales with agent deployment volume"
+ ],
+ "watch": [
+  "Cloud provider announcements on native AI data security features",
+  "Cyera's first enterprise case studies with disclosed ROI",
+  "Competitive response from Varonis, BigID and Securiti"
+ ],
+ "deeper": [
+  {
+   "label": "TNW: Cyera's $1.4B year",
+   "note": "Funding context and market positioning",
+   "url": "https://thenextweb.com/news/cyera-400m-goldman-sachs-series-g-extension"
+  }
+ ]
+}

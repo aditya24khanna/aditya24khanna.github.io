@@ -1,0 +1,42 @@
+{
+ "tldr": "The Bank of England published its final supervisory framework for systemic sterling stablecoins, imposing a £40 billion issuance cap per stablecoin, 30% minimum reserves in central bank deposits, 24-hour redemption guarantees, and a ban on paying interest to holders.",
+ "context": "The BoE framework is the most detailed stablecoin supervisory regime published by any G7 central bank. It goes beyond the GENIUS Act in the US (which sets charter requirements but fewer operational constraints) and the EU's MiCA (which focuses on authorisation rather than reserve composition).\n\nThe £40 billion issuance cap per systemic stablecoin is designed to prevent any single issuer from becoming too-big-to-fail in the payments system. For context, Circle's USDC has about $45 billion in circulation globally — a sterling equivalent of that size would hit the cap.\n\nThe 30% central bank deposit requirement is the sharpest constraint. At a 4% base rate, the framework's own example implies a maximum gross return on reserves of about 2.8%. After operational costs, compliance and capital requirements, the margin for stablecoin issuers in the UK will be thin.\n\nThe 24-hour redemption guarantee means issuers must maintain sufficient liquid reserves to handle a full bank-run scenario within a day. Combined with the no-interest-to-holders rule, this positions sterling stablecoins as payment instruments, not investment products.\n\nThis framework arrives as Circle has applied for a Brazil VASP licence and Stripe has launched stablecoin card issuing across 30+ markets. The UK is setting rules for a market that's already moving.",
+ "numbers": [
+  {
+   "v": "£40B",
+   "k": "Per-stablecoin issuance cap"
+  },
+  {
+   "v": "30%",
+   "k": "Min reserves at Bank of England"
+  },
+  {
+   "v": "24h",
+   "k": "Redemption guarantee"
+  },
+  {
+   "v": "~2.8%",
+   "k": "Max gross return on reserves (at 4% rate)"
+  }
+ ],
+ "whyPM": "If you're building stablecoin-based payment products for the UK market, these rules define your unit economics. The 30% BoE deposit requirement and no-interest-to-holders constraint mean you can't subsidise payments from reserve yield the way USDC issuers do in the US.\n\nFor fintech product leaders more broadly, the BoE framework signals how regulators will treat new payment rails: as utilities with strict prudential requirements, not as tech products with light-touch oversight. Expect similar frameworks from the MAS, RBI and other G20 central banks.\n\nThe £40B cap also creates a strategic question: if only one or two sterling stablecoins can reach systemic scale, which issuer do you partner with? Early partnerships will be harder to change once the market consolidates.",
+ "bull": "Clear rules attract institutional issuers (banks, card networks) into sterling stablecoins, creating a well-regulated payment rail that fintech products can build on with confidence.",
+ "bear": "The thin margins (2.8% gross at 4% base rate) make sterling stablecoin issuance commercially unviable for standalone fintechs, leaving the market to banks who can cross-subsidise from other business lines.",
+ "unknowns": [
+  "Which companies will apply for systemic stablecoin authorisation first",
+  "Whether the £40B cap will be adjusted as the market develops",
+  "How the framework interacts with the FCA's broader crypto regulatory regime"
+ ],
+ "watch": [
+  "Systemic stablecoin licence applications in Q1 2027",
+  "Circle and Tether's response — whether they pursue UK authorisation",
+  "BoE base rate trajectory — it directly impacts issuer margins under this framework"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech summary",
+   "note": "Framework details and margin analysis",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-16-december"
+  }
+ ]
+}

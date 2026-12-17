@@ -1,0 +1,38 @@
+{
+ "tldr": "Google DeepMind released Gemini Live Duplex 1, which simultaneously processes live camera/screen video while listening and speaking, and Gemini Live 1, a production voice-agent model. Both are available in AI Studio.",
+ "context": "Until now, multimodal AI assistants worked in turns: you show them something, they respond, you talk, they listen. Gemini Live Duplex 1 breaks this pattern by handling video input (camera or screen share), audio input and audio output simultaneously — true full-duplex multimodal interaction.\n\nThis is architecturally different from piping ASR → LLM → TTS. DeepMind's approach uses a single end-to-end model that processes all modalities natively, reducing latency and enabling real-time reactions to what it sees while maintaining a conversation.\n\nGemini Live 1, released alongside Duplex 1, is optimised for production voice-agent deployments — lower latency, more consistent output, designed for high-concurrency scenarios like call centres.\n\nThe models are testable in Google AI Studio immediately, with API access following. This puts Google ahead of OpenAI's voice capabilities, which still require separate vision and audio calls.\n\nFor context, OpenAI's Skydive (voice computer-use, shipped Dec 14) works differently — it takes voice commands and executes them on a computer. Duplex 1 is more conversational: it watches and talks at the same time, more like a co-pilot than a remote operator.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "New models released"
+  },
+  {
+   "v": "3",
+   "k": "Simultaneous modalities (see/hear/speak)"
+  },
+  {
+   "v": "1",
+   "k": "End-to-end model (no pipeline)"
+  }
+ ],
+ "whyPM": "This is the model that makes 'show me what you see' support flows production-ready. A customer can point their phone camera at a broken appliance while the agent talks them through a diagnosis — no screenshots, no typing, no waiting.\n\nFor product leaders in support, onboarding or field services, the ROI case is straightforward: replace video-call-with-human-agent ($15-25/session) with Duplex-1-powered agent ($0.50-2/session) for Tier 1 visual troubleshooting.\n\nThe production voice-agent model (Live 1) is equally significant for anyone running voice bots at scale. Lower latency and higher concurrency mean you can serve more callers without the awkward pauses that tank CSAT scores.",
+ "bull": "Full-duplex multimodal becomes the new baseline for AI assistants within 12 months, and Google's first-mover advantage in production-grade APIs gives it a durable lead in enterprise voice and visual AI.",
+ "bear": "Real-world performance disappoints — simultaneous video + audio processing introduces hallucination modes not seen in turn-based models, and enterprise adoption stalls on accuracy concerns.",
+ "unknowns": [
+  "Pricing for production API access beyond AI Studio",
+  "Latency benchmarks under real-world network conditions",
+  "Whether Duplex 1 supports on-device processing for privacy-sensitive use cases"
+ ],
+ "watch": [
+  "OpenAI's response — whether they ship a comparable full-duplex multimodal model",
+  "Enterprise pilot announcements in support and field-service verticals",
+  "Latency and accuracy benchmarks from independent testers"
+ ],
+ "deeper": [
+  {
+   "label": "DeepMind blog post",
+   "note": "Official announcement with technical details",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  }
+ ]
+}
