@@ -1,0 +1,46 @@
+{
+ "tldr": "Stripe's 10-year Atlas census of 1,000+ founders reveals that 2026-vintage startups spend roughly one-third of their operating costs on AI. 39% say they wouldn't have started without AI, and 48% of recent startups operate with just one full-time person.",
+ "context": "Stripe Atlas has been incorporating startups for a decade, giving it unique visibility into how startup cost structures have evolved. The 2026 census surveyed over 1,000 founders and found a dramatic shift in how new companies allocate resources.\n\nThe headline finding — one-third of operating costs going to AI — reflects both the utility and the expense of AI tools in modern startup operations. This includes model API costs, AI coding tools, AI-powered customer support, and other AI infrastructure.\n\nThe '39% wouldn't have started without AI' figure suggests that AI hasn't just changed how startups operate — it's changed who starts companies. The barrier to building a product has dropped far enough that people who couldn't afford a team can now ship alone.\n\nThe 48% single-employee figure reinforces this. The prototypical 2026 startup is one person with an AI budget, not a team of engineers. This is a structural change in startup economics that affects everything from VC evaluation frameworks to competitive dynamics.\n\nFor context, in 2020 the typical early-stage startup spent most of its budget on engineering salaries. In 2026, the largest budget line is increasingly AI infrastructure.",
+ "numbers": [
+  {
+   "v": "~33%",
+   "k": "Share of operating costs on AI"
+  },
+  {
+   "v": "39%",
+   "k": "Wouldn't have started without AI"
+  },
+  {
+   "v": "48%",
+   "k": "Recent startups with 1 full-time person"
+  },
+  {
+   "v": "1,000+",
+   "k": "Founders surveyed"
+  },
+  {
+   "v": "10 years",
+   "k": "Atlas program tenure"
+  }
+ ],
+ "whyPM": "This data reshapes how product leaders should think about competitive threats. The startups trying to disrupt your market aren't ten-person teams burning $200K/month — they're solo founders spending $5K/month on AI APIs and shipping at speed.\n\nThe one-third spend figure also suggests a new cost sensitivity. When AI is your biggest cost, model pricing changes hit your margin directly. Product leaders should watch how startup behaviour shifts when model prices drop (Mistral 5's pricing, for example) or rise (model deprecation forcing migration to pricier alternatives).\n\nFor hiring: if 48% of startups have one person, the talent pool of 'people who can build entire products alone with AI' is growing rapidly. These are the candidates and the competitors.",
+ "bull": "AI-native solo founders create a Cambrian explosion of niche products, expanding total market size and creating more acquisition targets for larger companies.",
+ "bear": "The low barrier to entry creates a race to the bottom in many categories, compressing margins and making it harder for any single startup to build defensible value.",
+ "unknowns": [
+  "How does the one-third AI spend break down between model APIs, tools, and infrastructure?",
+  "What is the survival rate of these AI-native solo-founder startups vs traditional teams?",
+  "Does the 39% figure reflect genuine capability unlock or hype-driven overconfidence?"
+ ],
+ "watch": [
+  "Whether VC firms adjust valuation frameworks for AI-cost-heavy startups",
+  "Solo-founder exits and acquisitions as proof points",
+  "How model pricing changes (Mistral 5, DeepSeek) affect startup cost structures"
+ ],
+ "deeper": [
+  {
+   "label": "Stripe Atlas Census",
+   "note": "Full 10-year report with founder demographics and trends",
+   "url": "https://stripe.com/atlas/census"
+  }
+ ]
+}

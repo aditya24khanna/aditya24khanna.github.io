@@ -1,0 +1,47 @@
+{
+ "tldr": "MoneyGram and Crossmint completed the first post-quantum cryptography-signed transaction on the Stellar mainnet, making MoneyGram the first global payments company to execute a quantum-safe on-chain transaction. The move came two weeks after the NSA urged faster PQC adoption.",
+ "context": "MoneyGram partnered with Crossmint to execute a post-quantum cryptography (PQC) signed transaction on the Stellar blockchain's mainnet — not a testnet. This makes MoneyGram the first global payments company to complete a quantum-safe on-chain transaction in production.\n\nThe timing is deliberate. On December 2, the NSA issued guidance calling for faster adoption of post-quantum cryptography across financial services and critical infrastructure. The MoneyGram transaction landed about two weeks later, positioning the company as a first mover.\n\nMoneyGram has been deepening its relationship with Stellar throughout 2026. It launched a stablecoin-powered remittance app using Stellar rails, introduced its own MGUSD stablecoin, and extended its partnership with the Stellar Development Foundation. The PQC transaction is the latest step in building a crypto-native payments infrastructure.\n\nThe broader context is the accelerating post-quantum migration timeline. The RBI's Q-SAFE committee has mandated banks adopt PQC by 2029 with vendor cryptographic bills of materials (CBOMs) from FY28. The EU's DORA framework includes PQC migration requirements. And NIST has already published its first post-quantum encryption standards.\n\nFor payments companies, the question is shifting from 'should we migrate?' to 'how fast can we migrate?' MoneyGram's transaction proves the technology works on production networks, removing the 'it's not ready' excuse.",
+ "numbers": [
+  {
+   "v": "1st",
+   "k": "Global payments PQC on-chain transaction"
+  },
+  {
+   "v": "Dec 2",
+   "k": "NSA PQC adoption guidance date"
+  },
+  {
+   "v": "2029",
+   "k": "RBI Q-SAFE PQC deadline for banks"
+  },
+  {
+   "v": "FY28",
+   "k": "RBI CBOM requirement deadline"
+  }
+ ],
+ "whyPM": "Post-quantum migration has been on 'someday' lists for years. MoneyGram just moved it to 'today.' The practical significance is that PQC-signed transactions are now proven on a production blockchain, not just in labs or testnets.\n\nFor product leaders in payments and insurance, this creates urgency. If a remittance company can do PQC on mainnet, regulators will increasingly expect banks and fintechs to have concrete migration plans. The RBI's 2029 deadline and NSA pressure make this a compliance issue, not a technology experiment.\n\nThe product opportunity is in PQC as a trust signal. Early adopters can market quantum-safe transactions as a security differentiator, especially in high-value B2B payments where counterparty risk matters.",
+ "bull": "PQC becomes a standard feature in payment infrastructure within 18 months, with early adopters like MoneyGram capturing premium positioning in institutional and cross-border payments.",
+ "bear": "PQC adds latency and cost without any near-term quantum threat materialising, making early adopters look like they're solving a problem that doesn't exist yet.",
+ "unknowns": [
+  "What is the latency and cost overhead of PQC-signed transactions vs standard?",
+  "Will Stellar's PQC support extend to all transaction types or just specific ones?",
+  "How will other payment networks (Visa, Mastercard, SWIFT) respond?"
+ ],
+ "watch": [
+  "Whether other payment companies execute PQC transactions on mainnet in Q1 2027",
+  "NIST's next round of PQC standard updates",
+  "RBI Q-SAFE implementation guidance expected in early 2027"
+ ],
+ "deeper": [
+  {
+   "label": "MoneyGram/Crossmint press release",
+   "note": "Official announcement with transaction details",
+   "url": "https://www.prnewswire.com/news-releases/moneygram-becomes-first-global-payments-company-to-complete-a-post-quantum-transaction-on-stellar-network-with-crossmint-wallets-302969919.html"
+  },
+  {
+   "label": "Stellar partnership extension",
+   "note": "Broader MoneyGram-Stellar relationship context",
+   "url": "https://stellar.org/press/moneygram-and-stellar-extend-partnership-to-scale-real-world-stablecoin-utility-globally"
+  }
+ ]
+}
