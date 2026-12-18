@@ -1,0 +1,53 @@
+{
+ "tldr": "Ramp raised $3B at a $78B valuation led by Coatue, nearly doubling from $60B just 62 days earlier. Its AI coding agent reportedly wrote 74% of internal pull requests last month.",
+ "context": "Ramp started as a corporate card and expense management tool but has evolved into an AI-first financial operations platform. The company offers spend management, bill pay, procurement and accounting automation — all built around AI agents that handle routine financial workflows.\n\nThe $78B valuation makes Ramp one of the most valuable private fintech companies globally, behind only Stripe and a handful of others. The velocity is remarkable: the company was valued at $60B in October 2026 during an employee share sale.\n\nCoatue Management led the round. Ramp's claim that its coding agent wrote 74% of internal pull requests is one of the most aggressive AI-in-engineering metrics a company has publicly shared. For context, Anthropic said Claude wrote 80% of its API rewrite code, and Devin (Cognition) reported $1.4B in revenue from AI-written code.\n\nRamp competes with Brex, SAP Concur and legacy expense tools. Its AI-first approach — automating receipt matching, policy enforcement and anomaly detection — has driven rapid enterprise adoption.\n\nThe round is primary capital (new shares), not secondary. Ramp plans to use the funds to expand its financial platform and open-source some of its AI tools.",
+ "numbers": [
+  {
+   "v": "$78B",
+   "k": "post-money valuation"
+  },
+  {
+   "v": "$3B",
+   "k": "raised in this round"
+  },
+  {
+   "v": "74%",
+   "k": "of internal PRs written by Ramp's AI coding agent"
+  },
+  {
+   "v": "62 days",
+   "k": "gap between $60B and $78B valuations"
+  }
+ ],
+ "whyPM": "Ramp's valuation trajectory validates two theses simultaneously: AI-native fintech can command premium multiples, and AI agents can run core engineering at scale.\n\nThe 74% AI-written code metric is the more important signal. If a $78B company trusts an AI agent with three-quarters of its production code, the bar for AI-assisted engineering in every product org just moved. PMs should ask their engineering leads what the equivalent number is for their team.\n\nFor fintech PMs specifically, Ramp's expansion from expense management into bill pay, procurement and accounting automation shows how AI agents enable rapid product surface expansion — each new workflow is another agent, not another team.",
+ "bull": "Ramp reaches $100B+ valuation within 2027 as AI-first financial ops becomes the enterprise standard. The 74% coding agent metric becomes an industry benchmark.",
+ "bear": "Valuation growth outpaces revenue growth; a correction follows. The AI coding agent metric is cherry-picked and doesn't reflect code quality or maintenance burden.",
+ "unknowns": [
+  "Ramp's current ARR and revenue growth rate (not publicly disclosed)",
+  "Whether the 74% coding metric includes meaningful code or mostly boilerplate",
+  "How Ramp's AI tools compare to competitors' automation capabilities"
+ ],
+ "watch": [
+  "Ramp IPO filing timeline (likely 2027 given valuation trajectory)",
+  "Open-sourcing of Ramp's AI tools as announced",
+  "Competitor responses from Brex, SAP Concur and enterprise finance platforms",
+  "Whether other startups publish comparable AI-written code metrics"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch deep dive",
+   "note": "Round details and company strategy",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+  },
+  {
+   "label": "Ramp press release",
+   "note": "Official announcement with product details",
+   "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+  },
+  {
+   "label": "Finimize analysis",
+   "note": "What $78B valuation says about AI fintech",
+   "url": "https://finimize.com/content/ramps-78-billion-valuation-shows-ai-fintech-still-has-fans"
+  }
+ ]
+}

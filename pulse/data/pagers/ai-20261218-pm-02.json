@@ -1,0 +1,53 @@
+{
+ "tldr": "A Tsinghua researcher used OpenAI's GPT-6.3 Astra to design a classical algorithm attacking a core problem in elliptic-curve cryptography. The attack is impractical today but represents a novel AI-assisted approach to cryptanalysis.",
+ "context": "Elliptic-curve cryptography (ECC) secures TLS connections, Bitcoin transactions and most digital payment signing. Its security rests on the difficulty of the Elliptic Curve Discrete Logarithm Problem (ECDLP). No classical algorithm has come close to breaking it in practice.\n\nThe Tsinghua preprint describes a new classical (non-quantum) approach to ECDLP, with Astra credited for most of the algorithm design and proof construction via Codex. Within a day, cryptographer Daniel Bernstein reportedly improved one constant in the algorithm.\n\nThis follows a pattern: in early December, Anthropic and OpenAI jointly disclosed 'serious' weaknesses in ECC found during AI-assisted research, and the NSA called for faster post-quantum cryptography adoption on December 2.\n\nThe attack's current complexity makes it unusable against real-world key sizes. But the trajectory — AI models finding novel mathematical approaches that humans then improve — compresses the timeline from 'theoretical break' to 'practical threat.'\n\nRBI's Q-SAFE panel has already mandated quantum-ready banking by 2029 with vendor CBOM from FY28. MoneyGram completed the first post-quantum transaction on Stellar mainnet this week. The migration is underway; this result adds urgency.",
+ "numbers": [
+  {
+   "v": "0",
+   "k": "real-world ECC keys broken by this attack"
+  },
+  {
+   "v": "1 day",
+   "k": "time for a cryptographer to improve the algorithm's constant"
+  },
+  {
+   "v": "2029",
+   "k": "RBI Q-SAFE deadline for quantum-ready banking"
+  },
+  {
+   "v": "FY28",
+   "k": "RBI vendor CBOM mandate start date"
+  }
+ ],
+ "whyPM": "Every payment product that signs transactions or establishes TLS connections relies on ECC. The question isn't whether PQC migration happens — RBI has set deadlines, NIST has published standards — but whether your team is treating it as a 2029 problem or a 2027 preparation project.\n\nAI-accelerated cryptanalysis means the theoretical-to-practical timeline is shorter than historical precedent suggests. PMs should ensure their engineering teams have a cryptographic inventory (which algorithms, where, what key sizes) and a migration plan.\n\nThe MoneyGram-Stellar post-quantum transaction this week shows the payment industry is already moving. Being behind on PQC readiness is a compliance risk, a partnership risk and eventually a security risk.",
+ "bull": "The attack remains impractical. AI-assisted cryptanalysis strengthens defences by finding weaknesses before adversaries do. PQC migration proceeds on schedule with minimal disruption.",
+ "bear": "AI models find a practical improvement that makes the attack feasible within years, not decades. Teams without PQC migration plans face emergency cutovers, compatibility breaks and regulatory penalties.",
+ "unknowns": [
+  "Whether the algorithm can be practically improved to threaten real key sizes",
+  "How the broader cryptography community will assess the preprint",
+  "Whether this accelerates government PQC timelines beyond current mandates"
+ ],
+ "watch": [
+  "Peer review and independent verification of the Tsinghua preprint",
+  "NIST or NSA statements on ECC timeline implications",
+  "Payment network announcements on PQC migration schedules",
+  "Follow-up improvements to the algorithm's complexity constants"
+ ],
+ "deeper": [
+  {
+   "label": "The Decoder coverage of the Tsinghua preprint",
+   "note": "Technical summary of the attack approach",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+  },
+  {
+   "label": "Schneier on Security analysis",
+   "note": "Expert cryptographer's assessment",
+   "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
+  },
+  {
+   "label": "Anthropic-OpenAI ECC weakness disclosure",
+   "note": "Earlier AI-discovered ECC vulnerability",
+   "url": "https://theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+  }
+ ]
+}

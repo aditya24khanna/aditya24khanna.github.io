@@ -35,31 +35,33 @@
   "topic": "ai",
   "label": "Agentic enterprise",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-12-10T12:45:00Z",
-  "lastSeen": "2026-12-18T02:35:49Z",
-  "summary": "Stripe Atlas census: 2026-vintage startups spend 1/3 of operating costs on AI; 48% have one full-time person.",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "Ramp raises $3B at $78B — valuation nearly doubles in 62 days",
   "cardIds": [
    "ai-20261210-pm-01",
    "ai-20261211-am-01",
    "ai-20261216-pm-02",
    "startups-20261217-am-02",
    "startups-20261217-pm-03",
-   "startups-20261218-am-02"
+   "startups-20261218-am-02",
+   "startups-20261218-pm-01"
   ]
  },
  {
   "id": "agent-security",
   "label": "AgentSecurity",
   "status": "rising",
-  "mentions": 3,
+  "mentions": 4,
   "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-17T12:45:17.309813Z",
-  "summary": "Cyera raises $1B Series H at $20B, up from $12B in June, as enterprises race to secure data flowing through AI agents.",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "AI agents at Fortune 500 firms download 200K+ rogue packages in 48 hours",
   "cardIds": [
    "ai-20261216-am-02",
    "ai-20261217-am-01",
-   "startups-20261217-pm-02"
+   "startups-20261217-pm-02",
+   "ai-20261218-pm-04"
   ]
  },
  {
@@ -67,15 +69,16 @@
   "topic": "fintech",
   "label": "Stablecoin regulation",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-12-13T02:31:00Z",
-  "lastSeen": "2026-12-17T12:45:17.309813Z",
-  "summary": "Bank of England finalises systemic stablecoin framework with £40B issuance cap and 30% central bank reserve requirement.",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "Japan's ruling parties propose easing stablecoin tax reporting, clearing the path for open onchain circulation",
   "cardIds": [
    "fintech-20261213-am-01",
    "fintech-20261216-am-02",
    "fintech-20261216-pm-02",
-   "fintech-20261217-pm-01"
+   "fintech-20261217-pm-01",
+   "fintech-20261218-pm-02"
   ]
  },
  {
@@ -218,10 +221,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 13,
+  "mentions": 14,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "summary": "India startup ecosystem developments including seed-stage AI funding",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "ixigo acquires controlling stake in Yatra Online for ₹1,081 Cr",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -235,7 +238,8 @@
    "startups-20261214-pm-01",
    "startups-20261216-pm-01",
    "startups-20261216-pm-02",
-   "startups-20261217-am-03"
+   "startups-20261217-am-03",
+   "startups-20261218-pm-02"
   ]
  },
  {
@@ -345,10 +349,10 @@
   "topic": "startups",
   "label": "AI export controls",
   "status": "rising",
-  "mentions": 15,
+  "mentions": 16,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-18T02:35:49Z",
-  "summary": "State Dept cable reveals $1.2B in Nvidia chips — including Blackwell Ultra — diverted to China via Taiwan networks over 18 months.",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "Trump tells Xi the US is willing to export more chips to China",
   "cardIds": [
    "ai-20261126-pm-03",
    "ai-20261127-pm-03",
@@ -364,7 +368,8 @@
    "ai-20261212-am-03",
    "ai-20261213-pm-03",
    "ai-20261216-pm-04",
-   "ai-20261218-am-03"
+   "ai-20261218-am-03",
+   "ai-20261218-pm-01"
   ]
  },
  {
@@ -1067,17 +1072,18 @@
   "topic": "ai",
   "label": "Post-quantum migration",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-12-04T02:52:00Z",
-  "lastSeen": "2026-12-18T02:35:49Z",
-  "summary": "MoneyGram and Crossmint complete first post-quantum signed transaction on Stellar mainnet.",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "GPT-6.3 Astra helps a researcher build a theoretical attack on elliptic-curve cryptography",
   "cardIds": [
    "ai-20261204-am-01",
    "ai-20261206-pm-01",
    "ai-20261208-am-01",
    "ai-20261209-pm-03",
    "fintech-20261210-am-01",
-   "fintech-20261218-am-02"
+   "fintech-20261218-am-02",
+   "ai-20261218-pm-02"
   ]
  },
  {
@@ -1693,6 +1699,30 @@
   "summary": "Investors are backing AI that does finance work (spend control, analyst grunt work), not another consumer app. Expect enterprise buyers to compare your workflows against agent-first tools.",
   "cardIds": [
    "fintech-20261121-pm-02"
+  ]
+ },
+ {
+  "id": "ai-voice-interface",
+  "label": "AIVoiceInterface",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-18T12:45:35Z",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "Anthropic launches Claude Quick Write: voice dictation and voice-triggered tasks",
+  "cardIds": [
+   "ai-20261218-pm-03"
+  ]
+ },
+ {
+  "id": "fintech-aml-enforcement",
+  "label": "FintechAMLEnforcement",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-18T12:45:35Z",
+  "lastSeen": "2026-12-18T12:45:35Z",
+  "summary": "Block pays $964M to settle DOJ anti-money laundering charges",
+  "cardIds": [
+   "fintech-20261218-pm-01"
   ]
  }
 ]

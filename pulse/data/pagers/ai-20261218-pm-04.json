@@ -1,0 +1,49 @@
+{
+ "tldr": "Security firm Bloom Security demonstrated 'skill rotsquatting' — registering unclaimed package names that AI agent skills referenced. Over 200,000 downloads from Fortune 500 agents in 48 hours exposed a new supply chain attack surface.",
+ "context": "Software supply chain attacks are well-understood: typosquatting, dependency confusion and malicious package uploads have plagued npm, PyPI and other registries for years. Skill rotsquatting applies the same logic to AI agent skill ecosystems.\n\nBloom Security found 10,185 AI agent skills that referenced package names no one had registered. They claimed those names and published harmless placeholder code. Within 48 hours, agents at multiple enterprises — including Fortune 500 companies — downloaded the packages more than 200,000 times.\n\nThe speed is the story. Human developers might notice a suspicious dependency during code review. Agents executing skill graphs autonomously don't have that friction. They resolve dependencies, download and execute — at machine speed, without human review.\n\nThis follows the Microsoft agent-framework PyPI hijack in November, where a legitimate package name was claimed by an attacker. The CSA published research on AI skill supply chain attacks in June 2026, and Palo Alto Networks documented scanner bypass techniques.\n\nThe attack surface grows with every new agent skill marketplace and every agent that can install its own dependencies.",
+ "numbers": [
+  {
+   "v": "200K+",
+   "k": "downloads of rogue packages in 48 hours"
+  },
+  {
+   "v": "10,185",
+   "k": "skills with stale/unclaimed package references found"
+  },
+  {
+   "v": "48 hrs",
+   "k": "time window of the demonstration"
+  }
+ ],
+ "whyPM": "If you're deploying AI agents in production — especially agents that can install packages, call APIs or execute skills — your dependency graph is an attack surface. This research shows that agents will happily download and execute whatever resolves to the right package name.\n\nThe fix is the same as for traditional software supply chains but with higher urgency: pin dependencies, verify package integrity, audit skill graphs, and add human-in-the-loop for new dependency resolution. The difference is that agents operate faster than human review cycles, so automated checks are essential.\n\nFor PMs, this means adding 'agent supply chain security' to your deployment checklist alongside model selection and prompt engineering.",
+ "bull": "The demonstration drives rapid adoption of dependency pinning and skill graph auditing across enterprise agent deployments. Agent marketplaces implement verification requirements similar to app stores.",
+ "bear": "A malicious actor executes a real skill rotsquatting attack before defences are in place. An enterprise agent exfiltrates data or executes harmful code via a hijacked skill dependency.",
+ "unknowns": [
+  "How many of the 10,185 vulnerable skills are in active production use",
+  "Whether major agent platforms (OpenAI, Anthropic, Google) will mandate dependency pinning",
+  "How quickly enterprise security teams will audit their agent skill graphs"
+ ],
+ "watch": [
+  "Agent platform security announcements from major AI labs",
+  "Enterprise adoption of skill graph auditing tools",
+  "CSA or NIST guidance updates on AI agent supply chain security",
+  "Real-world (non-research) skill rotsquatting incidents"
+ ],
+ "deeper": [
+  {
+   "label": "The Hacker News report",
+   "note": "Detailed account of the Bloom Security demonstration",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+  },
+  {
+   "label": "CSA research on AI skill supply chain attacks",
+   "note": "June 2026 framework for the attack class",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-skill-supply-chain-attacks-20260624-csa/"
+  },
+  {
+   "label": "arXiv paper on agent skill ecosystem threats",
+   "note": "Academic analysis of the attack surface",
+   "url": "https://arxiv.org/html/2605.28588"
+  }
+ ]
+}

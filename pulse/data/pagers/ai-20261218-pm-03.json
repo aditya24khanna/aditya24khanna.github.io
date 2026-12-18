@@ -1,0 +1,50 @@
+{
+ "tldr": "Anthropic launched Claude Quick Write, a beta feature that lets users dictate text into any app via voice and trigger Claude tasks by speaking. Available on Windows, Mac and Linux for free and paid individual users.",
+ "context": "Voice interfaces for AI have been limited to dedicated chat modes — you talk to the AI in its own window. Quick Write breaks that pattern by acting as a system-level dictation layer: users can dictate into any application (email, Slack, spreadsheets) and trigger Claude tasks by voice.\n\nThis follows Google's Gemini Live Duplex launch (simultaneous camera/screen video and speech) and Meta's Muse Realtime Voice ($0.02/min for agent voice). The race to make voice the default AI input modality is accelerating.\n\nQuick Write is currently limited to individual users. Team and Enterprise customers — the ones most likely to integrate it into workflows — don't have access yet. This suggests Anthropic is testing the interaction model before rolling it out where compliance and data governance matter.\n\nThe feature combines two capabilities: passive dictation (replacing typing) and active task execution (replacing clicking). The second is more significant — it means voice becomes an agent trigger, not just a text input.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "desktop platforms supported (Windows, Mac, Linux)"
+  },
+  {
+   "v": "0",
+   "k": "Team/Enterprise customers with access currently"
+  },
+  {
+   "v": "$0.02/min",
+   "k": "Meta Muse Realtime Voice pricing (competitor)"
+  }
+ ],
+ "whyPM": "Voice-as-agent-trigger changes the product design question from 'how do users write prompts' to 'how do users give instructions while doing other things.' This is the ambient computing thesis applied to AI.\n\nFor product leaders, the immediate question is whether your product's surfaces are ready for voice-triggered agent interactions. If Claude can dictate into your app and trigger actions, your app needs to handle agent-initiated inputs gracefully.\n\nThe Team/Enterprise gap is temporary but telling — it means compliance, audit trails and data governance for voice-triggered agent actions are still being worked out. PMs in regulated industries should track when enterprise access ships, as that's when the interaction model becomes production-grade.",
+ "bull": "Voice dictation becomes the default input mode for knowledge workers. Claude Quick Write captures the productivity layer that Siri and Alexa never did. Enterprise rollout follows in Q1 2027.",
+ "bear": "Voice input remains niche — most knowledge work happens in open offices where speaking aloud is impractical. Enterprise compliance requirements delay rollout indefinitely.",
+ "unknowns": [
+  "Enterprise and Team availability timeline",
+  "Whether voice-triggered tasks have the same permission model as typed ones",
+  "Accuracy and latency in noisy environments",
+  "How this interacts with existing accessibility tools"
+ ],
+ "watch": [
+  "Anthropic blog posts on enterprise voice feature availability",
+  "User adoption data or testimonials from the beta",
+  "Competing launches from OpenAI and Google on system-level voice agents",
+  "Enterprise compliance frameworks for voice-triggered AI actions"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic announcement",
+   "note": "Official product page",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
+  {
+   "label": "TechCrunch coverage",
+   "note": "Feature details and limitations",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+  },
+  {
+   "label": "The Verge analysis",
+   "note": "Comparison with competing voice AI products",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+  }
+ ]
+}

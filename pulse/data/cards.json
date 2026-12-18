@@ -12657,5 +12657,291 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261218-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261218-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "trump-xi-g20-us-willing-export-more-chips-china-dec-2026",
+  "headline": "Trump tells Xi the US is willing to export more chips to China",
+  "what": "At a private dinner after the G20 in Miami, Trump told Xi Jinping that the US would export more computing chips to China, according to Beijing's foreign ministry readout. The White House has not confirmed or denied the remark, and no specific chips, volumes or timeline were mentioned.",
+  "why": "If even partially acted on, this reverses years of tightening export controls that shaped GPU availability, pricing and cloud strategy for every AI product team. PMs building on frontier models should watch for supply-side shifts — cheaper inference, new hosting options in APAC — but also for congressional pushback that could snap restrictions back.",
+  "tryThis": {
+   "text": "Map your GPU and cloud contracts against both scenarios: controls loosened vs. snapped back. Identify which commitments have exit clauses."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AI export controls"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Beijing readout, no US confirmation",
+   "reason": "China's foreign ministry published the claim; the White House has not confirmed or denied it, and no specific policy change has been announced."
+  },
+  "sources": [
+   {
+    "title": "China says Trump told Xi US willing to export more chips",
+    "outlet": "AP / Xinhua",
+    "url": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html"
+   },
+   {
+    "title": "At the AI table: Trump and Xi sit down as G20 ends",
+    "outlet": "South China Morning Post",
+    "url": "https://scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261218-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261218-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "gpt-6-3-astra-tsinghua-ecc-theoretical-attack-dec-2026",
+  "headline": "GPT-6.3 Astra helps a researcher build a theoretical attack on elliptic-curve cryptography",
+  "what": "A Tsinghua University researcher published a preprint describing a classical algorithm for a core ECC problem, crediting OpenAI's Astra (via Codex) with most of the design and proofs. The attack is far too slow to break real systems today, but a cryptographer reportedly improved one constant within a day.",
+  "why": "ECC underpins TLS, Bitcoin and most payment signing. Even a theoretical dent accelerates post-quantum migration timelines. PMs in fintech and payments should treat this as another data point for their PQC readiness plans — the question is no longer if but how fast the migration must happen.",
+  "tryThis": {
+   "text": "Check whether your payment and signing infrastructure has a cryptographic inventory and a PQC migration timeline. If not, start the inventory this quarter."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "Post-quantum migration"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · preprint, impractical today",
+   "reason": "Published as a preprint with AI-generated proofs. The attack is theoretically novel but far too slow for real systems. Independent cryptographers are examining it."
+  },
+  "sources": [
+   {
+    "title": "GPT-6.3 Astra helps build theoretical ECC attack",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+   },
+   {
+    "title": "New cryptanalytic results against ECC",
+    "outlet": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261218-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261218-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "anthropic-claude-quick-write-voice-dictation-beta-dec-2026",
+  "headline": "Anthropic launches Claude Quick Write: voice dictation and voice-triggered tasks",
+  "what": "Anthropic released a beta that lets users dictate text into almost any app or website on Windows, Mac and Linux, and trigger tasks — such as updating a spreadsheet — by voice. It is available to free and paid individual users but not yet to Team or Enterprise customers.",
+  "why": "Voice as an input layer for AI agents changes the interaction model from chat-first to ambient. For product leaders, this signals that voice-triggered workflows will become a baseline expectation across productivity tools. Watch adoption data to see if voice input reduces the prompt-writing barrier for non-technical users.",
+  "tryThis": {
+   "text": "Try Quick Write for one week on your daily PM workflows — standup notes, ticket updates, email drafts — and note where it saves time vs. where it breaks."
+  },
+  "trend": {
+   "id": "ai-voice-interface",
+   "label": "AIVoiceInterface"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · shipped product",
+   "reason": "Live beta from Anthropic, confirmed by TechCrunch, The Verge and CNBC. Available to try now."
+  },
+  "sources": [
+   {
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+   },
+   {
+    "title": "Talk instead of type",
+    "outlet": "Anthropic",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261218-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261218-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "bloom-security-skill-rotsquatting-ai-agents-fortune500-dec-2026",
+  "headline": "AI agents at Fortune 500 firms download 200K+ rogue packages in 48 hours",
+  "what": "Security firm Bloom Security registered unclaimed package names that AI agent skills still referenced — a technique they call 'skill rotsquatting.' Agents at multiple enterprises, including Fortune 500 companies, downloaded the harmless placeholder code over 200,000 times in 48 hours. Bloom found 10,185 skills with stale references.",
+  "why": "AI agents inherit the software supply chain's worst habits — dependency on names that can be hijacked — but at machine speed. For PMs deploying agents in production, this is a wake-up call: your agent's skill graph is an attack surface. Governance, pinned dependencies and skill auditing are table stakes.",
+  "tryThis": {
+   "text": "Audit your AI agent deployments for unpinned or unverified skill/package references. Lock dependencies and add integrity checks before the next production release."
+  },
+  "trend": {
+   "id": "agent-security",
+   "label": "AgentSecurity"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · research demonstrated",
+   "reason": "Bloom Security demonstrated the attack live; downloads were logged. Covered by The Hacker News and CryptoBriefing. Academic paper on arXiv."
+  },
+  "sources": [
+   {
+    "title": "AI agents at Fortune 500 firms download rogue packages",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+   },
+   {
+    "title": "Bloom Security skill rotsquatting AI agents",
+    "outlet": "CryptoBriefing",
+    "url": "https://cryptobriefing.com/bloom-security-skill-rotsquatting-ai-agents"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261218-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261218-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "ramp-3b-raise-78b-valuation-coatue-dec-2026",
+  "headline": "Ramp raises $3B at $78B — valuation nearly doubles in 62 days",
+  "what": "AI-first corporate card and expense platform Ramp raised $3 billion led by Coatue Management, lifting its valuation to $78 billion from $60 billion just two months earlier. The company says its coding agent wrote 74% of internal pull requests last month.",
+  "why": "Ramp's velocity — $60B to $78B in 62 days — signals that AI-native fintech is attracting capital at a pace that makes traditional SaaS multiples look quaint. The 74% AI-written code stat is as notable as the round: it validates the thesis that AI agents can run core engineering, not just assist it.",
+  "tryThis": {
+   "text": "Benchmark your team's AI-assisted code contribution rate against Ramp's 74%. If you're below 30%, investigate what's blocking adoption."
+  },
+  "trend": {
+   "id": "agentic-enterprise",
+   "label": "Agentic enterprise"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · company announcement",
+   "reason": "Ramp issued a press release and confirmed the round via PR Newswire. Covered by TechCrunch, The Next Web and multiple outlets."
+  },
+  "sources": [
+   {
+    "title": "Ramp's valuation nearly doubles in six months with $3B raise",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+   },
+   {
+    "title": "Ramp raises $3B at $78B valuation",
+    "outlet": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261218-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261218-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "ixigo-acquires-yatra-online-controlling-stake-1081cr-dec-2026",
+  "headline": "ixigo acquires controlling stake in Yatra Online for ₹1,081 Cr",
+  "what": "Listed travel platform ixigo is acquiring up to 62.66% of Yatra Online for approximately ₹1,081 crore (~$117M). Yatra brings 1,300+ corporate travel clients and 80,000 hotel listings, complementing ixigo's strength in trains and buses.",
+  "why": "This is rare M&A-driven consolidation in India's listed tech space. For PMs, it signals that category winners are buying distribution and enterprise clients rather than building from scratch — a playbook that becomes more common as growth slows and capital efficiency matters.",
+  "tryThis": {
+   "text": "If you're in a fragmented vertical, map which competitors have enterprise client bases that would be cheaper to acquire than to build."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "India startup ecosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · regulatory filing expected",
+   "reason": "Reported by LocalSamosa and multiple outlets. Transaction details are public; regulatory approvals pending."
+  },
+  "sources": [
+   {
+    "title": "Startup Roundup: Third week of December 2026",
+    "outlet": "LocalSamosa",
+    "url": "https://www.localsamosa.com/news/startup-roundup-third-week-of-december-2026-12920552"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261218-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261218-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "block-dorsey-964m-doj-aml-settlement-cash-app-dec-2026",
+  "headline": "Block pays $964M to settle DOJ anti-money laundering charges",
+  "what": "Jack Dorsey's Block agreed to a $964 million penalty to resolve Department of Justice charges over anti-money laundering failures at Cash App. The settlement follows years of scrutiny over inadequate BSA/AML controls in the payments platform.",
+  "why": "This is now the largest AML penalty against a fintech — bigger than Binance's crypto fines in scale of signal. For PMs at payments and neobank companies, it resets the compliance floor: regulators expect fintech-grade transaction monitoring, not bank-lite. Cash App's missteps will shape examiner expectations industry-wide.",
+  "tryThis": {
+   "text": "Review your transaction monitoring coverage for P2P and instant payment flows. If your SAR filing rate is below peer benchmarks, escalate before examiners do."
+  },
+  "trend": {
+   "id": "fintech-aml-enforcement",
+   "label": "FintechAMLEnforcement"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · DOJ agreement",
+   "reason": "DOJ settlement reported by Bloomberg Government and multiple legal outlets. Final amount is $964M per the agreement."
+  },
+  "sources": [
+   {
+    "title": "Block agrees to $964M penalty on money-laundering lapses",
+    "outlet": "Bloomberg Government",
+    "url": "https://news.bgov.com/white-collar-and-criminal-law/block-agrees-to-964-million-penalty-on-money-laundering-lapses"
+   },
+   {
+    "title": "Block to pay to settle DOJ charges",
+    "outlet": "The Block",
+    "url": "https://theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261218-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261218-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-18T12:45:35Z",
+  "dedupeKey": "japan-ruling-parties-ease-stablecoin-tax-reporting-trust-type-dec-2026",
+  "headline": "Japan's ruling parties propose easing stablecoin tax reporting, clearing the path for open onchain circulation",
+  "what": "Japan's LDP and Japan Innovation Party finalised an FY2027 tax reform outline that would drop the duty for trustees of trust-type yen stablecoins to file beneficiary-specific reports when token holders change. The current rule blocks open onchain transfers because wallet-to-wallet moves happen without the trustee knowing.",
+  "why": "Japan has the regulatory infrastructure for stablecoins but has bottlenecked actual circulation with impractical reporting rules. Removing this friction could make Japan the first major economy with fully onchain yen stablecoin circulation — a template for other regulators and a new payments rail for PMs building in APAC.",
+  "tryThis": {
+   "text": "If you have APAC exposure, track whether SBI's JPYSC or the megabank trust-type stablecoins move from closed systems to open circulation after this reform. That's the signal for product integration."
+  },
+  "trend": {
+   "id": "stablecoin-regulation",
+   "label": "Stablecoin regulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · tax reform outline published",
+   "reason": "Official ruling party tax reform outline. Still needs formal Diet bills in 2027, but party agreement is the decisive step in Japan's legislative process."
+  },
+  "sources": [
+   {
+    "title": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins",
+    "outlet": "The Block",
+    "url": "https://theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092"
+   }
+  ],
+  "hasPager": true
  }
 ]

@@ -1,0 +1,40 @@
+{
+ "tldr": "Japan's ruling parties agreed to drop the tax reporting requirement that blocks open onchain circulation of trust-type yen stablecoins. If enacted, trustees won't need to file beneficiary-specific reports when token holders change wallets.",
+ "context": "Japan has had a stablecoin regulatory framework since June 2023, making it one of the first major economies to legally define and permit stablecoins. However, a tax reporting requirement effectively prevented open circulation: trustees had to file beneficiary-specific reports whenever token ownership changed, which is impractical for permissionless blockchain transfers.\n\nThe FY2027 tax reform outline, finalised by the LDP and Japan Innovation Party, removes this bottleneck. Trustees would no longer need to track and report every wallet-to-wallet transfer — a duty that forced stablecoins like SBI's JPYSC into closed, account-based systems.\n\nThree megabanks (MUFG, SMBC, Mizuho) are reportedly considering trust-type stablecoins. With the reporting barrier removed, these could move from closed pilots to open onchain circulation.\n\nThe reform also excludes certain crypto-asset investment trusts from NISA's growth category, maintaining a boundary between traditional and crypto investment products.\n\nThe outline still needs formal bills in the 2027 Diet session, but ruling party agreement is typically decisive in Japan's legislative process. If enacted, changes apply to reports triggered on or after January 1, 2027.",
+ "numbers": [
+  {
+   "v": "Jan 1, 2027",
+   "k": "effective date if enacted"
+  },
+  {
+   "v": "3",
+   "k": "megabanks considering trust-type stablecoins"
+  },
+  {
+   "v": "2023",
+   "k": "year Japan first legalised stablecoins"
+  }
+ ],
+ "whyPM": "Japan could become the first major economy with fully onchain yen stablecoin circulation. For PMs building payments or treasury products in APAC, this creates a new rail: yen stablecoins that move as freely as USDC does on Ethereum.\n\nThe megabank involvement is the key signal. When MUFG, SMBC and Mizuho issue stablecoins, they come with regulatory trust, enterprise distribution and integration into Japan's domestic payment infrastructure. That's fundamentally different from crypto-native stablecoin issuance.\n\nFor Indian fintech PMs, this is a template to watch. If Japan proves that regulated, bank-issued stablecoins can circulate openly onchain, it strengthens the case for similar frameworks in other Asian markets.",
+ "bull": "Megabank stablecoins launch on open networks by mid-2027. Japan becomes the APAC hub for regulated stablecoin payments. Cross-border yen settlement costs drop significantly.",
+ "bear": "Legislative delays push the reform past 2027. Megabanks remain cautious and keep stablecoins in closed systems. The reform's impact is marginal without broader adoption infrastructure.",
+ "unknowns": [
+  "Timeline for formal Diet bills and passage",
+  "Which megabanks will launch first and on which networks",
+  "Whether the reform will spur cross-border stablecoin corridors",
+  "Impact on existing closed-system stablecoins like JPYSC"
+ ],
+ "watch": [
+  "Diet bill introduction and passage timeline",
+  "Megabank stablecoin launch announcements",
+  "JFSA guidance on open-circulation stablecoin standards",
+  "Cross-border payment corridor proposals using yen stablecoins"
+ ],
+ "deeper": [
+  {
+   "label": "The Block report",
+   "note": "Full details of the tax reform outline",
+   "url": "https://theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092"
+  }
+ ]
+}
