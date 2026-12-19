@@ -13244,5 +13244,239 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261219-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261219-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "google-embeddinggemma-biomed-open-740m-multimodal-dec-2026",
+  "headline": "Google ships EmbeddingGemma for Biomedicine \u2014 a 740 M open model that indexes images, text and genes together",
+  "what": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740 M-parameter multimodal embedding model built on Gemma 4. It maps medical images, clinical text and single-cell gene-expression profiles into one shared 768-dimensional space and beats baselines on 32 of 33 biomedical benchmarks. The model runs under 200 MB on-device via LiteRT-LM and pairs with MedGemma 2 for on-premises RAG.",
+  "why": "An open, lightweight biomedical embedding model that runs on-device is a building block for health-AI products that need to stay inside hospital networks. For product leaders in regulated industries, it shows how foundation-model vendors are lowering the barrier to domain-specific AI without forcing data into the cloud.",
+  "tryThis": {
+   "text": "Prototype a local RAG pipeline with EmbeddingGemma + MedGemma 2 on a sample clinical dataset to gauge retrieval quality before committing to a vendor embedding API."
+  },
+  "trend": {
+   "id": "open-health-ai",
+   "label": "OpenHealthAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 Google blog + model card",
+   "reason": "Published on Google's official blog with detailed benchmarks and model card; available on Hugging Face."
+  },
+  "sources": [
+   {
+    "title": "EmbeddingGemma for Biomedicine announcement",
+    "outlet": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   },
+   {
+    "title": "Google DeepMind EmbeddingGemma for Biomedicine",
+    "outlet": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261219-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261219-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "microsoft-quantum-safe-deadline-end-2027-ai-cryptanalysis-dec-2026",
+  "headline": "Microsoft pulls its quantum-safe encryption deadline forward to end-2027, citing AI-accelerated cryptanalysis",
+  "what": "Microsoft announced it is moving its post-quantum cryptography transition deadline from 2029 to the end of 2027, two years earlier than planned. The company cited advances in AI-powered cryptanalysis as the reason for the acceleration, warning that AI could shorten the timeline for breaking current encryption standards.",
+  "why": "An accelerated PQC deadline from a hyperscaler signals that the harvest-now-decrypt-later threat is being taken more seriously. Product leaders handling sensitive data \u2014 financial records, health data, identity \u2014 should audit their encryption dependencies and check whether their cloud and payment-rail partners have published PQC migration timelines.",
+  "tryThis": {
+   "text": "Ask your infra team to inventory which encryption algorithms your product depends on and whether your cloud provider's PQC migration covers them by end-2027."
+  },
+  "trend": {
+   "id": "post-quantum-migration",
+   "label": "PostQuantumMigration"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 The Decoder report",
+   "reason": "Reported by The Decoder citing Microsoft's announcement; specific deadline shift and AI-cryptanalysis rationale are attributed to Microsoft."
+  },
+  "sources": [
+   {
+    "title": "Microsoft moves up quantum-safe encryption deadline",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261219-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261219-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "deepseek-3fs-v4-kv-cache-97pct-hit-rate-inference-dec-2026",
+  "headline": "DeepSeek's 3FS paper reports 97.6 % KV-cache hit rates for V4 in production, slashing inference costs",
+  "what": "A paper from DeepSeek on its 3FS distributed file system reveals that the V4 model series achieves KV-cache hit rates up to 97.6 % in production inference workloads. The system reuses cached key-value pairs across requests, dramatically reducing redundant computation on repeated or similar prompts.",
+  "why": "Near-perfect cache reuse in production means inference costs can drop without sacrificing quality \u2014 a competitive lever for any lab running at scale. For product leaders buying inference, it signals that the cost floor is still falling and that vendor lock-in increasingly depends on infrastructure efficiency, not just model quality.",
+  "tryThis": {
+   "text": "Compare your current inference provider's cache-hit transparency against DeepSeek's published numbers; if yours doesn't report cache efficiency, ask for it."
+  },
+  "trend": {
+   "id": "inference-cost-efficiency",
+   "label": "InferenceCostEfficiency"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 research paper",
+   "reason": "Based on DeepSeek's own 3FS technical paper; production numbers are self-reported and not independently verified."
+  },
+  "sources": [
+   {
+    "title": "DeepSeek V4 KV cache hit rates",
+    "outlet": "AIHOT",
+    "url": "https://aihot.news/items/pixlqry5wkwjo12limummgarp"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261219-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261219-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "prozo-330cr-series-c-l-catterton-india-logistics-dec-2026",
+  "headline": "Prozo raises \u20b9330 Cr Series C led by L Catterton to scale India's supply-chain tech",
+  "what": "Prozo, an India-based supply chain and logistics tech company, raised \u20b9330 crore (~$39 M) in a Series C round led by L Catterton, with Oister Global also participating. The company provides integrated warehousing, fulfilment and logistics technology for consumer brands in India.",
+  "why": "L Catterton \u2014 LVMH's venture arm \u2014 leading an India logistics round signals that global consumer-brand capital sees Indian supply-chain infrastructure as a growth bet. For product leaders, it highlights that the fulfilment layer is becoming a differentiator for consumer brands in India, not just a cost centre.",
+  "tryThis": {
+   "text": "If you distribute a physical product in India, benchmark your current 3PL's tech stack against full-stack providers like Prozo to see if integrated fulfilment can cut delivery cost or time."
+  },
+  "trend": {
+   "id": "india-supply-chain-tech",
+   "label": "IndiaSupplyChainTech"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 VieStories roundup",
+   "reason": "Reported in the Dec 14-18 Indian startup funding roundup by VieStories; specific amount and lead investor named."
+  },
+  "sources": [
+   {
+    "title": "Indian startup funding roundup Dec 14-18",
+    "outlet": "VieStories",
+    "url": "https://viestories.com/funding-alert/indian-startup-funding-roundup-this-week-dec-07-dec-18-12927113"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261219-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261219-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "country-delight-25m-series-e2-temasek-dairy-dec-2026",
+  "headline": "Country Delight raises $25 M Series E2 from Temasek ahead of its next equity round",
+  "what": "Gurugram-based dairy-tech startup Country Delight raised $25 million (~\u20b9225 crore) in a Series E2 round from existing investor Temasek. The company said this is a bridge ahead of its next full equity round, suggesting it is preparing for a larger raise or an IPO-track round.",
+  "why": "Temasek doubling down on a consumer-dairy brand in India, even as a bridge, is a signal that large sovereign-wealth capital still sees unit economics working in Indian D2C food delivery. The bridge structure also suggests the company wants to hit specific milestones before pricing a larger round \u2014 a playbook worth watching for late-stage Indian startups.",
+  "tryThis": {
+   "text": "Track Country Delight's next full round for signals on what metrics (retention, AOV, gross margin) Temasek is benchmarking in India D2C food."
+  },
+  "trend": {
+   "id": "india-d2c-food",
+   "label": "IndiaD2CFood"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 multiple Indian outlets",
+   "reason": "Reported by VieStories and Inc42 with consistent details on amount, investor and round stage."
+  },
+  "sources": [
+   {
+    "title": "Indian startup funding roundup Dec 14-18",
+    "outlet": "VieStories",
+    "url": "https://viestories.com/funding-alert/indian-startup-funding-roundup-this-week-dec-07-dec-18-12927113"
+   },
+   {
+    "title": "Indian startups raised over $253 Mn this week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261219-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261219-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "rbi-central-board-external-review-kyc-aml-customer-service-dec-2026",
+  "headline": "RBI Central Board greenlights external review of KYC/AML framework, depositor protection and customer service norms",
+  "what": "At its 626th meeting in Shillong on 18 December, chaired by Governor Sanjay Malhotra, the RBI Central Board approved an independent external review of three areas: the KYC and AML framework, the Depositor Education and Awareness Fund scheme covering unclaimed deposits, and bank customer service norms. The five-member Independent Thematic Review Committee (ITRC), led by former IRDAI Chairman Debasish Panda, will conduct the review.",
+  "why": "An external review of KYC/AML rules could simplify onboarding for digital-first financial products and reduce compliance costs \u2014 or tighten them further. For product leaders in fintech, lending and insurance, the review's recommendations will directly affect customer-acquisition funnels, V-KYC flows and the cost of compliance infrastructure.",
+  "tryThis": {
+   "text": "Flag this to your compliance team now. When ITRC's recommendations drop, your product will need a gap analysis \u2014 start documenting your current KYC flow so you can compare quickly."
+  },
+  "trend": {
+   "id": "india-kyc-reform",
+   "label": "IndiaKYCReform"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 RBI press release",
+   "reason": "Based on a reported RBI press release (prid=64217) from the 626th Central Board meeting; specific names and committee members cited."
+  },
+  "sources": [
+   {
+    "title": "RBI clears external review of KYC, AML rules",
+    "outlet": "Elets BFSI",
+    "url": "https://bfsi.eletsonline.com/rbi-kyc-aml-customer-service-review/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261219-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261219-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-19T12:46:02Z",
+  "dedupeKey": "probus-65cr-pentara-india-insurtech-fund-distribution-dec-2026",
+  "headline": "Probus raises \u20b965 Cr from Pentara Capital's India Insurtech Fund for insurance distribution scale-up",
+  "what": "Probus, an insurance distribution platform, raised \u20b965 crore from Singapore-based Pentara Capital through its India Insurtech Fund 1. Pentara also secured an option to invest an additional \u20b9155 crore in a future round. Probus operates as an insurance distributor connecting insurers with retail and SME customers across India.",
+  "why": "Dedicated insurtech fund capital flowing into distribution \u2014 not underwriting \u2014 signals that investors see the distribution layer as the wedge in India's under-penetrated insurance market. For product leaders in insurance, it validates the thesis that distribution tech (agent platforms, embedded flows) is where the near-term ROI sits.",
+  "tryThis": {
+   "text": "Review your insurance distribution funnel's conversion rates against digital-first distributors like Probus to identify where embedded or agent-assisted flows could lift attach rates."
+  },
+  "trend": {
+   "id": "india-insurtech-distribution",
+   "label": "IndiaInsurtechDistribution"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 VieStories roundup",
+   "reason": "Reported in the Dec 14-18 Indian startup funding roundup; amount, investor fund name and option clause are specific."
+  },
+  "sources": [
+   {
+    "title": "Indian startup funding roundup Dec 14-18",
+    "outlet": "VieStories",
+    "url": "https://viestories.com/funding-alert/indian-startup-funding-roundup-this-week-dec-07-dec-18-12927113"
+   }
+  ],
+  "hasPager": true
  }
 ]

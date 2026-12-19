@@ -1,0 +1,38 @@
+{
+ "tldr": "The RBI Central Board approved an independent external review of India's KYC/AML framework, depositor protection rules and bank customer service norms. The five-member ITRC committee, led by former IRDAI Chairman Debasish Panda, will conduct the review \u2014 a move that could reshape digital-finance onboarding in India.",
+ "context": "India's KYC and AML framework has been evolving rapidly as digital finance scales. The current rules \u2014 rooted in the Prevention of Money Laundering Act and RBI's Master Directions \u2014 require banks and financial institutions to verify customer identity through Aadhaar-based e-KYC, video KYC or in-person verification, with ongoing monitoring for suspicious transactions.\n\nThe decision was taken at the RBI Central Board's 626th meeting in Shillong on 18 December, chaired by Governor Sanjay Malhotra. The Board approved the review under the Independent Thematic Review Committee (ITRC), which was set up earlier to bring outside expertise to bear on RBI's regulatory framework.\n\nThe ITRC's five members bring a mix of regulatory, banking and academic perspectives: Debasish Panda (former IRDAI Chairman and former Secretary, DFS), Prof. T. T. Ram Mohan (IIM Ahmedabad), Saurav Sinha (former RBI ED), Shanti Ekambaram (former Deputy MD, Kotak Mahindra Bank) and Satish Marathe (former RBI Central Board Director).\n\nThe review covers three areas: (1) the KYC and AML framework, which affects every digital-finance onboarding flow; (2) the Depositor Education and Awareness Fund scheme, which governs unclaimed deposits; and (3) bank customer service norms, which set the floor for how banks handle complaints and disputes.\n\nThis is the first time the RBI has subjected its KYC/AML framework to a full external review, signalling that the central bank recognises the tension between financial inclusion, regulatory burden and anti-money-laundering effectiveness.",
+ "numbers": [
+  {
+   "v": "626th",
+   "k": "Central Board meeting"
+  },
+  {
+   "v": "5",
+   "k": "ITRC members"
+  },
+  {
+   "v": "3",
+   "k": "Areas under review"
+  }
+ ],
+ "whyPM": "KYC is the single biggest friction point in digital-finance onboarding in India. Every fintech, neobank, insurer and lender has built workarounds \u2014 video KYC, Aadhaar OTP, DigiLocker integration \u2014 but the underlying framework still creates drop-offs and compliance costs.\n\nAn external review could go two ways: simplification (fewer steps, broader digital acceptance, risk-based tiering) or tightening (more checks, stricter beneficial-ownership rules, real-time monitoring mandates). Either way, the recommendations will directly affect your onboarding funnel.\n\nThe committee's composition is encouraging: Panda (insurance regulator) and Ekambaram (private-bank executive) bring practical knowledge of how KYC rules play out in product flows, not just policy.",
+ "bull": "The review leads to a simplified, risk-based KYC framework that cuts onboarding steps for low-risk products (micro-insurance, small-ticket lending), boosting digital-finance penetration.",
+ "bear": "The review results in stricter AML monitoring requirements that increase compliance costs for fintechs without materially improving financial inclusion.",
+ "unknowns": [
+  "What is the ITRC's timeline for delivering recommendations?",
+  "Will the review cover V-KYC and Aadhaar-based e-KYC specifically, or is it limited to the Master Directions?",
+  "How will the DEA Fund review affect unclaimed-deposit handling by digital platforms?"
+ ],
+ "watch": [
+  "ITRC's interim or final report and its specific recommendations on digital KYC",
+  "RBI's response to recommendations \u2014 whether it moves to implement or seeks further consultation",
+  "Industry body (IAMAI, DLAI) responses to the review scope"
+ ],
+ "deeper": [
+  {
+   "label": "RBI clears external review of KYC, AML rules",
+   "note": "Elets BFSI report with committee details",
+   "url": "https://bfsi.eletsonline.com/rbi-kyc-aml-customer-service-review/"
+  }
+ ]
+}

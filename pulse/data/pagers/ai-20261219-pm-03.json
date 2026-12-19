@@ -1,0 +1,38 @@
+{
+ "tldr": "DeepSeek's new 3FS paper reveals that its V4 model series achieves KV-cache hit rates of up to 97.6 % in production, reusing cached computation across similar requests and significantly reducing inference costs at scale.",
+ "context": "KV (key-value) cache reuse is one of the most effective ways to reduce the cost of running large language models in production. When a model processes a prompt, it computes attention keys and values for each token; if a subsequent request shares a prefix with a cached one, those computations can be reused instead of recalculated.\n\nDeepSeek has been pushing the frontier on inference efficiency \u2014 its V3 and V4 model families use mixture-of-experts (MoE) architectures with aggressive sparsity, and the company has built custom infrastructure to serve them cheaply. The 3FS distributed file system is part of this stack: it stores and retrieves KV caches across a cluster of machines, so cache reuse works even when requests land on different servers.\n\nA 97.6 % hit rate means that for almost every request, the system finds and reuses a cached prefix, skipping the expensive prefill computation. This is possible because production traffic has high prefix overlap \u2014 many users ask variations of similar questions, or agentic workflows reuse long system prompts.\n\nThis level of cache efficiency is a competitive moat: it means DeepSeek can serve V4 at a fraction of the compute cost a naive serving setup would require. It also explains how the company can offer aggressive API pricing while remaining viable.",
+ "numbers": [
+  {
+   "v": "97.6%",
+   "k": "Max KV-cache hit rate"
+  },
+  {
+   "v": "V4",
+   "k": "Model series"
+  },
+  {
+   "v": "3FS",
+   "k": "Distributed file system"
+  }
+ ],
+ "whyPM": "Inference cost is the dominant variable cost for AI products at scale. A 97.6 % cache hit rate means DeepSeek can serve near-identical quality at dramatically lower cost per request \u2014 and that cost advantage flows through to API pricing.\n\nFor product leaders buying inference, this is a signal to benchmark your provider's cache efficiency. If your workload has high prefix overlap (agentic workflows, customer-service bots, structured extraction), you may be overpaying with a provider that doesn't optimise for cache reuse.\n\nIt also raises a strategic question: as inference costs approach zero for cached workloads, the value shifts from raw model quality to infrastructure efficiency and application-layer differentiation.",
+ "bull": "Cache-reuse techniques become standard across all labs, driving inference costs toward zero for high-overlap workloads and enabling a wave of cost-effective agentic products.",
+ "bear": "DeepSeek's self-reported numbers are inflated by favourable workload composition; real-world cache hit rates for diverse production traffic may be much lower.",
+ "unknowns": [
+  "What is the cache hit rate for diverse, low-overlap workloads?",
+  "How does 3FS handle cache invalidation when model weights are updated?",
+  "Are other labs (OpenAI, Anthropic, Google) achieving comparable cache efficiency?"
+ ],
+ "watch": [
+  "Whether DeepSeek publishes the full 3FS paper with architectural details",
+  "Competing labs disclosing their own cache-efficiency metrics",
+  "Impact on DeepSeek's API pricing in the next quarter"
+ ],
+ "deeper": [
+  {
+   "label": "DeepSeek 3FS KV cache data",
+   "note": "Original report on V4 production cache hit rates",
+   "url": "https://aihot.news/items/pixlqry5wkwjo12limummgarp"
+  }
+ ]
+}

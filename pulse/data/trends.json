@@ -1073,10 +1073,10 @@
   "topic": "ai",
   "label": "Post-quantum migration",
   "status": "rising",
-  "mentions": 7,
+  "mentions": 8,
   "firstSeen": "2026-12-04T02:52:00Z",
-  "lastSeen": "2026-12-18T12:45:35Z",
-  "summary": "GPT-6.3 Astra helps a researcher build a theoretical attack on elliptic-curve cryptography",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "summary": "Enterprise migration to post-quantum cryptography standards",
   "cardIds": [
    "ai-20261204-am-01",
    "ai-20261206-pm-01",
@@ -1084,7 +1084,8 @@
    "ai-20261209-pm-03",
    "fintech-20261210-am-01",
    "fintech-20261218-am-02",
-   "ai-20261218-pm-02"
+   "ai-20261218-pm-02",
+   "ai-20261219-pm-02"
   ]
  },
  {
@@ -1809,5 +1810,77 @@
   "cardIds": [
    "fintech-20261219-am-02"
   ]
+ },
+ {
+  "id": "open-health-ai",
+  "label": "OpenHealthAI",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "ai-20261219-pm-01"
+  ],
+  "summary": "Open-source health AI models for on-premises biomedical applications"
+ },
+ {
+  "id": "inference-cost-efficiency",
+  "label": "InferenceCostEfficiency",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "ai-20261219-pm-03"
+  ],
+  "summary": "Techniques and infrastructure reducing AI inference costs at scale"
+ },
+ {
+  "id": "india-supply-chain-tech",
+  "label": "IndiaSupplyChainTech",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "startups-20261219-pm-01"
+  ],
+  "summary": "Technology platforms for India's supply chain and logistics infrastructure"
+ },
+ {
+  "id": "india-d2c-food",
+  "label": "IndiaD2CFood",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "startups-20261219-pm-02"
+  ],
+  "summary": "Direct-to-consumer food and dairy delivery in India"
+ },
+ {
+  "id": "india-kyc-reform",
+  "label": "IndiaKYCReform",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "fintech-20261219-pm-01"
+  ],
+  "summary": "RBI-led reforms to India's KYC and AML framework for digital finance"
+ },
+ {
+  "id": "india-insurtech-distribution",
+  "label": "IndiaInsurtechDistribution",
+  "mentions": 1,
+  "status": "new",
+  "firstSeen": "2026-12-19T12:46:02Z",
+  "lastSeen": "2026-12-19T12:46:02Z",
+  "cardIds": [
+   "fintech-20261219-pm-02"
+  ],
+  "summary": "Tech-enabled insurance distribution platforms in India"
  }
 ]

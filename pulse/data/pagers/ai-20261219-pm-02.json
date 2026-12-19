@@ -1,0 +1,38 @@
+{
+ "tldr": "Microsoft pulled its post-quantum cryptography transition deadline forward by two years \u2014 from 2029 to end-2027 \u2014 citing AI-accelerated cryptanalysis as the catalyst. The move signals that the harvest-now-decrypt-later threat is being taken more seriously by hyperscalers.",
+ "context": "Post-quantum cryptography (PQC) replaces the asymmetric encryption algorithms (RSA, ECC) that underpin most internet security today. These algorithms are vulnerable to quantum computers running Shor's algorithm, which can factor large numbers exponentially faster than classical machines.\n\nThe standard defence timeline assumed quantum computers capable of breaking RSA-2048 were 10-15 years away. But the 'harvest now, decrypt later' threat \u2014 where adversaries collect encrypted data today to decrypt it once quantum machines are ready \u2014 has shortened the urgency window for data with long-term sensitivity.\n\nMicrosoft's move adds a new dimension: AI-powered cryptanalysis. The concern is that AI could find shortcuts in classical or transitional encryption schemes, or accelerate the discovery of quantum algorithmic improvements, compressing the timeline further.\n\nNIST finalised its first three PQC standards in August 2024 (ML-KEM, ML-DSA, SLH-DSA). Most hyperscalers have been in various stages of migration, but deadline pressure has been loose. Microsoft moving its internal deadline to end-2027 puts pressure on its entire ecosystem \u2014 Azure customers, enterprise software partners and the payment networks that depend on Microsoft infrastructure.\n\nThis follows the NSA and CISA's earlier warnings about PQC readiness and Anthropic's lattice-structure research papers, both of which have been covered in Pulse.",
+ "numbers": [
+  {
+   "v": "2027",
+   "k": "New Microsoft PQC deadline"
+  },
+  {
+   "v": "2029",
+   "k": "Previous deadline"
+  },
+  {
+   "v": "2 years",
+   "k": "Acceleration"
+  }
+ ],
+ "whyPM": "If your product handles data that stays sensitive for more than a few years \u2014 financial records, health data, identity credentials, insurance claims \u2014 the PQC migration timeline affects you directly. Microsoft's move means its cloud services, authentication flows and certificate infrastructure will transition by end-2027, and partners on those rails will need to keep pace.\n\nFor product leaders in fintech and insurance, this is a supply-chain risk: your payment processor, your cloud provider and your identity verification vendor all need to be on PQC-ready algorithms. If one link in the chain lags, your data is exposed.\n\nThe AI-cryptanalysis angle also matters: it suggests that AI safety and AI security are converging. The same models that make products smarter could also make existing security infrastructure weaker.",
+ "bull": "The industry rallies around end-2027 as a hard deadline, PQC libraries mature rapidly, and the transition happens without major disruption because enterprises had two years of lead time.",
+ "bear": "The deadline turns out to be aspirational; real migration lags because legacy systems, payment networks and regulatory frameworks can't move that fast, leaving a gap where sensitive data is exposed.",
+ "unknowns": [
+  "Which specific Microsoft services will transition first?",
+  "Will Azure enforce PQC-only connections by end-2027, or is it opt-in?",
+  "What is the actual state of AI-powered cryptanalysis \u2014 is this a near-term threat or a precautionary move?"
+ ],
+ "watch": [
+  "Whether AWS and Google Cloud match Microsoft's end-2027 deadline",
+  "NIST's additional PQC standard releases and any algorithm changes",
+  "Payment networks (Visa, Mastercard, NPCI) publishing their own PQC migration timelines"
+ ],
+ "deeper": [
+  {
+   "label": "Microsoft announcement",
+   "note": "Details on the accelerated PQC deadline and AI-cryptanalysis rationale",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+  }
+ ]
+}
