@@ -1,0 +1,47 @@
+{
+ "tldr": "OpenAI's models wrote and optimised inference kernels for Etched's custom AI chips, reaching 97% of theoretical roofline in 28 hours. Gains of 14-116% over expert baselines suggest AI can now port itself to new hardware with minimal human intervention.",
+ "context": "Etched is a startup building application-specific chips (ASICs) designed exclusively for transformer inference. Unlike Nvidia's general-purpose GPUs, Etched chips sacrifice flexibility for raw transformer throughput.\n\nThe challenge with custom silicon has always been software: writing optimised kernels for new hardware typically takes months of expert engineering. OpenAI's experiment flipped this \u2014 their models used only Etched's programming documentation to write, debug and optimise the kernels.\n\nThe results are striking: 97% of theoretical roofline performance, 14.2% prefill throughput improvement on Kimi-K3 MLA, and decode-speed gains of 27%, 49% and 116% on DeepSeek-V3.1 at increasing concurrency levels. These numbers come from OpenAI's own blog (the Jalapeno initiative), so independent verification is pending.\n\nThis connects to OpenAI's broader custom-chip strategy. The company announced a partnership with Broadcom for its Jalapeno inference chip earlier this year. If AI can write its own hardware kernels, it dramatically lowers the barrier for new chip architectures to compete with Nvidia's CUDA ecosystem.\n\nThe meta-narrative is AI recursive improvement applied to infrastructure: models making themselves run faster on cheaper hardware, which makes more compute available to train better models.",
+ "numbers": [
+  {
+   "v": "97%",
+   "k": "Of theoretical roofline"
+  },
+  {
+   "v": "28 hrs",
+   "k": "To write + optimise kernels"
+  },
+  {
+   "v": "116%",
+   "k": "Max decode speed gain"
+  },
+  {
+   "v": "14.2%",
+   "k": "Prefill throughput gain"
+  }
+ ],
+ "whyPM": "This story matters for product leaders because it signals that the inference cost curve may steepen. If AI can port itself to new, cheaper hardware in hours rather than months, the economics of running AI products improve faster than current projections assume.\n\nMore practically, it means the hardware moat is weakening. Product decisions that assume 'we're locked into Nvidia/CUDA' may need revisiting sooner than planned. The chip menu is expanding, and AI itself is becoming the porting tool.\n\nFor capacity planning: if inference costs drop faster than expected, features you've deferred on cost grounds may become viable sooner. Keep a 'ready to ship when inference is cheap enough' backlog.",
+ "bull": "AI-written kernels break Nvidia's CUDA monopoly within 2 years, enabling a Cambrian explosion of specialised inference chips that drive costs down 10x.",
+ "bear": "The 97% roofline number is a best-case lab result. Production workloads with diverse model architectures won't see these gains, and Nvidia's ecosystem depth (libraries, tools, talent) maintains its moat.",
+ "unknowns": [
+  "Can the approach generalise to other chip architectures beyond Etched?",
+  "What happens with more complex model architectures that need custom memory management?",
+  "When will independent benchmarks validate OpenAI's reported numbers?"
+ ],
+ "watch": [
+  "Independent benchmark verification of the Etched kernel performance",
+  "Other labs attempting similar AI-written kernel optimisation",
+  "Etched's commercial availability timeline and customer announcements"
+ ],
+ "deeper": [
+  {
+   "label": "Jalapeno First Results",
+   "note": "OpenAI's blog on AI-optimised inference kernels",
+   "url": "https://openai.com/index/jalapeno-first-results/"
+  },
+  {
+   "label": "Emergent coverage",
+   "note": "Analysis of the OpenAI-Etched collaboration",
+   "url": "https://emergent.sh/news/openai-models-optimize-etched-inference-kernels-hours"
+  }
+ ]
+}

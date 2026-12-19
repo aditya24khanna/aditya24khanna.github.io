@@ -1,0 +1,47 @@
+{
+ "tldr": "Google launched Gemini Helium, a new Gemini 4-family model priced at $1.50 input / $7.50 output per million tokens. It scored competitively on LMArena before public launch, offering near-frontier quality at a steep discount.",
+ "context": "The AI inference market has seen rapid price compression through 2026, with each major lab undercutting rivals on a near-monthly cadence. Google's Gemini 4 family already includes Neon (the flagship) and several task-specific variants.\n\nHelium enters as a cost-optimised model \u2014 not the best on every benchmark, but good enough for most production workloads at a price point that makes per-user inference economically viable for consumer-scale products. The $1.50/$7.50 pricing undercuts most frontier models by 3-5x.\n\nThe timing matters: with OpenAI, Anthropic and Mistral all releasing new models this month, Google is using price as a differentiator rather than pure capability. For high-volume applications like customer support, content generation and search augmentation, the cost difference compounds quickly.\n\nHelium appeared on LMArena (formerly Chatbot Arena) before its public launch, where community testers ranked it competitively against models costing significantly more. This crowd-sourced validation adds credibility beyond vendor benchmarks.\n\nThe launch also signals Google's inference infrastructure advantage \u2014 its custom TPU chips and massive serving fleet let it price aggressively while maintaining margins that pure-play API providers may struggle to match.",
+ "numbers": [
+  {
+   "v": "$1.50",
+   "k": "Input per 1M tokens"
+  },
+  {
+   "v": "$7.50",
+   "k": "Output per 1M tokens"
+  },
+  {
+   "v": "3-5x",
+   "k": "Cheaper than frontier peers"
+  },
+  {
+   "v": "10 days",
+   "k": "After Neon launch"
+  }
+ ],
+ "whyPM": "For product leaders running AI features at consumer scale, inference cost is often the binding constraint on what you can ship. A model that's 80% as good as the best but 5x cheaper changes the math on features you've shelved as 'too expensive per user.'\n\nThe practical impact: re-evaluate any AI feature you've scoped out due to unit economics. Features like per-user summarisation, real-time content moderation, or conversational onboarding that didn't pencil out at $10/M tokens may work at $1.50.\n\nThe strategic question is lock-in. Google's pricing advantage comes from vertical integration (TPUs + serving infra), which means switching away later could be painful. Product leaders should negotiate committed-use discounts now while the market is competitive, but architect for model-agnostic inference.",
+ "bull": "Helium's pricing triggers a race to the bottom that makes frontier-quality AI accessible to every consumer app, unlocking a wave of AI-native features that were previously too expensive. Google's infra moat widens.",
+ "bear": "Aggressive pricing is a loss-leader to lock in developers before raising rates. Quality gaps emerge at scale that benchmarks didn't catch, and switching costs make it expensive to migrate.",
+ "unknowns": [
+  "How does Helium perform on domain-specific tasks (legal, medical, code) vs. general benchmarks?",
+  "What are the rate limits and SLA guarantees at this price tier?",
+  "Will Google maintain this pricing long-term or is it promotional?"
+ ],
+ "watch": [
+  "Anthropic and OpenAI pricing responses in the next 2-4 weeks",
+  "Independent benchmark results from LMArena and other evaluators",
+  "Enterprise adoption signals \u2014 which companies switch to Helium first"
+ ],
+ "deeper": [
+  {
+   "label": "Gemini Helium on Arena",
+   "note": "Community benchmark results before public launch",
+   "url": "https://fourweekmba.com/ai-testers-spot-gemini-4-helium-on-arena-10-days-after-neon/"
+  },
+  {
+   "label": "Google AI December updates",
+   "note": "Official roundup of Google's December AI launches",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/"
+  }
+ ]
+}

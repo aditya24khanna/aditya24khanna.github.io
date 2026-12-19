@@ -1,0 +1,48 @@
+{
+ "tldr": "Wise launched an MCP integration letting users query balances, payment status and FX rates through ChatGPT and Claude \u2014 read-only, no money movement. Meanwhile, HSBC explicitly blocked all third-party AI agents from touching customer accounts.",
+ "context": "The Model Context Protocol (MCP), developed by Anthropic, is becoming the standard way for AI assistants to connect to external services. It's essentially an API layer that lets AI models read data from apps with user permission, without giving them write access unless explicitly granted.\n\nWise's implementation is deliberately cautious: users can ask ChatGPT or Claude questions like 'What's my GBP balance?' or 'Has my transfer to India arrived?' and get real-time answers. But any action that moves money \u2014 initiating a transfer, changing settings \u2014 still requires going to the Wise app and authenticating there.\n\nThis 'read-first' approach is a deliberate product strategy. It lets Wise test user demand, build trust and gather data on how people use AI with their finances, without taking on the liability of AI-initiated transactions.\n\nHSBC's response is the opposite: a blanket ban on third-party AI agents accessing customer accounts. HSBC's policy page (hsbc.com/ai-agents) explicitly warns customers not to share login details with AI agents, citing unresolved questions around delegated authority, fraud liability and security.\n\nThe contrast between Wise and HSBC captures the central tension in agentic finance: fintechs see AI agents as distribution, while traditional banks see them as a threat to their controlled customer relationship. This tension will define the next 2-3 years of financial product development.",
+ "numbers": [
+  {
+   "v": "Read-only",
+   "k": "Wise MCP access level"
+  },
+  {
+   "v": "0",
+   "k": "Banks with AI write access"
+  },
+  {
+   "v": "3",
+   "k": "Major UK banks blocking AI agents"
+  }
+ ],
+ "whyPM": "This is the most important story in fintech right now for product leaders: who controls the financial relationship when AI agents sit between the user and the bank?\n\nWise's read-only approach is a template worth studying. By starting with visibility (balances, status, rates) rather than actions (transfers, payments), they're building the trust infrastructure needed for the eventual move to write access. Product leaders should ask: what's our read-only AI agent story?\n\nHSBC's ban is equally instructive. It reflects the legitimate concern that AI agents with account access create new fraud vectors and blur liability. If an AI agent initiates a fraudulent transfer, who's liable \u2014 the user, the AI provider, or the bank?\n\nFor insurance product leaders specifically: AI agent liability in financial services is an emerging coverage gap. The first insurer to offer 'agentic transaction insurance' will define a new product category.",
+ "bull": "Read-only AI agent access becomes table stakes within 12 months. Wise's early move gives it a distribution advantage as users consolidate financial queries through AI assistants.",
+ "bear": "A high-profile AI agent fraud case triggers regulatory crackdowns that shut down even read-only access. Banks' blocking stance becomes the industry norm.",
+ "unknowns": [
+  "How many users are actually connecting Wise to AI assistants?",
+  "What's Wise's roadmap for write access \u2014 and what security model will they use?",
+  "Will regulators (FCA, RBI, CFPB) issue specific guidance on AI agent access to financial accounts?"
+ ],
+ "watch": [
+  "Other fintechs launching MCP integrations (Revolut, N26, etc.)",
+  "FCA or other regulator statements on AI agent access to banking",
+  "Fraud incident reports involving AI agents and financial accounts"
+ ],
+ "deeper": [
+  {
+   "label": "Wise MCP integration",
+   "note": "Official product page for Wise's AI agent access",
+   "url": "https://wise.com/feature/wise-for-ai-mcp"
+  },
+  {
+   "label": "HSBC AI agents policy",
+   "note": "HSBC's official stance on blocking AI agents",
+   "url": "https://www.hsbc.com/ai-agents"
+  },
+  {
+   "label": "Banks blocking AI agents",
+   "note": "American Banker analysis of the broader trend",
+   "url": "https://www.americanbanker.com/news/banks-are-blocking-external-ai-agents-is-this-sustainable"
+  }
+ ]
+}

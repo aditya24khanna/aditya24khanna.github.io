@@ -1,0 +1,43 @@
+{
+ "tldr": "OpenAI shipped GPT-Live-1.2, adding real-time video input to ChatGPT's voice mode. Users can now show objects, documents or screens while talking, and the model responds to both audio and visual context simultaneously.",
+ "context": "OpenAI first demonstrated real-time video understanding in May 2024 but took over two years to ship it broadly. GPT-Live, the full-duplex voice model family, launched in mid-2026 with audio-only real-time conversation.\n\nGPT-Live-1.2 adds the video dimension: the phone camera becomes a live input stream that the model processes alongside speech. This isn't a screenshot-and-analyse flow \u2014 it's continuous video understanding at conversational speed.\n\nThe technical challenge is latency. Processing video frames, audio and generating responses in real-time requires significant inference optimisation. OpenAI has been building toward this with its Jalapeno custom chip programme and Etched partnerships.\n\nGoogle's Gemini Live already supports some video input, and the two are now in a direct feature race. The competitive dynamic is pushing both companies to ship multimodal features faster than either might be comfortable with from a safety perspective.\n\nThe enterprise implications are significant: field service, telemedicine, remote support and education all have use cases where 'show me' is faster than 'describe it.' The question is whether the current quality is good enough for professional use or still a consumer novelty.",
+ "numbers": [
+  {
+   "v": "1.2",
+   "k": "GPT-Live version"
+  },
+  {
+   "v": "2+",
+   "k": "Years from demo to ship"
+  },
+  {
+   "v": "Real-time",
+   "k": "Video + audio processing"
+  }
+ ],
+ "whyPM": "Live video input changes the interaction model for AI assistants from 'type or speak your question' to 'show me the problem.' For product leaders, this creates both opportunity and competitive pressure.\n\nThe opportunity: any product with a support or troubleshooting flow can now consider a 'point your camera at it' option. Insurance claims, tech support, medical triage, home maintenance \u2014 the use cases where visual context would help are vast.\n\nThe competitive pressure: if ChatGPT can now see and respond to what users show it, products that rely on text-based AI interactions will feel increasingly dated. The bar for 'good AI UX' just moved. Product leaders should audit their AI-powered flows and ask: would this be better if the user could show instead of tell?",
+ "bull": "Live video AI becomes the default interaction model for support and troubleshooting within 18 months, reducing resolution times by 50%+ and creating new product categories.",
+ "bear": "Quality and latency issues limit real-world utility. Privacy concerns around live camera access slow enterprise adoption. The feature stays a demo-worthy novelty rather than a daily-use tool.",
+ "unknowns": [
+  "What's the actual latency for video + audio round trips?",
+  "How does it handle poor lighting, fast movement and non-English text in frame?",
+  "What are the data retention policies for video streams?"
+ ],
+ "watch": [
+  "Google's Gemini Live video response \u2014 feature parity timeline",
+  "Enterprise pilot announcements from companies using GPT-Live-1.2",
+  "Developer API access for video-mode (currently consumer-only)"
+ ],
+ "deeper": [
+  {
+   "label": "Introducing GPT-Live",
+   "note": "OpenAI's official blog post on the full-duplex voice model",
+   "url": "https://openai.com/index/introducing-gpt-live/"
+  },
+  {
+   "label": "OpenAI adds live video",
+   "note": "Coverage of the GPT-Live-1.2 video update",
+   "url": "https://emergent.sh/news/openai-adds-live-video-chatgpt-voice"
+  }
+ ]
+}

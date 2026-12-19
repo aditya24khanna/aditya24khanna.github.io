@@ -1,0 +1,47 @@
+{
+ "tldr": "Robinhood filed an OCC application for a national trust bank charter, specifically targeting cryptocurrency custody. The move would let Robinhood hold digital assets directly under federal authority rather than relying on third-party custodians or state-by-state licences.",
+ "context": "Robinhood has been steadily expanding beyond its retail brokerage roots into banking-adjacent services: credit cards, cash management and cryptocurrency trading. A national trust bank charter is the next logical step \u2014 it gives Robinhood federal-level authority to custody assets without navigating 50 different state regulatory frameworks.\n\nThe OCC filing specifically targets crypto custody, which makes strategic sense. Institutional demand for regulated crypto custody is growing, but the market is dominated by Coinbase Custody and a handful of specialised providers. A national trust charter gives Robinhood a regulatory moat that most crypto-native companies lack.\n\nThe timing is notable: the current US administration has been friendlier to crypto than any predecessor, and the OCC under Acting Comptroller Hill has been open to fintech charter applications. Several crypto companies have pursued similar charters, but Robinhood's brand recognition and existing customer base give it a stronger application than most.\n\nThe charter would not give Robinhood full banking powers (deposit-taking, lending). It's specifically a trust charter, which allows custody and fiduciary services but not traditional banking. This is a deliberate scope limitation \u2014 a full bank charter would trigger much heavier regulatory requirements and capital rules.\n\nFor the broader fintech ecosystem, Robinhood's move continues the blurring of lines between brokerages, neobanks and crypto platforms. The end state is likely a single app that handles investing, banking, crypto and payments \u2014 and regulatory architecture is slowly catching up to this reality.",
+ "numbers": [
+  {
+   "v": "OCC",
+   "k": "Federal regulator for charter"
+  },
+  {
+   "v": "50",
+   "k": "State licences avoided"
+  },
+  {
+   "v": "Trust",
+   "k": "Charter type (not full bank)"
+  },
+  {
+   "v": "$24B+",
+   "k": "Robinhood market cap"
+  }
+ ],
+ "whyPM": "Robinhood's charter application is a masterclass in using regulatory strategy as a product advantage. By pursuing a federal trust charter, they're buying a shortcut past the state-by-state compliance maze that slows down competitors.\n\nFor fintech product leaders, the lesson is that your regulatory architecture IS your product architecture. The charter type you choose \u2014 or don't choose \u2014 determines what products you can build, how fast you can expand geographically, and what competitive moats you have.\n\nSpecifically for insurance and lending PMs: watch how Robinhood layers additional financial products onto the trust charter over time. The pattern of 'start with a narrow charter, then expand scope' is repeatable across financial services. If you're building a lending or insurance product, ask whether a charter or licence gives you a structural advantage over partnership-based models.",
+ "bull": "The trust charter is approved within 12 months, giving Robinhood institutional crypto custody capabilities that drive significant new revenue. Other fintechs follow suit, accelerating the convergence of brokerage, banking and crypto.",
+ "bear": "OCC review drags on for years. Political winds shift and crypto-friendly regulation reverses. The charter attempt consumes management attention without delivering near-term product benefits.",
+ "unknowns": [
+  "What's the expected OCC review timeline?",
+  "Will Robinhood eventually pursue a full bank charter for deposit-taking?",
+  "How will existing partners (Galileo for banking, third-party custodians for crypto) react?"
+ ],
+ "watch": [
+  "OCC processing timeline and any public comment period",
+  "Competing charter applications from other fintechs",
+  "Robinhood's crypto custody product roadmap post-charter"
+ ],
+ "deeper": [
+  {
+   "label": "The Block coverage",
+   "note": "Detailed report on the OCC filing and crypto custody focus",
+   "url": "https://theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+  },
+  {
+   "label": "American Banker analysis",
+   "note": "Regulatory context and competitive implications",
+   "url": "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ"
+  }
+ ]
+}
