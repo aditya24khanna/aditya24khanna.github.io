@@ -1,0 +1,43 @@
+{
+ "tldr": "Nubank launched 'Nubank for Agents' in Brazil, letting AI assistants (ChatGPT, Claude) read balances and prepare Pix payments with per-action customer approval — the first major bank to offer structured agent access to live accounts.",
+ "context": "The race to make banking agent-accessible has two camps. Fintechs like Wise (read-only MCP access) and Nubank are opening APIs for AI agents with customer consent. Traditional banks like HSBC have blocked agent access entirely, citing security concerns.\n\nNubank's approach uses a consent-per-action model: the AI agent can read account data and prepare payment instructions, but every action requires explicit customer approval through Nubank's own authentication. This addresses the core security concern — the agent never has autonomous access to move money.\n\nBrazil is an ideal testing ground because Pix (the instant payment system) already handles 4B+ transactions monthly, and Brazilian consumers are among the most digitally-native banking users globally. Nubank has 100M+ customers in Brazil alone.\n\nThe integration works with OpenAI's ChatGPT and Anthropic's Claude initially, with plans to expand to other AI platforms. The API follows a similar pattern to open banking, but with agent-specific rate limits and monitoring.",
+ "numbers": [
+  {
+   "v": "100M+",
+   "k": "Nubank customers in Brazil"
+  },
+  {
+   "v": "2",
+   "k": "AI platforms supported at launch"
+  },
+  {
+   "v": "Per-action",
+   "k": "Customer consent model"
+  }
+ ],
+ "whyPM": "This is the template for agent-accessible banking. The consent-per-action model balances security with utility — agents can be useful without being autonomous. For fintech product leaders, three things matter: first, Nubank's API design becomes the reference architecture that other banks will copy or compete with. Second, the agent-auth layer is new infrastructure that someone will need to build as a service. Third, customer behaviour data from agent-initiated vs. human-initiated banking will reveal what tasks people actually trust agents to do.\n\nFor insurance and lending products, the question is when (not if) customers will expect AI agents to handle policy queries, premium payments, and loan applications with the same consent model.",
+ "bull": "Agent banking becomes standard within 18 months. Banks that don't offer it lose share to those that do, as customers choose where their AI assistant can operate.",
+ "bear": "A fraud incident through an AI agent forces Nubank to restrict access, chilling the entire agent-banking movement and pushing regulators toward blanket restrictions.",
+ "unknowns": [
+  "What percentage of Nubank users will enable agent access?",
+  "How will fraud rates compare between agent-initiated and human-initiated transactions?",
+  "Will Brazilian regulators (Banco Central) issue specific agent-banking guidance?"
+ ],
+ "watch": [
+  "Adoption metrics from Nubank for Agents in the first quarter",
+  "Whether other Brazilian banks follow with similar products",
+  "Regulatory statements from Banco Central on agent-banking frameworks"
+ ],
+ "deeper": [
+  {
+   "label": "Unite AI",
+   "note": "Product details and integration architecture",
+   "url": "https://www.unite.ai/"
+  },
+  {
+   "label": "Payment Expert",
+   "note": "Market implications",
+   "url": "https://paymentexpert.com/"
+  }
+ ]
+}

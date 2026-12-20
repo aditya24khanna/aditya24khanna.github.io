@@ -1,0 +1,43 @@
+{
+ "tldr": "Epoch AI analysed 131 AI models for distillation evidence and found that Kimi K3 and GLM-5.3 most closely resemble Anthropic's Claude Fable 5, raising questions about IP protection in the model supply chain.",
+ "context": "Distillation — training a smaller model to mimic a larger one's outputs — has been a known technique since Hinton's 2015 paper. But proving it happened post-hoc, without access to training data, has been nearly impossible. Epoch AI's new study introduces a statistical framework that compares output distributions across models to detect family resemblances that go beyond benchmark-chasing.\n\nThe study examined 131 models using thousands of test prompts and found that some Chinese models showed output patterns statistically consistent with being trained on frontier model outputs. Kimi K3 (from Moonshot AI) and GLM-5.3 (from Zhipu AI) showed the strongest similarity to Claude Fable 5, though the researchers caution that similarity doesn't prove direct distillation — shared training data or architectural choices could produce similar effects.\n\nThis matters because frontier labs invest billions in pretraining. If competitors can replicate much of that capability through distillation at a fraction of the cost, it undermines the economic model that funds safety research and responsible development.",
+ "numbers": [
+  {
+   "v": "131",
+   "k": "Models analysed"
+  },
+  {
+   "v": "2",
+   "k": "Models flagged (highest similarity)"
+  },
+  {
+   "v": "$10B+",
+   "k": "Estimated frontier pretraining investment at risk"
+  }
+ ],
+ "whyPM": "For product leaders choosing which models to build on, this study introduces a new risk dimension: provenance. If your chosen model's performance comes from distillation rather than independent training, you face two risks. First, legal: if Anthropic or another frontier lab pursues IP claims, models trained on their outputs could face injunctions or licensing demands. Second, capability: distilled models often perform well on benchmarks but fail on novel edge cases — the original model's reasoning wasn't transferred, just its surface-level outputs.\n\nThe practical implication: when evaluating model vendors, ask about training-data provenance alongside benchmarks. Models with transparent training pipelines and independently verifiable data sources carry lower supply-chain risk.",
+ "bull": "The study forces transparency in the model ecosystem, leading to clearer provenance standards. Labs that can prove independent training gain a competitive moat in enterprise sales.",
+ "bear": "Major frontier labs use the findings to pursue legal action, fragmenting the model ecosystem and raising costs for companies that relied on affordable alternatives.",
+ "unknowns": [
+  "How will Moonshot AI and Zhipu AI respond to the findings?",
+  "Will Anthropic or other labs use this as evidence for IP claims?",
+  "Can distillation be reliably distinguished from shared architectural choices?"
+ ],
+ "watch": [
+  "Statements from named labs and their responses to the findings",
+  "Whether enterprise procurement teams start requiring training provenance documentation",
+  "Any legal filings citing the Epoch AI methodology"
+ ],
+ "deeper": [
+  {
+   "label": "Epoch AI study",
+   "note": "Full methodology and results",
+   "url": "https://epoch.ai/"
+  },
+  {
+   "label": "SCMP coverage",
+   "note": "Implications for Chinese AI labs",
+   "url": "https://www.scmp.com/"
+  }
+ ]
+}
