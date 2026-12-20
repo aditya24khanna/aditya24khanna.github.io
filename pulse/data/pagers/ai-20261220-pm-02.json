@@ -1,0 +1,53 @@
+{
+ "tldr": "The US Commerce Department added 47 entities across 12 countries to the Entity List for AI chip diversion, effective December 18. Taiwan launched a probe into 10 of its firms on the list.",
+ "context": "The Bureau of Industry and Security published a Federal Register notice adding 47 entities to the Entity List, effective December 18, 2026. The additions primarily target companies and individuals accused of diverting AI chips and servers to restricted destinations, including China, Russia, and Iran.\n\nThis is the largest single expansion of AI chip export controls in 2026, surpassing the April batch of 31 entities. The in-transit grace period extends to January 19, 2027, allowing shipments already in the supply chain to be delivered.\n\nTaiwan's economics ministry responded on December 19 by announcing an investigation into 10 Taiwanese firms and 2 individuals named on the list. This is significant because Taiwan is the linchpin of global chip manufacturing — any disruption to Taiwanese firms in the supply chain has outsized effects on global AI compute availability.\n\nSeparately, Taiwan's government rejected a December 18 remark by President Trump that chips made in Taiwan are 'made in China,' a characterization that has trade-war implications for how Taiwan-manufactured chips are classified under export controls.\n\nThe 12 countries span Asia, the Middle East, and parts of Africa, suggesting that the diversion networks have become geographically diverse — chip smuggling is no longer a single-corridor problem.",
+ "numbers": [
+  {
+   "v": "47",
+   "k": "Entities added to Entity List"
+  },
+  {
+   "v": "12",
+   "k": "Countries affected"
+  },
+  {
+   "v": "10",
+   "k": "Taiwanese firms under investigation"
+  },
+  {
+   "v": "Jan 19, 2027",
+   "k": "In-transit grace period deadline"
+  },
+  {
+   "v": "Dec 18",
+   "k": "Effective date of new restrictions"
+  }
+ ],
+ "whyPM": "Compute supply is the foundation of every AI product roadmap. When 47 entities get blacklisted for chip diversion, the downstream effects hit cloud pricing, GPU availability, and procurement timelines within 2-3 quarters.\n\nFor product leaders in regulated industries (fintech, insurance, healthcare), the Taiwan probe adds a second-order risk: if Taiwanese firms under investigation face export restrictions of their own, the chip supply chain tightens further. This matters for capacity planning — if you're negotiating cloud contracts for 2027 inference capacity, factor in a tighter supply scenario.\n\nThe geographic spread of the blacklist (12 countries) also means your compliance team may need to review vendor relationships more broadly, not just for direct chip purchases but for any infrastructure provider that sources from affected regions.",
+ "bull": "The crackdown succeeds in choking diversion networks, stabilizing the authorized supply chain and giving compliant cloud providers more reliable access to AI chips. GPU spot prices moderate as grey-market demand drops.",
+ "bear": "Diversion networks adapt faster than enforcement, Taiwan investigations disrupt legitimate chip shipments, and cloud providers pass along supply-chain uncertainty as higher prices and longer lead times for AI compute.",
+ "unknowns": [
+  "Which specific chips and servers were being diverted — high-end training GPUs or also inference hardware?",
+  "How many of the 47 entities were previously unknown to US intelligence?",
+  "Will the Taiwan probe result in export restrictions on the investigated firms?",
+  "How will cloud providers adjust pricing for 2027 capacity contracts?"
+ ],
+ "watch": [
+  "Taiwan investigation outcomes and any sanctions on the 10 firms",
+  "Cloud provider GPU availability and pricing changes in Q1 2027",
+  "Whether additional entity list expansions follow in January",
+  "China's retaliatory measures, if any, against US semiconductor firms"
+ ],
+ "deeper": [
+  {
+   "label": "Commerce Entity List update",
+   "note": "Full list of 47 entities and their alleged violations",
+   "url": "https://ultrathink.ai/news/commerce-adds-47-entities-to-the-entity-list"
+  },
+  {
+   "label": "Taiwan probe announcement",
+   "note": "Reuters report on Taiwan's investigation of blacklisted firms",
+   "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
+  }
+ ]
+}

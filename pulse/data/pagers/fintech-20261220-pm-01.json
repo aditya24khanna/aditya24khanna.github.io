@@ -1,0 +1,53 @@
+{
+ "tldr": "Revolut launched five Visa credit cards in the UK on December 17, its first credit card product, targeting 14 million UK customers following its banking licence granted in March 2026.",
+ "context": "Revolut began rolling out five credit cards to UK customers on December 17, marking its first entry into the credit card market. The cards are issued on the Visa network with a standard 24.9% APR and offer up to 1.5 RevPoints per pound spent.\n\nThis launch follows Revolut's UK banking licence, granted in March 2026 after a multi-year application process. With 14 million UK customers already using Revolut for current accounts, money transfers and crypto trading, the credit card is a cross-sell play into the highest-margin retail banking product.\n\nThe five-card lineup suggests Revolut is differentiating by customer segment (likely by tier — free, Plus, Premium, Metal, Ultra), though the specific card features and limits for each tier were not fully detailed in available reporting due to the original Sifted article being partially corrupted.\n\nFor context, UK credit card balances stood at £73.8 billion as of Q3 2026 (Bank of England data), and the market is dominated by Barclays, HSBC, Lloyds and NatWest. Revolut's entry is the most significant challenger-bank credit card launch in the UK since Monzo's credit card pilot in 2024.\n\nThe 24.9% APR positions Revolut in line with mainstream UK credit cards rather than subprime, suggesting they're targeting creditworthy customers from their existing base rather than expanding into higher-risk segments.",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "Credit card variants launched"
+  },
+  {
+   "v": "14M",
+   "k": "Revolut UK customers (potential cross-sell base)"
+  },
+  {
+   "v": "24.9%",
+   "k": "APR"
+  },
+  {
+   "v": "1.5x",
+   "k": "Maximum RevPoints per £ spent"
+  },
+  {
+   "v": "Mar 2026",
+   "k": "UK banking licence granted"
+  }
+ ],
+ "whyPM": "Credit cards are the product that turns a neobank from a utility into a business. Current accounts and money transfers generate modest revenue; credit cards generate interchange, interest income, and fees. Revolut's 14M UK user base gives them a massive cross-sell funnel that traditional card issuers can't match for customer acquisition cost.\n\nFor fintech product leaders, the RevPoints structure is worth studying: loyalty points tied to a broader ecosystem (crypto trading, travel bookings, premium subscriptions) create switching costs that plain cashback doesn't. This is the same playbook Amex runs with Membership Rewards, adapted for a digital-native audience.\n\nThe risk for Revolut is credit risk management. Building a lending book from scratch — even with a known customer base — requires underwriting capability that neobanks haven't been tested on at this scale in a rising-rate environment.",
+ "bull": "Revolut captures 2-3% of the UK credit card market within 18 months, credit losses stay below industry average thanks to data-rich underwriting from existing account activity, and the model expands to other European markets.",
+ "bear": "Credit losses exceed expectations as Revolut's digital-first customers prove riskier than predicted. Regulatory scrutiny of neobank lending increases, and the credit card product drags on profitability.",
+ "unknowns": [
+  "What are the specific features and limits for each of the five card tiers?",
+  "What credit scoring model is Revolut using — internal data, bureau scores, or a hybrid?",
+  "What is the initial credit line range and how is it determined?",
+  "Will the credit card be available to Revolut customers outside the UK?"
+ ],
+ "watch": [
+  "Revolut's credit card activation and usage rates in the first quarter",
+  "Monzo and Starling's response — will they accelerate their own credit products?",
+  "UK credit loss rates in Q1 2027 as a leading indicator for neobank exposure",
+  "Whether Revolut expands credit cards to EU markets post-UK launch"
+ ],
+ "deeper": [
+  {
+   "label": "Sifted launch report",
+   "note": "Original reporting on the UK credit card launch",
+   "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/"
+  },
+  {
+   "label": "PYMNTS coverage",
+   "note": "Additional context on the credit card features",
+   "url": "https://www.pymnts.com/credit-cards/2026/revolut-launching-credit-cards-in-uk/"
+  }
+ ]
+}

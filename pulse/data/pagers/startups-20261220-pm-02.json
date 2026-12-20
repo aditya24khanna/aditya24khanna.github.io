@@ -1,0 +1,40 @@
+{
+ "tldr": "Reuters reports that entry-level hiring is falling in jobs most exposed to AI, based on Stanford research and data from French, South Korean and Indian sources. Senior-level hiring shows no matching decline.",
+ "context": "Reuters published an analysis on December 19 drawing on multiple data sources to show that young workers in AI-exposed job categories are falling behind in hiring rates. The article cites Stanford University research, data from the Banque de France and the Bank of Korea, and Indian engineering-college placement statistics.\n\nThe pattern is consistent across geographies: roles where AI can automate a significant portion of the work (data entry, junior analysis, basic coding, customer service) are seeing reduced entry-level hiring, while senior-level hiring in the same categories remains stable or grows.\n\nThis suggests AI is not replacing jobs across the board — it's compressing the bottom of the career ladder. Companies are hiring fewer juniors because AI handles the tasks that juniors used to cut their teeth on, while still needing experienced professionals to manage, direct and quality-check AI output.\n\nIndian engineering colleges are seeing early effects in placement data, though the article does not provide specific numbers. This is consistent with broader trends in India's IT services sector, where firms like TCS, Infosys and Wipro have reduced campus hiring in recent quarters.\n\nThe study does not account for new job categories created by AI (prompt engineering, AI operations, model evaluation), which could partially offset the decline in traditional entry-level roles.",
+ "numbers": [
+  {
+   "v": "0",
+   "k": "Matching decline at senior levels"
+  },
+  {
+   "v": "3+",
+   "k": "Countries with supporting data (France, South Korea, India)"
+  },
+  {
+   "v": "Stanford",
+   "k": "Lead academic source"
+  }
+ ],
+ "whyPM": "This is the strongest evidence yet that AI is reshaping the talent pipeline at the entry level. For product leaders who hire APMs, junior engineers and analysts, the implications are practical:\n\nFirst, your hiring pipeline may shrink — fewer candidates with traditional entry-level work experience means you're competing harder for the ones who have it. Second, the candidates you do see may have different skills: AI-augmented output quality rather than manual execution speed.\n\nThis also creates a medium-term risk: if fewer people get entry-level experience in AI-exposed fields, the pipeline of experienced professionals shrinks in 5-10 years. Product leaders should think about how to train and develop junior talent in an AI-augmented workplace, not just how to replace them.\n\nFor fintech and insurance specifically, entry-level underwriting, claims processing and risk analysis roles are prime candidates for this compression.",
+ "bull": "New AI-native entry-level roles emerge quickly (AI ops, model evaluation, prompt engineering), absorbing displaced workers and creating a net-positive employment effect within 2-3 years.",
+ "bear": "The entry-level hiring compression accelerates, creating a 'missing generation' of mid-career professionals in 5-10 years. Companies struggle to find experienced talent as the pipeline they cut dries up.",
+ "unknowns": [
+  "What specific job categories are seeing the largest declines?",
+  "Are new AI-native roles offsetting the decline in traditional entry-level hiring?",
+  "How large is the effect in Indian engineering-college placements specifically?",
+  "Is the decline driven by companies hiring fewer people or by fewer people applying?"
+ ],
+ "watch": [
+  "India campus hiring data for the 2026-27 placement season",
+  "Whether companies begin creating formal AI-augmented junior roles",
+  "Policy responses: subsidies or mandates for entry-level hiring",
+  "Stanford's follow-up research with more granular occupation data"
+ ],
+ "deeper": [
+  {
+   "label": "Reuters analysis",
+   "note": "Multi-country evidence on AI and entry-level employment",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+  }
+ ]
+}

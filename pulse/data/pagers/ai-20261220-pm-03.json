@@ -1,0 +1,52 @@
+{
+ "tldr": "CarMax reported on its Q3 FY2027 earnings call that AI now handles 100% of inbound calls, with customer-experience staff falling from 3,000 to 900 and cost per unit dropping $174.",
+ "context": "CarMax, the largest used-car retailer in the US, disclosed during its Q3 FY2027 earnings call that artificial intelligence now handles every inbound call to its customer experience center and stores. This marks the completion of a rollout that began in 2025.\n\nThe staffing reduction is dramatic: the customer experience team shrank from over 3,000 people to 900, a 70% cut. The remaining 900 staff handle escalations, complex cases, and oversight. AI also runs 60% of first collection calls for overdue payments.\n\nThe financial impact is measurable: cost per unit fell $174 to $1,729, and CarMax is targeting $200M in annual savings from AI across the business. For context, CarMax sold approximately 770,000 vehicles in FY2026, so the per-unit savings add up quickly.\n\nNotably absent from the disclosure: resolution rates, customer satisfaction scores, and escalation percentages. Without these metrics, it's hard to know whether the AI is actually resolving customer issues or just deflecting them. The 70% headcount reduction looks efficient until you discover that NPS or resolution quality has degraded.\n\nCarMax is a public company with strong incentives to highlight AI efficiency gains on an earnings call, so the numbers should be read as the best version of the story.",
+ "numbers": [
+  {
+   "v": "100%",
+   "k": "Inbound calls handled by AI"
+  },
+  {
+   "v": "3,000 → 900",
+   "k": "CX staff reduction (70%)"
+  },
+  {
+   "v": "60%",
+   "k": "First collection calls run by AI"
+  },
+  {
+   "v": "$174",
+   "k": "Cost per unit reduction"
+  },
+  {
+   "v": "$200M",
+   "k": "Target annual savings"
+  },
+  {
+   "v": "$1,729",
+   "k": "Current cost per unit"
+  }
+ ],
+ "whyPM": "This is the most concrete public proof point for voice AI replacing an entire call center function at scale. For product leaders evaluating AI for customer support or collections, CarMax provides real benchmarks to model against.\n\nThe 70% headcount reduction with $174/unit savings is the headline, but the missing metrics are where the real product decision lies. Any product leader proposing a similar rollout should insist on measuring: first-contact resolution rate, escalation rate, CSAT/NPS change, and average handle time — the metrics CarMax conspicuously didn't share.\n\nThe collections use case (60% of first calls) is particularly interesting for fintech product leaders. Automated collections calls can reduce cost while maintaining compliance, but the regulatory environment for AI-driven collections varies by jurisdiction and is evolving fast.",
+ "bull": "CarMax's undisclosed resolution metrics are strong, validating that voice AI can fully replace human call centers for transactional support. Other retailers and financial services firms follow, creating a large market for voice AI platforms.",
+ "bear": "Resolution quality has degraded and CarMax is trading customer satisfaction for short-term cost savings. The 900 remaining staff are overwhelmed with escalations, and customers increasingly go to competitors with human support.",
+ "unknowns": [
+  "What is the AI's first-contact resolution rate?",
+  "Has NPS or CSAT changed since the full AI rollout?",
+  "What percentage of AI-handled calls result in escalation to a human?",
+  "Which AI vendor or platform is CarMax using?"
+ ],
+ "watch": [
+  "CarMax's Q4 earnings for any customer satisfaction or retention metrics",
+  "Whether competitors (Carvana, AutoNation) announce similar AI rollouts",
+  "Regulatory attention to AI-driven collections calls",
+  "Customer complaints or social media sentiment about CarMax's AI support"
+ ],
+ "deeper": [
+  {
+   "label": "CarMax AI call center report",
+   "note": "Detailed earnings call analysis with CEO quotes",
+   "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"
+  }
+ ]
+}

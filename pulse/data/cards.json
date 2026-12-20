@@ -13796,5 +13796,318 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261220-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261220-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "anthropic-declaude-backlash-pretraining-research-block-dec-2026",
+  "headline": "Anthropic blocks pretraining research in next Opus — #DeClaude backlash follows",
+  "what": "Anthropic announced its next Opus model will refuse requests related to LLM pretraining, tokenizers, architectures, optimizers and scaling laws. Blocked requests fall back to Opus 5.5. On December 19, prominent AI researchers began publicly cancelling subscriptions under #DeClaude, with a tracker site logging self-reported cancellations.",
+  "why": "This is the first major lab to draw a hard capability line around research topics rather than harmful outputs. For product leaders, it signals that model providers may increasingly restrict dual-use research capabilities — affecting teams that rely on frontier models for ML engineering, architecture search, or training pipeline work.",
+  "tryThis": {
+   "text": "Audit which of your team's workflows touch pretraining-adjacent research and test whether alternative models or Opus 5.5 fallback covers them."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company blog + public backlash",
+   "reason": "Anthropic published the policy on its blog; the backlash is visible across social media with named researchers."
+  },
+  "sources": [
+   {
+    "title": "Expanding Safeguards for AI Research",
+    "outlet": "Anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "title": "#DeClaude Tracker",
+    "outlet": "dumpclaude.com",
+    "url": "https://dumpclaude.com/"
+   },
+   {
+    "title": "AI News Today",
+    "outlet": "AI Weekly",
+    "url": "https://aiweekly.co/ai-news-today"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261220-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261220-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "commerce-47-entities-entity-list-ai-chip-diversion-taiwan-probe-dec-2026",
+  "headline": "US blacklists 47 entities for AI chip diversion; Taiwan probes 10 firms",
+  "what": "The US Commerce Department added 47 entities across 12 countries to the Entity List effective December 18, primarily for diverting AI chips and servers to restricted destinations. In-transit shipments may continue until January 19, 2027. Taiwan's economics ministry announced it will examine 10 Taiwanese firms and 2 individuals on the list.",
+  "why": "This is the largest single expansion of AI chip export controls in 2026. For product leaders, it tightens compute supply chains further — cloud providers in affected regions may face capacity constraints, and procurement teams need to verify their GPU suppliers aren't on the list. The Taiwan probe adds uncertainty to the chip supply ecosystem.",
+  "tryThis": {
+   "text": "Check whether any of your cloud or hardware vendors have subsidiaries or partners in the 12 affected countries and flag supply-chain risk to your infra team."
+  },
+  "trend": {
+   "id": "ai-export-controls",
+   "label": "AiExportControls"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Federal Register + Taiwan ministry",
+   "reason": "Published in the Federal Register effective Dec 18; Taiwan economics ministry confirmed the probe on the record."
+  },
+  "sources": [
+   {
+    "title": "Commerce adds 47 entities to the Entity List",
+    "outlet": "UltraThink AI",
+    "url": "https://ultrathink.ai/news/commerce-adds-47-entities-to-the-entity-list"
+   },
+   {
+    "title": "Taiwan to investigate US-blacklisted firms",
+    "outlet": "Yahoo Finance / Reuters",
+    "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261220-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261220-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "carmax-ai-100pct-inbound-calls-staff-3000-to-900-q3-fy2027-dec-2026",
+  "headline": "CarMax: AI now handles every inbound call, CX staff down from 3,000 to 900",
+  "what": "On its Q3 FY2027 earnings call, CarMax's CEO said 100% of inbound calls to its customer experience center and stores are handled by AI. Customer-experience staffing fell from over 3,000 to 900. AI runs 60% of first collection calls. Cost per unit dropped $174 to $1,729, with a target of $200M in annual savings.",
+  "why": "CarMax is the clearest public case study of full-stack voice AI replacing an entire call center function. For product leaders evaluating AI for support or collections, the numbers matter: 70% headcount reduction, $174/unit savings, and no disclosed resolution-rate metrics — which is the gap worth questioning.",
+  "tryThis": {
+   "text": "If your org runs voice support, benchmark your current cost per contact against CarMax's $1,729/unit figure and model the ROI of a phased AI rollout."
+  },
+  "trend": {
+   "id": "ai-workforce-displacement",
+   "label": "AiWorkforceDisplacement"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · public earnings call",
+   "reason": "CEO statements on a public earnings call; exact resolution/escalation rates were not disclosed."
+  },
+  "sources": [
+   {
+    "title": "CarMax says AI handles every inbound call",
+    "outlet": "AIM Media House",
+    "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261220-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261220-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "sophos-halcyon-agentic-hacking-tools-artex-cairn-strix-dec-2026",
+  "headline": "Agentic hacking tools overwhelm incident responders, Sophos and Halcyon warn",
+  "what": "Incident responders at Sophos and Halcyon told the Guardian they are overwhelmed as agentic hacking frameworks — Artex, Cairn and Strix — let individual attackers operate at scale. Halcyon's Cynthia Kaiser says every organization is now a target and predicts a rough 2027.",
+  "why": "This isn't theoretical anymore — named defensive firms say they can't keep pace. For product leaders shipping any agent feature with tool access, this is a direct threat model update: if offensive agents scale one attacker into many, your agent's permissions, sandboxing and audit trails are attack surface, not nice-to-haves.",
+  "tryThis": {
+   "text": "Review your agent features' permission model: can an attacker who compromises one user's agent session pivot to other systems or escalate privileges?"
+  },
+  "trend": {
+   "id": "ai-cybersecurity-threats",
+   "label": "AiCybersecurityThreats"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · named firms, no metrics",
+   "reason": "Named security firms quoted in a major outlet, but no quantified incident data or independent verification provided."
+  },
+  "sources": [
+   {
+    "title": "AI-enabled hacking is overwhelming defenders",
+    "outlet": "The Guardian via AOL",
+    "url": "https://www.aol.co.uk/articles/everyone-target-now-ai-enabled-170041000.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261220-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261220-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "india-startups-253m-25-deals-dec-14-18-weekly-roundup-dec-2026",
+  "headline": "Indian startups raise $253M across 25 deals, down 38% WoW",
+  "what": "Indian startups raised $253M across 25 deals in the week of December 14-18, down 38% from $410M the previous week. No mega rounds this time. Key deals: Skillmatics $65M (Premji Invest), Prozo $36M (L Catterton), SOLARA $27M (Faering Capital), Country Delight $25M (Temasek), and Sugar.fit $17M (Bertelsmann India). E-commerce led with $135M across six deals.",
+  "why": "The dip after last week's spike is normal weekly variance, but the composition is telling: D2C dominates deal count while deeptech (VyomIC satellites, ASTRM defence AI, Aktoria robotics) draws early-stage capital. For product leaders, the Sugar.fit raise signals continued investor interest in AI-driven health and wellness platforms.",
+  "tryThis": {
+   "text": "Track whether the D2C-heavy mix sustains or if deeptech share grows — it signals where India's next product hiring wave will come from."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Inc42 weekly tracker",
+   "reason": "Inc42's weekly Funding Galore tracker with deal-by-deal data, cross-checked against company announcements."
+  },
+  "sources": [
+   {
+    "title": "Indian Startups Raised Over $253 Mn This Week",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261220-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261220-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "reuters-entry-level-hiring-falls-ai-exposed-roles-stanford-dec-2026",
+  "headline": "Entry-level hiring falls in AI-exposed roles, Reuters reports",
+  "what": "A Reuters analysis drawing on Stanford research and data from French, South Korean and Indian sources shows young workers in AI-exposed job categories are falling behind in hiring rates. No matching decline is observed at senior levels. Indian engineering colleges are seeing early impacts in placement data.",
+  "why": "This is the first multi-country evidence that AI displacement is concentrated at the junior end, not across the board. For product leaders hiring APMs, junior engineers and analysts, it means the talent pipeline is shifting — fewer entry-level candidates may have traditional work experience, while AI-augmented candidates become the norm.",
+  "tryThis": {
+   "text": "Revisit your entry-level hiring rubric: does it test for AI-augmented output quality and judgment, or just traditional skills that AI now handles?"
+  },
+  "trend": {
+   "id": "ai-workforce-displacement",
+   "label": "AiWorkforceDisplacement"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · Reuters + academic data",
+   "reason": "Reuters analysis citing Stanford and central bank data; underlying datasets are not fully public."
+  },
+  "sources": [
+   {
+    "title": "Young people fear AI is taking their jobs — evidence suggests they're right",
+    "outlet": "Reuters",
+    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261220-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261220-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "revolut-5-uk-credit-cards-visa-24-9-apr-revpoints-dec-2026",
+  "headline": "Revolut launches five credit cards in the UK, taking on high-street banks",
+  "what": "Revolut began rolling out five Visa credit cards in the UK on December 17, its home market. The cards offer up to 1.5 RevPoints per pound spent at 24.9% APR. The launch follows Revolut's UK banking licence granted in March 2026 and targets its 14 million UK customers.",
+  "why": "Credit cards are the highest-margin retail banking product and Revolut's first real play against incumbent banks' profit center. For fintech product leaders, this is the template: use a digital banking licence to cross-sell credit into an existing deposit base, turning low-margin current accounts into a lending business.",
+  "tryThis": {
+   "text": "Model the unit economics of credit card cross-sell into your existing user base — Revolut's RevPoints structure is a useful benchmark for loyalty-driven card activation."
+  },
+  "trend": {
+   "id": "neobank-expansion",
+   "label": "NeobankExpansion"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company announcement + coverage",
+   "reason": "Reported by Sifted and PYMNTS; product is live and being rolled out to users."
+  },
+  "sources": [
+   {
+    "title": "Revolut launches credit cards in the UK",
+    "outlet": "Sifted",
+    "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/"
+   },
+   {
+    "title": "Revolut's UK credit cards",
+    "outlet": "PYMNTS",
+    "url": "https://www.pymnts.com/credit-cards/2026/revolut-launching-credit-cards-in-uk/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261220-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261220-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "amex-fiserv-expand-partnership-clover-card-debit-network-dec-2026",
+  "headline": "Amex and Fiserv expand partnership: Clover-branded card, debit network consolidation",
+  "what": "American Express and Fiserv announced an expanded partnership on December 16. A Clover-branded Amex credit card for small US businesses launches in 2027. Amex payment features will integrate into Fiserv's merchant platforms including Clover POS. Separately, Fiserv is consolidating its STAR and Accel debit networks and may sell whichever one clients don't migrate to.",
+  "why": "Amex gets distribution into Fiserv's small-business merchant base — a channel it has historically struggled to penetrate. The debit network consolidation signals that the payments infrastructure layer is rationalizing, with potential knock-on effects for routing costs and interchange economics.",
+  "tryThis": {
+   "text": "If your product accepts Amex or uses Fiserv for processing, check how the STAR/Accel consolidation affects your debit routing costs and fallback paths."
+  },
+  "trend": {
+   "id": "payments-infrastructure-consolidation",
+   "label": "PaymentsInfraConsolidation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · joint press release",
+   "reason": "Based on a December 16 joint press release covered by Payments Dive; Clover card timeline confirmed as 2027."
+  },
+  "sources": [
+   {
+    "title": "Amex, Fiserv expand ties",
+    "outlet": "Payments Dive",
+    "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261220-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20261220-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-20T12:42:25Z",
+  "dedupeKey": "linxo-credit-agricole-cyberattack-400k-users-banking-data-exposed-dec-2026",
+  "headline": "Linxo breach exposes 400,000 users' IBANs, balances and transactions",
+  "what": "Linxo, a French open-banking aggregator owned by Crédit Agricole, suffered a cyberattack on December 17 that exposed banking data of approximately 400,000 users. Compromised data includes IBANs, email addresses, account balances and transaction histories. Linxo is one of France's largest account aggregation providers under PSD2.",
+  "why": "Open-banking aggregators hold the keys to multi-bank financial data — a breach here is worse than a single-bank breach because it exposes cross-institution patterns. For fintech product leaders building on account aggregation, this is a reminder that your aggregator's security posture is your security posture.",
+  "tryThis": {
+   "text": "Audit your account aggregation provider's incident response SLA, breach notification timeline, and whether they encrypt transaction data at rest — not just in transit."
+  },
+  "trend": {
+   "id": "fintech-cybersecurity",
+   "label": "FintechCybersecurity"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company + regulator disclosure",
+   "reason": "Reported by French media with CNIL notification; Crédit Agricole subsidiary confirmed the breach."
+  },
+  "sources": [
+   {
+    "title": "Linxo cyberattack exposes 400,000 users' data",
+    "outlet": "Connexion France",
+    "url": "https://www.connexionfrance.com/article/french-news/linxo-cyberattack-exposes-banking-data"
+   },
+   {
+    "title": "Linxo breach details",
+    "outlet": "Escudo Digital",
+    "url": "https://www.escudodigital.com/ciberseguridad/linxo-brecha-datos-bancarios"
+   }
+  ],
+  "hasPager": true
  }
 ]

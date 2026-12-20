@@ -112,10 +112,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 14,
+  "mentions": 15,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-20T02:41:26.067605Z",
-  "summary": "FTC and DOJ declare reverse acquihires subject to full merger review, targeting AI deals.",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Anthropic blocks pretraining research in next Opus, triggering #DeClaude public backlash with subscription cancellations.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -130,7 +130,8 @@
    "ai-20261217-pm-03",
    "ai-20261217-pm-04",
    "ai-20261220-am-02",
-   "ai-20261220-am-03"
+   "ai-20261220-am-03",
+   "ai-20261220-pm-01"
   ]
  },
  {
@@ -226,10 +227,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 16,
+  "mentions": 17,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-20T02:41:26.067605Z",
-  "summary": "Truecaller acquires TaskGenie to bring AI call assistants to 400M+ users.",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Indian startups raise $253M across 25 deals (Dec 14-18), down 38% WoW; D2C and deeptech lead.",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -246,7 +247,8 @@
    "startups-20261217-am-03",
    "startups-20261218-pm-02",
    "startups-20261220-am-01",
-   "startups-20261220-am-02"
+   "startups-20261220-am-02",
+   "startups-20261220-pm-01"
   ]
  },
  {
@@ -358,10 +360,10 @@
   "topic": "startups",
   "label": "AI export controls",
   "status": "rising",
-  "mentions": 16,
+  "mentions": 17,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-18T12:45:35Z",
-  "summary": "Trump tells Xi the US is willing to export more chips to China",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "US Commerce blacklists 47 entities for AI chip diversion; Taiwan probes 10 of its firms on the list.",
   "cardIds": [
    "ai-20261126-pm-03",
    "ai-20261127-pm-03",
@@ -378,7 +380,8 @@
    "ai-20261213-pm-03",
    "ai-20261216-pm-04",
    "ai-20261218-am-03",
-   "ai-20261218-pm-01"
+   "ai-20261218-pm-01",
+   "ai-20261220-pm-02"
   ]
  },
  {
@@ -420,13 +423,14 @@
  {
   "id": "neobank-expansion",
   "label": "NeobankExpansion",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "Profitable neobanks raise at premium valuations to expand across geographies and product lines.",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Revolut launches five UK credit cards, its first credit product, targeting 14M customers post-banking licence.",
   "cardIds": [
-   "startups-20261216-am-01"
+   "startups-20261216-am-01",
+   "fintech-20261220-pm-01"
   ]
  },
  {
@@ -1891,5 +1895,58 @@
    "fintech-20261219-pm-02"
   ],
   "summary": "Tech-enabled insurance distribution platforms in India"
+ },
+ {
+  "id": "ai-workforce-displacement",
+  "topic": "ai",
+  "label": "AiWorkforceDisplacement",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "CarMax goes 100% AI on inbound calls (staff 3,000→900); Reuters reports entry-level hiring falling in AI-exposed roles across multiple countries.",
+  "cardIds": [
+   "ai-20261220-pm-03",
+   "startups-20261220-pm-02"
+  ]
+ },
+ {
+  "id": "ai-cybersecurity-threats",
+  "topic": "ai",
+  "label": "AiCybersecurityThreats",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Sophos and Halcyon say agentic hacking frameworks (Artex, Cairn, Strix) are overwhelming incident response teams.",
+  "cardIds": [
+   "ai-20261220-pm-04"
+  ]
+ },
+ {
+  "id": "payments-infrastructure-consolidation",
+  "topic": "fintech",
+  "label": "PaymentsInfraConsolidation",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Amex and Fiserv expand partnership with Clover-branded card and STAR/Accel debit network consolidation.",
+  "cardIds": [
+   "fintech-20261220-pm-02"
+  ]
+ },
+ {
+  "id": "fintech-cybersecurity",
+  "topic": "fintech",
+  "label": "FintechCybersecurity",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-20T12:42:25Z",
+  "summary": "Linxo (Crédit Agricole) breach exposes 400K users' IBANs, balances and transactions via open-banking aggregation.",
+  "cardIds": [
+   "fintech-20261220-pm-03"
+  ]
  }
 ]

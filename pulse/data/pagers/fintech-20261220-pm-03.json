@@ -1,0 +1,49 @@
+{
+ "tldr": "French open-banking aggregator Linxo, owned by Crédit Agricole, was breached on December 17. Approximately 400,000 users' IBANs, email addresses, account balances and transaction histories were exposed.",
+ "context": "Linxo, one of France's largest account aggregation providers operating under PSD2, suffered a cyberattack on December 17 that compromised the banking data of approximately 400,000 users. The company is a subsidiary of Crédit Agricole, one of France's largest banking groups.\n\nThe compromised data includes IBANs (international bank account numbers), email addresses, account balances, and transaction histories. This is particularly sensitive because Linxo aggregates data across multiple banks — a single breach exposes a user's complete financial picture, not just their activity at one institution.\n\nLinxo operates as an Account Information Service Provider (AISP) under PSD2, the European directive that requires banks to share customer data with authorized third parties. The breach raises questions about the security standards applied to AISPs, which handle data from multiple institutions but may not have the same security investment as the banks themselves.\n\nThe breach was reported to France's data protection authority (CNIL) in accordance with GDPR notification requirements. Crédit Agricole has not publicly disclosed the attack vector or whether the breach exploited Linxo's API connections to partner banks.\n\nThis follows other fintech data breaches in 2026, including the APEXX breach that exposed 575,000 airline passenger records (covered in Pulse on December 20 AM) and multiple incidents at open-banking providers across Europe.",
+ "numbers": [
+  {
+   "v": "400K",
+   "k": "Users affected"
+  },
+  {
+   "v": "4",
+   "k": "Data types exposed (IBANs, emails, balances, transactions)"
+  },
+  {
+   "v": "Dec 17",
+   "k": "Date of breach"
+  },
+  {
+   "v": "Crédit Agricole",
+   "k": "Parent company"
+  }
+ ],
+ "whyPM": "Open-banking aggregators are single points of failure for multi-bank data. When you use an aggregator like Linxo, Plaid, or Yodlee, you're trusting them with the most sensitive view of your users' finances — a cross-institution picture that no single bank has.\n\nFor fintech product leaders who rely on account aggregation (for PFM features, credit scoring, cash flow analysis), this breach is a direct risk signal. Your users' data is only as secure as your aggregator's weakest point, and you bear the reputational risk even if the breach happens at a third party.\n\nThe IBAN exposure is especially concerning: IBANs enable direct debit fraud, where an attacker sets up unauthorized direct debit mandates using stolen IBANs. Combined with email addresses and transaction patterns, attackers have enough data for sophisticated phishing and social engineering.\n\nProduct leaders should review their aggregation vendor's security posture, incident response SLAs, and whether they encrypt financial data at rest — not just in transit.",
+ "bull": "The breach accelerates regulatory tightening of AISP security standards under PSD3 (recently enacted), leading to higher baseline security across the ecosystem. Linxo remediates quickly and no secondary fraud is detected.",
+ "bear": "IBAN and transaction data is used for direct debit fraud and targeted phishing across multiple banks. Regulators tighten AISP oversight to the point where compliance costs make smaller aggregators unviable, consolidating the market around a few large players.",
+ "unknowns": [
+  "What was the attack vector — API exploitation, credential theft, or infrastructure breach?",
+  "Were Linxo's API connections to partner banks compromised?",
+  "Has any secondary fraud been detected using the stolen data?",
+  "Will CNIL impose a GDPR fine, and how large?"
+ ],
+ "watch": [
+  "CNIL investigation outcome and any GDPR fine",
+  "Whether PSD3 implementation accelerates AISP security requirements",
+  "Reports of direct debit fraud or phishing using the stolen IBAN data",
+  "Crédit Agricole's remediation timeline and customer communication"
+ ],
+ "deeper": [
+  {
+   "label": "Connexion France report",
+   "note": "French media coverage of the breach and CNIL notification",
+   "url": "https://www.connexionfrance.com/article/french-news/linxo-cyberattack-exposes-banking-data"
+  },
+  {
+   "label": "Escudo Digital report",
+   "note": "Technical details on the data types exposed",
+   "url": "https://www.escudodigital.com/ciberseguridad/linxo-brecha-datos-bancarios"
+  }
+ ]
+}
