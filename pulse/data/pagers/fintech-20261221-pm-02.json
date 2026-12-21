@@ -1,0 +1,42 @@
+{
+ "tldr": "HDFC Bank, ICICI Bank, Airtel Payments Bank and Canara Bank will stop mandatory SMS alerts for UPI transactions of ₹500 or less from January 2027. Push notifications and in-app alerts become the primary real-time fraud detection layer for small-value payments.",
+ "context": "The change stems from the RBI's Commercial Banks – Responsible Business Conduct Third Amendment Directions, issued June 24, 2026. Under these directions, banks must send instant SMS for all electronic banking transactions above ₹500. For transactions of ₹500 or less, each bank sets its own SMS policy.\n\nThe implementation varies by bank. HDFC Bank stops SMS for UPI transactions ≤₹500 from January 1. ICICI Bank follows on January 7 for all electronic banking transactions ≤₹500. Airtel Payments Bank starts January 1, with smaller payments relying on push notifications and email. Canara Bank uses differentiated thresholds: SMS for debits above ₹200 and credits above ₹500.\n\nCrucially, banks that choose to keep SMS for small transactions cannot charge customers for them.\n\nUPI processes over 15 billion transactions per month, and the vast majority are under ₹500. Daily purchases — tea, auto rides, vegetable vendors — are typically ₹10-200. These are exactly the transactions that will lose SMS alerts.",
+ "numbers": [
+  {
+   "v": "₹500",
+   "k": "RBI threshold for mandatory SMS alerts"
+  },
+  {
+   "v": "Jan 1-7",
+   "k": "Implementation window across major banks"
+  },
+  {
+   "v": "15B+/mo",
+   "k": "Monthly UPI transaction volume"
+  },
+  {
+   "v": "₹200",
+   "k": "Canara Bank's lower debit SMS threshold"
+  }
+ ],
+ "whyPM": "For UPI app product leaders, this is an urgent UX problem. SMS was the universal fallback alert — it worked regardless of which app was used, whether the app was installed, and whether push notifications were enabled. Removing it for sub-₹500 transactions creates a gap that must be filled.\n\nThe immediate action: ensure your app's push notification stack is robust enough to serve as the primary alert. Check opt-in rates, delivery reliability across Android OEMs (which aggressively kill background processes), and whether your alerts are distinguishable from promotional push.\n\nThe product opportunity: build a transaction summary dashboard that makes small-value monitoring easy. If users can't get real-time alerts, give them a daily digest of all sub-₹500 transactions with anomaly highlighting.\n\nThe fraud risk: small unauthorised debits are a classic skimming technique. Without SMS alerts, users may not notice a ₹100-200 fraudulent debit for days. Your dispute resolution flow needs to account for delayed discovery.",
+ "bull": "The shift accelerates push notification adoption and in-app engagement. UPI apps that nail the alert UX see higher daily opens and stronger user trust.",
+ "bear": "Push notification opt-in rates remain low on Android. Small-value fraud goes undetected for days, eroding UPI trust among non-tech-savvy users — exactly the demographic India is trying to bring into digital payments.",
+ "unknowns": [
+  "What is the current push notification opt-in and delivery rate for major UPI apps?",
+  "Will NPCI mandate a minimum alert standard across UPI apps?",
+  "How will small-value fraud detection change without real-time SMS alerts?"
+ ],
+ "watch": [
+  "NPCI MyUPI rollout and its alert capabilities",
+  "Fraud complaint volumes in January-February 2027 vs. baseline",
+  "Whether other large banks (SBI, Kotak, Axis) follow the same approach"
+ ],
+ "deeper": [
+  {
+   "label": "Elets BFSI coverage",
+   "note": "Bank-by-bank implementation details",
+   "url": "https://bfsi.eletsonline.com/upi-sms-alerts-january-2027/"
+  }
+ ]
+}

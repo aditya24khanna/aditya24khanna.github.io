@@ -1,0 +1,47 @@
+{
+ "tldr": "OpenAI's Codex agent is making 16× more research design decisions than it was eight months ago, and human researchers can correctly identify an AI-made decision only 57% of the time. The gap between agent capability and human oversight is widening faster than teams realise.",
+ "context": "OpenAI published two related pieces on December 18-20. The first is an oversight study measuring how well human researchers notice and supervise decisions made by Codex during experiment design. The second is an internal traffic report showing Codex's decision volume.\n\nThe study tracked the full lifecycle of a research task: from choosing which hypothesis to test, to selecting the experimental setup, to interpreting results. At each stage, it measured whether the researcher could distinguish an AI-suggested decision from a peer-suggested one.\n\nThe 43% identification failure rate is not about code quality — it's about design decisions. These include which variables to control, which baselines to compare against, and which edge cases to prioritise. These are the decisions that determine whether an experiment answers the right question.\n\nThis comes at a time when coding agents are being adopted not just for implementation but for research acceleration. The pattern is consistent across labs: agents start with execution, graduate to suggestion, and end up making choices the human rubber-stamps.",
+ "numbers": [
+  {
+   "v": "16×",
+   "k": "Design decision volume growth (Apr→Nov 2026)"
+  },
+  {
+   "v": "8×",
+   "k": "Overall Codex traffic growth (same period)"
+  },
+  {
+   "v": "43%",
+   "k": "Rate at which staff failed to identify AI decisions"
+  },
+  {
+   "v": "20%",
+   "k": "Share of research staff chats involving design decisions"
+  }
+ ],
+ "whyPM": "For product leaders building with AI agents, this is a leading indicator of a governance gap. If OpenAI's own researchers — who built the system — can't tell when Codex is making the call versus executing one, your team almost certainly can't either.\n\nThe practical risk isn't that agents make bad decisions. It's that the accountability chain breaks silently. When an experiment fails or a feature underperforms, you need to know which decisions were human and which were delegated. Without that audit trail, postmortems become guesswork.\n\nIn regulated industries like insurance and lending, this matters even more. If an agent made a design decision that led to a model bias or a compliance gap, the regulator will ask who approved it. 'The agent decided' is not an acceptable answer.",
+ "bull": "Agent-assisted research accelerates product cycles dramatically. Teams that figure out the right oversight cadence — not every decision, but the right ones — will ship 3-5× faster than those who either over-review or under-review.",
+ "bear": "Silent delegation becomes the default. Teams lose track of which product decisions were human-made. A compliance failure traces back to an agent design choice no one reviewed, triggering a regulatory investigation and product recall.",
+ "unknowns": [
+  "Does the 43% identification failure rate hold for domain experts, or only for general researchers?",
+  "How does the decision quality compare between AI-made and human-made design choices?",
+  "Are other labs seeing similar patterns with their internal coding agents?"
+ ],
+ "watch": [
+  "Whether OpenAI publishes decision-level audit trails in Codex",
+  "Whether enterprise customers demand agent decision logging as a feature",
+  "Regulatory guidance on AI-made design decisions in product development"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI oversight study",
+   "note": "Primary source: the full research paper with methodology",
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+   "label": "AI Weekly analysis",
+   "note": "Summary and cross-reference with traffic data",
+   "url": "https://aiweekly.co/alerts/openai-codex-design-decisions-up-16x-staff-unsure-43-of-time"
+  }
+ ]
+}

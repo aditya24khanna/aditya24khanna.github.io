@@ -1,0 +1,38 @@
+{
+ "tldr": "IRDAI is close to publishing draft guidelines for a Public Insurance Registry — a Digital Public Infrastructure that would make insurance policies discoverable, portable, and transparent. This could be the insurance industry's Account Aggregator moment.",
+ "context": "The Public Insurance Registry (PIR) has been in development since IRDAI issued a consultation paper in September 2026. The concept is a centralised, consent-driven registry where every insurance policy in India is recorded and accessible to authorised parties.\n\nThe design follows India's DPI playbook — the same approach that produced Aadhaar, UPI, and the Account Aggregator framework. Each of those created a shared infrastructure layer that multiple products could build on.\n\nThe consultation drew responses from life, general, and health insurers, plus technology stakeholders. Key concerns raised include data privacy safeguards, cybersecurity architecture for the registry itself, role-based access controls (who can see what, under what consent), and clear limits on operational data accessibility.\n\nThe draft is described as 'nearly finalised' but no publication date has been announced. The implementation timeline would follow after a comment period on the draft.\n\nFor context: India's insurance penetration remains low at roughly 4% of GDP. One structural barrier is information asymmetry — consumers don't know what they have, what they're eligible for, or how to compare. PIR directly addresses this.",
+ "numbers": [
+  {
+   "v": "~4%",
+   "k": "India's insurance penetration (% of GDP)"
+  },
+  {
+   "v": "Sep 2026",
+   "k": "Consultation paper issued"
+  },
+  {
+   "v": "Dec 2026",
+   "k": "Draft described as 'nearly finalised'"
+  }
+ ],
+ "whyPM": "PIR would fundamentally change the competitive dynamics in Indian insurance. Currently, switching insurers is friction-heavy: customers don't know the full set of policies they hold (especially older ones), nominees struggle to discover policies after a death, and portability requires manual paperwork.\n\nIf PIR removes these frictions, three things change for product leaders. First, acquisition strategy shifts: if customers can discover and compare through a central registry, distribution becomes more about product quality and less about sales force reach. Second, retention becomes the key metric: when switching is easy, your loss ratio, claims experience, and digital UX become the moat. Third, new products become possible: a consent-driven registry enables cross-sell across life, health, and general insurance based on actual coverage gaps.\n\nThe Account Aggregator precedent is instructive: AA didn't kill banks, but it shifted power toward institutions with better products and digital experiences.",
+ "bull": "PIR launches within 12 months and creates an insurance data layer that enables a new generation of insurtech products — coverage gap analysers, automatic renewal comparisons, and instant portability. Penetration rises measurably.",
+ "bear": "Implementation drags for years as insurers resist data standardisation. Privacy concerns lead to a watered-down registry that lacks the coverage and consent mechanisms needed to be useful.",
+ "unknowns": [
+  "What data fields will the registry mandate — basic policy metadata or full coverage details?",
+  "Will the registry be managed by IRDAI directly or by a separate entity like NSDL/CDSL?",
+  "How will consent be managed — per-query, standing, or tiered?"
+ ],
+ "watch": [
+  "Publication of the draft guidelines and comment period timeline",
+  "Bima Sugam integration plans — PIR and Bima Sugam may converge",
+  "Insurer technology readiness assessments and compliance timelines"
+ ],
+ "deeper": [
+  {
+   "label": "Elets BFSI coverage",
+   "note": "Summary of the IRDAI consultation and draft status",
+   "url": "https://bfsi.eletsonline.com/irdai-public-insurance-registry-guidelines/"
+  }
+ ]
+}

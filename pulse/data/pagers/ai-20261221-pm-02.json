@@ -1,0 +1,38 @@
+{
+ "tldr": "Pindrop's telemetry shows 2.6 million AI-generated phone calls to US businesses since July 2026, driven by consumer tools like OsmO and Meta Muse. This is the beginning of agent-to-agent commerce through voice channels.",
+ "context": "Pindrop is a voice security firm that monitors call centres for fraud and deepfakes. Its network covers a significant share of US enterprise call volume, particularly in banking, insurance, and telecom.\n\nThe 2.6 million figure represents calls where Pindrop's systems detected synthetic or AI-assisted voice patterns. The key distinction: these aren't scam calls. Most are consumers using legitimate tools to handle tedious phone interactions.\n\nOsmO is a ChatGPT plugin that places calls on behalf of users — disputing a bill, negotiating a rate, or booking an appointment. Meta's Muse agent does similar work through its own voice stack. Both are growing rapidly.\n\nThe pattern mirrors what happened with web scraping: first consumers used browser extensions, then businesses built APIs, and eventually the entire interaction model shifted. Voice channels are following the same curve, compressed into months instead of years.",
+ "numbers": [
+  {
+   "v": "2.6M",
+   "k": "AI-generated calls detected since July 2026"
+  },
+  {
+   "v": "~6 months",
+   "k": "Period of measurement"
+  },
+  {
+   "v": "~14K/day",
+   "k": "Average daily AI call volume (derived)"
+  }
+ ],
+ "whyPM": "This changes the economics and design of voice channels. If 5-10% of your inbound calls are AI agents within a year, your cost-per-resolution calculation shifts. AI callers don't need hold music, empathy scripts, or upselling — they need structured data exchange.\n\nThe product opportunity: build an agent-to-agent API alongside your voice channel. Let OsmO and Muse hit an API instead of calling your 1-800 number. You'll save $3-8 per call in agent time, and the resolution will be faster and more accurate.\n\nThe risk: if you don't build the API, AI callers will still call. They'll navigate your IVR, wait on hold, and consume agent time — but with worse outcomes because your scripts assume a human on the other end.",
+ "bull": "Agent-to-agent commerce creates a new API economy for service interactions. Companies that build structured channels for AI callers reduce CX costs by 30-50% while improving resolution rates.",
+ "bear": "AI callers overwhelm call centres designed for humans. Fraud detection systems flag legitimate AI calls as suspicious, creating a wave of false positives that degrades service for everyone.",
+ "unknowns": [
+  "What percentage of total US call centre volume is AI-generated?",
+  "How do resolution rates compare between AI callers and human callers?",
+  "Are any enterprises already building dedicated API channels for AI callers?"
+ ],
+ "watch": [
+  "Major banks or insurers launching agent-to-agent APIs",
+  "Pindrop's next quarterly update on AI call volume trends",
+  "Regulatory response to AI callers — will FTC extend robocall rules?"
+ ],
+ "deeper": [
+  {
+   "label": "BBC coverage",
+   "note": "Original reporting on Pindrop's findings",
+   "url": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july"
+  }
+ ]
+}

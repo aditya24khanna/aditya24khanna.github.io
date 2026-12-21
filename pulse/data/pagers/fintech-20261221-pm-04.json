@@ -1,0 +1,46 @@
+{
+ "tldr": "India's largest banks are insourcing core technology using AI, with HDFC targeting 60-70% internal app ownership and Aditya Birla Capital tripling its AI team. Industry estimates put $2.2B of IT services vendor revenue at risk over 2-3 years.",
+ "context": "The shift is driven by three converging factors: AI coding agents that make internal development cheaper, a strategic push to retain intellectual property, and regulatory pressure from the RBI on operational resilience and third-party risk.\n\nHDFC Bank, India's largest private lender, has set a target of developing and maintaining 60-70% of its key applications internally. It has already brought PayZapp and card applications in-house. Axis Bank has articulated an 'own the IP, partner for speed' strategy. Aditya Birla Capital plans to raise in-house AI development from 20% to 60% by FY29 and double its AI team from over 150 to more than 300.\n\nGlobally, Citi has cut technology vendor spending 30% year-on-year while expanding internal AI-assisted development.\n\nThe financial impact on IT services firms is real: a Kotak Institutional Equities analysis found that financial-sector revenue across 11 major Indian IT firms grew just 1.4% over the eight quarters from September 2024 to September 2026. BFSI is roughly one-third of revenue for these firms.\n\nThe RBI's AI governance guidance — including requirements for kill switches and human oversight — adds a governance layer that favours internal teams who understand the bank's risk context.",
+ "numbers": [
+  {
+   "v": "$2.2B",
+   "k": "Annual IT services revenue at risk (industry est.)"
+  },
+  {
+   "v": "60-70%",
+   "k": "HDFC Bank's internal app ownership target"
+  },
+  {
+   "v": "20%→60%",
+   "k": "Aditya Birla Capital's in-house AI target by FY29"
+  },
+  {
+   "v": "1.4%",
+   "k": "BFSI revenue growth across 11 IT firms (8 quarters)"
+  },
+  {
+   "v": "30%",
+   "k": "Citi's tech vendor spending cut (YoY)"
+  }
+ ],
+ "whyPM": "This is a structural shift, not a cyclical one. AI coding agents have made it economically viable for banks to insource work that was previously outsourced because internal teams were too expensive or slow.\n\nFor fintech product leaders selling to banks: the commodity layer of your offering is at risk. If a bank can build its own version using Codex or Claude Code in a quarter, your value proposition needs to be in proprietary data, regulatory expertise, or integration complexity — not custom development.\n\nFor fintech startups: this creates an opportunity to sell specialised tools TO the insourcing teams. Banks building internally need better CI/CD for financial services, compliance-aware code review, and AI governance platforms. The buyer has shifted from 'CTO looking for a vendor' to 'CTO looking for tools for their internal team.'",
+ "bull": "Banks that insource effectively ship better products faster, creating a healthier, more competitive financial services market. IT services firms pivot to AI consulting and specialised platform work.",
+ "bear": "Banks underestimate the operational complexity of maintaining large internal engineering teams. Quality drops, security gaps appear, and the insourcing wave reverses in 3-5 years — but only after significant disruption to the IT services ecosystem.",
+ "unknowns": [
+  "Is the $2.2B figure conservative or aggressive? No methodology is public.",
+  "How will mid-sized banks (not HDFC/Axis scale) respond — can they insource at all?",
+  "Will AI coding quality in banking contexts match specialised vendors within 2 years?"
+ ],
+ "watch": [
+  "HDFC Bank's next technology disclosure for insourcing progress",
+  "IT services firms' BFSI revenue in quarterly earnings through 2027",
+  "New vendor categories emerging to serve bank internal engineering teams"
+ ],
+ "deeper": [
+  {
+   "label": "Elets BFSI analysis",
+   "note": "Bank-by-bank insourcing targets and industry impact estimates",
+   "url": "https://bfsi.eletsonline.com/indian-banks-ai-in-house-tech/"
+  }
+ ]
+}
