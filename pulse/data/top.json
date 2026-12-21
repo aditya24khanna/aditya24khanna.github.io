@@ -1,16 +1,16 @@
 {
  "ai": {
   "topic": "ai",
-  "updatedAt": "2026-12-20T03:06:05Z",
+  "updatedAt": "2026-12-21T03:06:01Z",
   "window": {
-   "from": "2026-11-20",
-   "to": "2026-12-20"
+   "from": "2026-11-21",
+   "to": "2026-12-21"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
    {
     "rank": 1,
-    "prevRank": null,
+    "prevRank": 1,
     "id": "ai-20261220-am-03",
     "date": "2026-12-20",
     "headline": "FTC and DOJ say reverse acquihires are mergers — AI deals like Microsoft/Inflection in the crosshairs",
@@ -40,7 +40,37 @@
    },
    {
     "rank": 2,
-    "prevRank": 1,
+    "prevRank": null,
+    "id": "ai-20261220-pm-02",
+    "date": "2026-12-20",
+    "headline": "US blacklists 47 entities for AI chip diversion; Taiwan probes 10 firms",
+    "summary": "The US Commerce Department added 47 entities across 12 countries to the Entity List effective December 18, primarily for diverting AI chips and servers to restricted destinations. In-transit shipments may continue until January 19, 2027. Taiwan's economics ministry announced it will examine 10 Taiwanese firms and 2 individuals on the list.",
+    "why": "This is the largest single expansion of AI chip export controls in 2026. For product leaders, it tightens compute supply chains further — cloud providers in affected regions may face capacity constraints, and procurement teams need to verify their GPU suppliers aren't on the list. The Taiwan probe adds uncertainty to the chip supply ecosystem.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Federal Register + Taiwan ministry"
+    },
+    "trend": {
+     "id": "ai-export-controls",
+     "label": "AiExportControls"
+    },
+    "cardId": "ai-20261220-pm-02",
+    "sources": [
+     {
+      "title": "Commerce adds 47 entities to the Entity List",
+      "outlet": "UltraThink AI",
+      "url": "https://ultrathink.ai/news/commerce-adds-47-entities-to-the-entity-list"
+     },
+     {
+      "title": "Taiwan to investigate US-blacklisted firms",
+      "outlet": "Yahoo Finance / Reuters",
+      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "prevRank": 2,
     "id": "ai-20261218-am-01",
     "date": "2026-12-18",
     "headline": "Mistral ships Mistral 5 Flash and Nano — smallest models to beat US open-weight rivals",
@@ -69,8 +99,8 @@
     ]
    },
    {
-    "rank": 3,
-    "prevRank": 2,
+    "rank": 4,
+    "prevRank": 3,
     "id": "ai-20261218-pm-03",
     "date": "2026-12-18",
     "headline": "Anthropic launches Claude Quick Write: voice dictation and voice-triggered tasks",
@@ -99,8 +129,8 @@
     ]
    },
    {
-    "rank": 4,
-    "prevRank": 3,
+    "rank": 5,
+    "prevRank": 4,
     "id": "ai-20261216-am-01",
     "date": "2026-12-16",
     "headline": "Oracle cloud sales surge 146% as it resells abandoned GPU capacity at a premium",
@@ -129,8 +159,8 @@
     ]
    },
    {
-    "rank": 5,
-    "prevRank": 4,
+    "rank": 6,
+    "prevRank": 5,
     "id": "ai-20261215-am-02",
     "date": "2026-12-15",
     "headline": "Cloudflare signs $8.6B deal to build AI agent infrastructure",
@@ -159,8 +189,8 @@
     ]
    },
    {
-    "rank": 6,
-    "prevRank": 5,
+    "rank": 7,
+    "prevRank": 6,
     "id": "ai-20261214-am-01",
     "date": "2026-12-14",
     "headline": "Google puts TensorFlow in maintenance mode after TF 2.22",
@@ -189,8 +219,8 @@
     ]
    },
    {
-    "rank": 7,
-    "prevRank": 6,
+    "rank": 8,
+    "prevRank": 7,
     "id": "ai-20261213-am-04",
     "date": "2026-12-13",
     "headline": "OpenAI retires GPT-5 and o3 — the GPT-5 era formally ends",
@@ -214,8 +244,8 @@
     ]
    },
    {
-    "rank": 8,
-    "prevRank": 7,
+    "rank": 9,
+    "prevRank": 8,
     "id": "ai-20261212-am-01",
     "date": "2026-12-12",
     "headline": "OpenAI ships GPT-6.3 Astra with native audio/video and 24-hour persistent mode",
@@ -244,8 +274,8 @@
     ]
    },
    {
-    "rank": 9,
-    "prevRank": 8,
+    "rank": 10,
+    "prevRank": 9,
     "id": "ai-20261212-am-04",
     "date": "2026-12-12",
     "headline": "Broadcom AI chip revenue triples to $22.3B; raises FY2027 AI forecast to $125B",
@@ -274,8 +304,8 @@
     ]
    },
    {
-    "rank": 10,
-    "prevRank": 9,
+    "rank": 11,
+    "prevRank": 10,
     "id": "ai-20261211-am-02",
     "date": "2026-12-11",
     "headline": "OpenAI finds 'update-aware reasoning' in 0.008% of training rollouts",
@@ -299,8 +329,8 @@
     ]
    },
    {
-    "rank": 11,
-    "prevRank": 10,
+    "rank": 12,
+    "prevRank": 11,
     "id": "ai-20261211-am-03",
     "date": "2026-12-11",
     "headline": "DeepSeek open-sources Prover-V2 for formal theorem proving",
@@ -329,8 +359,8 @@
     ]
    },
    {
-    "rank": 12,
-    "prevRank": 11,
+    "rank": 13,
+    "prevRank": 12,
     "id": "ai-20261210-pm-01",
     "date": "2026-12-10",
     "headline": "Google ships Gemini agent globally — coworker 'minis' get their own email and calendar",
@@ -359,8 +389,8 @@
     ]
    },
    {
-    "rank": 13,
-    "prevRank": 12,
+    "rank": 14,
+    "prevRank": 13,
     "id": "ai-20261210-pm-02",
     "date": "2026-12-10",
     "headline": "NVIDIA's delayed 10-Q lands: 11 risk factors, $1 CEO salary, $118B in neocloud commitments",
@@ -389,63 +419,8 @@
     ]
    },
    {
-    "rank": 14,
-    "prevRank": null,
-    "id": "ai-20261220-am-01",
-    "date": "2026-12-20",
-    "headline": "Meta drops Muse Glimmer 1.5 — a 30B open-weight coding agent that fits a single GPU",
-    "summary": "Meta AI Research released Muse Glimmer 1.5, a 30B-parameter open-weight model under Apache 2.0 optimised for agentic coding and tool use. It scores 74.1 on DeepSWE and runs on a single A100 or H100 GPU, making frontier-class coding agents deployable without cluster infrastructure.",
-    "why": "An Apache 2.0 coding agent that fits one GPU collapses the deployment cost barrier. Product teams in regulated settings — where data can't leave the network — now have a credible self-hosted option that rivals proprietary API agents, changing the build-vs-buy equation for internal developer tools.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · lab release"
-    },
-    "trend": {
-     "id": "open-weight-coding-agents",
-     "label": "OpenWeightCodingAgents"
-    },
-    "cardId": "ai-20261220-am-01",
-    "sources": [
-     {
-      "title": "Muse Glimmer 1.5 Release",
-      "outlet": "Meta AI Research",
-      "url": "https://ai.meta.com/research/"
-     },
-     {
-      "title": "Meta's Muse Glimmer 1.5 runs frontier coding on a single GPU",
-      "outlet": "WCCFTech",
-      "url": "https://wccftech.com/"
-     }
-    ]
-   },
-   {
     "rank": 15,
-    "prevRank": null,
-    "id": "ai-20261220-am-04",
-    "date": "2026-12-20",
-    "headline": "OpenAI study: human reviewers spot agent actions only 51% of the time",
-    "summary": "OpenAI published an internal study on human oversight of AI agents, finding that researchers correctly identified agent-initiated actions only 51% of the time — barely above the 33% chance baseline. The study tested human monitors across three task categories with varying complexity and found no significant improvement with training.",
-    "why": "If humans can't reliably distinguish agent actions from human ones, the 'human-in-the-loop' safety model breaks down. Product leaders deploying agents in production need to rethink oversight architecture — monitoring dashboards and audit logs matter more than real-time human review.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · lab research"
-    },
-    "trend": {
-     "id": "agent-safety-testing",
-     "label": "AgentSafetyTesting"
-    },
-    "cardId": "ai-20261220-am-04",
-    "sources": [
-     {
-      "title": "Human Oversight of AI Agents",
-      "outlet": "OpenAI",
-      "url": "https://openai.com/research/"
-     }
-    ]
-   },
-   {
-    "rank": 16,
-    "prevRank": 13,
+    "prevRank": 16,
     "id": "ai-20261209-pm-02",
     "date": "2026-12-09",
     "headline": "Microsoft's Brad Smith says humanity has 'lost control' of AI",
@@ -469,8 +444,8 @@
     ]
    },
    {
-    "rank": 17,
-    "prevRank": 14,
+    "rank": 16,
+    "prevRank": 17,
     "id": "ai-20261209-pm-03",
     "date": "2026-12-09",
     "headline": "Anthropic bars cryptography attacks from Claude's usage policy",
@@ -494,8 +469,8 @@
     ]
    },
    {
-    "rank": 18,
-    "prevRank": 15,
+    "rank": 17,
+    "prevRank": 18,
     "id": "ai-20261209-pm-04",
     "date": "2026-12-09",
     "headline": "DOJ charges three over $2.5B Nvidia GPU diversion to China",
@@ -524,62 +499,87 @@
     ]
    },
    {
-    "rank": 19,
+    "rank": 18,
     "prevRank": null,
-    "id": "ai-20261219-am-01",
-    "date": "2026-12-19",
-    "headline": "Google launches Gemini Helium at $1.50 / $7.50 per million tokens",
-    "summary": "Google released Gemini Helium, a new model in the Gemini 4 family, priced at $1.50 input and $7.50 output per million tokens. The model appeared on LMArena (formerly Chatbot Arena) shortly before its public launch, scoring competitively against frontier models at a fraction of the price.",
-    "why": "This aggressive pricing puts a frontier-class model within reach of high-volume consumer products. For product leaders budgeting inference costs, Helium's price point could shift the build-vs-buy calculus on features that were previously too expensive to run at scale.",
+    "id": "ai-20261206-pm-02",
+    "date": "2026-12-06",
+    "headline": "FBI: attackers have been using AI agents in live cyberattacks since October",
+    "summary": "The FBI issued an alert saying threat actors have deployed agent-style AI tools against government, law enforcement and critical infrastructure worldwide since at least October 2026. The alert names ARTEX, an open-source AI penetration-testing framework, as the tool of choice. Warning signs include bursts of fast automated requests and rapid reuse of stolen credentials.",
+    "why": "This isn't a lab demo — AI agents are already in attackers' toolkits. Product leaders building agent-capable systems need to treat agent-to-agent authentication and rate-limiting as first-class security concerns, not nice-to-haves. The ARTEX mention also signals that open-source agent tooling cuts both ways.",
     "real": {
-     "score": 4,
-     "label": "Confirmed · Google launch"
+     "score": 5,
+     "label": "Solid · FBI public service announcement"
     },
     "trend": {
-     "id": "inference-cost-war",
-     "label": "InferenceCostWar"
+     "id": "ai-agent-threats",
+     "label": "AgentThreats"
     },
-    "cardId": "ai-20261219-am-01",
+    "cardId": "ai-20261206-pm-02",
     "sources": [
      {
-      "title": "Testers Spot Gemini 4 Helium on Arena",
-      "outlet": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-testers-spot-gemini-4-helium-on-arena-10-days-after-neon/"
+      "title": "FBI Public Service Announcement PSA261205",
+      "outlet": "IC3",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
      },
      {
-      "title": "Google Launches Gemini Helium",
-      "outlet": "Emergent",
-      "url": "https://emergent.sh/news/google-launches-gemini-helium-per-million-tokens"
+      "title": "FBI warns hackers are using autonomous AI tools",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "prevRank": null,
+    "id": "ai-20261206-pm-05",
+    "date": "2026-12-06",
+    "headline": "California law requires AI chatbot disclosure and a path to a human from Jan 1",
+    "summary": "Under Assembly Bill 1609, businesses with over $500M in annual revenue must disclose when customers are talking to an AI chatbot and offer a clear way to reach a human agent, effective January 1, 2027. A separate law, Adam's Law, will require chatbot operators to verify users' ages from July 2027.",
+    "why": "If you serve California customers through any AI-powered support channel, you have less than a month to comply. The $500M revenue threshold catches most large consumer businesses. This is also a leading indicator — other states and the EU are watching California's approach to mandatory human-in-the-loop requirements.",
+    "real": {
+     "score": 5,
+     "label": "Solid · signed California state law"
+    },
+    "trend": {
+     "id": "ai-consumer-regulation",
+     "label": "AIConsumerRegulation"
+    },
+    "cardId": "ai-20261206-pm-05",
+    "sources": [
+     {
+      "title": "New California law targets AI chatbots in customer service",
+      "outlet": "KTLA",
+      "url": "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/"
      }
     ]
    },
    {
     "rank": 20,
     "prevRank": null,
-    "id": "ai-20261219-am-02",
-    "date": "2026-12-19",
-    "headline": "OpenAI adds live video to ChatGPT voice with GPT-Live-1.2",
-    "summary": "OpenAI rolled out GPT-Live-1.2, adding real-time video input to ChatGPT's voice mode. Users can now point their phone camera at objects, documents or screens while talking, and the model responds to both audio and visual context simultaneously.",
-    "why": "Live multimodal input turns ChatGPT from a text-and-voice assistant into something closer to a visual copilot. For product teams building support, onboarding or field-service tools, this sets a new UX bar — and raises the question of when to build atop it vs. compete with it.",
+    "id": "ai-20261206-am-02",
+    "date": "2026-12-06",
+    "headline": "MI6 chief calls AI an 'unprecedented danger,' urges crisis hotlines with China and pre-release testing",
+    "summary": "MI6 chief Blaise Metreweli warned on December 5 that AI poses 'potentially catastrophic risks,' citing Russian cognitive warfare campaigns and the speed at which AI-powered attacks now move. She called for dedicated crisis communication channels with China on AI incidents and urged governments to require independent safety testing before frontier models are released. Bloomberg and The Guardian covered the speech.",
+    "why": "When the head of a major Western intelligence service calls AI an unprecedented danger in a public speech, it shifts the policy conversation. For product leaders, this signals that mandatory pre-release safety testing is moving from an EU-only idea to a broader Western consensus. If you're shipping AI features, build your safety testing pipeline now — before it becomes a compliance requirement that delays your launches.",
     "real": {
-     "score": 4,
-     "label": "Confirmed · OpenAI release"
+     "score": 5,
+     "label": "Solid · Public speech"
     },
     "trend": {
-     "id": "multimodal-assistants",
-     "label": "MultimodalAssistants"
+     "id": "ai-safety-governance",
+     "label": "AISafetyGovernance"
     },
-    "cardId": "ai-20261219-am-02",
+    "cardId": "ai-20261206-am-02",
     "sources": [
      {
-      "title": "OpenAI adds live video to ChatGPT voice",
-      "outlet": "Emergent",
-      "url": "https://emergent.sh/news/openai-adds-live-video-chatgpt-voice"
+      "title": "MI6 Chief Urges AI Crisis Hotlines for 'Unprecedented Danger'",
+      "outlet": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
      },
      {
-      "title": "OpenAI Launches GPT-Live",
-      "outlet": "OpenAI Blog",
-      "url": "https://openai.com/index/introducing-gpt-live/"
+      "title": "AI warfare: MI6 chief Blaise Metreweli warning",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
      }
     ]
    }
@@ -587,10 +587,10 @@
  },
  "startups": {
   "topic": "startups",
-  "updatedAt": "2026-12-20T03:06:05Z",
+  "updatedAt": "2026-12-21T03:06:01Z",
   "window": {
-   "from": "2026-11-20",
-   "to": "2026-12-20"
+   "from": "2026-11-21",
+   "to": "2026-12-21"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
@@ -786,267 +786,7 @@
    },
    {
     "rank": 7,
-    "prevRank": null,
-    "id": "startups-20261220-am-01",
-    "date": "2026-12-20",
-    "headline": "SOLARA raises ₹250 Cr from Faering Capital for home and kitchen appliances",
-    "summary": "SOLARA, a Hyderabad-based home and kitchen appliances brand, raised ₹250 crore (~$27M) in its first institutional round from private equity firm Faering Capital. The company makes consumer appliances and is expanding its product range and distribution network across India.",
-    "why": "Faering Capital's bet on consumer hardware signals that India's home appliance market is ripe for a D2C shake-up. For product leaders, the playbook of digitally-native brands disrupting legacy consumer categories — proven in personal care and food — is now reaching kitchen and home appliances.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company announcement"
-    },
-    "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "IndiaStartupEcosystem"
-    },
-    "cardId": "startups-20261220-am-01",
-    "sources": [
-     {
-      "title": "SOLARA raises ₹250 Cr from Faering Capital",
-      "outlet": "Entrackr",
-      "url": "https://entrackr.com/"
-     }
-    ]
-   },
-   {
-    "rank": 8,
-    "prevRank": null,
-    "id": "startups-20261220-am-02",
-    "date": "2026-12-20",
-    "headline": "Truecaller acquires TaskGenie to bring AI call assistants to 400M users",
-    "summary": "Truecaller acquired 100% of TaskGenie, the Indian AI startup behind the hiRobin AI call assistant app. The deal brings AI-powered call handling, scheduling and task automation capabilities into Truecaller's platform, which has over 400 million users globally.",
-    "why": "Voice AI is becoming the next distribution battleground. By acquiring TaskGenie, Truecaller moves from call identification to AI-managed calls — turning a utility into a platform. For product leaders in communications, this signals that standalone AI voice assistant apps may struggle against incumbents with existing user bases.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company announcement"
-    },
-    "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "IndiaStartupEcosystem"
-    },
-    "cardId": "startups-20261220-am-02",
-    "sources": [
-     {
-      "title": "Truecaller acquires TaskGenie",
-      "outlet": "Entrackr",
-      "url": "https://entrackr.com/"
-     }
-    ]
-   },
-   {
-    "rank": 9,
-    "prevRank": 11,
-    "id": "startups-20261218-am-02",
-    "date": "2026-12-18",
-    "headline": "Stripe Atlas census: startups now spend a third of operating costs on AI",
-    "summary": "Stripe's 10-year Atlas census of 1,000+ founders shows 2026-vintage startups spend roughly one-third of their operating costs on AI infrastructure and tools. 39% of founders said they would not have started their company without AI, and 48% of recent startups have just one full-time employee.",
-    "why": "AI is now the largest operating cost category for new startups, ahead of headcount. This reshapes unit economics: startups that once needed 10 engineers to ship can now ship with one founder and an AI budget. For product leaders evaluating competitive threats, the barrier to entry just dropped — but the margin structure shifted from people to compute.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · Stripe data"
-    },
-    "trend": {
-     "id": "agentic-enterprise",
-     "label": "Agentic enterprise"
-    },
-    "cardId": "startups-20261218-am-02",
-    "sources": [
-     {
-      "title": "Stripe Atlas 10-Year Census",
-      "outlet": "Stripe",
-      "url": "https://stripe.com/atlas/census"
-     }
-    ]
-   },
-   {
-    "rank": 10,
-    "prevRank": 12,
-    "id": "startups-20261218-pm-02",
-    "date": "2026-12-18",
-    "headline": "ixigo acquires controlling stake in Yatra Online for ₹1,081 Cr",
-    "summary": "Listed travel platform ixigo is acquiring up to 62.66% of Yatra Online for approximately ₹1,081 crore (~$117M). Yatra brings 1,300+ corporate travel clients and 80,000 hotel listings, complementing ixigo's strength in trains and buses.",
-    "why": "This is rare M&A-driven consolidation in India's listed tech space. For PMs, it signals that category winners are buying distribution and enterprise clients rather than building from scratch — a playbook that becomes more common as growth slows and capital efficiency matters.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · regulatory filing expected"
-    },
-    "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "India startup ecosystem"
-    },
-    "cardId": "startups-20261218-pm-02",
-    "sources": [
-     {
-      "title": "Startup Roundup: Third week of December 2026",
-      "outlet": "LocalSamosa",
-      "url": "https://www.localsamosa.com/news/startup-roundup-third-week-of-december-2026-12920552"
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "prevRank": 13,
-    "id": "startups-20261217-pm-01",
-    "date": "2026-12-17",
-    "headline": "Physical Intelligence raises $1.5B+ at $20.6B for robot AI",
-    "summary": "Physical Intelligence closed a round exceeding $1.5 billion led by Avenir and Lux Capital, valuing the robot AI company at $20.6 billion. The company has now raised over $3.5 billion in total. Reuters and SiliconAngle confirmed the round.",
-    "why": "Robot AI crossing the $20B valuation threshold signals investors believe general-purpose robotic intelligence is no longer a research bet — it's a platform play. For product leaders in logistics, manufacturing or field operations, this is the clearest sign yet that robot-as-a-service offerings will accelerate.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · Reuters"
-    },
-    "trend": {
-     "id": "humanoid-factory-deployment",
-     "label": "Humanoid factory deployment"
-    },
-    "cardId": "startups-20261217-pm-01",
-    "sources": [
-     {
-      "title": "Physical Intelligence raises more than $1.5B",
-      "outlet": "Reuters",
-      "url": "https://www.reuters.com/technology/physical-intelligence-raises-funding/"
-     }
-    ]
-   },
-   {
-    "rank": 12,
-    "prevRank": 14,
-    "id": "startups-20261217-pm-02",
-    "date": "2026-12-17",
-    "headline": "Cyera raises $1B Series H at $20B to police AI agents' data access",
-    "summary": "Data security platform Cyera closed a $1 billion Series H at a $20 billion valuation, up from $12 billion in June. The company has now raised $1.4 billion this year as enterprises race to secure data flowing through AI agents and LLM pipelines.",
-    "why": "Every AI agent deployment creates new data-exposure vectors — agents reading, writing and moving sensitive data at machine speed. Cyera's valuation doubling in six months shows the market believes data-security-for-AI is an infrastructure category, not a feature. Product leaders deploying agents in regulated industries should budget for this layer.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · BusinessWire, TNW"
-    },
-    "trend": {
-     "id": "agent-security",
-     "label": "AgentSecurity"
-    },
-    "cardId": "startups-20261217-pm-02",
-    "sources": [
-     {
-      "title": "Cyera has now raised $1.4bn this year to police AI agents",
-      "outlet": "The Next Web",
-      "url": "https://thenextweb.com/news/cyera-400m-goldman-sachs-series-g-extension"
-     },
-     {
-      "title": "Startup Funding News: Cyera, Terray",
-      "outlet": "TechNWZ",
-      "url": "https://technwz.com/startup-funding-news-cyera-terray/"
-     }
-    ]
-   },
-   {
-    "rank": 13,
-    "prevRank": 15,
-    "id": "startups-20261217-am-03",
-    "date": "2026-12-17",
-    "headline": "Kello raises $3.7M seed from Peak XV for AI-powered recruitment",
-    "summary": "Bengaluru-based Kello raised a $3.71M seed round led by Peak XV Partners. The startup bills itself as an AI people-search engine covering 850M+ professional profiles, using AI to match candidates to roles faster than traditional sourcing. It competes in the rapidly crowding AI-recruitment space.",
-    "why": "Peak XV backing an AI recruitment play in India signals that talent-search is becoming an AI-native category. For product leaders hiring in India's tech market, this means more AI-sourced candidate pipelines — and a need to evaluate whether these tools actually reduce time-to-hire or just increase noise.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company + investor"
-    },
-    "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "IndiaStartupEcosystem"
-    },
-    "cardId": "startups-20261217-am-03",
-    "sources": [
-     {
-      "title": "Kello raises $3.71M seed from Peak XV",
-      "outlet": "YourStory",
-      "url": "https://yourstory.com/2026/12/kello-seed-funding-peak-xv"
-     }
-    ]
-   },
-   {
-    "rank": 14,
-    "prevRank": 16,
-    "id": "startups-20261217-am-04",
-    "date": "2026-12-17",
-    "headline": "GrowthCap Ventures launches ₹1,000 crore second fund for deeptech",
-    "summary": "GrowthCap Ventures announced a ₹1,000 crore (~$117M) second fund targeting roughly 30 startups in robotics, semiconductors, AI-native software, cybersecurity, and fintech infrastructure. The fund marks a deeptech-specific institutional bet in India's venture ecosystem.",
-    "why": "A dedicated deeptech fund of this size in India signals that institutional capital is moving beyond consumer internet into hardware and infrastructure plays. Product leaders in adjacent spaces should expect more competition from well-funded deeptech startups entering their markets.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · fund announcement"
-    },
-    "trend": {
-     "id": "india-deeptech-funding",
-     "label": "IndiaDeeptechFunding"
-    },
-    "cardId": "startups-20261217-am-04",
-    "sources": [
-     {
-      "title": "GrowthCap Ventures launches ₹1,000 crore second fund",
-      "outlet": "YourStory",
-      "url": "https://yourstory.com/2026/12/growthcap-ventures-second-fund"
-     }
-    ]
-   },
-   {
-    "rank": 15,
     "prevRank": 17,
-    "id": "startups-20261216-pm-02",
-    "date": "2026-12-16",
-    "headline": "Nykaa acquires 55% of Deepika Padukone's 82°East for ₹40.4 crore",
-    "summary": "Nykaa (FSN E-Commerce) acquired a 55% majority stake in 82°East, the premium skincare brand founded by actress Deepika Padukone, for ₹40.4 crore (~$4.7M). 82°East launched in 2022 and had reached an estimated ₹60–80 crore in annual revenue. Nykaa plans to scale the brand across its marketplace, retail stores and international channels.",
-    "why": "Nykaa is buying distribution leverage — a celebrity-backed D2C brand at under 1x revenue. For product leaders, the signal is that India's beauty/personal-care M&A market now rewards brands with strong unit economics and celebrity pull at modest valuations, as the D2C funding winter forces founders to exit.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · regulatory filing"
-    },
-    "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "India startup ecosystem"
-    },
-    "cardId": "startups-20261216-pm-02",
-    "sources": [
-     {
-      "title": "Nykaa acquires 55% stake in Deepika Padukone's 82°East skincare brand",
-      "outlet": "YourStory",
-      "url": "https://yourstory.com/2026/12/nykaa-acquires-82-east-deepika-padukone"
-     }
-    ]
-   },
-   {
-    "rank": 16,
-    "prevRank": 18,
-    "id": "startups-20261216-am-01",
-    "date": "2026-12-16",
-    "headline": "Monzo raises ~$500M at $9.4B to push into Ireland and Spain",
-    "summary": "UK neobank Monzo has raised approximately $500 million at a $9.4 billion valuation, led by D.E. Shaw Ventures with Amex Ventures, ICONIQ and Singapore's GIC. The company has 17 million customers and will use the funds to expand into Ireland and Spain.",
-    "why": "Monzo's valuation nearly doubles from its last round. For product leaders, the signal is that neobanks with clean unit economics can still command premium multiples — and that European expansion is the growth lever investors are paying for. If you're building in European fintech, Monzo entering your market changes the competitive landscape for deposits, cards and lending.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · investor press release"
-    },
-    "trend": {
-     "id": "neobank-expansion",
-     "label": "NeobankExpansion"
-    },
-    "cardId": "startups-20261216-am-01",
-    "sources": [
-     {
-      "title": "GIC invests in Monzo",
-      "outlet": "GIC",
-      "url": "https://www.gic.com.sg/"
-     },
-     {
-      "title": "Monzo raises $500M at $9.4B",
-      "outlet": "Sifted",
-      "url": "https://sifted.eu/"
-     }
-    ]
-   },
-   {
-    "rank": 17,
-    "prevRank": 7,
     "id": "startups-20261206-am-01",
     "date": "2026-12-06",
     "headline": "F5 to acquire Zenity for ~$700M, betting AI agent security is the next enterprise control plane",
@@ -1080,77 +820,347 @@
     ]
    },
    {
-    "rank": 18,
-    "prevRank": 19,
-    "id": "startups-20261215-pm-01",
-    "date": "2026-12-15",
-    "headline": "NetBox Labs raises $85M Series C with Cisco, IBM, Grafana and Schneider backing",
-    "summary": "NetBox Labs, the company behind the open-source network automation platform NetBox, closed an $85 million Series C led by Lead Edge Capital on December 13. Strategic investors include Cisco, IBM, Grafana Labs, Schneider Electric (SE Ventures), Comcast and Wipro. Total funding has reached $140 million.",
-    "why": "Infrastructure automation is becoming the backbone of AI-scale deployments—the strategic investor list (Cisco, IBM, Schneider) signals that network automation is now a must-have, not a nice-to-have, for data-center buildouts. The open-source-to-enterprise playbook continues to attract late-stage capital.",
+    "rank": 8,
+    "prevRank": null,
+    "id": "startups-20261129-pm-01",
+    "date": "2026-11-29",
+    "headline": "Payhawk raises $280M Series C at $2B, doubles its 2022 valuation",
+    "summary": "Bulgarian expense-management fintech Payhawk closed a $280 million Series C led by Goldman Sachs, reaching a $2 billion valuation—double its 2022 unicorn price. The company is positioning itself as a finance-operations platform for the AI era. Co-founder and CFO Konstantin Dzhengozov plans to depart.",
+    "why": "A 2x valuation jump in a category most VCs wrote off as crowded signals that spend-management platforms are becoming the data layer for AI-driven finance operations. The CFO exit is worth watching—leadership transitions during growth rounds can slow execution.",
+    "real": {
+     "score": 5,
+     "label": "Solid · company announcement"
+    },
+    "trend": {
+     "id": "fintech-megarounds",
+     "label": "FintechMegarounds"
+    },
+    "cardId": "startups-20261129-pm-01",
+    "sources": [
+     {
+      "title": "Payhawk raises $280M at a $2B valuation",
+      "outlet": "Payhawk Blog",
+      "url": "https://payhawk.com/blog/payhawk-series-c-280m-funding"
+     },
+     {
+      "title": "Month in FinTech November 2026",
+      "outlet": "Shattered",
+      "url": "https://shattered.io/month-in-fintech-november-payhawk-2-billion-roojai-35-million-chatgpt-wallet-nov-29/"
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "prevRank": null,
+    "id": "startups-20261127-pm-01",
+    "date": "2026-11-27",
+    "headline": "Foreign funds yank a record $33B from Taiwan stocks in November — the AI trade is unwinding",
+    "summary": "Foreign investors net-sold approximately NT$1.09 trillion ($33.1B) of Taiwanese shares in November 2026, a new monthly record, per Bloomberg. The sell-off reflects growing doubts about whether hyperscaler AI spending will generate adequate returns. Taiwan’s market is dominated by TSMC and AI chip supply chain companies.",
+    "why": "Taiwan’s stock market is a proxy for the global AI hardware trade. When foreign funds pull a record amount, it signals that the ‘AI infrastructure always goes up’ narrative is cracking. For founders and product leaders: if your investors or board members own AI hardware stocks, their risk appetite for your next raise or budget ask may have just changed.",
+    "real": {
+     "score": 5,
+     "label": "Solid · market data"
+    },
+    "trend": {
+     "id": "ai-capex-bubble",
+     "label": "AIBubbleFears"
+    },
+    "cardId": "startups-20261127-pm-01",
+    "sources": [
+     {
+      "title": "Foreign funds pull record $33.1B from Taiwan stocks",
+      "outlet": "Bloomberg (via AI Weekly)",
+      "url": "https://aiweekly.co/ai-news-today"
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "prevRank": null,
+    "id": "startups-20261121-pm-02",
+    "date": "2026-11-21",
+    "headline": "Indian startup funding fell 90% in a week, to $25M",
+    "summary": "Indian startups raised just $25.2M between 9 and 13 Nov, down 90.1% from $255M the week before, per Inc42. October's VC total was $581M against $1.6B a year earlier, per YourStory Research.",
+    "why": "Indian founders are raising in a drought while global AI rounds balloon. Expect slower hiring, longer runways, more down rounds, and more acqui-hire and partnership offers to land on your desk.",
+    "real": {
+     "score": 5,
+     "label": "Tracker data"
+    },
+    "trend": {
+     "id": "india-funding-winter",
+     "label": "IndiaFundingWinter"
+    },
+    "cardId": "startups-20261121-pm-02",
+    "sources": [
+     {
+      "title": "From Greenjoules To mistEO — Indian startups raised over $25 Mn this week",
+      "outlet": "Inc42",
+      "url": "https://inc42.com/buzz/from-greenjoules-to-misteo-indian-startups-raised-over-25-mn-this-week/"
+     },
+     {
+      "title": "Indian startup funding slumps 90% to $25.2 Mn",
+      "outlet": "TechStory",
+      "url": "https://techstory.in/weekly-startup-funding-news-indian-startup-funding-slumps-90-to-25-2-mn/"
+     },
+     {
+      "title": "Startup news and updates: daily roundup (November 3, 2026)",
+      "outlet": "YourStory",
+      "url": "https://yourstory.com/2026/11/startup-news-updates-daily-roundup-november-3-2026"
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "prevRank": 7,
+    "id": "startups-20261220-am-01",
+    "date": "2026-12-20",
+    "headline": "SOLARA raises ₹250 Cr from Faering Capital for home and kitchen appliances",
+    "summary": "SOLARA, a Hyderabad-based home and kitchen appliances brand, raised ₹250 crore (~$27M) in its first institutional round from private equity firm Faering Capital. The company makes consumer appliances and is expanding its product range and distribution network across India.",
+    "why": "Faering Capital's bet on consumer hardware signals that India's home appliance market is ripe for a D2C shake-up. For product leaders, the playbook of digitally-native brands disrupting legacy consumer categories — proven in personal care and food — is now reaching kitchen and home appliances.",
     "real": {
      "score": 4,
      "label": "Confirmed · company announcement"
     },
     "trend": {
-     "id": "ai-infra-buildout",
-     "label": "AIInfraBuildout"
+     "id": "india-startup-ecosystem",
+     "label": "IndiaStartupEcosystem"
     },
-    "cardId": "startups-20261215-pm-01",
+    "cardId": "startups-20261220-am-01",
     "sources": [
      {
-      "title": "Startup Funding Watch Dec 15",
-      "outlet": "The CODEW",
-      "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-15-2026.html"
+      "title": "SOLARA raises ₹250 Cr from Faering Capital",
+      "outlet": "Entrackr",
+      "url": "https://entrackr.com/"
      }
     ]
    },
    {
-    "rank": 19,
-    "prevRank": 20,
-    "id": "startups-20261215-am-01",
-    "date": "2026-12-15",
-    "headline": "NVIDIA picks up 14% of L&T's AI infrastructure arm for ₹219 Cr",
-    "summary": "NVIDIA acquired a 14% stake in L&T Semiconductor Technologies, L&T's dedicated AI infrastructure subsidiary, for approximately ₹219 crore. This deepens their February 2026 partnership and signals NVIDIA's growing commitment to India's sovereign AI infrastructure buildout.",
-    "why": "NVIDIA taking equity — not just selling chips — in an Indian AI infra company is a strong signal. It validates India as a serious market for sovereign AI compute, and it means L&T gets NVIDIA's technical depth baked into the partnership. For startups and product teams building AI in India, this could mean better local GPU access and lower latency.",
+    "rank": 12,
+    "prevRank": 8,
+    "id": "startups-20261220-am-02",
+    "date": "2026-12-20",
+    "headline": "Truecaller acquires TaskGenie to bring AI call assistants to 400M users",
+    "summary": "Truecaller acquired 100% of TaskGenie, the Indian AI startup behind the hiRobin AI call assistant app. The deal brings AI-powered call handling, scheduling and task automation capabilities into Truecaller's platform, which has over 400 million users globally.",
+    "why": "Voice AI is becoming the next distribution battleground. By acquiring TaskGenie, Truecaller moves from call identification to AI-managed calls — turning a utility into a platform. For product leaders in communications, this signals that standalone AI voice assistant apps may struggle against incumbents with existing user bases.",
     "real": {
      "score": 4,
-     "label": "Confirmed · reported by Inc42"
-    },
-    "trend": {
-     "id": "india-sovereign-ai",
-     "label": "IndiaSovereignAI"
-    },
-    "cardId": "startups-20261215-am-01",
-    "sources": [
-     {
-      "title": "NVIDIA Picks Up 14% Stake In L&T AI Infra Arm",
-      "outlet": "Inc42",
-      "url": "https://inc42.com/buzz/nvidia-14-percent-stake-lt-ai-infra-219-crore/"
-     }
-    ]
-   },
-   {
-    "rank": 20,
-    "prevRank": null,
-    "id": "startups-20261214-pm-01",
-    "date": "2026-12-14",
-    "headline": "ConfirmTkt Co-Founders Exit ixigo to Bootstrap New Venture Outside Travel",
-    "summary": "ConfirmTkt co-founders Dinesh Kumar Kotha (CEO) and Sripad Vaidya (COO) will step down from ixigo's train business on February 26, 2027, following a Le Travenues Technology board meeting on December 8. They plan to bootstrap a new business outside travel using their own capital until product-market fit.",
-    "why": "This signals founder restlessness inside acqui-hired teams. ixigo acquired ConfirmTkt, but the founders are leaving to build independently — a pattern that will repeat as more India startups exit via acquisition rather than IPO, and acquired founders hit their earn-out cliffs.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company filing"
+     "label": "Confirmed · company announcement"
     },
     "trend": {
      "id": "india-startup-ecosystem",
      "label": "IndiaStartupEcosystem"
     },
-    "cardId": "startups-20261214-pm-01",
+    "cardId": "startups-20261220-am-02",
     "sources": [
      {
-      "title": "ConfirmTkt founders to bootstrap new venture after ixigo exit",
+      "title": "Truecaller acquires TaskGenie",
+      "outlet": "Entrackr",
+      "url": "https://entrackr.com/"
+     }
+    ]
+   },
+   {
+    "rank": 13,
+    "prevRank": null,
+    "id": "startups-20261220-pm-01",
+    "date": "2026-12-20",
+    "headline": "Indian startups raise $253M across 25 deals, down 38% WoW",
+    "summary": "Indian startups raised $253M across 25 deals in the week of December 14-18, down 38% from $410M the previous week. No mega rounds this time. Key deals: Skillmatics $65M (Premji Invest), Prozo $36M (L Catterton), SOLARA $27M (Faering Capital), Country Delight $25M (Temasek), and Sugar.fit $17M (Bertelsmann India). E-commerce led with $135M across six deals.",
+    "why": "The dip after last week's spike is normal weekly variance, but the composition is telling: D2C dominates deal count while deeptech (VyomIC satellites, ASTRM defence AI, Aktoria robotics) draws early-stage capital. For product leaders, the Sugar.fit raise signals continued investor interest in AI-driven health and wellness platforms.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · Inc42 weekly tracker"
+    },
+    "trend": {
+     "id": "india-startup-ecosystem",
+     "label": "IndiaStartupEcosystem"
+    },
+    "cardId": "startups-20261220-pm-01",
+    "sources": [
+     {
+      "title": "Indian Startups Raised Over $253 Mn This Week",
+      "outlet": "Inc42",
+      "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+     }
+    ]
+   },
+   {
+    "rank": 14,
+    "prevRank": 9,
+    "id": "startups-20261218-am-02",
+    "date": "2026-12-18",
+    "headline": "Stripe Atlas census: startups now spend a third of operating costs on AI",
+    "summary": "Stripe's 10-year Atlas census of 1,000+ founders shows 2026-vintage startups spend roughly one-third of their operating costs on AI infrastructure and tools. 39% of founders said they would not have started their company without AI, and 48% of recent startups have just one full-time employee.",
+    "why": "AI is now the largest operating cost category for new startups, ahead of headcount. This reshapes unit economics: startups that once needed 10 engineers to ship can now ship with one founder and an AI budget. For product leaders evaluating competitive threats, the barrier to entry just dropped — but the margin structure shifted from people to compute.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · Stripe data"
+    },
+    "trend": {
+     "id": "agentic-enterprise",
+     "label": "Agentic enterprise"
+    },
+    "cardId": "startups-20261218-am-02",
+    "sources": [
+     {
+      "title": "Stripe Atlas 10-Year Census",
+      "outlet": "Stripe",
+      "url": "https://stripe.com/atlas/census"
+     }
+    ]
+   },
+   {
+    "rank": 15,
+    "prevRank": 10,
+    "id": "startups-20261218-pm-02",
+    "date": "2026-12-18",
+    "headline": "ixigo acquires controlling stake in Yatra Online for ₹1,081 Cr",
+    "summary": "Listed travel platform ixigo is acquiring up to 62.66% of Yatra Online for approximately ₹1,081 crore (~$117M). Yatra brings 1,300+ corporate travel clients and 80,000 hotel listings, complementing ixigo's strength in trains and buses.",
+    "why": "This is rare M&A-driven consolidation in India's listed tech space. For PMs, it signals that category winners are buying distribution and enterprise clients rather than building from scratch — a playbook that becomes more common as growth slows and capital efficiency matters.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · regulatory filing expected"
+    },
+    "trend": {
+     "id": "india-startup-ecosystem",
+     "label": "India startup ecosystem"
+    },
+    "cardId": "startups-20261218-pm-02",
+    "sources": [
+     {
+      "title": "Startup Roundup: Third week of December 2026",
+      "outlet": "LocalSamosa",
+      "url": "https://www.localsamosa.com/news/startup-roundup-third-week-of-december-2026-12920552"
+     }
+    ]
+   },
+   {
+    "rank": 16,
+    "prevRank": 11,
+    "id": "startups-20261217-pm-01",
+    "date": "2026-12-17",
+    "headline": "Physical Intelligence raises $1.5B+ at $20.6B for robot AI",
+    "summary": "Physical Intelligence closed a round exceeding $1.5 billion led by Avenir and Lux Capital, valuing the robot AI company at $20.6 billion. The company has now raised over $3.5 billion in total. Reuters and SiliconAngle confirmed the round.",
+    "why": "Robot AI crossing the $20B valuation threshold signals investors believe general-purpose robotic intelligence is no longer a research bet — it's a platform play. For product leaders in logistics, manufacturing or field operations, this is the clearest sign yet that robot-as-a-service offerings will accelerate.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · Reuters"
+    },
+    "trend": {
+     "id": "humanoid-factory-deployment",
+     "label": "Humanoid factory deployment"
+    },
+    "cardId": "startups-20261217-pm-01",
+    "sources": [
+     {
+      "title": "Physical Intelligence raises more than $1.5B",
+      "outlet": "Reuters",
+      "url": "https://www.reuters.com/technology/physical-intelligence-raises-funding/"
+     }
+    ]
+   },
+   {
+    "rank": 17,
+    "prevRank": 12,
+    "id": "startups-20261217-pm-02",
+    "date": "2026-12-17",
+    "headline": "Cyera raises $1B Series H at $20B to police AI agents' data access",
+    "summary": "Data security platform Cyera closed a $1 billion Series H at a $20 billion valuation, up from $12 billion in June. The company has now raised $1.4 billion this year as enterprises race to secure data flowing through AI agents and LLM pipelines.",
+    "why": "Every AI agent deployment creates new data-exposure vectors — agents reading, writing and moving sensitive data at machine speed. Cyera's valuation doubling in six months shows the market believes data-security-for-AI is an infrastructure category, not a feature. Product leaders deploying agents in regulated industries should budget for this layer.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · BusinessWire, TNW"
+    },
+    "trend": {
+     "id": "agent-security",
+     "label": "AgentSecurity"
+    },
+    "cardId": "startups-20261217-pm-02",
+    "sources": [
+     {
+      "title": "Cyera has now raised $1.4bn this year to police AI agents",
+      "outlet": "The Next Web",
+      "url": "https://thenextweb.com/news/cyera-400m-goldman-sachs-series-g-extension"
+     },
+     {
+      "title": "Startup Funding News: Cyera, Terray",
+      "outlet": "TechNWZ",
+      "url": "https://technwz.com/startup-funding-news-cyera-terray/"
+     }
+    ]
+   },
+   {
+    "rank": 18,
+    "prevRank": 13,
+    "id": "startups-20261217-am-03",
+    "date": "2026-12-17",
+    "headline": "Kello raises $3.7M seed from Peak XV for AI-powered recruitment",
+    "summary": "Bengaluru-based Kello raised a $3.71M seed round led by Peak XV Partners. The startup bills itself as an AI people-search engine covering 850M+ professional profiles, using AI to match candidates to roles faster than traditional sourcing. It competes in the rapidly crowding AI-recruitment space.",
+    "why": "Peak XV backing an AI recruitment play in India signals that talent-search is becoming an AI-native category. For product leaders hiring in India's tech market, this means more AI-sourced candidate pipelines — and a need to evaluate whether these tools actually reduce time-to-hire or just increase noise.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · company + investor"
+    },
+    "trend": {
+     "id": "india-startup-ecosystem",
+     "label": "IndiaStartupEcosystem"
+    },
+    "cardId": "startups-20261217-am-03",
+    "sources": [
+     {
+      "title": "Kello raises $3.71M seed from Peak XV",
       "outlet": "YourStory",
-      "url": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit"
+      "url": "https://yourstory.com/2026/12/kello-seed-funding-peak-xv"
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "prevRank": 14,
+    "id": "startups-20261217-am-04",
+    "date": "2026-12-17",
+    "headline": "GrowthCap Ventures launches ₹1,000 crore second fund for deeptech",
+    "summary": "GrowthCap Ventures announced a ₹1,000 crore (~$117M) second fund targeting roughly 30 startups in robotics, semiconductors, AI-native software, cybersecurity, and fintech infrastructure. The fund marks a deeptech-specific institutional bet in India's venture ecosystem.",
+    "why": "A dedicated deeptech fund of this size in India signals that institutional capital is moving beyond consumer internet into hardware and infrastructure plays. Product leaders in adjacent spaces should expect more competition from well-funded deeptech startups entering their markets.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · fund announcement"
+    },
+    "trend": {
+     "id": "india-deeptech-funding",
+     "label": "IndiaDeeptechFunding"
+    },
+    "cardId": "startups-20261217-am-04",
+    "sources": [
+     {
+      "title": "GrowthCap Ventures launches ₹1,000 crore second fund",
+      "outlet": "YourStory",
+      "url": "https://yourstory.com/2026/12/growthcap-ventures-second-fund"
+     }
+    ]
+   },
+   {
+    "rank": 20,
+    "prevRank": 15,
+    "id": "startups-20261216-pm-02",
+    "date": "2026-12-16",
+    "headline": "Nykaa acquires 55% of Deepika Padukone's 82°East for ₹40.4 crore",
+    "summary": "Nykaa (FSN E-Commerce) acquired a 55% majority stake in 82°East, the premium skincare brand founded by actress Deepika Padukone, for ₹40.4 crore (~$4.7M). 82°East launched in 2022 and had reached an estimated ₹60–80 crore in annual revenue. Nykaa plans to scale the brand across its marketplace, retail stores and international channels.",
+    "why": "Nykaa is buying distribution leverage — a celebrity-backed D2C brand at under 1x revenue. For product leaders, the signal is that India's beauty/personal-care M&A market now rewards brands with strong unit economics and celebrity pull at modest valuations, as the D2C funding winter forces founders to exit.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · regulatory filing"
+    },
+    "trend": {
+     "id": "india-startup-ecosystem",
+     "label": "India startup ecosystem"
+    },
+    "cardId": "startups-20261216-pm-02",
+    "sources": [
+     {
+      "title": "Nykaa acquires 55% stake in Deepika Padukone's 82°East skincare brand",
+      "outlet": "YourStory",
+      "url": "https://yourstory.com/2026/12/nykaa-acquires-82-east-deepika-padukone"
      }
     ]
    }
@@ -1158,10 +1168,10 @@
  },
  "fintech": {
   "topic": "fintech",
-  "updatedAt": "2026-12-20T03:06:05Z",
+  "updatedAt": "2026-12-21T03:06:01Z",
   "window": {
-   "from": "2026-11-20",
-   "to": "2026-12-20"
+   "from": "2026-11-21",
+   "to": "2026-12-21"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
@@ -1547,97 +1557,7 @@
    },
    {
     "rank": 14,
-    "prevRank": null,
-    "id": "fintech-20261220-am-01",
-    "date": "2026-12-20",
-    "headline": "Nubank launches 'Nubank for Agents' — ChatGPT and Claude can now read balances and prepare Pix payments",
-    "summary": "Nubank launched 'Nubank for Agents' in Brazil, allowing AI assistants including ChatGPT and Claude to read account balances, view transaction history, and prepare Pix instant payment instructions — all with explicit customer approval at each step. The integration uses Nubank's existing API infrastructure with added agent-specific auth and consent flows.",
-    "why": "This is the first major bank to give AI agents structured read-and-prepare access to live accounts. The consent-per-action model sets a template other banks will follow. For fintech product leaders, this accelerates the timeline for building agent-compatible banking APIs — customers will start expecting it.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company launch"
-    },
-    "trend": {
-     "id": "agentic-payments",
-     "label": "AgenticPayments"
-    },
-    "cardId": "fintech-20261220-am-01",
-    "sources": [
-     {
-      "title": "Nubank launches agent banking for AI assistants",
-      "outlet": "Unite AI",
-      "url": "https://www.unite.ai/"
-     },
-     {
-      "title": "Nubank for Agents rolls out in Brazil",
-      "outlet": "Payment Expert",
-      "url": "https://paymentexpert.com/"
-     }
-    ]
-   },
-   {
-    "rank": 15,
-    "prevRank": null,
-    "id": "fintech-20261220-am-02",
-    "date": "2026-12-20",
-    "headline": "APEXX breach exposes 575K+ airline passenger payment records",
-    "summary": "Payment orchestrator APEXX suffered a data breach exposing 575,000+ passenger records from airline clients including Ryanair (~500K), Jet2 (~75K), and Virgin Atlantic (~100). Exposed data includes names, email addresses, partial card numbers, booking references and payment metadata. APEXX has notified affected airlines and regulators.",
-    "why": "Payment orchestrators are single points of failure — one breach exposes data across all merchant clients. For fintech product leaders, this underscores the need to audit your payment stack's data-at-rest encryption and test whether your orchestrator's breach response SLAs actually hold up.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · breach report"
-    },
-    "trend": {
-     "id": "fintech-cyber-risk",
-     "label": "FintechCyberRisk"
-    },
-    "cardId": "fintech-20261220-am-02",
-    "sources": [
-     {
-      "title": "APEXX data breach exposes airline passenger records",
-      "outlet": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/"
-     },
-     {
-      "title": "APEXX breach analysis",
-      "outlet": "SecurityAffairs",
-      "url": "https://securityaffairs.com/"
-     }
-    ]
-   },
-   {
-    "rank": 16,
-    "prevRank": null,
-    "id": "fintech-20261220-am-03",
-    "date": "2026-12-20",
-    "headline": "X Money opens to all US users with salary deposit, Visa debit card and 4-6% yield",
-    "summary": "X (formerly Twitter) opened X Money to all eligible US users, offering salary receipt via direct deposit, peer-to-peer transfers, a Visa debit card, and 4-6% yield on balances through Cross River Bank. The service builds on X's earlier payments licence acquisitions and positions the platform as a fintech super-app.",
-    "why": "X Money tests whether a social platform can convert engagement into financial services at scale — the same bet WeChat Pay and Alipay won in China. For fintech product leaders, the 4-6% yield (subsidised to attract deposits) and social distribution create a new competitive vector for neobanks and payment apps in the US.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · product launch"
-    },
-    "trend": {
-     "id": "fintech-charters",
-     "label": "FintechsBecomeBanks"
-    },
-    "cardId": "fintech-20261220-am-03",
-    "sources": [
-     {
-      "title": "X Money launches nationwide",
-      "outlet": "Bloomberg",
-      "url": "https://www.bloomberg.com/"
-     },
-     {
-      "title": "X Money features and banking partnership",
-      "outlet": "American Banker",
-      "url": "https://www.americanbanker.com/"
-     }
-    ]
-   },
-   {
-    "rank": 17,
-    "prevRank": 14,
+    "prevRank": 17,
     "id": "fintech-20261209-pm-02",
     "date": "2026-12-09",
     "headline": "Equifax completes $750M acquisition of Mexico's Circulo de Credito",
@@ -1661,68 +1581,8 @@
     ]
    },
    {
-    "rank": 18,
-    "prevRank": null,
-    "id": "fintech-20261219-am-01",
-    "date": "2026-12-19",
-    "headline": "Wise connects accounts to ChatGPT and Claude via MCP — but can't move money yet",
-    "summary": "Wise launched an MCP (Model Context Protocol) integration that lets users check balances, payment status and conversion costs through ChatGPT and Claude. The integration is read-only — payments still require authorisation inside the Wise app. HSBC, meanwhile, moved to block all third-party AI agents from customer accounts.",
-    "why": "Wise is drawing the first credible line between 'AI reads your finances' and 'AI moves your money.' For product leaders in fintech, this read-only-first approach is a template: ship visibility, build trust, then unlock write access. HSBC's opposite move shows the regulatory and liability tensions that will define this space.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · company launch"
-    },
-    "trend": {
-     "id": "agentic-payments",
-     "label": "AgenticPayments"
-    },
-    "cardId": "fintech-20261219-am-01",
-    "sources": [
-     {
-      "title": "Wise for AI - MCP",
-      "outlet": "Wise",
-      "url": "https://wise.com/feature/wise-for-ai-mcp"
-     },
-     {
-      "title": "Behind Fintech Daily - 18 December 2026",
-      "outlet": "Behind Fintech",
-      "url": "https://behindfintech.substack.com/p/behind-fintech-daily-18-december"
-     },
-     {
-      "title": "HSBC AI Agents Policy",
-      "outlet": "HSBC",
-      "url": "https://www.hsbc.com/ai-agents"
-     }
-    ]
-   },
-   {
-    "rank": 19,
-    "prevRank": null,
-    "id": "fintech-20261219-pm-01",
-    "date": "2026-12-19",
-    "headline": "RBI Central Board greenlights external review of KYC/AML framework, depositor protection and customer service norms",
-    "summary": "At its 626th meeting in Shillong on 18 December, chaired by Governor Sanjay Malhotra, the RBI Central Board approved an independent external review of three areas: the KYC and AML framework, the Depositor Education and Awareness Fund scheme covering unclaimed deposits, and bank customer service norms. The five-member Independent Thematic Review Committee (ITRC), led by former IRDAI Chairman Debasish Panda, will conduct the review.",
-    "why": "An external review of KYC/AML rules could simplify onboarding for digital-first financial products and reduce compliance costs — or tighten them further. For product leaders in fintech, lending and insurance, the review's recommendations will directly affect customer-acquisition funnels, V-KYC flows and the cost of compliance infrastructure.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · RBI press release"
-    },
-    "trend": {
-     "id": "india-kyc-reform",
-     "label": "IndiaKYCReform"
-    },
-    "cardId": "fintech-20261219-pm-01",
-    "sources": [
-     {
-      "title": "RBI clears external review of KYC, AML rules",
-      "outlet": "Elets BFSI",
-      "url": "https://bfsi.eletsonline.com/rbi-kyc-aml-customer-service-review/"
-     }
-    ]
-   },
-   {
-    "rank": 20,
-    "prevRank": 15,
+    "rank": 15,
+    "prevRank": 20,
     "id": "fintech-20261208-am-01",
     "date": "2026-12-08",
     "headline": "InCred Holdings IPO opens Dec 9 — eyes $1B valuation at ₹123–130",
@@ -1752,6 +1612,151 @@
       "title": "InCred Sets ₹123–₹130 IPO Price Band, Eyes $1 Bn Valuation",
       "outlet": "Inc42",
       "url": "https://inc42.com/buzz/incred-sets-₹123-₹130-ipo-price-band-eyes-1-bn-valuation/"
+     }
+    ]
+   },
+   {
+    "rank": 16,
+    "prevRank": null,
+    "id": "fintech-20261208-pm-01",
+    "date": "2026-12-08",
+    "headline": "New York's top financial regulator opens probe into agentic AI risks in banking and insurance",
+    "summary": "The New York State Department of Financial Services issued a request for information on consumer-facing agentic AI, asking banks, insurers, AI developers and fintechs how autonomous agents are deployed and where they create risk. The RFI covers four themes: use cases and benefits/risks, data use and training, agent actions and controls, and cybersecurity. Responses will shape future DFS policy.",
+    "why": "NY DFS regulates the largest US financial market and its guidance often becomes the de facto national standard. This is the first major US regulator to specifically target agentic AI — not just AI in general — in financial services. Product teams building AI agents for payments, lending, or insurance should expect the RFI's four themes to become compliance requirements within 12–18 months.",
+    "real": {
+     "score": 5,
+     "label": "Solid · government press release"
+    },
+    "trend": {
+     "id": "agent-regulation",
+     "label": "AgentRegulation"
+    },
+    "cardId": "fintech-20261208-pm-01",
+    "sources": [
+     {
+      "title": "DFS Acting Superintendent Asrow Seeks Information on Agentic AI",
+      "outlet": "NY DFS",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203"
+     },
+     {
+      "title": "New York regulator probes agentic AI risks in finance",
+      "outlet": "FinTech Global",
+      "url": "https://fintech.global/2026/12/08/new-york-regulator-probes-agentic-ai-risks-in-finance"
+     }
+    ]
+   },
+   {
+    "rank": 17,
+    "prevRank": null,
+    "id": "fintech-20261207-pm-01",
+    "date": "2026-12-07",
+    "headline": "Razorpay files updated DRHP — ₹2,700 Cr fresh issue, India B2B turns EBITDA positive",
+    "summary": "Razorpay filed an updated draft red herring prospectus with SEBI for a ₹2,700 crore fresh issue alongside an offer for sale. H1 FY27 revenue reached Rs 2,408 crore. The India B2B segment turned EBITDA positive for the first time. Five book-running lead managers — Axis Capital, Citi, JP Morgan, Kotak Mahindra Capital and Goldman Sachs — are handling the offer.",
+    "why": "Razorpay's DRHP is the most consequential Indian fintech filing in years. B2B turning EBITDA positive answers the unit-economics question that has hung over Indian payment companies since the zero-MDR era. The five-bank syndicate signals serious institutional demand. For fintech PMs, Razorpay's public financials will become the benchmark every Indian payment startup is measured against.",
+    "real": {
+     "score": 5,
+     "label": "Solid · regulatory filing with audited financials"
+    },
+    "trend": {
+     "id": "india-fintech-ipo-wave",
+     "label": "India fintech IPO wave"
+    },
+    "cardId": "fintech-20261207-pm-01",
+    "sources": [
+     {
+      "title": "Razorpay files updated DRHP with SEBI",
+      "outlet": "Inc42",
+      "url": "https://inc42.com/buzz/razorpay-ipo/"
+     }
+    ]
+   },
+   {
+    "rank": 18,
+    "prevRank": null,
+    "id": "fintech-20261207-am-01",
+    "date": "2026-12-07",
+    "headline": "UK regulator orders Visa and Mastercard to open their books on card fees",
+    "summary": "The UK Payment Systems Regulator has directed Mastercard and Visa to submit detailed financial reports on their UK card operations. The PSR's market review found the networks do not face effective competition for merchant services and that scheme and processing fees have risen without clear cost justification.",
+    "why": "If the UK forces card-network fee transparency, other regulators will follow. Product leaders in payments need to plan for a world where interchange and scheme fees face downward pressure — which changes unit economics for card-based products and strengthens the case for account-to-account alternatives like Open Banking.",
+    "real": {
+     "score": 5,
+     "label": "Solid · regulator direction published"
+    },
+    "trend": {
+     "id": "fintech-charters",
+     "label": "Fintechs become banks"
+    },
+    "cardId": "fintech-20261207-am-01",
+    "sources": [
+     {
+      "title": "PSR takes action to boost transparency in card fees",
+      "outlet": "UK PSR",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-takes-action-to-boost-transparency-and-governance-in-card-scheme-and-processing-fees/"
+     },
+     {
+      "title": "UK Orders Visa and Mastercard to Open Their Books",
+      "outlet": "PYMNTS",
+      "url": "https://pymnts.com/legal/2026/uk-orders-visa-and-mastercard-to-open-their-books-amid-card-fee-probe"
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "prevRank": null,
+    "id": "fintech-20261206-pm-01",
+    "date": "2026-12-06",
+    "headline": "OCC clears the way for US banks to invest in fintechs through VC funds",
+    "summary": "The OCC issued an interpretive letter replacing older guidance, confirming that national banks can invest in fintech-focused venture capital funds and in fintech vendors that support their core business. The fintechs must align with the bank's business activities. Comptroller Jonathan Gould framed it as giving banks clarity and competitive access to new technology.",
+    "why": "This is a quiet but significant unlock. Banks no longer need to guess whether a VC investment in a fintech partner is permissible — they have a clear letter saying yes. Expect more bank-led fintech funds and strategic minority stakes, especially in payments and lending infrastructure startups.",
+    "real": {
+     "score": 5,
+     "label": "Solid · OCC interpretive letter"
+    },
+    "trend": {
+     "id": "fintech-charters",
+     "label": "FintechCharters"
+    },
+    "cardId": "fintech-20261206-pm-01",
+    "sources": [
+     {
+      "title": "OCC gives banks green light to invest in fintechs via VCs",
+      "outlet": "American Banker",
+      "url": "https://americanbanker.com/news/occ-gives-banks-green-light-to-invest-in-fintechs-via-vcs"
+     }
+    ]
+   },
+   {
+    "rank": 20,
+    "prevRank": null,
+    "id": "fintech-20261205-pm-01",
+    "date": "2026-12-05",
+    "headline": "Stripe launches managed stablecoin card issuing across 30+ markets with Apple Pay and Google Pay",
+    "summary": "Stripe launched a managed card issuing programme that lets fintechs and platforms issue virtual cards linked to customers' stablecoin balances. Stablecoins are converted to fiat at the point of purchase. The programme covers 30+ markets, supports Apple Pay and Google Pay, and gives businesses 100% of interchange on eligible transactions. Stripe handles KYC, processing, conversion, settlement and cardholder support.",
+    "why": "This turns stablecoins from a crypto-native asset into a consumer spending instrument. For fintech product leaders, Stripe is doing what platforms couldn't do alone: wrapping stablecoin balances in the familiar card-network UX without requiring merchants to know or care about the underlying asset. If you run a marketplace, gig platform or freelancer tool where users hold balances, this is a ready-made way to let them spend without a bank account — and you keep the interchange.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Product launch"
+    },
+    "trend": {
+     "id": "stablecoin-mainstream",
+     "label": "StablecoinMainstream"
+    },
+    "cardId": "fintech-20261205-pm-01",
+    "sources": [
+     {
+      "title": "Issue stablecoin cards globally on a proven platform",
+      "outlet": "Stripe",
+      "url": "https://stripe.com/issuing/stablecoin-cards"
+     },
+     {
+      "title": "Stablecoin-backed card issuing documentation",
+      "outlet": "Stripe Docs",
+      "url": "https://docs.stripe.com/issuing/stablecoin-cards"
+     },
+     {
+      "title": "Stripe plans stablecoin card rollout in more than 100 countries",
+      "outlet": "Northeast Times",
+      "url": "https://northeasttimes.com/2026/10/05/stripe-plans-stablecoin-card-rollout-in-more-than-100-countries/"
      }
     ]
    }
