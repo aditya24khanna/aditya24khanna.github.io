@@ -1,0 +1,39 @@
+{
+ "tldr": "Alloy's 2027 State of Fraud report found that 61% of fraud attempts involve genuine customer accounts via ATO or authorised scams, pushing synthetic identity fraud down to fifth place. The threat model has fundamentally shifted.",
+ "context": "Alloy surveyed over 500 US fraud decision-makers for its 2027 State of Fraud report, finding that the dominant fraud threat has shifted from fake identities to compromised real ones. 61% of fraud attempts now involve genuine customer accounts, either through account takeover (ATO) or authorised push payment scams.\n\nSynthetic identity fraud \u2014 once considered the fastest-growing threat \u2014 has fallen to fifth place in the rankings. This decline may reflect improved identity verification at onboarding, but it also suggests that fraudsters have found it more efficient to compromise existing accounts than to create fake ones.\n\nThe shift has significant product implications. Traditional fraud prevention focused heavily on onboarding-time identity checks (KYC, document verification, biometric matching). While these remain necessary, they're insufficient against threats that originate from within verified accounts.\n\nThe rise of authorised scams is particularly challenging because the customer themselves initiates the transaction. No amount of identity verification catches a legitimate customer who has been socially engineered into sending money to a fraudster. This requires a different toolset: transaction-level behavioural analysis, real-time intervention, and customer education.",
+ "numbers": [
+  {
+   "v": "61%",
+   "k": "of fraud via genuine accounts"
+  },
+  {
+   "v": "500+",
+   "k": "US fraud decision-makers surveyed"
+  },
+  {
+   "v": "5th",
+   "k": "synthetic ID fraud ranking (down from #1)"
+  }
+ ],
+ "whyPM": "This report should trigger a strategy review for any fintech PM owning fraud prevention. If your fraud stack was built to catch synthetic identities at onboarding, you're optimised for a threat that's now fifth on the list.\n\nThe 61% figure means the majority of fraud now happens after onboarding, inside verified accounts. Product implications: continuous authentication (not just at login), transaction-level risk scoring, behavioural biometrics, and real-time intervention flows become critical.\n\nFor insurance PMs specifically, the ATO/scam pattern creates a liability question: when a customer is socially engineered into authorising a payment, who bears the loss? The EU's PSD3 framework is already mandating bank reimbursement for certain impersonation scams. India's regulatory approach to this is still evolving.",
+ "bull": "The fraud industry successfully pivots to continuous monitoring, reducing ATO and scam losses while maintaining seamless customer experience.",
+ "bear": "AI-powered social engineering makes authorised scams nearly undetectable, and the liability burden shifts to financial institutions, compressing margins across the industry.",
+ "unknowns": [
+  "Is the synthetic ID decline real or just better detection hiding the problem?",
+  "How do these trends differ outside the US?",
+  "What's the average loss per ATO incident vs. synthetic ID fraud?"
+ ],
+ "watch": [
+  "Behavioural biometrics adoption across fintech platforms",
+  "Regulatory frameworks for authorised scam liability (PSD3, RBI guidance)",
+  "AI-powered scam detection tools entering the market",
+  "Customer education effectiveness metrics"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech coverage",
+   "note": "Summary of Alloy's 2027 fraud report",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-ec2"
+  }
+ ]
+}

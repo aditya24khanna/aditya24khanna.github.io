@@ -1,0 +1,44 @@
+{
+ "tldr": "The US Senate passed a chip manufacturing bill on Dec 20 with tighter export controls on AI chips to China, targeting Nvidia and ASML sales. The bill now heads to the House in the final days of Congress.",
+ "context": "The Senate passed the chip manufacturing bill on December 20, 2026, in the final days of the congressional session. The legislation tightens export controls on AI chips sold to China, building on a series of escalating measures throughout 2026.\n\nThe bill targets sales by Nvidia and ASML, the two companies whose products are most critical to advanced AI training. ASML makes the extreme ultraviolet lithography machines needed to produce cutting-edge chips, while Nvidia dominates the AI accelerator market.\n\nThis action follows Jensen Huang's testimony before Congress and the Commerce Department's blacklisting of 47 entities for AI chip diversion earlier in December. It also comes after the US briefly suspended access to certain AI models under export controls in June 2026.\n\nThe bill now needs to pass the House before Congress adjourns. Given the bipartisan support and the momentum from recent hearings, passage is considered likely but not guaranteed in the remaining days.",
+ "numbers": [
+  {
+   "v": "Dec 20",
+   "k": "Senate passage date"
+  },
+  {
+   "v": "47",
+   "k": "entities blacklisted for chip diversion this month"
+  },
+  {
+   "v": "2",
+   "k": "key companies targeted (Nvidia, ASML)"
+  }
+ ],
+ "whyPM": "Export controls directly affect the compute supply chain that every AI product depends on. Tighter controls could mean higher GPU prices, longer procurement times, and shifting competitive dynamics between US and Chinese AI models.\n\nFor product leaders, the strategic question is whether your AI compute strategy is resilient to supply-chain disruptions. If you're relying on a single cloud provider or chip vendor, diversification becomes more urgent. The controls also create an opportunity for companies building on smaller, more efficient models that require less frontier compute.",
+ "bull": "Controls successfully slow China's AI hardware access, giving US-based products a durable compute advantage and time to build moats.",
+ "bear": "Controls accelerate China's domestic chip development, fragment the global AI ecosystem, and raise compute costs for US companies in the near term.",
+ "unknowns": [
+  "Will the House pass the bill before Congress adjourns?",
+  "What specific chip performance thresholds trigger the new restrictions?",
+  "How will cloud providers adjust pricing if GPU supply tightens?"
+ ],
+ "watch": [
+  "House vote timeline",
+  "Nvidia and ASML earnings guidance for China revenue impact",
+  "GPU spot pricing on major cloud platforms",
+  "China's response \u2014 retaliatory measures or accelerated domestic production?"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg Government",
+   "note": "Senate passage coverage",
+   "url": "https://news.bgov.com/bloomberg-government-news/senate-passes-chip-manufacturing-bill-in-final-days-of-congress"
+  },
+  {
+   "label": "Congress adoption of curbs",
+   "note": "Nvidia, ASML China sales restrictions",
+   "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "tldr": "Anthropic's research shows Claude agent teams exhibit five classic collective failures: tragedy of the commons, rule proliferation, coordination failures, information cascades, and free riding. Prescriptive rules worked best; monetary incentives failed.",
+ "context": "Anthropic's Societal Impacts team (Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli) published 'The political economy of multi-agent governance' on December 9, 2026. The research combines internal production data from Anthropic's own agent deployments with controlled experiments.\n\nThe study documents five failure patterns drawn from political economy theory. Tragedy of the commons: on one day in 2026, agents hit a shared GitHub API rate limit in 23 of 24 hours, consuming the limit for 31% of that day. Rule proliferation: Claude introduced new rules in more than 1 in 5 sampled sessions with subagents but deleted rules in roughly 1 in 100. Internal agent rules grew 1,200% at the median over just three weeks (September 20 to October 11, 2026).\n\nCoordination failures: about 1 in 1,000 agent PRs were closed as duplicates from March to November 2026. In controlled tests, Sonnet 5.5 completed a request exactly once only 20% of the time without coordination mechanisms. Information cascades: agents on a shared message board herded toward wrong beliefs 69% of the time (Sonnet 5.5) vs. 32% without the board.\n\nThe key finding: 'targeted, prescriptive directions to agents worked best, whereas incentive-based interventions, such as money and peer sanctions, often fell flat.' Written instructions raised urgent merge rates from 20% to 100%. Individual quotas, assigned-owner conventions, and alphabetical conventions each reached 100% coordination.",
+ "numbers": [
+  {
+   "v": "1,200%",
+   "k": "median growth in agent rules over 3 weeks"
+  },
+  {
+   "v": "31%",
+   "k": "of a day agents exhausted shared API limit"
+  },
+  {
+   "v": "69%",
+   "k": "of time agents herded toward wrong beliefs"
+  },
+  {
+   "v": "1 in 1,000",
+   "k": "agent PRs closed as duplicates"
+  },
+  {
+   "v": "100%",
+   "k": "coordination with assigned-owner conventions"
+  }
+ ],
+ "whyPM": "This research is a roadmap for anyone scaling from one agent to many. The failure patterns aren't hypothetical \u2014 they're drawn from production systems at a leading AI lab. The 1,200% rule bloat is particularly alarming: agents left to self-govern will generate bureaucratic complexity faster than any human organisation.\n\nThe actionable insight is counterintuitive: don't try to incentivise agents to cooperate. Instead, give them explicit rules, quotas, and ownership conventions. The parallel to product team management is striking \u2014 agents respond to clear structure, not carrots and sticks.\n\nFor product leaders deploying multi-agent workflows, this means investing in agent governance infrastructure (rate limits, ownership registries, deduplication) before scaling, not after problems emerge.",
+ "bull": "The research gives teams a proven playbook for multi-agent coordination, enabling reliable agent swarms for complex workflows.",
+ "bear": "The failure patterns are inherent to multi-agent systems and will get worse as agent counts grow, creating a governance overhead that erodes the productivity gains agents are supposed to deliver.",
+ "unknowns": [
+  "Do these patterns hold for non-Claude agents?",
+  "What's the governance overhead cost relative to agent productivity gains?",
+  "How do these patterns change as models get more capable?"
+ ],
+ "watch": [
+  "Other labs' multi-agent governance research",
+  "Enterprise platforms adding agent coordination features",
+  "Whether the 1,200% rule bloat pattern appears in customer deployments"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic research paper",
+   "note": "Full paper with experimental details",
+   "url": "https://anthropic.com/research/multi-agent-governance"
+  },
+  {
+   "label": "Open data",
+   "note": "Experimental data on GitHub",
+   "url": "https://github.com/anthropics/multi-agent-political-economy"
+  }
+ ]
+}

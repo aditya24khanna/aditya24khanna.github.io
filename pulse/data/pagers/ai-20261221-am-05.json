@@ -1,0 +1,47 @@
+{
+ "tldr": "Google Cloud launched SpannerCG, an open-source code-graph indexer and MCP tool, claiming up to 50% fewer tokens and 65% fewer tool calls for AI coding agents. It works with Claude Code, Antigravity, and Codex.",
+ "context": "Google Cloud released SpannerCG on December 19, 2026. The tool addresses a specific problem: AI coding agents typically spend 40-60% of their conversation turns and token budgets searching for code using grep, find, and full-file reads.\n\nSpannerCG builds a code graph \u2014 a structured index of code relationships \u2014 stored in the customer's Spanner instance. When an agent needs to understand a codebase, it queries the graph instead of reading files sequentially. This reduces both token consumption and the number of tool calls needed.\n\nGoogle's internal A/B tests on open-source repos showed up to 50% token reduction and 65% fewer tool calls, though the company notes results vary by codebase structure, language, model reasoning effort, and agent harness output limits.\n\nThe tool is available as an npm package (@google-cloud/spannercg) and as a Claude Code plugin. It supports optional SCIP files for compiler-verified references and includes features like blast-radius analysis and cross-repo navigation. For individual developers, SpannerOmni Developer edition offers a 90-day local trial.",
+ "numbers": [
+  {
+   "v": "50%",
+   "k": "token reduction claimed"
+  },
+  {
+   "v": "65%",
+   "k": "fewer tool calls"
+  },
+  {
+   "v": "40-60%",
+   "k": "of agent budget typically spent on code search"
+  },
+  {
+   "v": "90 days",
+   "k": "free local trial via SpannerOmni"
+  }
+ ],
+ "whyPM": "Token economics determine whether coding agents are a productivity multiplier or a cost centre. At current token prices, an agent that spends 60% of its budget on code search is burning money on navigation rather than reasoning.\n\nSpannerCG represents a shift in how the infrastructure layer is evolving around coding agents. Rather than making models better at searching, Google is making the codebase more searchable. This is the same pattern that made databases valuable \u2014 structured access is cheaper than brute-force search.\n\nFor product leaders evaluating coding agent adoption, the question is shifting from 'which model is best?' to 'what infrastructure makes any model efficient?' Tools like SpannerCG, combined with MCP standardisation, could make the infrastructure layer the key competitive battleground.",
+ "bull": "Code-graph tools become standard infrastructure, making coding agents economically viable for large enterprise codebases and accelerating adoption.",
+ "bear": "The claimed savings don't hold for messy, undocumented codebases \u2014 exactly the ones that need agent help most. Setup and maintenance costs offset token savings.",
+ "unknowns": [
+  "Do the savings hold for polyglot and legacy codebases?",
+  "What's the indexing latency for large repos with frequent changes?",
+  "Will competing code-graph tools fragment the standard?"
+ ],
+ "watch": [
+  "Adoption numbers and community benchmarks",
+  "Whether GitHub, GitLab, or Sourcegraph build competing solutions",
+  "Impact on coding agent pricing models"
+ ],
+ "deeper": [
+  {
+   "label": "Google Cloud blog post",
+   "note": "Full announcement with architecture details",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+  },
+  {
+   "label": "SpannerCG Codelab",
+   "note": "Hands-on tutorial",
+   "url": "https://codelabs.developers.google.com/spannercg-code-graphs-ai-agents"
+  }
+ ]
+}

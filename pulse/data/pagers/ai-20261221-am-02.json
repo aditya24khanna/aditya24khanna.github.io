@@ -1,0 +1,34 @@
+{
+ "tldr": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team, resigned to join METR, the AI evaluation organisation. He warned that AI capabilities are advancing faster than safety understanding.",
+ "context": "Neel Nanda was one of the leading figures in mechanistic interpretability \u2014 the field of reverse-engineering how neural networks process information internally. His team at DeepMind worked on understanding what happens inside AI models at the level of individual neurons and circuits.\n\nMETR (Model Evaluation and Threat Research) is an independent organisation focused on evaluating the capabilities and risks of frontier AI models. It conducts autonomous capability evaluations and has become a key reference for policymakers assessing AI risk.\n\nNanda's move from a lab building frontier models to an organisation evaluating them reflects a growing trend of safety talent migrating from builders to watchdogs. This follows similar moves by other prominent researchers who have concluded that internal safety teams face structural conflicts of interest.\n\nHis warning that capabilities are advancing faster than safety understanding echoes concerns raised throughout 2026, as labs have deployed increasingly autonomous agent systems while safety evaluation methodology struggles to keep pace.",
+ "numbers": [
+  {
+   "v": "1",
+   "k": "DeepMind interpretability team lead departing"
+  },
+  {
+   "v": "2026",
+   "k": "year of accelerating safety talent migration"
+  }
+ ],
+ "whyPM": "The talent flow from AI labs to evaluation organisations is a leading indicator of where regulatory pressure will land next. METR's evaluations directly influence policy decisions about which AI capabilities require additional oversight.\n\nFor product leaders, this means the bar for demonstrating AI safety will rise. External evaluations \u2014 not just internal testing \u2014 are becoming the standard that regulators and enterprise buyers expect. If you're deploying AI products in regulated industries, start budgeting for third-party safety evaluations now.",
+ "bull": "METR becomes more effective with top interpretability talent, producing evaluations that help the industry deploy AI more safely and build public trust.",
+ "bear": "The departure signals a brain drain from labs' internal safety teams, leaving fewer people to catch problems before deployment rather than after.",
+ "unknowns": [
+  "Will DeepMind replace Nanda or restructure the interpretability team?",
+  "What specific evaluations will Nanda focus on at METR?",
+  "Is this part of a broader wave of safety departures from DeepMind?"
+ ],
+ "watch": [
+  "DeepMind's response \u2014 do they backfill or deprioritise interpretability?",
+  "METR's next evaluation reports",
+  "Safety talent movement across other labs"
+ ],
+ "deeper": [
+  {
+   "label": "The Independent AI report",
+   "note": "Coverage of Nanda's resignation and warning",
+   "url": "https://theindependentai.com/news/2026-12-21/google-deepmind-interpretability-lead-neel-nanda"
+  }
+ ]
+}
