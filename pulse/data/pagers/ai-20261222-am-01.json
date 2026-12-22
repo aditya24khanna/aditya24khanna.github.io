@@ -1,0 +1,60 @@
+{
+ "tldr": "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on December 21, holding API prices flat while delivering major performance jumps — Opus 5.6 doubled its AutomationBench score and nearly doubled RoboDojo Sim. The release includes Claude 3D Builds for physical-object design and Constitution v2 with multi-agent governance rules.",
+ "context": "Anthropic's model releases have been accelerating: Fable 5.2 launched six weeks earlier at $8/$40 per million tokens, positioning it as the premium tier. Opus 5.6 at $4/$20 matches Fable on the Intelligence Index (both score 65) at half the cost, creating an unusual situation where the mid-tier model matches the flagship on headline benchmarks.\n\nThe performance jumps from Opus 5.5 are substantial across coding and business tasks. FrontierCode 2.0 hit 57.6%, Terminal-Bench 73.0%, and AutomationBench went from 27% to 63.0%. Customer testimonials reinforce these numbers: Klarna saw reductions in false claims, Wakefield's vulnerability discovery went from 46% to 75.4%, and Tenable cut attack-path ranking from 16-24 turns to 6-9.\n\nClaude 3D Builds (beta) is Anthropic's first move into physical-world applications — users can design objects, run physics simulations and stress tests, then export for manufacturing or 3D printing. It's available to Pro, Max and Ultra subscribers but uses significantly more plan usage per design.\n\nConstitution v2, published under CC0 1.0, introduces rules for multi-agent deployments (Claude collaborating with other AIs, resisting peer pressure from rogue agents), model welfare provisions (distress monitoring, deprecation interviews), and impartiality in AI R&D. The document replaces the January 2026 v1.\n\nNotably, Anthropic also added stricter safeguards in five high-risk domains (cybersecurity, biology, cryptanalysis, LLM pretraining, harmful images), switching to earlier models for under 0.5% of sessions. This follows criticism from Nvidia and others about Claude's restrictions.",
+ "numbers": [
+  {
+   "v": "$4/$20",
+   "k": "Opus 5.6 API price (input/output per 1M tokens)"
+  },
+  {
+   "v": "65",
+   "k": "Intelligence Index v5.1 score (matches Fable 5.2)"
+  },
+  {
+   "v": "63.0%",
+   "k": "AutomationBench 1.5 (up from 27% on Opus 5.5)"
+  },
+  {
+   "v": "57.6%",
+   "k": "FrontierCode 2.0 coding benchmark"
+  },
+  {
+   "v": "82.2%",
+   "k": "RoboDojo Sim (up from 39.4% on Opus 5.5)"
+  },
+  {
+   "v": "2x",
+   "k": "Holiday usage limit boost through Jan 3, 2027"
+  }
+ ],
+ "whyPM": "For product leaders building AI products, this release changes the cost-performance calculation. Opus 5.6 at $4/$20 delivers Fable-tier intelligence at half the cost — meaning you can now run more complex reasoning in production without blowing your inference budget. The AutomationBench jump (27% → 63%) is particularly relevant for anyone building business-process automation.\n\nThe customer benchmarks tell a practical story: fewer false claims (Klarna), better vulnerability discovery (Wakefield, 46% → 75.4%), and faster task completion (Tenable, 16-24 turns → 6-9). These are the metrics that matter for production deployment decisions.\n\nConstitution v2's multi-agent rules are a governance preview. As more products deploy multi-agent architectures, the question of how agents interact — and what happens when one goes rogue — becomes a product-design question, not just a safety research question. The CC0 license means you can use this framework as a starting point for your own agent governance policies.",
+ "bull": "Opus 5.6's cost-performance ratio triggers a wave of migration from GPT-6.3 Astra ($8/$40) and Gemini 4 Carbon ($4/$20), cementing Anthropic as the default for coding and business automation. Claude 3D Builds opens a new product category that attracts hardware and manufacturing customers.",
+ "bear": "The high-risk domain restrictions alienate power users and enterprise customers who need unfettered model access, pushing them to open-weight alternatives. Gemini 4 Neon's lead on AutomationBench (71% vs 63%) and aggressive pricing ($3/$15 with 95% cache discount) makes it the better choice for cost-sensitive automation.",
+ "unknowns": [
+  "How much plan usage does Claude 3D Builds actually consume per design session?",
+  "Will the high-risk domain restrictions trigger the same backlash that preceded this release?",
+  "What's Anthropic's pricing strategy if Opus matches Fable on benchmarks — does Fable get a capability bump or a price cut?"
+ ],
+ "watch": [
+  "Third-party benchmark comparisons at equivalent reasoning effort levels (Xhigh vs High distorts comparisons)",
+  "Enterprise migration patterns from GPT-6.3 Astra and Gemini in January",
+  "Whether Claude 3D Builds gets traction beyond hobbyists — manufacturing use cases would validate the product bet"
+ ],
+ "deeper": [
+  {
+   "label": "VentureBeat deep-dive",
+   "note": "Full benchmark tables and customer quotes",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+  },
+  {
+   "label": "Constitution v2 (full text)",
+   "note": "CC0-licensed, compare with v1",
+   "url": "https://www.anthropic.com/constitution"
+  },
+  {
+   "label": "Anthropic launch page",
+   "note": "Official specs and details",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  }
+ ]
+}

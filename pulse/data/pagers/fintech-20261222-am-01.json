@@ -1,0 +1,47 @@
+{
+ "tldr": "Visa's Oliver Jenkyn revealed that only 23% of US consumers trust GenAI platforms to make autonomous payments, but trust nearly triples to 61% when a Visa credential is involved. He also cited 225+ stablecoin-linked card programs across 50+ countries and predicted post-quantum cryptography will become a near-term priority.",
+ "context": "The trust data comes from Visa's own research, shared by Oliver Jenkyn (a senior Visa executive) in a year-end fintech roundup. While the methodology wasn't disclosed, the directional finding is significant: there's a massive trust gap between AI agents making payments autonomously and AI agents making payments with a trusted network brand attached.\n\nThe 23% → 61% jump (a 2.65x increase) suggests that payment network branding acts as a trust multiplier for agentic transactions. This has implications for the design of agent payment flows: rather than trying to build trust from scratch, fintechs can leverage existing payment brand recognition.\n\nJenkyn's mention of 225+ stablecoin-linked card programs across 50+ countries indicates how rapidly the crypto-to-traditional-payments bridge is scaling. These programs let users spend stablecoins through existing card networks, effectively embedding crypto into mainstream payment infrastructure.\n\nThe post-quantum cryptography prediction adds urgency to payment security planning. As quantum computing advances, current encryption standards used in payment processing could become vulnerable. NIST has already set an earlier compliance date, and Chrome will require post-quantum TLS by March 15, 2027.",
+ "numbers": [
+  {
+   "v": "23%",
+   "k": "US consumers trusting AI agents for autonomous payments"
+  },
+  {
+   "v": "61%",
+   "k": "Trust with Visa credential involved"
+  },
+  {
+   "v": "2.65x",
+   "k": "Trust multiplier from payment network branding"
+  },
+  {
+   "v": "225+",
+   "k": "Stablecoin-linked card programs globally"
+  },
+  {
+   "v": "50+",
+   "k": "Countries with stablecoin card programs"
+  }
+ ],
+ "whyPM": "The trust data is a product-design roadmap for agentic payments. If you're building AI-powered checkout or autonomous payment flows, the 23% baseline trust means most users won't use your product unless you add trust signals. The 61% with Visa tells you exactly what kind of trust signal works: familiar payment network branding.\n\nThe practical implication: don't build agent payments as a pure fintech product — build them as a co-branded experience with established networks. Visa, Mastercard and local schemes (RuPay, UPI in India) become critical partners, not just processing rails.\n\nThe stablecoin card data (225+ programs across 50+ countries) is relevant for PMs in cross-border payments and remittances. Stablecoin-to-card bridges are becoming mainstream infrastructure, which means your product strategy needs to account for users who hold crypto and want to spend it through traditional channels.\n\nPost-quantum cryptography is a compliance planning item. If Chrome enforces post-quantum TLS by March 2027, every payment flow running through a browser needs to be ready. That's a technical migration with PM implications — budget, timeline and testing.",
+ "bull": "Agentic payments take off faster than expected as fintechs partner with Visa and Mastercard to solve the trust problem. The 61% trust figure with network branding proves sufficient for mainstream adoption, and transaction volumes grow 5-10x in 2027.",
+ "bear": "The 23% trust figure proves sticky. High-profile fraud incidents involving AI agents making unauthorized payments set the category back years. Regulators impose strict liability on companies deploying autonomous payment agents.",
+ "unknowns": [
+  "What was the sample size and methodology of Visa's trust survey?",
+  "Does the trust dynamic differ by geography, age or income segment?",
+  "How do other payment networks (Mastercard, American Express) fare on the same trust metric?",
+  "What specific use cases drive the 23% that already trust AI agents for payments?"
+ ],
+ "watch": [
+  "Whether Visa launches a specific product for agent-mediated payments in 2027",
+  "Post-quantum cryptography compliance timelines from major payment networks",
+  "Growth in stablecoin card program adoption metrics"
+ ],
+ "deeper": [
+  {
+   "label": "CrowdFund Insider: Full year-end fintech roundup",
+   "note": "Visa data, stablecoin figures and quantum security predictions",
+   "url": "https://www.crowdfundinsider.com/2026/12/330934-final-fintech-thoughts-of-the-week-for-2026-ai-agentic-payments-quantum-security-more/"
+  }
+ ]
+}

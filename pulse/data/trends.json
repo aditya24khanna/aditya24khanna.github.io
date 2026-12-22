@@ -112,9 +112,9 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 15,
+  "mentions": 16,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
   "summary": "Anthropic blocks pretraining research in next Opus, triggering #DeClaude public backlash with subscription cancellations.",
   "cardIds": [
    "ai-20261201-am-01",
@@ -131,7 +131,8 @@
    "ai-20261217-pm-04",
    "ai-20261220-am-02",
    "ai-20261220-am-03",
-   "ai-20261220-pm-01"
+   "ai-20261220-pm-01",
+   "ai-20261222-am-02"
   ]
  },
  {
@@ -155,9 +156,9 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 25,
+  "mentions": 26,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-20T02:41:26.067605Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
   "summary": "Nubank launches 'Nubank for Agents' — ChatGPT and Claude can read balances and prepare Pix payments.",
   "cardIds": [
    "fintech-20261121-pm-01",
@@ -184,7 +185,8 @@
    "fintech-20261217-am-03",
    "fintech-20261218-am-01",
    "fintech-20261219-am-01",
-   "fintech-20261220-am-01"
+   "fintech-20261220-am-01",
+   "fintech-20261222-am-01"
   ]
  },
  {
@@ -227,9 +229,9 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 17,
+  "mentions": 18,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-20T12:42:25Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
   "summary": "Indian startups raise $253M across 25 deals (Dec 14-18), down 38% WoW; D2C and deeptech lead.",
   "cardIds": [
    "startups-20261128-am-02",
@@ -248,7 +250,8 @@
    "startups-20261218-pm-02",
    "startups-20261220-am-01",
    "startups-20261220-am-02",
-   "startups-20261220-pm-01"
+   "startups-20261220-pm-01",
+   "startups-20261222-am-01"
   ]
  },
  {
@@ -987,9 +990,9 @@
   "topic": "ai",
   "label": "Agent commerce",
   "status": "rising",
-  "mentions": 10,
+  "mentions": 11,
   "firstSeen": "2026-11-26T12:45:00Z",
-  "lastSeen": "2026-12-21T12:48:12Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
   "summary": "AI agents acting on behalf of consumers in commercial interactions — calls, purchases, negotiations",
   "cardIds": [
    "ai-20261126-pm-02",
@@ -1001,7 +1004,8 @@
    "ai-20261208-pm-02",
    "ai-20261210-am-02",
    "ai-20261211-pm-04",
-   "ai-20261221-pm-02"
+   "ai-20261221-pm-02",
+   "ai-20261222-am-04"
   ]
  },
  {
@@ -2098,6 +2102,59 @@
   "lastSeen": "2026-12-21T12:48:12Z",
   "cardIds": [
    "fintech-20261221-pm-02"
+  ]
+ },
+ {
+  "id": "ai-model-launches",
+  "topic": "ai",
+  "label": "AIModelLaunches",
+  "status": "new",
+  "mentions": 2,
+  "firstSeen": "2026-12-22T02:50:36.482095Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
+  "summary": "Major model releases from frontier labs — new architectures, capability jumps and pricing changes that reshape what product teams can build.",
+  "cardIds": [
+   "ai-20261222-am-01",
+   "ai-20261222-am-05"
+  ]
+ },
+ {
+  "id": "ai-m-and-a",
+  "topic": "ai",
+  "label": "AIMAcquisitions",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-22T02:50:36.482095Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
+  "summary": "Mergers, acquisitions and major investments that reshape AI industry structure — vertical integration, talent acquisition and ecosystem control.",
+  "cardIds": [
+   "ai-20261222-am-03"
+  ]
+ },
+ {
+  "id": "ai-startup-funding",
+  "topic": "startups",
+  "label": "AIStartupFunding",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-22T02:50:36.482095Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
+  "summary": "Funding rounds in AI-focused startups — signals where venture capital sees the next wave of AI value creation.",
+  "cardIds": [
+   "startups-20261222-am-02"
+  ]
+ },
+ {
+  "id": "fintech-fraud-risk",
+  "topic": "fintech",
+  "label": "FintechFraudRisk",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-22T02:50:36.482095Z",
+  "lastSeen": "2026-12-22T02:50:36.482095Z",
+  "summary": "Fraud incidents, survey data and risk trends in digital payments and fintech — a growing challenge as transaction volumes scale.",
+  "cardIds": [
+   "fintech-20261222-am-02"
   ]
  }
 ]

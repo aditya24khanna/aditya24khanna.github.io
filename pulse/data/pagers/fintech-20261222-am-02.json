@@ -1,0 +1,47 @@
+{
+ "tldr": "A LocalCircles survey of 103,000+ responses across 329 Indian districts found that 40% of households experienced bank, UPI, card or other digital payment fraud in the last three years. 22% faced fraud multiple times, suggesting current prevention measures are inadequate for a significant segment.",
+ "context": "India's digital payments ecosystem has grown explosively — UPI alone processes billions of transactions monthly — but the fraud infrastructure hasn't kept pace. The LocalCircles survey, one of the largest on digital financial fraud in India, reveals a problem of significant scale.\n\nThe survey covered 103,000+ responses across 329 districts, giving it broad geographic representation. The key finding: 4 in 10 households (40%) experienced some form of digital financial fraud in the last three years. The breakdown — 22% multiple times, 18% once — is particularly concerning because repeat fraud suggests systemic failures rather than one-off incidents.\n\nFraud types covered include bank fraud, UPI fraud, card fraud and other digital payment fraud. The survey doesn't break down by channel, so it's unclear whether UPI, card-not-present or phishing is the primary vector.\n\nThis data comes at a time when regulators are pushing for greater digital payment adoption. RBI and NPCI have been expanding UPI's reach (UPI Lite, UPI for feature phones, cross-border UPI), which increases the attack surface. The end of SMS alerts for sub-Rs 500 UPI transactions (reported earlier) could exacerbate the detection problem.\n\nThe survey was published by YourStory, with the original research by LocalCircles. The methodology details beyond sample size and geographic coverage are limited.",
+ "numbers": [
+  {
+   "v": "40%",
+   "k": "Households that experienced digital financial fraud"
+  },
+  {
+   "v": "22%",
+   "k": "Households hit multiple times"
+  },
+  {
+   "v": "18%",
+   "k": "Households hit once"
+  },
+  {
+   "v": "103,000+",
+   "k": "Survey responses"
+  },
+  {
+   "v": "329",
+   "k": "Districts covered"
+  }
+ ],
+ "whyPM": "For fintech PMs in India, this is a user-trust metric that directly affects adoption, retention and regulatory risk. If 40% of households have been defrauded, that's 40% of potential users who have a reason to distrust digital payments — your product included.\n\nThe repeat-fraud figure (22%) is the action item. It means current fraud-prevention measures — OTPs, transaction limits, cool-off periods — aren't working for a significant chunk of users. These users are likely less tech-savvy, older, or in lower-literacy segments where social-engineering attacks are most effective.\n\nProduct implications: (1) Post-incident response matters as much as prevention. If a user gets defrauded and your product doesn't help them recover quickly, they churn. (2) Account hardening after the first incident (forced password change, biometric lockout, temporary transaction limits) could reduce the 22% repeat rate. (3) Proactive fraud alerts — 'we blocked a suspicious transaction' — build trust even when nothing bad happened.\n\nThe regulatory angle is real. IRDAI, RBI and NPCI are all watching these numbers. Insurance products for digital fraud, mandatory fraud-reporting APIs and stricter KYC for high-risk transactions are all likely policy responses.",
+ "bull": "The survey triggers a regulatory push for stronger fraud prevention, leading to standardised fraud-detection APIs and mandatory reporting. Fintechs that invest in fraud prevention gain a competitive moat and earn user trust.",
+ "bear": "The fraud scale undermines user confidence in digital payments, slowing UPI adoption growth. Fintechs face increased compliance costs and liability exposure without a proportional increase in revenue.",
+ "unknowns": [
+  "Which fraud vector (UPI, card, bank transfer) accounts for the largest share?",
+  "What's the average fraud amount per incident?",
+  "How does the fraud rate correlate with geography, income and digital literacy?",
+  "What percentage of fraud victims got their money back through dispute resolution?"
+ ],
+ "watch": [
+  "RBI or NPCI response to the survey findings",
+  "Whether banks and fintechs start publishing their own fraud-rate metrics",
+  "Impact of SMS alert removal for sub-Rs 500 UPI transactions on fraud detection"
+ ],
+ "deeper": [
+  {
+   "label": "YourStory / LocalCircles: Survey findings",
+   "note": "Full survey data and methodology",
+   "url": "https://yourstory.com/2026/12/four-in-10-indian-households-financial-fraud-last-three-years-survey"
+  }
+ ]
+}

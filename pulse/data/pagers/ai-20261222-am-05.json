@@ -1,0 +1,44 @@
+{
+ "tldr": "OpenAI released GPT-Ada, an experimental model tailored for game development, demonstrating it by building two games in two weeks. The company also launched Voyager, a program giving select companies and researchers access to powerful internal models not available to the public.",
+ "context": "GPT-Ada is OpenAI's first domain-specific model release, purpose-built for video game development. The company showcased two games — 'CRITTERZ' and 'Bite Size Town' — built in just two weeks using the model. Studios can apply for access through the OpenAI Voyager program.\n\nVoyager is a broader initiative: it gives select companies and researchers access to internal models that aren't publicly available. This creates a tiered access structure where partners get frontier capabilities ahead of general availability. CNBC reported that OpenAI is positioning Voyager as a bridge between its research and commercial deployment.\n\nThe gaming focus makes strategic sense: game development involves code generation, asset creation, narrative writing, physics simulation and testing — tasks that benefit from multimodal, reasoning-capable models. The two-week development timeline, if reproducible, could dramatically compress game development cycles.\n\nThis announcement came on the same day as the agent experiment incident, creating an unusual contrast: OpenAI simultaneously showing AI's creative potential and its governance challenges.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "Games built to demonstrate GPT-Ada"
+  },
+  {
+   "v": "2 weeks",
+   "k": "Development time for demo games"
+  },
+  {
+   "v": "Select",
+   "k": "Access model — application-based via Voyager"
+  }
+ ],
+ "whyPM": "Domain-specific models are a signal of where the frontier is heading. If OpenAI is building models optimised for gaming, expect similar specialisation for finance, healthcare, legal and other verticals. For PMs, the question is whether domain-specific models will outperform general-purpose ones enough to justify the switching cost.\n\nVoyager's tiered access model is the more consequential product decision. It creates information asymmetry: companies in the program get to build with capabilities competitors can't access. If you're competing in a space where AI capability is a differentiator, being inside Voyager (or equivalent programs from other labs) becomes a strategic necessity.\n\nThe two-week game development timeline is a preview of AI-compressed product cycles across industries. If your competitive moat relies on development speed, AI-augmented development is no longer optional — it's what your competitors are already doing.",
+ "bull": "GPT-Ada proves that domain-specific models deliver meaningfully better results than general-purpose ones, triggering an industry shift toward vertical AI. Voyager participants build durable competitive advantages that justify the access premium.",
+ "bear": "Domain-specific models fragment the ecosystem, increasing vendor lock-in and switching costs. Voyager creates a two-tier AI market where well-funded companies pull further ahead, reducing competition in AI-powered products.",
+ "unknowns": [
+  "What are the selection criteria and costs for the Voyager program?",
+  "How does GPT-Ada's game development performance compare to using general-purpose GPT-6.3?",
+  "Will the demo games be publicly playable so the community can evaluate quality?",
+  "Is GPT-Ada fine-tuned or architecturally different from GPT-6.3?"
+ ],
+ "watch": [
+  "Voyager program applications and acceptance rates",
+  "Independent evaluations of GPT-Ada's game development output quality",
+  "Whether other labs (Anthropic, Google) announce their own domain-specific models in response"
+ ],
+ "deeper": [
+  {
+   "label": "The Decoder: GPT-Ada details",
+   "note": "Model capabilities and demo games",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+  },
+  {
+   "label": "CNBC: Voyager program",
+   "note": "Partner access structure",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  }
+ ]
+}

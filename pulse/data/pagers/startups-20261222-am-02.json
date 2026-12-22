@@ -1,0 +1,31 @@
+{
+ "tldr": "Dalpha raised $35 million to build AI systems that predict human behaviour, targeting enterprise use cases in personalisation, demand forecasting and churn prevention. The company sits at the intersection of behavioural science and machine learning.",
+ "context": "Dalpha's $35M raise positions it in an emerging category: behaviour-prediction AI. Unlike recommendation engines that react to past actions, behaviour-prediction systems aim to anticipate what users will do next — a capability with obvious value for e-commerce, financial services and SaaS.\n\nThe round was reported by SiliconANGLE, though detailed investor information and valuation were not disclosed. The funding amount ($35M) suggests this is likely a Series A or B, placing the company past the proof-of-concept stage.\n\nThe category sits at the intersection of behavioural economics, psychology and machine learning. Companies in this space argue that understanding human decision-making patterns — not just data patterns — produces more accurate and interpretable predictions.\n\nThis raise comes amid growing enterprise interest in AI that goes beyond content generation and coding assistance. Prediction-focused AI is finding product-market fit in areas where anticipating user behaviour creates direct business value: reducing churn, optimising pricing, personalising experiences and forecasting demand.",
+ "numbers": [
+  {
+   "v": "$35M",
+   "k": "Funding raised"
+  }
+ ],
+ "whyPM": "Behaviour prediction is the next frontier beyond recommendation engines. For PMs, the difference matters: recommendations react ('users who bought X also bought Y'), while predictions anticipate ('this user is likely to do Z in the next 48 hours'). The latter enables proactive product interventions — nudges, offers, friction reduction — before the user acts.\n\nThe enterprise use cases map directly to PM metrics: churn prediction feeds retention plays, demand forecasting feeds inventory and pricing, and behavioural anticipation feeds personalisation. If Dalpha or similar companies deliver on the promise, it could change how PMs think about user lifecycle management.\n\nThe interpretability angle is key for regulated industries. Financial services, insurance and healthcare PMs need to explain why a model recommended a particular action. Behaviour-prediction models grounded in behavioural science may offer more explainable outputs than black-box deep learning.",
+ "bull": "Behaviour-prediction AI becomes a standard enterprise capability within 2-3 years, with Dalpha establishing category leadership. The interpretability advantage over black-box models makes it the preferred approach for regulated industries.",
+ "bear": "The category fails to differentiate meaningfully from existing ML-based prediction tools. The $35M burn rate outpaces revenue growth, and the company struggles to prove ROI beyond what simpler statistical models already deliver.",
+ "unknowns": [
+  "Who led the round and at what valuation?",
+  "What specific industries and use cases is Dalpha targeting first?",
+  "How does their approach compare to existing behavioural analytics platforms (Amplitude, Mixpanel)?",
+  "What's the technical differentiation — novel architecture, proprietary data or behavioural science methodology?"
+ ],
+ "watch": [
+  "Dalpha's first major enterprise customer announcements",
+  "Competitive responses from established analytics platforms adding prediction capabilities",
+  "Whether the category attracts more funding in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "SiliconANGLE: Dalpha funding details",
+   "note": "Full funding announcement",
+   "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
+  }
+ ]
+}
