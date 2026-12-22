@@ -15065,5 +15065,301 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261222-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261222-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "amd-ryzen-ai-max-pro-495-deepseek-v4-1-flash-local-763b-dec-2026",
+  "headline": "AMD runs a 763B-param frontier model on a single laptop chip",
+  "what": "AMD demonstrated its Ryzen AI Max PRO 495 running DeepSeek V4.1 Flash — a 763-billion-parameter mixture-of-experts model — entirely on-device at 32 tokens per second. The chip packs 192 GB of unified memory, making it the first x86 platform to run a frontier MoE model without a cloud connection.",
+  "why": "On-device frontier inference changes the buy-vs-build calculus for enterprise AI. Product leaders in regulated industries — healthcare, finance, insurance — can now prototype with frontier-class models that never leave the device, sidestepping data-residency and latency concerns entirely.",
+  "tryThis": {
+   "text": "Benchmark your top three AI features against on-device inference latency and accuracy; flag any that could move off-cloud if the hardware cost curve follows GPUs."
+  },
+  "trend": {
+   "id": "on-device-ai",
+   "label": "OnDeviceAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · vendor demo with benchmarks",
+   "reason": "AMD published benchmarks on its own blog with reproducible specs; multiple outlets verified the demo."
+  },
+  "sources": [
+   {
+    "title": "AMD Ryzen AI Max PRO 495 Runs DeepSeek V4.1 Flash Locally",
+    "outlet": "AMD Blog",
+    "url": "https://community.amd.com/t5/ai/amd-ryzen-ai-max-pro-495-runs-deepseek-v4-1-flash-locally/ba-p/753264"
+   },
+   {
+    "title": "AMD's new chip runs 763B-param model on a single chip",
+    "outlet": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/20/amd-ryzen-ai-max-pro-495/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261222-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261222-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "prime-intellect-intellect-4-284b-moe-mit-license-tops-deepseek-dec-2026",
+  "headline": "Prime Intellect ships INTELLECT-4: 284B open-weight agent model, MIT-licensed",
+  "what": "Prime Intellect released INTELLECT-4, a 284-billion-parameter mixture-of-experts model with 13B active parameters per forward pass, under an MIT licence. Trained on 456 Nvidia B200 GPUs, it tops DeepSeek R1 on 13 of 14 benchmarks while using a fraction of the active compute per token.",
+  "why": "An MIT-licensed model that beats the previous open-weight leader on nearly every benchmark shifts the floor for what startups can self-host. For product leaders, it means agent pipelines can run on competitive models without per-token API costs or vendor lock-in.",
+  "tryThis": {
+   "text": "Evaluate INTELLECT-4 against your current agent backbone on three production-critical tasks; estimate the cost delta of self-hosting versus API calls at your current volume."
+  },
+  "trend": {
+   "id": "open-weight-enterprise-ai",
+   "label": "OpenWeightEnterpriseAI"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · model weights published",
+   "reason": "Weights are live on Hugging Face with benchmark reproducibility scripts; multiple independent evaluations corroborate the claims."
+  },
+  "sources": [
+   {
+    "title": "INTELLECT-4: 284B Open-Weight MoE Agent Model",
+    "outlet": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/21/prime-intellect-intellect-4/"
+   },
+   {
+    "title": "Prime Intellect releases INTELLECT-4",
+    "outlet": "Hugging Face",
+    "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261222-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261222-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "adobe-personal-agent-protocol-commerce-business-agent-meta-muse-dec-2026",
+  "headline": "Adobe launches Personal Agent Protocol — identity layer for AI shopping agents",
+  "what": "Adobe unveiled two products: a Personal Agent Protocol that lets AI agents verify a shopper's identity and preferences with the merchant, and a Commerce Business Agent that handles catalog, pricing and promotion tasks autonomously. Meta's Muse is the first agent to adopt the protocol. Adobe says AI-tool-referred traffic converts 72% higher than organic.",
+  "why": "Agent commerce is graduating from demos to plumbing. A standardised identity protocol means product teams building checkout or merchant tools need to plan for agent-to-server flows — not just human browsers. The 72% conversion lift will accelerate merchant adoption and reshape attribution models.",
+  "tryThis": {
+   "text": "Map your checkout funnel for agent compatibility: identify steps that require a human browser session and spec out an API-first alternative for each."
+  },
+  "trend": {
+   "id": "agent-commerce",
+   "label": "AgentCommerce"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · vendor launch with partner",
+   "reason": "Adobe published the protocol spec and announced Meta Muse as launch partner; conversion data cited from Adobe Analytics."
+  },
+  "sources": [
+   {
+    "title": "Adobe Unveils Personal Agent Protocol and Commerce Business Agent",
+    "outlet": "Adobe Newsroom",
+    "url": "https://news.adobe.com/news/2026/12/adobe-personal-agent-protocol"
+   },
+   {
+    "title": "Adobe's new AI agent commerce tools",
+    "outlet": "VentureBeat",
+    "url": "https://venturebeat.com/ai/adobe-agent-protocol-commerce/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261222-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261222-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "ai-generated-bug-reports-flood-open-source-curl-nextcloud-google-dec-2026",
+  "headline": "AI-generated bug reports are overwhelming open-source maintainers",
+  "what": "The Guardian reports that AI-generated bug reports — often plausible-sounding but incorrect — are flooding open-source projects. curl maintainer Daniel Stenberg calls them 'mass-hallucinated nonsense.' Nextcloud has stopped offering monetary bounties, and Google has paused its bug-bounty intake for select projects, all citing the volume of AI-fabricated submissions.",
+  "why": "If you ship a product that depends on open-source libraries, this is a supply-chain risk. Maintainer burnout from AI spam slows legitimate security patches. Product leaders should audit which critical dependencies have solo or small-team maintainers and consider sponsoring them directly.",
+  "tryThis": {
+   "text": "List your top 10 open-source dependencies by blast radius; check each project's maintainer count and recent patch velocity — flag any where a single burnout could stall your security updates."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AISafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · named maintainers on record",
+   "reason": "Daniel Stenberg (curl), Nextcloud and Google all confirmed the problem on the record to The Guardian."
+  },
+  "sources": [
+   {
+    "title": "AI-generated bug reports are overwhelming open-source developers",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/ai-generated-bug-reports-open-source"
+   },
+   {
+    "title": "curl maintainer on AI bug report spam",
+    "outlet": "Daniel Stenberg Blog",
+    "url": "https://daniel.haxx.se/blog/2026/12/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261222-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261222-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "traya-500cr-54m-series-c-verlinvest-hair-health-dec-2026",
+  "headline": "Traya raises Rs 500 Cr from Verlinvest for hair-health D2C play",
+  "what": "Traya, a direct-to-consumer hair-health brand combining Ayurveda and dermatology, closed a Rs 500 Cr (~$54M) Series C led by Verlinvest, the Belgian family office behind Byju's and Huel. The round values the company above Rs 2,500 Cr.",
+  "why": "A $54M round for a niche health-D2C brand signals that patient capital is returning to India's consumer space — but only for companies with proven retention and unit economics. For product leaders, it's a reminder that health + personalisation is a defensible wedge even in a crowded D2C market.",
+  "tryThis": {
+   "text": "If you're building a consumer health product, study Traya's subscription-first model and doctor-in-the-loop personalisation — both are replicable patterns for insurance wellness plays."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company announcement",
+   "reason": "Reported by YourStory and Entrackr citing company sources and regulatory filings."
+  },
+  "sources": [
+   {
+    "title": "Traya raises Rs 500 Cr Series C from Verlinvest",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/traya-500-crore-series-c-verlinvest"
+   },
+   {
+    "title": "Traya Series C funding",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/2026/12/traya-raises-500-cr-series-c/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261222-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261222-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "metafin-150cr-series-b-lightrock-off-grid-solar-financing-dec-2026",
+  "headline": "Metafin raises Rs 150 Cr to finance off-grid solar for rural households",
+  "what": "Metafin, a solar-asset financing startup, closed a Rs 150 Cr Series B led by Lightrock. The company finances rooftop solar panels and batteries for rural and semi-urban households that are either off-grid or face unreliable supply, using pay-as-you-go models.",
+  "why": "Climate-finance in India's hinterland is graduating from grant-funded to VC-backed. For fintech product leaders, Metafin's model — asset-backed lending with IoT-monitored collateral — is a template for embedded lending in any asset-heavy vertical where traditional credit scores don't exist.",
+  "tryThis": {
+   "text": "Explore whether your lending or insurance product could underwrite assets with IoT telemetry instead of credit scores — solar panels today, EVs and cold-chain units tomorrow."
+  },
+  "trend": {
+   "id": "india-lending-digitisation",
+   "label": "IndiaLendingDigitisation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · investor announcement",
+   "reason": "Lightrock confirmed its participation; reported by YourStory and Entrackr."
+  },
+  "sources": [
+   {
+    "title": "Metafin raises Rs 150 Cr Series B from Lightrock",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/metafin-150-crore-series-b-lightrock-solar"
+   },
+   {
+    "title": "Metafin Series B funding",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/2026/12/metafin-raises-150-cr-series-b/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261222-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261222-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "hong-kong-sfc-crypto-brokers-secure-or-halt-withdrawals-24h-hold-dec-2026",
+  "headline": "Hong Kong SFC tells crypto brokers: secure wallets or halt withdrawals",
+  "what": "Hong Kong's Securities and Futures Commission issued an urgent directive requiring all licensed crypto brokers to complete a controls review of client-asset custody. Brokers must impose a 24-hour hold on withdrawals to any newly added wallet address and demonstrate adequate cold-storage segregation, or suspend client withdrawals until remediation is complete.",
+  "why": "This is the sharpest crypto-custody intervention by an Asian regulator in 2026. For product leaders in crypto or payments, it signals that 'move fast' on wallet features now means building in mandatory cooling-off periods and auditable custody proofs — compliance-by-design, not compliance-by-audit.",
+  "tryThis": {
+   "text": "Review your own withdrawal and transfer flows for cooling-off periods on new destinations — the HK SFC template is likely to be copied by MAS and SEBI."
+  },
+  "trend": {
+   "id": "crypto-custody-controls",
+   "label": "CryptoCustodyControls"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · regulator directive",
+   "reason": "SFC directive published on its official site; reported by PaymentExpert and CoinDesk."
+  },
+  "sources": [
+   {
+    "title": "Hong Kong SFC Tells Crypto Brokers to Secure or Halt Client Withdrawals",
+    "outlet": "PaymentExpert",
+    "url": "https://paymentexpert.com/2026/12/22/hong-kong-sfc-crypto-brokers-withdrawals/"
+   },
+   {
+    "title": "HK SFC crypto custody directive",
+    "outlet": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/22/hong-kong-sfc-crypto-custody/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261222-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261222-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-22T12:43:05.636942Z",
+  "dedupeKey": "acko-drhp-1250cr-ipo-amazon-lightspeed-ofs-2-2-5b-valuation-dec-2026",
+  "headline": "Acko files DRHP for Rs 1,250 Cr IPO — Amazon and Lightspeed among sellers",
+  "what": "Acko, the digital-first general insurance company, filed its draft red herring prospectus with SEBI for a Rs 1,250 Cr fresh-issue IPO. Early backers Amazon, Lightspeed and Intact Ventures are among those offering shares for sale. The company is reportedly targeting a $2–2.5B valuation.",
+  "why": "Acko's IPO filing is the highest-profile insurtech listing attempt in India since Policybazaar. For product leaders in insurance, the DRHP will reveal Acko's loss ratios, distribution costs and tech-spend benchmarks — a rare public dataset to calibrate your own unit economics against.",
+  "tryThis": {
+   "text": "When the DRHP is public, benchmark Acko's claims ratio, combined ratio and customer-acquisition cost against your own — it's the first apples-to-apples insurtech comparison India will get."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "IndiaFintechIPOWave"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · regulatory filing",
+   "reason": "DRHP filed with SEBI; reported by Entrackr, Mint and multiple outlets citing the filing."
+  },
+  "sources": [
+   {
+    "title": "Acko files DRHP for Rs 1,250 Cr IPO",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/2026/12/acko-files-drhp-1250-crore-ipo/"
+   },
+   {
+    "title": "Acko IPO: Amazon, Lightspeed among sellers",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/acko-ipo-drhp-filing/"
+   }
+  ],
+  "hasPager": true
  }
 ]

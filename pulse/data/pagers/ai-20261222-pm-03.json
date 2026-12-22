@@ -1,0 +1,49 @@
+{
+ "tldr": "Adobe launched a Personal Agent Protocol for AI shopping agents to verify identity and preferences with merchants, plus a Commerce Business Agent for autonomous catalog management. Meta's Muse is the first adopter. AI-referred traffic converts 72% higher than organic.",
+ "context": "Agent commerce — where AI agents browse, compare and buy on behalf of users — has been demo-ware for most of 2026. Adobe's launch marks the first serious infrastructure play: a protocol that lets an AI agent prove who it's acting for and what that person's preferences are, without the agent needing to log in as the user.\n\nThe Personal Agent Protocol works like a digital power-of-attorney for shopping. The user authorises their agent (e.g., Meta's Muse) to act on their behalf with specific merchants. The protocol handles identity verification, preference sharing (size, brand affinity, budget constraints) and purchase authorisation — all without the agent accessing the user's passwords or payment details directly.\n\nThe Commerce Business Agent is the merchant-side counterpart: an AI that manages product catalogs, pricing rules and promotions autonomously, responding to agent queries in structured formats rather than HTML pages.\n\nThe 72% conversion lift for AI-tool-referred traffic (from Adobe Analytics data across its Commerce Cloud merchants) is the most concrete ROI signal the agent commerce space has produced. It suggests that agent-referred shoppers are further down the purchase funnel — the agent has already filtered and matched — so merchants see higher intent.\n\nThis is infrastructure, not a consumer product. Adobe is betting that agent commerce needs a trust layer (identity, authorisation, preferences) and a merchant automation layer (catalog, pricing) to scale beyond demos. The Meta Muse partnership gives it immediate distribution.",
+ "numbers": [
+  {
+   "v": "72%",
+   "k": "Conversion lift from AI-tool-referred traffic"
+  },
+  {
+   "v": "1st",
+   "k": "Standardised agent identity protocol for commerce"
+  },
+  {
+   "v": "Meta Muse",
+   "k": "Launch partner agent"
+  },
+  {
+   "v": "2",
+   "k": "Products launched (Personal Agent Protocol + Commerce Business Agent)"
+  }
+ ],
+ "whyPM": "If you build anything in the checkout, payments or merchant-tools space, Adobe's protocol is the clearest signal yet that your product needs an agent-facing API, not just a human-facing UI. The 72% conversion lift will make merchants ask their platform providers — including you — when they'll support agent traffic.\n\nThe identity layer is the critical piece. Today, AI agents that shop for users do so by screen-scraping or logging in with the user's credentials — both fragile and insecure. A standardised protocol for agent identity means product teams can build dedicated agent endpoints with proper authorisation, rate limiting and analytics. It's the OAuth moment for agent commerce.\n\nFor insurance and financial product leaders specifically: if agents can verify identity and preferences for shopping, the same protocol pattern applies to insurance comparison, policy purchase and claims filing. The team that builds the 'Personal Agent Protocol for insurance' — letting an AI agent compare quotes, verify eligibility and bind a policy on behalf of a user — will own a new distribution channel.",
+ "bull": "The Personal Agent Protocol becomes the de facto standard for agent commerce. Within 18 months, 30%+ of e-commerce transactions involve an AI agent, and merchants that don't support the protocol lose traffic to those that do.",
+ "bear": "Protocol fragmentation — Google, Amazon and Apple each launch competing agent identity standards. Merchants wait for consolidation rather than adopting Adobe's version. Consumer trust in agent purchasing remains low.",
+ "unknowns": [
+  "Whether Google and Amazon will adopt or compete with Adobe's protocol",
+  "Consumer willingness to delegate purchase authority to AI agents",
+  "How the protocol handles returns, disputes and chargebacks",
+  "Whether the 72% conversion lift sustains as agent traffic scales beyond early adopters"
+ ],
+ "watch": [
+  "Google and Amazon's response — adoption, competition or silence",
+  "Shopify and other platform integrations with the protocol",
+  "Consumer trust surveys on delegating purchases to AI agents",
+  "Extension of the protocol pattern to financial products (insurance, lending)"
+ ],
+ "deeper": [
+  {
+   "label": "Adobe Newsroom Announcement",
+   "note": "Protocol spec and Commerce Business Agent details",
+   "url": "https://news.adobe.com/news/2026/12/adobe-personal-agent-protocol"
+  },
+  {
+   "label": "VentureBeat Analysis",
+   "note": "Market context and competitive landscape",
+   "url": "https://venturebeat.com/ai/adobe-agent-protocol-commerce/"
+  }
+ ]
+}

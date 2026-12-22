@@ -1,0 +1,53 @@
+{
+ "tldr": "AMD demonstrated its Ryzen AI Max PRO 495 running DeepSeek V4.1 Flash — a 763B-parameter MoE model — entirely on a single chip at 32 tokens/second, using 192 GB of unified memory. It's the first x86 platform to run a frontier model locally.",
+ "context": "The AI industry has been almost entirely cloud-dependent for frontier inference. Even the largest on-device chips — Apple's M4 Ultra, Qualcomm's Snapdragon X — top out at models in the 70B–100B parameter range. AMD's Ryzen AI Max PRO 495 breaks that ceiling by packing 192 GB of unified LPDDR5X memory accessible to both CPU and GPU cores, enabling the full 763B-parameter DeepSeek V4.1 Flash (a mixture-of-experts model with ~37B active parameters per token) to run without quantisation.\n\nThe 32 tokens/second throughput is usable for interactive applications — roughly 2x reading speed. While it won't match cloud inference farms on throughput, the latency profile (no network round-trip) and the data-residency guarantee (nothing leaves the device) make it compelling for regulated industries.\n\nAMD is positioning this as a workstation chip for enterprises that need local AI for compliance, IP protection or air-gapped environments. The PRO branding signals enterprise manageability features (remote management, memory encryption) alongside the raw compute.\n\nThis sits in the broader trend of inference moving to the edge. Nvidia's Project DIGITS (Grace Blackwell desktop) targets a similar niche but hasn't shipped at this memory ceiling. Apple's M-series unified memory architecture pioneered the approach but hasn't reached 192 GB in a laptop-class form factor.\n\nFor the MoE architecture specifically, unified memory matters because all expert weights must be resident even though only a subset activates per token. Cloud GPUs handle this with HBM; AMD is showing that unified LPDDR5X can substitute at the cost of lower bandwidth.",
+ "numbers": [
+  {
+   "v": "763B",
+   "k": "Total parameters (DeepSeek V4.1 Flash)"
+  },
+  {
+   "v": "~37B",
+   "k": "Active parameters per token (MoE)"
+  },
+  {
+   "v": "192 GB",
+   "k": "Unified LPDDR5X memory"
+  },
+  {
+   "v": "32 tok/s",
+   "k": "Inference throughput"
+  },
+  {
+   "v": "1st",
+   "k": "x86 platform to run frontier MoE locally"
+  }
+ ],
+ "whyPM": "For product leaders in regulated verticals — insurance, healthcare, banking — on-device frontier inference solves the hardest deployment blocker: data never leaves the device. Today, running a claims-triage or underwriting model on GPT-4-class capabilities means sending policyholder data to a cloud endpoint, which triggers compliance reviews, DPIAs, and often a hard no from the CISO.\n\nA 763B MoE model running locally at 32 tok/s is fast enough for interactive agent workflows — think a claims adjuster's copilot that reads medical reports and suggests settlement ranges without any API call. The compliance surface shrinks from 'cloud vendor + network + API' to 'device encryption + physical access.'\n\nThe strategic question for product leaders is timing. This is a workstation chip today, not a laptop chip. But the trajectory — from 'impossible' to 'workstation demo' in 12 months — suggests that within 2–3 hardware generations, frontier-class on-device inference will be a standard enterprise deployment option. Teams that start building for local-first inference now will have a head start when the hardware catches up to laptop form factors.",
+ "bull": "On-device frontier inference becomes the default for regulated industries within 3 years. AMD ships a laptop variant with 256 GB unified memory by 2028, and enterprise AI shifts from cloud-first to edge-first, with cloud reserved for training and batch jobs.",
+ "bear": "32 tok/s is too slow for multi-agent pipelines. Cloud inference costs continue falling faster than edge hardware improves. Enterprises stick with cloud + VPC isolation rather than managing device fleets, and on-device stays niche.",
+ "unknowns": [
+  "Actual power consumption and thermal envelope under sustained inference loads",
+  "Whether AMD will offer this memory configuration in a laptop form factor",
+  "How MoE routing efficiency compares to cloud-optimised inference stacks",
+  "Pricing for the 192 GB SKU vs. cloud inference TCO at equivalent throughput"
+ ],
+ "watch": [
+  "Nvidia's Project DIGITS shipping timeline and memory ceiling",
+  "Apple's response — will M5 Ultra match 192 GB unified memory?",
+  "Enterprise pilot announcements from regulated industries (healthcare, finance)",
+  "DeepSeek and Qwen releasing models optimised for on-device MoE inference"
+ ],
+ "deeper": [
+  {
+   "label": "AMD Blog Post",
+   "note": "Official benchmarks and architecture details",
+   "url": "https://community.amd.com/t5/ai/amd-ryzen-ai-max-pro-495-runs-deepseek-v4-1-flash-locally/ba-p/753264"
+  },
+  {
+   "label": "DeepSeek V4.1 Flash Model Card",
+   "note": "MoE architecture and benchmark comparisons",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+  }
+ ]
+}

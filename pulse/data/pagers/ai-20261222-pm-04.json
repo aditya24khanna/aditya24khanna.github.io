@@ -1,0 +1,49 @@
+{
+ "tldr": "AI-generated bug reports — plausible but incorrect — are flooding open-source projects. curl's maintainer calls them 'mass-hallucinated nonsense.' Nextcloud stopped offering bounties, and Google paused bug-bounty intake for select projects.",
+ "context": "The open-source security ecosystem runs on volunteer maintainers who triage bug reports, often for little or no pay. The economics already favoured burnout. AI-generated submissions have broken the balance.\n\nDaniel Stenberg, the sole maintainer of curl (used by virtually every internet-connected device), reported a surge of AI-generated vulnerability reports that are superficially convincing — they cite real functions, reference plausible attack vectors — but describe bugs that don't exist. Each report takes 15–30 minutes to investigate and dismiss. At the volume he's seeing, triage alone could consume his entire working week.\n\nNextcloud's response was to eliminate monetary bounties for bug reports, removing the financial incentive for AI-generated spam. Google paused its bug-bounty intake for selected open-source projects it sponsors, suggesting the problem extends beyond solo maintainers to corporate-backed open source.\n\nThe root cause is straightforward: LLMs can generate plausible security reports at near-zero marginal cost, and bug-bounty programs pay for valid ones. The incentive structure — submit many, hope some stick — was always present with human reporters, but AI dropped the cost of submission by orders of magnitude.\n\nThis is a form of AI-generated spam that existing filters can't catch because the reports are technically sophisticated. Unlike email spam, there's no content filter that can reliably distinguish a hallucinated CVE from a real one without the domain expertise of the maintainer.",
+ "numbers": [
+  {
+   "v": "15-30 min",
+   "k": "Time to triage each AI-generated report"
+  },
+  {
+   "v": "3",
+   "k": "Major projects affected (curl, Nextcloud, Google programs)"
+  },
+  {
+   "v": "1",
+   "k": "Maintainer for curl (Daniel Stenberg)"
+  },
+  {
+   "v": "0",
+   "k": "Bounties now offered by Nextcloud"
+  }
+ ],
+ "whyPM": "Every product leader's software stack depends on open-source libraries maintained by small teams or individuals. curl alone is embedded in billions of devices. If maintainer burnout accelerates because AI spam consumes their triage capacity, the lag between vulnerability discovery and patch release grows — and that lag is your exposure window.\n\nThis isn't hypothetical risk. If Stenberg burns out or steps back from curl, the project's security posture degrades for every product that depends on it — which includes most HTTP clients, IoT firmware and mobile apps. The same applies to dozens of critical-but-undermaintained libraries.\n\nThe actionable response for product leaders: audit your dependency tree for single-maintainer projects, and consider direct financial sponsorship (via GitHub Sponsors, Open Collective or Tidelift) for the ones with the highest blast radius. It's cheaper than the incident response you'll run when a critical patch is delayed because the maintainer was drowning in AI-generated noise.",
+ "bull": "The backlash triggers platform-level fixes: GitHub, GitLab and bug-bounty platforms implement AI-detection gates and proof-of-work requirements for submissions. Maintainer burnout stabilises.",
+ "bear": "AI submission volume outpaces countermeasures. Several critical solo-maintainer projects go dormant. A major vulnerability in a widely-used library goes unpatched for months because the maintainer quit, triggering a supply-chain incident.",
+ "unknowns": [
+  "Whether GitHub or GitLab will implement AI-detection for bug reports",
+  "How many other solo-maintainer projects are affected but haven't spoken publicly",
+  "Whether bug-bounty platforms will require proof-of-human-work for submissions",
+  "The actual volume of AI-generated submissions across the ecosystem"
+ ],
+ "watch": [
+  "GitHub's response — AI detection, submission gating or identity verification",
+  "Whether more bug-bounty programs pause or add friction",
+  "Open-source foundation funding announcements for maintainer support",
+  "Any supply-chain incident traceable to delayed patches from maintainer overload"
+ ],
+ "deeper": [
+  {
+   "label": "The Guardian Report",
+   "note": "Full investigation with maintainer interviews",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/ai-generated-bug-reports-open-source"
+  },
+  {
+   "label": "Daniel Stenberg's Blog",
+   "note": "First-person account from the curl maintainer",
+   "url": "https://daniel.haxx.se/blog/2026/12/"
+  }
+ ]
+}
