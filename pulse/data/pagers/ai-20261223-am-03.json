@@ -1,0 +1,48 @@
+{
+ "tldr": "Mistral AI launched Mistral Discovery, a dedicated research team for scientific discovery. It partners with CNRS, INRIA and CERN, teaches at two Paris universities, and is hiring domain experts in physics, biology and chemistry.",
+ "context": "The race to prove AI models can accelerate real scientific discovery — not just pass exams — is heating up. DeepMind has AlphaFold and AlphaProof. Anthropic launched Claude Science. Now Mistral is entering with Discovery.\n\nMistral already has a foundation here: in October 2026, it partnered with CERN to build Flare, an AI model for particle physics. The ESA also strengthened its cooperation with Mistral on AI for space applications.\n\nDiscovery is structured as a Bell Labs-style team — meaning it blends pure research with applied work, aiming for fundamental breakthroughs that become products. The partnerships with CNRS (France's national research centre) and INRIA (the national institute for computer science and applied maths) give it access to France's deep bench of scientific talent.\n\nThe team will teach at two Paris grandes écoles, which serves as both a talent pipeline and a signal of academic credibility. This matters for Mistral's positioning: it's the European alternative to American and Chinese AI labs, and anchoring in French scientific institutions reinforces that identity.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "Research partners: CNRS, INRIA, CERN"
+  },
+  {
+   "v": "2",
+   "k": "Paris universities where Discovery will teach"
+  },
+  {
+   "v": "3",
+   "k": "Hiring domains: physics, biology, chemistry"
+  }
+ ],
+ "whyPM": "For product leaders, the signal here is about where specialised AI models are headed. General-purpose models are commoditising; the next moat is domain-specific models trained on proprietary scientific data.\n\nIf you're in insurtech or healthtech, models trained on climate data (CERN's atmospheric physics work) or biological data could become the foundation for risk models, drug discovery tools or diagnostics. The question isn't whether these models will exist — it's whether you'll build on them or build your own.\n\nMistral's open-weight approach also matters. If Discovery produces open-weight scientific models, they become building blocks that any product team can fine-tune for their vertical, unlike DeepMind's proprietary approach.",
+ "bull": "Discovery produces breakthrough scientific models that Mistral open-sources, creating a new ecosystem of specialised AI products built on top. European sovereignty in AI research becomes real.",
+ "bear": "Discovery remains a prestige project that struggles to produce commercially relevant models. Academic partnerships slow the pace of iteration compared to purely industry-funded labs.",
+ "unknowns": [
+  "What budget and team size is Mistral committing to Discovery?",
+  "Will Discovery's models be open-weight like Mistral's other releases?",
+  "How will Discovery's work integrate with Mistral's commercial products?"
+ ],
+ "watch": [
+  "First published research or model release from Discovery",
+  "Whether the CERN Flare model ships as a usable product",
+  "Hiring announcements that signal the team's actual scale"
+ ],
+ "deeper": [
+  {
+   "label": "Mistral Discovery announcement",
+   "note": "Official launch post",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+   "label": "CERN and Mistral Flare partnership",
+   "note": "October 2026 announcement",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2026-10-15-cern-and-mistral-partner-to-build-flare-a-new-ai-model-for-physics/"
+  },
+  {
+   "label": "ESA-Mistral cooperation",
+   "note": "AI for space applications",
+   "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_and_Mistral_strengthen_cooperation_on_artificial_intelligence"
+  }
+ ]
+}

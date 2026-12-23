@@ -113,10 +113,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 17,
+  "mentions": 18,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-22T12:43:05.636942Z",
-  "summary": "AI-generated bug reports flood open-source projects; curl, Nextcloud and Google pause or halt bounty programs.",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "summary": "Formal safety-case frameworks for AI research and deployment, including enforcement mechanisms like OpenAI's Control Room.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -134,7 +134,8 @@
    "ai-20261220-am-03",
    "ai-20261220-pm-01",
    "ai-20261222-am-02",
-   "ai-20261222-pm-04"
+   "ai-20261222-pm-04",
+   "ai-20261223-am-02"
   ]
  },
  {
@@ -295,13 +296,14 @@
   "topic": "ai",
   "label": "AgentSafetyInfra",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-16T12:31:00Z",
-  "lastSeen": "2026-12-17T02:41:14.249930Z",
-  "summary": "AI interpretability and safety tooling attracting large-scale funding",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "summary": "Real-time oversight agents that gate AI agent tool calls with Allow/Ask/Deny verdicts, starting with DeepMind's Security Oversight Agent.",
   "cardIds": [
    "ai-20261216-pm-01",
-   "startups-20261217-am-01"
+   "startups-20261217-am-01",
+   "ai-20261223-am-01"
   ]
  },
  {
@@ -321,11 +323,11 @@
   "id": "fintech-charters",
   "topic": "fintech",
   "label": "Fintechs become banks",
-  "status": "rising",
-  "mentions": 14,
+  "status": "fading",
+  "mentions": 15,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-20T02:41:26.067605Z",
-  "summary": "X Money opens to all US users with salary deposit, Visa debit card and 4-6% yield.",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "summary": "Regulatory governance requirements for fintech entities including payments banks, PPI issuers and payment aggregators.",
   "cardIds": [
    "fintech-20261121-pm-03",
    "fintech-20261128-am-01",
@@ -340,7 +342,8 @@
    "fintech-20261214-am-01",
    "fintech-20261214-pm-02",
    "fintech-20261216-pm-01",
-   "fintech-20261220-am-03"
+   "fintech-20261220-am-03",
+   "fintech-20261223-am-01"
   ]
  },
  {
@@ -725,12 +728,13 @@
   "topic": "startups",
   "label": "IndiaDigitalIdentity",
   "status": "new",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-14T08:01:00Z",
-  "lastSeen": "2026-12-14T08:01:00Z",
-  "summary": "India's DoT mandates SIM-based identity binding for messaging apps from January 1, 2027.",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "summary": "India's evolving digital identity stack: Aadhaar, PAN, CKYCR, DigiLocker and Account Aggregator converging into unified infrastructure.",
   "cardIds": [
-   "startups-20261214-am-02"
+   "startups-20261214-am-02",
+   "fintech-20261223-am-02"
   ]
  },
  {
@@ -2176,5 +2180,53 @@
   "cardIds": [
    "fintech-20261222-pm-01"
   ]
+ },
+ {
+  "id": "ai-science-research",
+  "label": "AIScienceResearch",
+  "mentions": 1,
+  "firstSeen": "2026-12-23T02:31:00Z",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "cardIds": [
+   "ai-20261223-am-03"
+  ],
+  "summary": "AI labs building dedicated teams for scientific discovery, partnering with research institutions (CNRS, INRIA, CERN).",
+  "status": "new"
+ },
+ {
+  "id": "vertical-ai-products",
+  "label": "VerticalAIProducts",
+  "mentions": 1,
+  "firstSeen": "2026-12-23T02:31:00Z",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "cardIds": [
+   "ai-20261223-am-04"
+  ],
+  "summary": "AI products built for specific industries with proprietary data pipelines, like OpenAI's ChatGPT for Financial Services with LSEG and Grata data.",
+  "status": "new"
+ },
+ {
+  "id": "india-consumer-premiumisation",
+  "label": "IndiaConsumerPremiumisation",
+  "mentions": 1,
+  "firstSeen": "2026-12-23T02:31:00Z",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "cardIds": [
+   "startups-20261223-am-01"
+  ],
+  "summary": "India's aspirational middle class trading up to premium brands in everyday categories, attracting growth-stage capital.",
+  "status": "new"
+ },
+ {
+  "id": "parametric-insurance-india",
+  "label": "ParametricInsuranceIndia",
+  "mentions": 1,
+  "firstSeen": "2026-12-23T02:31:00Z",
+  "lastSeen": "2026-12-23T02:31:00Z",
+  "cardIds": [
+   "startups-20261223-am-02"
+  ],
+  "summary": "Automated insurance products that settle claims based on external data triggers (weather, flight delay) without manual assessment.",
+  "status": "new"
  }
 ]

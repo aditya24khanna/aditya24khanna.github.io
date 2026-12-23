@@ -1,0 +1,47 @@
+{
+ "tldr": "RBI issued the Payments Banks Governance Second Amendment Directions on 22 December 2026, mandating CRO, CCO and Head of Internal Audit appointments with minimum three-year tenures, effective 1 April 2027. A Risk Management Committee of the Board must meet quarterly.",
+ "context": "India has six operational payments banks: Airtel Payments Bank, India Post Payments Bank, Fino Payments Bank, Paytm Payments Bank, Jio Payments Bank and NSDL Payments Bank. These entities were created in 2017 to extend financial services to the unbanked, with restrictions on lending and deposit limits.\n\nThe original Payments Banks Governance Directions were issued on 28 November 2025. This Second Amendment consolidates scattered instructions on risk management, compliance and internal audit into one framework.\n\nKey requirements effective 1 April 2027:\n- Appoint a CRO, CCO and Head of Internal Audit (HIA), each not more than two levels below the MD & CEO\n- Minimum three-year tenure for each; premature removal requires Board approval\n- Functional reporting to the Board, not to the CEO\n- Risk Management Committee of the Board (RMCB) with majority non-executive directors, meeting quarterly\n- Core control functions cannot be outsourced\n- Five working days' prior intimation to RBI for any CRO/CCO/HIA appointment or removal\n\nThis brings payments banks closer to the governance standards of small finance banks, signaling RBI's intent to treat them as mature financial institutions rather than limited-purpose entities.",
+ "numbers": [
+  {
+   "v": "1 Apr 2027",
+   "k": "Effective date"
+  },
+  {
+   "v": "3 years",
+   "k": "Minimum tenure for CRO, CCO, HIA"
+  },
+  {
+   "v": "5 days",
+   "k": "Prior intimation to RBI for appointments"
+  },
+  {
+   "v": "Quarterly",
+   "k": "RMCB meeting frequency"
+  }
+ ],
+ "whyPM": "If your product stack touches a payments bank — and in India, most fintech products do — this direction changes your partner's operating model. The compliance overhead goes up: standalone risk, compliance and audit heads with Board-level reporting means more governance checkpoints on every product change.\n\nFor payments bank product leaders specifically, this is a forcing function to professionalise governance before it's forced on you. The April 2027 deadline is tight for banks that don't already have these roles. Expect hiring freezes to shift budget toward compliance roles, which could slow product investment.\n\nThe outsourcing prohibition on core control functions also matters. Many payments banks rely on their parent company's risk and compliance teams. That arrangement may no longer be sufficient. Budget for standalone teams, or face RBI scrutiny.",
+ "bull": "Stronger governance makes payments banks more credible partners for large financial institutions, expanding their distribution reach and product capabilities.",
+ "bear": "Compliance costs make the already thin-margin payments bank model even less viable. Some payments banks may seek to convert to small finance banks or surrender licences rather than bear the governance burden.",
+ "unknowns": [
+  "Will RBI extend similar governance requirements to PPI issuers and payment aggregators?",
+  "How will payments banks with parent company dependencies (Jio, Airtel) restructure to comply?",
+  "Is this a precursor to expanding payments banks' lending or deposit-limit permissions?"
+ ],
+ "watch": [
+  "Payments banks' CRO/CCO/HIA appointment announcements ahead of April 2027",
+  "RBI's next move on payments bank deposit limits (currently ₹2 lakh)",
+  "Whether any payments bank seeks licence conversion to SFB"
+ ],
+ "deeper": [
+  {
+   "label": "RBI direction (PDF)",
+   "note": "Full text of the amendment",
+   "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5068"
+  },
+  {
+   "label": "TaxGuru analysis",
+   "note": "Detailed breakdown of requirements",
+   "url": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tldr": "OpenAI shipped a major update to ChatGPT for Financial Services: a dedicated financial search index, GPT-6.3 Astra as the backbone, LSEG consensus estimates, Grata private-company data, and company screeners. It scores higher on FrontierFinance and Vals AI Finance Agent benchmarks.",
+ "context": "OpenAI initially launched ChatGPT for Financial Services in September 2026, developed in partnership with Morgan Stanley. This December update represents a significant expansion of the product's data infrastructure.\n\nThe financial search index is the core technical addition. Rather than relying on general web search to find financial data, OpenAI built a specialised index that pre-processes financial documents before making them searchable. This is similar to how Bloomberg Terminal works — a curated, structured data layer on top of raw information.\n\nGPT-6.3 Astra is the model fine-tuned for this index. The claim is that it performs better on finance-specific tasks when paired with the structured data than a general model using regular web search.\n\nLSEG (London Stock Exchange Group) consensus estimates give the product institutional-grade analyst forecasts. Grata Intelligence adds private-company data — a gap that Bloomberg and other terminals have traditionally struggled with.\n\nThe product is available to financial institutions and existing ChatGPT Enterprise customers through their account teams. This is B2B enterprise sales, not self-serve.",
+ "numbers": [
+  {
+   "v": "GPT-6.3 Astra",
+   "k": "Backbone model, fine-tuned for financial search"
+  },
+  {
+   "v": "2",
+   "k": "Benchmarks: FrontierFinance, Vals AI Finance Agent v2.1"
+  },
+  {
+   "v": "3",
+   "k": "New data sources: LSEG, Grata, company screeners"
+  }
+ ],
+ "whyPM": "OpenAI is running the enterprise verticalization playbook: take a horizontal product (ChatGPT), add domain-specific data (LSEG, Grata), fine-tune a model for it (Astra), and sell through enterprise sales. This is the same pattern Salesforce used with industry clouds.\n\nFor fintech PMs, there are two implications. First, if you're building AI features for financial professionals, you're now competing with OpenAI's data partnerships — LSEG consensus estimates and Grata private-company data are hard to replicate. Second, the financial search index pattern is replicable in other verticals: insurance, healthcare, legal. Build a specialised search index on top of your proprietary data before someone else does.\n\nThe enterprise-only distribution (no self-serve) also signals where OpenAI sees the revenue ceiling for financial AI: not in consumer fintech, but in analyst workstations and institutional research.",
+ "bull": "ChatGPT for Financial Services becomes the default research assistant in banking, displacing Bloomberg's AI features. OpenAI replicates this model across insurance, healthcare and legal, creating vertical lock-in.",
+ "bear": "Financial institutions' compliance and data-security concerns limit adoption to non-sensitive tasks. Bloomberg, Refinitiv and FactSet respond with their own AI assistants built on proprietary data, maintaining the status quo.",
+ "unknowns": [
+  "What data retention and privacy guarantees does OpenAI offer financial institutions?",
+  "How does the financial search index handle real-time vs stale data?",
+  "What's the pricing model for Enterprise customers adding financial services features?"
+ ],
+ "watch": [
+  "Adoption numbers from major banks and asset managers",
+  "Whether OpenAI launches similar vertical products for insurance and healthcare",
+  "Bloomberg and Refinitiv's competitive response"
+ ],
+ "deeper": [
+  {
+   "label": "OpenAI ChatGPT for Financial Services",
+   "note": "Product page",
+   "url": "https://openai.com/index/introducing-chatgpt-financial-services/"
+  },
+  {
+   "label": "OpenAI launches ChatGPT for Financial Services",
+   "note": "Coverage with data source details",
+   "url": "https://thepaypers.com/fintech/news/openai-launches-chatgpt-for-financial-services"
+  },
+  {
+   "label": "VentureBeat deep dive",
+   "note": "Integration details and enterprise workflow",
+   "url": "https://venturebeat.com/ai/openai-launches-chatgpt-for-financial-services-with-integrated-data-sources-it-pulls-research-cites-it-and-builds-decks-in-minutes"
+  }
+ ]
+}

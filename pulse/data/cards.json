@@ -1,5 +1,296 @@
 [
  {
+  "id": "ai-20261223-am-01",
+  "topic": "ai",
+  "batch": "ai-20261223-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "deepmind-security-oversight-agent-allow-ask-deny-dec-2026",
+  "headline": "DeepMind ships a real-time security guard for AI agents",
+  "what": "Google DeepMind released a Security Oversight Agent that watches every tool call an AI agent makes and issues an Allow, Ask or Deny verdict before execution. It combines fast rule checks, Safe Browsing lookups and an LM judgment layer. In red-team tests with Gray Swan AI, indirect prompt-injection success dropped from ~1.0% to ~0.45%.",
+  "why": "If you're deploying agents in production — customer support, claims, internal ops — this is the emerging standard for guardrails. A real-time Allow/Ask/Deny gate on every tool call is exactly the control surface regulators and enterprise buyers will demand. Expect every major provider to ship something similar within quarters.",
+  "tryThis": {
+   "text": "Map every tool call your agents make today and classify each as low, medium or high risk. That taxonomy is what you'll need to configure any oversight layer."
+  },
+  "trend": {
+   "id": "agent-safety-infra",
+   "label": "AgentSafetyInfra"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company blog + third-party red-team",
+   "reason": "Published on DeepMind's blog with Gray Swan AI red-team validation; rolling out in Gemini app and Antigravity Auto mode."
+  },
+  "sources": [
+   {
+    "title": "Bringing real-time security oversight to AI agents",
+    "outlet": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+   },
+   {
+    "title": "Security Oversight Agent white paper",
+    "outlet": "Google DeepMind",
+    "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261223-am-02",
+  "topic": "ai",
+  "batch": "ai-20261223-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "openai-safety-case-playbook-redacted-frontier-rl-dec-2026",
+  "headline": "OpenAI publishes its safety-case playbook and a redacted frontier RL case",
+  "what": "OpenAI released an update on its safety-case process: every research job involving inference now needs an approved safety case enforced by a system called Control Room. They also published a redacted safety case for a frontier reinforcement-learning run. OpenAI paused research using large agent fleets in September until a safety case was approved.",
+  "why": "This is the first time a frontier lab has published a concrete safety-case workflow with an enforcement mechanism (Control Room). For product leaders in regulated industries, this sets a template: every high-risk AI deployment gets a documented case before it runs, not after. The fleet-pause precedent matters — it shows even internal teams get blocked.",
+  "tryThis": {
+   "text": "Draft a one-page safety case template for your highest-risk AI feature. Define the threat model, mitigations, and who signs off before it ships."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AISafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company blog",
+   "reason": "Published on OpenAI's blog with a redacted but real safety case document."
+  },
+  "sources": [
+   {
+    "title": "OpenAI safety cases update",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update"
+   },
+   {
+    "title": "Towards safety cases for frontier AI training",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/index/towards-safety-cases-for-frontier-AI-training"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261223-am-03",
+  "topic": "ai",
+  "batch": "ai-20261223-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "mistral-discovery-science-team-cnrs-inria-cern-dec-2026",
+  "headline": "Mistral opens Discovery, a Bell Labs-style AI science team",
+  "what": "Mistral AI announced Mistral Discovery, a research team focused on scientific discovery. It partners with CNRS, INRIA and CERN, teaches at two Paris grandes écoles, and is hiring domain experts in physics, biology and chemistry. The team will build on Mistral's existing CERN partnership (the Flare physics model announced in October).",
+  "why": "AI labs are racing to prove their models can accelerate real science, not just pass benchmarks. For product leaders, Mistral's academic partnerships signal a talent pipeline and domain-specific models that could become the foundation for vertical AI products in pharma, materials and energy.",
+  "tryThis": {
+   "text": "Identify one domain-specific problem in your business where a specialised scientific model (protein folding, materials simulation, climate risk) could unlock a new product line."
+  },
+  "trend": {
+   "id": "ai-science-research",
+   "label": "AIScienceResearch"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · company announcement",
+   "reason": "Announced on Mistral's blog; partnerships with CNRS and CERN are confirmed but no published research output yet from Discovery."
+  },
+  "sources": [
+   {
+    "title": "Mistral Discovery",
+    "outlet": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-discovery/"
+   },
+   {
+    "title": "CERN and Mistral partner to build Flare",
+    "outlet": "Times Live",
+    "url": "https://www.timeslive.co.za/news/sci-tech/2026-10-15-cern-and-mistral-partner-to-build-flare-a-new-ai-model-for-physics/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261223-am-04",
+  "topic": "ai",
+  "batch": "ai-20261223-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "openai-chatgpt-financial-services-search-index-gpt63-astra-dec-2026",
+  "headline": "OpenAI upgrades ChatGPT for Financial Services with a dedicated search index",
+  "what": "OpenAI released a major update to ChatGPT for Financial Services, adding a financial search index built on its web-search infrastructure. The GPT-6.3 Astra model is trained to use this index and scores higher on FrontierFinance and Vals AI Finance Agent v2.1 benchmarks. New features include company screeners, LSEG consensus estimates and private-company data from Grata Intelligence.",
+  "why": "OpenAI is building vertical moats with proprietary data pipelines (LSEG, Grata) rather than competing on model quality alone. For fintech PMs, this is the playbook: a specialised search index plus curated data sources beats a general-purpose model for domain-specific trust. If your product competes with ChatGPT Enterprise in finance, your data advantage is now your only advantage.",
+  "tryThis": {
+   "text": "Audit which proprietary data sources your product offers that a general-purpose LLM cannot access. That's your defensible moat — invest there."
+  },
+  "trend": {
+   "id": "vertical-ai-products",
+   "label": "VerticalAIProducts"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · company blog + coverage",
+   "reason": "Announced on OpenAI's blog; benchmark claims are company-run and not independently verified."
+  },
+  "sources": [
+   {
+    "title": "ChatGPT Financial Services updates",
+    "outlet": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+   },
+   {
+    "title": "OpenAI launches ChatGPT for Financial Services",
+    "outlet": "The Paypers",
+    "url": "https://thepaypers.com/fintech/news/openai-launches-chatgpt-for-financial-services"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261223-am-01",
+  "topic": "startups",
+  "batch": "startups-20261223-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "bergner-india-250cr-a91-partners-kitchenware-dec-2026",
+  "headline": "Bergner India raises ₹250 Cr from A91 Partners for premium kitchenware push",
+  "what": "Bergner India (Bergner Impex India Pvt Ltd), the Indian arm of the Spanish premium kitchenware brand, raised ₹250 crore from A91 Partners. The round includes primary capital and a secondary purchase from existing shareholders. Bergner operates an asset-light model distributing across online and offline channels in India.",
+  "why": "A91 putting ₹250 Cr into kitchenware signals that India's premiumisation wave has reached everyday home goods. For PMs in consumer fintech or embedded commerce, the insight is clear: D2C brands in kitchen, home and personal care are scaling fast enough to attract growth-stage capital, creating attach-rate opportunities for BNPL and embedded insurance.",
+  "tryThis": {
+   "text": "Look at your platform's top merchant categories. If home and kitchen is growing fast, explore embedded warranty or protection plans — that's where attach rates are highest."
+  },
+  "trend": {
+   "id": "india-consumer-premiumisation",
+   "label": "IndiaConsumerPremiumisation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · company + investor announcement",
+   "reason": "Reported by YourStory with details from both company and investor sides."
+  },
+  "sources": [
+   {
+    "title": "Startup news roundup Dec 22, 2026",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-22-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261223-am-02",
+  "topic": "startups",
+  "batch": "startups-20261223-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "plutas-ai-12-5cr-seed-next-bharat-parametric-climate-insurance-dec-2026",
+  "headline": "Plutas.ai raises ₹12.5 Cr seed to scale parametric climate insurance",
+  "what": "Hyderabad-based Plutas.ai raised ₹12.5 crore in a seed round led by Next Bharat Ventures. The startup builds climate-risk intelligence and parametric insurance products (Plutas Insure). Via its partnership with Bajaj General Insurance, it has issued over 44,000 policies with 5,800+ automated claim settlements across 19,000+ PIN codes.",
+  "why": "Parametric insurance — auto-settling claims based on weather data, no human adjuster — is the zero-touch claims model that every insurer talks about but few ship. Plutas doing 5,800 automated settlements at seed stage proves the model works in India's fragmented geography. For insurance PMs, this is a build-vs-buy decision: partner with a Plutas or build your own weather-triggered engine.",
+  "tryThis": {
+   "text": "If you're in insurance, map which claim types in your portfolio could be triggered by an external data feed (weather, flight delay, earthquake) instead of a manual claim. That's your parametric opportunity."
+  },
+  "trend": {
+   "id": "parametric-insurance-india",
+   "label": "ParametricInsuranceIndia"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · multiple outlets",
+   "reason": "Reported by CIOL, IndianStartupNews, YourStory and Dealroom with consistent details."
+  },
+  "sources": [
+   {
+    "title": "Plutas.ai Raises ₹12.5 Crore to Scale Climate Insurance Technology",
+    "outlet": "CIOL",
+    "url": "https://www.ciol.com/funding-acquistion-merger/plutasai-raises-125-crore-to-scale-climate-insurance-technology-12918448"
+   },
+   {
+    "title": "Plutas.ai raises Rs 12.5 crore seed round for parametric insurance",
+    "outlet": "Product Growth",
+    "url": "https://productgrowth.in/watch/2026-12-18/04-plutas-ai-raises-rs-12-5-crore/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261223-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261223-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "rbi-payments-banks-governance-amendment-cro-cco-hia-dec-2026",
+  "headline": "RBI mandates CRO, CCO and internal audit head for payments banks from April 2027",
+  "what": "RBI issued the Payments Banks Governance Second Amendment Directions on 22 December 2026, effective 1 April 2027. Payments banks must now appoint a Chief Risk Officer, Chief Compliance Officer and Head of Internal Audit — each not more than two levels below the CEO, with minimum three-year tenures. The directions also require a Risk Management Committee of the Board with quarterly meetings.",
+  "why": "This brings payments banks closer to the governance bar of small finance banks and scheduled commercial banks. For fintech PMs building on payments bank rails (Paytm Payments Bank, Airtel Payments Bank, Jio Payments Bank), expect compliance costs to rise and integration timelines to stretch as these banks restructure. The five-day prior intimation rule to RBI for CRO/CCO/HIA appointments adds a governance checkpoint that slows senior hiring.",
+  "tryThis": {
+   "text": "If your product depends on a payments bank partner, ask for their April 2027 readiness plan now. Compliance restructuring can delay product launches — get ahead of it."
+  },
+  "trend": {
+   "id": "fintech-charters",
+   "label": "FintechCharters"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI direction",
+   "reason": "RBI direction RBI/DOR/2026-27/341 dated 22 December 2026, published on rbi.org.in."
+  },
+  "sources": [
+   {
+    "title": "RBI Strengthens Payments Banks Risk Management Framework",
+    "outlet": "TaxGuru",
+    "url": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html"
+   },
+   {
+    "title": "RBI Payments Banks Governance Second Amendment Directions PDF",
+    "outlet": "RBI",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5068"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261223-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261223-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T02:31:00Z",
+  "dedupeKey": "finance-ministry-aadhaar-authentication-central-kyc-cersai-dec-2026",
+  "headline": "Finance Ministry allows Aadhaar authentication for Central KYC registry",
+  "what": "The Finance Ministry issued a notification allowing CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interest of India) to use Aadhaar-based authentication for the Central KYC Registry. This enables reporting entities — banks, NBFCs, insurance companies and payment aggregators — to verify customer identity against the CKYCR using Aadhaar, streamlining onboarding.",
+  "why": "This closes a long-standing gap in India's KYC stack. Until now, Central KYC lookup and Aadhaar verification were separate steps. Combining them means one API call can both verify identity and pull KYC records, cutting onboarding time and cost. For fintech PMs, this is an immediate integration opportunity: fewer drop-offs at KYC, lower ops cost, and better conversion on account opening flows.",
+  "tryThis": {
+   "text": "Check if your KYC vendor already supports the CERSAI Aadhaar-authenticated CKYCR lookup. If not, get on their roadmap — this could shave 30-60 seconds off your onboarding flow."
+  },
+  "trend": {
+   "id": "india-digital-identity",
+   "label": "IndiaDigitalIdentity"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · government notification",
+   "reason": "Finance Ministry notification reported by TaxScan and CA Club India with gazette reference."
+  },
+  "sources": [
+   {
+    "title": "Finance Ministry Allows Aadhaar-Based Verification for Central KYC",
+    "outlet": "TaxScan",
+    "url": "https://www.taxscan.in/top-stories/finance-ministry-allows-aadhaar-based-verification-for-central-kyc-1436665"
+   },
+   {
+    "title": "Finance Ministry Authorises Aadhaar Authentication for CKYCR",
+    "outlet": "CA Club India",
+    "url": "https://www.caclubindia.com/news/finance-ministry-authorises-aadhaar-authentication-for-central-kyc-registry-to-enhance-transparency-and-ease-of-access-25757.asp"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261221-am-01",
   "topic": "ai",
   "batch": "ai-20261221-am",
