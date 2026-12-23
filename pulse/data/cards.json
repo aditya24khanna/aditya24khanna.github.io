@@ -1,5 +1,286 @@
 [
  {
+  "id": "ai-20261223-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261223-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "house-passes-export-controls-modernization-act-chip-tracking-trump-dec-2026",
+  "headline": "House votes 331-0 to send chip export bill to Trump",
+  "what": "The US House unanimously passed the Export Controls Modernization Act of 2026 (S. 6088), sending it to President Trump's desk. The package bundles three bills — the AI OVERWATCH Act, the Chip Security Act and the MATCH Act — requiring chip location tracking, tightening licensing for high-tier AI chips to countries of concern, and raising civil penalties for export violations.",
+  "why": "If signed, this locks AI chip supply into a tracking regime that reshapes procurement for anyone running inference at scale. Product leaders sourcing GPU capacity should map their cloud providers' chip origins now — compliance overhead could shift pricing or availability for Nvidia Blackwell-class hardware.",
+  "tryThis": {
+   "text": "Audit your GPU procurement chain: confirm your cloud provider can certify chip provenance under the new tracking requirements before renewal."
+  },
+  "trend": {
+   "id": "ai-chip-export-controls",
+   "label": "AiChipExportControls"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · passed both chambers",
+   "reason": "Both chambers voted; bill awaits presidential signature."
+  },
+  "sources": [
+   {
+    "title": "US House passes AI chip export bill, sending it to Trump",
+    "outlet": "CryptoBriefing",
+    "url": "https://cryptobriefing.com/us-house-passes-ai-chip-export-bill/"
+   },
+   {
+    "title": "House passes bill to tighten AI export controls",
+    "outlet": "KTAR News",
+    "url": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+   },
+   {
+    "title": "Congress Nears Adoption of Curbs on Nvidia, ASML China Sales",
+    "outlet": "Bloomberg Government",
+    "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261223-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261223-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "cardlytics-acclo-protocol-agentic-commerce-mcp-card-linked-offers-dec-2026",
+  "headline": "Cardlytics ships ACCLO — an MCP protocol for AI agents to activate card-linked offers",
+  "what": "Cardlytics launched the Agentic Commerce Card-Linked Offer (ACCLO) Protocol, an open MCP-based framework that lets conversational AI shopping agents detect and activate bank cash-back offers at the point of purchase. The protocol uses Payment Account References (PARs) and network tokens to avoid handling raw card data.",
+  "why": "This is the first real attempt to pipe bank rewards into the AI agent shopping flow. For product leaders building commerce agents, ACCLO creates a standard integration point where your agent can surface cashback without touching card data — a compliance-friendly monetisation path that sidesteps the usual PCI headaches.",
+  "tryThis": {
+   "text": "Review the ACCLO MCP tool spec to evaluate whether your product's checkout or recommendation flow could surface card-linked offers as a value-add for users."
+  },
+  "trend": {
+   "id": "agentic-commerce-protocols",
+   "label": "AgenticCommerceProtocols"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · protocol launched",
+   "reason": "Company announcement with live protocol; adoption by major agents is unconfirmed."
+  },
+  "sources": [
+   {
+    "title": "Cardlytics Unveils ACCLO Protocol to Bring Bank Rewards to AI Agents",
+    "outlet": "BriefGlance",
+    "url": "https://briefglance.com/articles/cardlytics-unveils-acclo-protocol-to-bring-bank-rewards-to-ai-agents"
+   },
+   {
+    "title": "Cardlytics Announces Card-Linked Cash Back to AI Shopping",
+    "outlet": "SalesTechStar",
+    "url": "https://salestechstar.com/predictive-ai-artificial-intelligence/cardlytics-announces-card-linked-cash-back-to-ai-shopping/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261223-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261223-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "epoch-ai-consumer-gpu-models-trail-frontier-6-12-months-dec-2026",
+  "headline": "Epoch AI: best open models on a consumer GPU trail frontier by 6–12 months",
+  "what": "An Epoch AI analysis finds that the best open-weight models small enough to run on a single consumer GPU (up to 28B params on an RTX 4090, 40B on a 5090) consistently catch the frontier within 6–12 months. The gap is narrowing thanks to distillation, open-weight scaling and new GPU generations.",
+  "why": "An 11-month lag for laptop-class models means your power users are already running capable local inference. Product leaders should plan for a world where local models handle 80% of commodity tasks — the value moat shifts to proprietary data, workflows and tool integrations, not model access.",
+  "tryThis": {
+   "text": "Benchmark a 20B-class open model against your current API calls for your top 3 use cases — if it clears 85% quality, model a hybrid architecture with local inference for cost savings."
+  },
+  "trend": {
+   "id": "open-model-frontier-gap",
+   "label": "OpenModelFrontierGap"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · research analysis",
+   "reason": "Epoch AI analysis based on benchmark tracking; real-world utility gap may be wider due to overfit on benchmarks."
+  },
+  "sources": [
+   {
+    "title": "What's the best model you can run on a single consumer GPU?",
+    "outlet": "Epoch AI",
+    "url": "https://epochai.substack.com/p/whats-the-best-model-you-can-run"
+   },
+   {
+    "title": "Open-weight models - Epoch AI",
+    "outlet": "Epoch AI",
+    "url": "https://epoch.ai/topics/open-models"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261223-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261223-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "hocco-sofina-4500cr-valuation-ice-cream-minority-stake-dec-2026",
+  "headline": "Hocco in talks for ₹4,500 Cr valuation with Sofina leading minority stake",
+  "what": "Ahmedabad-based ice cream brand Hocco is in advanced talks with Belgian investor Sofina for a minority stake at a ₹4,500 Cr valuation, roughly double its April 2026 Series C valuation of ₹2,500 Cr. The deal could include both primary and secondary share sales. Hocco reported FY26 net revenue of ₹532 Cr, up from ₹211 Cr in FY25.",
+  "why": "A consumer brand doubling its valuation in 8 months on 2.5× revenue growth signals that deep-pocketed foreign capital is hunting Indian D2C brands that can scale distribution fast. For product leaders in consumer tech, Hocco's offline-first growth (without burning on quick commerce) is a counter-narrative worth studying.",
+  "tryThis": {
+   "text": "Map Hocco's offline distribution playbook against your own category to see if rapid retail expansion — not just digital — could be your next growth lever."
+  },
+  "trend": {
+   "id": "india-d2c-premium-brands",
+   "label": "IndiaD2cPremiumBrands"
+  },
+  "real": {
+   "score": 2,
+   "label": "Claim · deal not finalised",
+   "reason": "Based on anonymous sources; Sofina declined to comment and no official announcement yet."
+  },
+  "sources": [
+   {
+    "title": "Hocco Eyes ₹4500 Crore Valuation as Sofina Leads Minority Stake Talks",
+    "outlet": "LapaasVoice",
+    "url": "https://lapaasvoice.com/hocco-eyes-%E2%82%B94500-crore-valuation-as-sofina-leads-minority-stake-talks/"
+   },
+   {
+    "title": "Hocco closes ₹100 crore Series C at ₹2,500 crore valuation",
+    "outlet": "Laffaz",
+    "url": "https://laffaz.com/hocco-raises-100-crore-series-c-funding-530-crore-revenue-fy26/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261223-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261223-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "tracxn-india-tech-2026-11-9b-funding-flat-rounds-down-38pct-dec-2026",
+  "headline": "India tech funding flat at $11.9B in 2026 but rounds drop 38%",
+  "what": "Tracxn's India Tech 2026 report shows $11.9B in equity funding through 22 December, nearly flat versus $11.8B in 2025. However, the number of rounds fell 38% to 1,623, and first-time funded startups dropped 32%. The data suggests capital is concentrating into fewer, larger rounds.",
+  "why": "Flat dollars but 38% fewer rounds = capital concentrating in proven winners while early-stage dries up. If you're at a growth-stage company, this is favourable — fewer competitors getting funded. If you're evaluating startup partnerships or acquisitions, the 32% drop in first-time funded means a thinner pipeline in 18–24 months.",
+  "tryThis": {
+   "text": "Review your startup vendor list: if any critical partner raised their last round 18+ months ago, assess their runway risk before deepening the integration."
+  },
+  "trend": {
+   "id": "india-funding-concentration",
+   "label": "IndiaFundingConcentration"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · tracker data",
+   "reason": "Tracxn is a primary data aggregator; minor methodology differences possible but directionally reliable."
+  },
+  "sources": [
+   {
+    "title": "Tracxn India Tech 2026 Report",
+    "outlet": "Tracxn",
+    "url": "https://tracxn.com/d/companies/hocco/__hXEJ-bO-hzc4TgIf2U4aqzlWaXRWwjjbqeV9MHHq7R0"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261223-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261223-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "rbi-final-amendment-control-functions-no-outsource-risk-compliance-audit-dec-2026",
+  "headline": "RBI bars banks from outsourcing risk management, compliance and internal audit",
+  "what": "The RBI issued final directions on 22 December barring banks, SFBs, payments banks and LABs from outsourcing three control functions — risk management, compliance and internal audit. Boards cannot delegate oversight of these functions. The directions formalise a June 2026 draft and apply immediately.",
+  "why": "If your fintech partners with a bank or payments bank for any regulated product, this directive changes who can do what. Banks that were outsourcing compliance to third-party fintechs must now build or absorb those functions in-house — expect partnership renegotiations and longer integration timelines in early 2027.",
+  "tryThis": {
+   "text": "Check whether any bank partner you rely on outsources compliance or risk functions to a third party — if yes, start a conversation about continuity before January."
+  },
+  "trend": {
+   "id": "rbi-governance-tightening",
+   "label": "RbiGovernanceTightening"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI direction",
+   "reason": "Final RBI direction, not a draft; legally binding and effective immediately."
+  },
+  "sources": [
+   {
+    "title": "RBI Directions on Control Functions",
+    "outlet": "RBI",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261223-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261223-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "sbi-10000cr-infrastructure-bonds-10yr-first-since-2024-dec-2026",
+  "headline": "SBI plans ₹10,000 Cr infrastructure bond issue — first in 2+ years",
+  "what": "State Bank of India is planning a ₹10,000 Cr 10-year infrastructure bond issue, its first in over two years. Indian Bank and Canara Bank are also planning similar issues, with combined issuance expected around ₹19,000 Cr. Infrastructure bonds are exempt from CRR and SLR requirements, freeing up capital for long-term lending.",
+  "why": "CRR/SLR-exempt infra bonds give banks cheaper long-term capital — which flows into infrastructure project financing. For fintech product leaders, this signals a pick-up in infrastructure lending, which can unlock embedded fintech opportunities (insurance, payments, supply chain finance) across large construction and infra projects.",
+  "tryThis": {
+   "text": "If your product serves contractors or infra companies, model whether a surge in infra lending creates a distribution channel for embedded insurance or invoice financing."
+  },
+  "trend": {
+   "id": "bank-infra-bond-issuance",
+   "label": "BankInfraBondIssuance"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · planning stage",
+   "reason": "Media reports based on banking sources; no formal announcement or term sheet yet."
+  },
+  "sources": [
+   {
+    "title": "SBI plans infrastructure bonds",
+    "outlet": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261223-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20261223-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-23T12:41:59Z",
+  "dedupeKey": "irdai-bajaj-general-insurance-3cr-penalty-unapproved-premium-changes-dec-2026",
+  "headline": "IRDAI fines Bajaj General Insurance ₹3 Cr for unapproved premium changes",
+  "what": "IRDAI penalised Bajaj Allianz General Insurance ₹3 Cr via an order dated 18 December for revising premium rates, age slabs and discounts without prior regulatory approval. The violations were flagged during a July 2019 inspection and took over five years to culminate in a penalty.",
+  "why": "A ₹3 Cr penalty is small, but the signal is large: IRDAI is closing old inspection findings and enforcing prior-approval requirements on pricing changes. For insurance product leaders, this is a reminder that moving fast on pricing without formal approval carries real tail risk — even years later.",
+  "tryThis": {
+   "text": "Audit your last 12 months of pricing and discount changes: confirm each has documented IRDAI approval before the next inspection cycle."
+  },
+  "trend": {
+   "id": "irdai-enforcement-actions",
+   "label": "IrdaiEnforcementActions"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · IRDAI order",
+   "reason": "Official IRDAI penalty order; Bajaj General is a listed company subject to public disclosure."
+  },
+  "sources": [
+   {
+    "title": "IRDAI penalises Bajaj Allianz General Insurance",
+    "outlet": "IRDAI",
+    "url": "https://www.irdai.gov.in/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261223-am-01",
   "topic": "ai",
   "batch": "ai-20261223-am",

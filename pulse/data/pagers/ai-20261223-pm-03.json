@@ -1,0 +1,52 @@
+{
+ "tldr": "Epoch AI analysis shows open-weight models small enough for a consumer GPU consistently catch the frontier within 6–12 months, driven by distillation, scaling and new GPU generations. The practical gap in real-world utility is likely wider due to benchmark overfit.",
+ "context": "Epoch AI's analysis examined the performance gap between frontier models and open-weight models small enough to run on a single consumer GPU — up to 28B parameters on an RTX 4090 and up to 40B on an RTX 5090.\n\nUsing benchmarks including GPQA Diamond, MMLU-Pro, AA Intelligence and LMArena, the researchers found that consumer-GPU-class open models consistently trail the frontier by 6–12 months. As a rough reference, gpt-oss-20B was described as comparable to o1-mini (an 11-month gap) or Claude 3.5 Sonnet (a 13-month gap).\n\nThe narrowing gap is driven by three factors: open-weight models scaling compute at rates similar to closed frontier models; distillation from larger models into smaller ones; and new GPU generations raising the size of model that fits on consumer hardware.\n\nHowever, the researchers caution that the real-world utility gap is likely wider than benchmark numbers suggest, because the best open model on any single benchmark is more likely to be overfit to that benchmark.\n\nThe analysis predicted that open-source models matching Grok 4 performance would be available on consumer hardware by mid-2026 — a forecast whose outcome has not been verified in this analysis.",
+ "numbers": [
+  {
+   "v": "6–12 mo",
+   "k": "Consumer GPU model lag to frontier"
+  },
+  {
+   "v": "28B",
+   "k": "Max params on RTX 4090"
+  },
+  {
+   "v": "40B",
+   "k": "Max params on RTX 5090"
+  },
+  {
+   "v": "11 mo",
+   "k": "gpt-oss-20B gap to o1-mini"
+  }
+ ],
+ "whyPM": "The shrinking gap between frontier and consumer-GPU models fundamentally changes the build-vs-buy calculus for AI product leaders. If 80% of your model calls are commodity tasks (classification, extraction, summarisation), a 6–12 month lag may be acceptable for a 10× cost reduction.\n\nThe strategic implication is that model access is no longer a moat. If anyone can run a capable model on a laptop in under a year, your competitive advantage has to come from proprietary data, workflow design and integrations — not from which API you call.\n\nFor regulated industries, local inference is also a compliance shortcut: data never leaves the device. Insurance and banking product leaders should evaluate whether a hybrid architecture (local for routine, API for complex) reduces their compliance surface area.",
+ "bull": "The gap continues to narrow, reaching 3–4 months by mid-2027. Local inference becomes the default for cost-sensitive applications, and product teams save 60–80% on model costs.",
+ "bear": "Frontier models leap ahead with capabilities that can't be distilled into smaller architectures (sustained reasoning, multi-step tool use). The gap widens again as the frontier moves faster than open-weight can follow.",
+ "unknowns": [
+  "Has the Grok 4 parity prediction (mid-2026) materialised?",
+  "How much of the benchmark gap is genuine vs. overfit artefact?",
+  "Will next-gen reasoning models (o3-class) be distillable into 40B-class models?"
+ ],
+ "watch": [
+  "Next Epoch AI update with December 2026 data points",
+  "Meta Llama and Qwen releases in Q1 2027 for consumer-class benchmarks",
+  "RTX 5090 availability and real-world model performance benchmarks"
+ ],
+ "deeper": [
+  {
+   "label": "Epoch AI analysis",
+   "note": "Original research with interactive charts",
+   "url": "https://epochai.substack.com/p/whats-the-best-model-you-can-run"
+  },
+  {
+   "label": "Epoch AI open models topic page",
+   "note": "Ongoing tracking of open vs closed model gap",
+   "url": "https://epoch.ai/topics/open-models"
+  },
+  {
+   "label": "Sebastian Raschka analysis",
+   "note": "Independent assessment of open model progress",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models"
+  }
+ ]
+}

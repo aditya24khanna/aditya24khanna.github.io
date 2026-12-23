@@ -1,0 +1,52 @@
+{
+ "tldr": "The US House voted 331-0 to pass the Export Controls Modernization Act of 2026, which bundles three bills imposing chip location tracking, tighter licensing and higher penalties. The bill heads to Trump for signature and could restrict Nvidia Blackwell sales to countries of concern.",
+ "context": "The Export Controls Modernization Act of 2026 (S. 6088) combines three earlier proposals: the AI OVERWATCH Act, the Chip Security Act and the MATCH Act. The Senate passed it unanimously on 20 December, and the House followed with a 331-0 vote on 21 December.\n\nThe legislation emerged in the aftermath of congressional investigations into Nvidia chips allegedly reaching China through intermediaries. It requires physical tracking of chip exports, tightens licensing requirements for high-tier AI chips headed to countries of concern, and raises civil penalties for export violations.\n\nThe bill also pushes US allies to align their own restrictions on chipmaking equipment with US rules, with ASML (a Dutch lithography supplier) and other equipment makers in the crosshairs. JPMorgan estimated that ASML revenue could drop approximately 10% under the new regime.\n\nThe White House has signalled support but has not formally confirmed Trump will sign before the holiday recess. If signed, the law would represent what Rep. Brian Mast called the most comprehensive package of export controls in the history of Congress.\n\nThe bill's passage comes as US-China tech competition intensifies, with the Nvidia B200 and B300 specifically named as chips whose sales could be restricted under the new framework.",
+ "numbers": [
+  {
+   "v": "331-0",
+   "k": "House vote"
+  },
+  {
+   "v": "S. 6088",
+   "k": "Bill number"
+  },
+  {
+   "v": "~10%",
+   "k": "ASML revenue impact (JPMorgan est.)"
+  },
+  {
+   "v": "3",
+   "k": "Bills combined in package"
+  }
+ ],
+ "whyPM": "For product leaders dependent on GPU compute, this law introduces supply-chain complexity that goes beyond pricing. Chip location tracking means your cloud provider's procurement now has a compliance dimension — and that compliance cost will eventually show up in your inference bill.\n\nThe strategic question is whether this accelerates the shift to on-device inference and smaller models. If Blackwell-class chips become harder to source for certain geographies, demand for efficient architectures that run on commodity hardware increases — which ties directly to the Epoch AI finding on consumer-GPU models catching up to frontier.\n\nFor anyone building in regulated industries (finance, insurance, healthcare), the law also creates a new vector of vendor risk. Your model provider's access to the best hardware is now a geopolitical variable, not just a commercial one.",
+ "bull": "Trump signs before recess, creating regulatory clarity. Cloud providers absorb compliance costs. US maintains compute advantage while allies align restrictions, creating a stable long-term supply framework.",
+ "bear": "Chip tracking creates procurement friction that raises inference costs 15-25% in the short term. China accelerates domestic chip development, fragmenting the AI ecosystem into incompatible hardware stacks.",
+ "unknowns": [
+  "Will Trump sign before the holiday recess or let it sit?",
+  "How will cloud providers pass through compliance costs?",
+  "Will ASML's revenue impact be closer to JPMorgan's 10% estimate or more severe?"
+ ],
+ "watch": [
+  "Presidential signature timeline and any signing statements",
+  "Cloud provider pricing announcements in Q1 2027",
+  "ASML and Nvidia guidance updates on the next earnings calls"
+ ],
+ "deeper": [
+  {
+   "label": "CryptoBriefing coverage",
+   "note": "Overview of the bill's provisions and timeline",
+   "url": "https://cryptobriefing.com/us-house-passes-ai-chip-export-bill/"
+  },
+  {
+   "label": "Bloomberg Government analysis",
+   "note": "Congressional fast-track process and Nvidia hearing context",
+   "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+  },
+  {
+   "label": "SCMP: What comes next",
+   "note": "Analysis of bundled AI chip curbs and defence bill implications",
+   "url": "https://scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next"
+  }
+ ]
+}
