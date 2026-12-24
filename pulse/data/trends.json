@@ -70,16 +70,17 @@
   "topic": "fintech",
   "label": "Stablecoin regulation",
   "status": "rising",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-12-13T02:31:00Z",
-  "lastSeen": "2026-12-18T12:45:35Z",
-  "summary": "Japan's ruling parties propose easing stablecoin tax reporting, clearing the path for open onchain circulation",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Stablecoin issuers receiving federal bank charters under GENIUS Act framework",
   "cardIds": [
    "fintech-20261213-am-01",
    "fintech-20261216-am-02",
    "fintech-20261216-pm-02",
    "fintech-20261217-pm-01",
-   "fintech-20261218-pm-02"
+   "fintech-20261218-pm-02",
+   "fintech-20261224-am-01"
   ]
  },
  {
@@ -159,10 +160,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 26,
+  "mentions": 27,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-22T02:50:36.482095Z",
-  "summary": "Nubank launches 'Nubank for Agents' — ChatGPT and Claude can read balances and prepare Pix payments.",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Agentic commerce platforms scaling from demos to production distribution",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -189,7 +190,8 @@
    "fintech-20261218-am-01",
    "fintech-20261219-am-01",
    "fintech-20261220-am-01",
-   "fintech-20261222-am-01"
+   "fintech-20261222-am-01",
+   "fintech-20261224-am-02"
   ]
  },
  {
@@ -216,15 +218,16 @@
   "topic": "fintech",
   "label": "FintechCyberRisk",
   "status": "rising",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-11-26T02:35:00Z",
-  "lastSeen": "2026-12-20T02:41:26.067605Z",
-  "summary": "APEXX breach exposes 575K+ airline passenger records across Ryanair, Jet2 and Virgin Atlantic.",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Cyber incidents in financial services spiking, regulators planning AI-attack stress tests",
   "cardIds": [
    "fintech-20261126-am-02",
    "fintech-20261214-am-02",
    "fintech-20261217-am-01",
-   "fintech-20261220-am-02"
+   "fintech-20261220-am-02",
+   "fintech-20261224-am-04"
   ]
  },
  {
@@ -2323,6 +2326,84 @@
   "summary": "IRDAI enforcement actions and penalties against insurers",
   "cardIds": [
    "fintech-20261223-pm-03"
+  ]
+ },
+ {
+  "id": "open-weight-models",
+  "topic": "ai",
+  "label": "OpenWeightModels",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Open-weight models gaining tool-call reliability, making on-prem coding agents viable",
+  "cardIds": [
+   "ai-20261224-am-01"
+  ]
+ },
+ {
+  "id": "ai-agents-engineering",
+  "topic": "ai",
+  "label": "AIAgentsEngineering",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "AI agents expanding into chip design and engineering tool authoring",
+  "cardIds": [
+   "ai-20261224-am-02"
+  ]
+ },
+ {
+  "id": "embodied-ai",
+  "topic": "ai",
+  "label": "EmbodiedAI",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Vision-language-action models achieving practical dexterous manipulation",
+  "cardIds": [
+   "ai-20261224-am-03"
+  ]
+ },
+ {
+  "id": "ai-enterprise-ma",
+  "topic": "startups",
+  "label": "AIEnterpriseMA",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Enterprise software giants acquiring AI-native planning and analytics startups",
+  "cardIds": [
+   "startups-20261224-am-01"
+  ]
+ },
+ {
+  "id": "india-ev-ecosystem",
+  "topic": "startups",
+  "label": "IndiaEVEcosystem",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Indian EV ecosystem maturing with vertical integration from charging to manufacturing",
+  "cardIds": [
+   "startups-20261224-am-02"
+  ]
+ },
+ {
+  "id": "india-payments-licensing",
+  "topic": "fintech",
+  "label": "IndiaPaymentsLicensing",
+  "status": "new",
+  "mentions": 1,
+  "firstSeen": "2026-12-24T02:42:13Z",
+  "lastSeen": "2026-12-24T02:42:13Z",
+  "summary": "Indian payments companies securing regulatory authorizations for unified operations",
+  "cardIds": [
+   "fintech-20261224-am-03"
   ]
  }
 ]

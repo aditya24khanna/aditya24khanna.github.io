@@ -1,0 +1,49 @@
+{
+ "tldr": "Stripe's Bridge received final OCC approval for a US national trust bank charter, enabling regulated stablecoin issuance, custody and wallet services. No insured deposits. This is the first stablecoin-focused entity to receive a full (not conditional) national bank charter under the GENIUS Act framework.",
+ "context": "Bridge is Stripe's stablecoin infrastructure subsidiary, acquired in late 2024 for approximately .1 billion — Stripe's largest acquisition. Bridge provides APIs for creating, sending and receiving stablecoins, targeting businesses that need dollar-denominated cross-border payments without traditional correspondent banking.\n\nThe OCC (Office of the Comptroller of the Currency) granted Bridge conditional approval for a national trust bank charter earlier in 2026. The final approval, now received, removes the conditions and allows Bridge to begin full operations.\n\nThe charter scope is specific: stablecoin issuance, custody and digital wallets. It explicitly excludes insured deposits — Bridge cannot take traditional bank deposits. This positions it as a \"narrow bank\" focused on stablecoin services, not a full-service bank.\n\nBridge must comply with the GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins), the federal framework for stablecoin regulation enacted in 2026. This means 1:1 reserve backing, regular audits and compliance with AML/KYC requirements.\n\nThe timing matters: the OCC has been processing applications from multiple crypto and stablecoin firms under the GENIUS Act. Bridge's approval, backed by Stripe's financial and compliance infrastructure, sets a precedent for how stablecoin issuers can operate within the regulated banking system.",
+ "numbers": [
+  {
+   "v": ".1B",
+   "k": "Stripe's Bridge acquisition price"
+  },
+  {
+   "v": "1:1",
+   "k": "Reserve backing required"
+  },
+  {
+   "v": "Final",
+   "k": "Charter status (not conditional)"
+  }
+ ],
+ "whyPM": "For fintech product leaders, Bridge's charter changes the stablecoin landscape from \"crypto infrastructure\" to \"regulated banking product.\" The implications cascade.\n\nFirst, stablecoin-based payments become embeddable: Stripe merchants can offer stablecoin settlement as a checkout option, stablecoin payouts to contractors and vendors, and stablecoin wallets — all backed by a nationally chartered bank. This is not a crypto on-ramp; it's a payment rail with bank-grade compliance baked in.\n\nSecond, the compliance bar is now set. Any stablecoin product competing with Bridge needs to either obtain its own charter or partner with a chartered entity. For startups, this raises the cost of competing in stablecoin infrastructure but also legitimizes the category for enterprise adoption.\n\nThird, cross-border payments get cheaper. Bridge's stablecoin rails eliminate correspondent banking fees on dollar-denominated transfers. If you process international payouts — to freelancers, suppliers, or affiliates — this could cut FX and settlement costs by 50-70%.",
+ "bull": "Bridge becomes the default stablecoin rail for Stripe's millions of merchants. Cross-border payment costs drop significantly, and stablecoin settlement becomes standard for international commerce within 2-3 years.",
+ "bear": "Regulatory scrutiny intensifies post-charter — the first compliance incident at a chartered stablecoin bank triggers a category-wide crackdown. Traditional banks and card networks respond with faster, cheaper rails that undercut the stablecoin cost advantage.",
+ "unknowns": [
+  "When will Stripe merchants get access to Bridge stablecoin settlement?",
+  "Which stablecoins will Bridge issue — USDC, a new Stripe-branded stablecoin, or both?",
+  "How will traditional banks respond to a non-deposit-taking stablecoin bank?"
+ ],
+ "watch": [
+  "Stripe's product announcements integrating Bridge stablecoin services",
+  "Other GENIUS Act charter applications — who follows Bridge?",
+  "Cross-border payment pricing changes from Stripe",
+  "Traditional bank and card network competitive responses"
+ ],
+ "deeper": [
+  {
+   "label": "Bridge OCC final approval",
+   "note": "Detailed coverage of the charter",
+   "url": "https://cryptobriefing.com/bridge-national-trust-bank-stablecoin/"
+  },
+  {
+   "label": "OCC approval document",
+   "note": "Official regulatory filing",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1365.pdf"
+  },
+  {
+   "label": "Stripe-Bridge acquisition context",
+   "note": "Yahoo Finance coverage",
+   "url": "https://finance.yahoo.com/news/stripe-owned-bridge-gains-national-221349444.html"
+  }
+ ]
+}

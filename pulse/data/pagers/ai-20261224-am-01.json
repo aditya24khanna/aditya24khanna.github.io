@@ -1,0 +1,52 @@
+{
+ "tldr": "Recursive shipped Flint 1.1, an open-weight coding model update focused on tool-call reliability for agentic workflows. The 40B MoE model (2.5B active params) runs on consumer hardware under Apache 2.0, now with significantly improved function-calling accuracy.",
+ "context": "Recursive launched Flint in October 2026 as the first coding model explicitly designed to run on laptops. The company claimed it was \"largely built by AI\" through recursive self-improvement — a claim that drew both excitement and skepticism from the developer community.\n\nThe original Flint scored 89.7% on SWE-Bench but had a known weakness: unreliable tool calls. When used as a coding agent (not just a code completer), it would frequently malform function arguments or hallucinate tool names, making it impractical for multi-step agentic workflows.\n\nFlint 1.1 directly addresses this gap. The update focuses on structured output fidelity and tool-call schema adherence, which are essential for coding agents that need to read files, run tests, and edit code in a loop.\n\nThe model remains a 40B Mixture-of-Experts architecture with only 2.5B parameters active per inference — small enough to run on a MacBook Pro with 32GB RAM. It ships under Apache 2.0 on Hugging Face, meaning any team can fine-tune and deploy it without licensing friction.\n\nThis positions Flint against cloud-only coding assistants like GitHub Copilot and Cursor, offering a privacy-first alternative for teams that cannot send code to external APIs.",
+ "numbers": [
+  {
+   "v": "40B",
+   "k": "Total parameters (MoE)"
+  },
+  {
+   "v": "2.5B",
+   "k": "Active parameters per inference"
+  },
+  {
+   "v": "89.7%",
+   "k": "SWE-Bench score (v1.0)"
+  },
+  {
+   "v": "Apache 2.0",
+   "k": "License"
+  }
+ ],
+ "whyPM": "For product leaders in regulated industries — banking, insurance, healthcare — the gap between wanting AI coding tools and deploying them has been compliance. Cloud coding assistants require sending proprietary code to third-party servers, which triggers data-residency and IP concerns.\n\nFlint 1.1 changes the calculus: a model that runs locally, handles tool calls reliably, and ships under a permissive license means your engineering team can use AI-assisted coding without a vendor security review. The 2.5B active-parameter footprint means it runs on existing developer hardware.\n\nThe product implication is straightforward — if Flint 1.1 tool-call reliability holds up in practice, air-gapped coding agents become viable for sensitive codebases. This could accelerate development velocity in teams that have been blocked on AI coding tool adoption due to compliance constraints.",
+ "bull": "Flint 1.1 tool-call improvements hold up in production, making it the default coding agent for compliance-sensitive teams. Recursive's recursive-self-improvement approach produces faster iteration cycles than traditional training, and Flint 2.0 closes the gap with frontier cloud models.",
+ "bear": "Tool-call improvements are marginal in real-world usage; the \"runs on a laptop\" framing obscures significant quality gaps versus cloud models. Recursive's AI-built-by-AI claims remain unverifiable, and larger labs ship their own small models that outperform Flint.",
+ "unknowns": [
+  "How much did tool-call reliability actually improve quantitatively vs. Flint 1.0?",
+  "What is the real-world latency on consumer hardware for multi-step coding tasks?",
+  "Has any independent team validated the recursive self-improvement claims?"
+ ],
+ "watch": [
+  "SWE-Bench and tool-call benchmark scores from independent evaluators",
+  "Enterprise adoption numbers — particularly in regulated industries",
+  "Whether major IDE integrations (VS Code, JetBrains) add Flint as a local option"
+ ],
+ "deeper": [
+  {
+   "label": "Flint 1.1 release",
+   "note": "Official release details and changelog",
+   "url": "https://completeaitraining.com/news/recursive-releases-flint-11-with-improved-tool-call/"
+  },
+  {
+   "label": "Original Flint launch",
+   "note": "TechCrunch coverage of October 2026 launch",
+   "url": "https://www.techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/"
+  },
+  {
+   "label": "Hugging Face model page",
+   "note": "Weights and benchmarks",
+   "url": "https://emergent.sh/news/recursive-flint-1-1-launches-under-apache-2-0"
+  }
+ ]
+}

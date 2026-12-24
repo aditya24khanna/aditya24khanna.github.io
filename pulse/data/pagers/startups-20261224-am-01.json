@@ -1,0 +1,48 @@
+{
+ "tldr": "SAP is in exclusive talks to acquire Pigment, a French AI-powered business planning platform, for approximately €3 billion. It would be SAP's largest acquisition since Qualtrics (2018) and signals that AI-native planning tools have reached enterprise-grade maturity.",
+ "context": "Pigment is a French startup that built an AI-native business planning and forecasting platform, competing with legacy tools like Anaplan (now Thoma Bravo-owned) and Oracle's planning cloud. Founded in 2019, Pigment has crossed 00M in annual recurring revenue.\n\nIts customer list is a signal of enterprise credibility: Unilever, Siemens, Anthropic and several large financial institutions use Pigment for revenue planning, headcount modeling and scenario analysis.\n\nSAP's interest makes strategic sense. The company's existing planning tools (SAP Analytics Cloud, SAP BPC) are aging and lose competitive evaluations to newer AI-native alternatives. Acquiring Pigment would give SAP a modern planning engine that can be integrated with S/4HANA and its broader ERP ecosystem.\n\nAt €3 billion, the deal would value Pigment at roughly 30× ARR — a premium that reflects both the AI-planning category's growth and SAP's strategic urgency. It would be SAP's largest acquisition in eight years, since the B Qualtrics deal.\n\nThe acquisition is in exclusive negotiation, meaning both sides have agreed not to pursue alternative deals while they finalize terms. This typically signals high probability of completion, though regulatory review in the EU could add conditions.",
+ "numbers": [
+  {
+   "v": "~€3B",
+   "k": "Reported acquisition price"
+  },
+  {
+   "v": "00M+",
+   "k": "Pigment ARR"
+  },
+  {
+   "v": "~30×",
+   "k": "Revenue multiple"
+  },
+  {
+   "v": "8 years",
+   "k": "Since SAP's last deal this size"
+  }
+ ],
+ "whyPM": "This deal validates a category: AI-native planning tools have matured enough to displace legacy enterprise planning suites. For product leaders, there are two signals.\n\nFirst, the build-vs-buy decision in enterprise planning has tipped. SAP — which has the engineering capacity to build anything — chose to buy at a 30× multiple. That means the AI planning category has defensible product advantages that are faster to acquire than to replicate.\n\nSecond, post-acquisition integration creates a window. Pigment's standalone roadmap will slow as SAP integration takes priority. Competitors (Anaplan, Vena, Planful) have 12-18 months to capture customers who want AI planning without ERP lock-in. If you're evaluating planning tools, this is the moment to negotiate — vendors will compete aggressively for deals that SAP's acquisition puts in play.",
+ "bull": "Pigment integrates cleanly into SAP's ecosystem, becoming the default planning layer for S/4HANA. SAP's distribution pushes AI planning into enterprises that haven't adopted it yet, growing the category 3-5× in two years.",
+ "bear": "SAP integration dilutes Pigment's product velocity — the best Pigment engineers leave for startups. The €3B price reflects a category peak, and AI-native planning becomes a commodity feature in every ERP suite within 18 months.",
+ "unknowns": [
+  "Will EU regulators impose conditions on the deal given SAP's ERP market position?",
+  "How many Pigment customers are on SAP vs. competing ERPs — and will non-SAP customers stay?",
+  "Will SAP keep Pigment as a standalone product or fold it into SAP Analytics Cloud?"
+ ],
+ "watch": [
+  "EU regulatory review timeline and conditions",
+  "SAP's integration strategy announcement (standalone vs. absorbed)",
+  "Pigment customer retention in the first 6 months post-announcement",
+  "Competitor moves — Anaplan, Planful and Vena pricing and feature responses"
+ ],
+ "deeper": [
+  {
+   "label": "SAP-Pigment exclusive talks",
+   "note": "Initial reporting on the €3B deal",
+   "url": "https://www.reuters.com/technology/sap-pigment-acquisition-2026-12-23/"
+  },
+  {
+   "label": "Pigment platform",
+   "note": "Company overview and product details",
+   "url": "https://www.pigment.com"
+  }
+ ]
+}

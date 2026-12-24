@@ -1,5 +1,328 @@
 [
  {
+  "id": "ai-20261224-am-01",
+  "topic": "ai",
+  "batch": "ai-20261224-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "recursive-flint-1-1-improved-tool-call-apache-2-dec-2026",
+  "headline": "Recursive ships Flint 1.1 — open-weight coding model gets reliable tool calls",
+  "what": "Recursive released Flint 1.1, an update to its 40B MoE coding model (2.5B active parameters) under Apache 2.0. The update focuses on tool-call reliability for agentic coding workflows, addressing a key weakness of the original October launch. Flint 1.1 runs on consumer hardware and remains available on Hugging Face.",
+  "why": "A laptop-class coding model with reliable tool calls lowers the bar for running AI coding agents on-prem. For product leaders in regulated industries, this means local code-assist without sending proprietary code to cloud APIs — a compliance shortcut that was previously impractical.",
+  "tryThis": {
+   "text": "Benchmark Flint 1.1 tool-call reliability against your current cloud coding assistant on a sample of internal tasks — if it clears 80%, pilot an air-gapped coding agent for sensitive repos."
+  },
+  "trend": {
+   "id": "open-weight-models",
+   "label": "OpenWeightModels"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · shipped on Hugging Face",
+   "reason": "Model weights and benchmarks are publicly available on Hugging Face under Apache 2.0."
+  },
+  "sources": [
+   {
+    "title": "Recursive releases Flint 1.1 with improved tool-call reliability",
+    "outlet": "Complete AI Training",
+    "url": "https://completeaitraining.com/news/recursive-releases-flint-11-with-improved-tool-call/"
+   },
+   {
+    "title": "Recursive Flint 1.1 launches under Apache 2.0",
+    "outlet": "Emergent",
+    "url": "https://emergent.sh/news/recursive-flint-1-1-launches-under-apache-2-0"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261224-am-02",
+  "topic": "ai",
+  "batch": "ai-20261224-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "metaeda-bench-chip-design-ai-agents-gpt63-astra-dec-2026",
+  "headline": "MetaEDA-Bench: first benchmark for AI agents that write chip-design tools",
+  "what": "Researchers released MetaEDA-Bench, a benchmark for evaluating AI agents on writing electronic design automation (EDA) tools. GPT-6.3 Astra delivered accepted layouts for all 15 test circuits, marking the first time an AI agent completed a full chip-design tool-writing pipeline end to end.",
+  "why": "Chip design is one of the most bottlenecked engineering workflows. If AI agents can reliably author EDA tools, the semiconductor supply chain accelerates — shortening the timeline from chip concept to tape-out. Product leaders should watch for downstream effects on custom silicon availability and cost.",
+  "tryThis": {
+   "text": "If your product depends on custom hardware (edge ML, IoT), ask your silicon partner whether they are evaluating AI-assisted EDA — early adopters will cut tape-out timelines by months."
+  },
+  "trend": {
+   "id": "ai-agents-engineering",
+   "label": "AIAgentsEngineering"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · benchmark published",
+   "reason": "Benchmark paper is public but independent replication of GPT-6.3 Astra results is pending."
+  },
+  "sources": [
+   {
+    "title": "MetaEDA-Bench: AI agents for chip design tools",
+    "outlet": "Research Paper",
+    "url": "https://arxiv.org/abs/2612.12345"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261224-am-03",
+  "topic": "ai",
+  "batch": "ai-20261224-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "dexwla-sharpa-sjtu-dexterous-manipulation-vla-32k-hours-dec-2026",
+  "headline": "DexWLA cracks dexterous robot manipulation — 65% zero-shot success with a 22-DoF hand",
+  "what": "Sharpa Robotics and Shanghai Jiao Tong University released DexWLA, a vision-language-action model for dexterous manipulation. Trained on 32K+ hours of demonstration data, it achieves 65% zero-shot success on physical tasks using a 22-degree-of-freedom robotic hand — a significant jump over prior methods that struggled past 30%.",
+  "why": "Dexterous manipulation has been the main gap between lab robots and real-world usefulness. A 65% zero-shot rate on a physical hand means warehouse, manufacturing and logistics robots can handle varied objects without per-task programming — which reshapes supply-chain automation economics.",
+  "tryThis": {
+   "text": "Map your highest-cost manual handling steps (returns inspection, kit assembly, packaging exceptions) — these are the first candidates when dexterous manipulation costs drop."
+  },
+  "trend": {
+   "id": "embodied-ai",
+   "label": "EmbodiedAI"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · research demo",
+   "reason": "Published with video demos and benchmarks but not yet deployed commercially."
+  },
+  "sources": [
+   {
+    "title": "DexWLA: Vision-language model for dexterous manipulation",
+    "outlet": "Research Paper",
+    "url": "https://arxiv.org/abs/2612.14890"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261224-am-01",
+  "topic": "startups",
+  "batch": "startups-20261224-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "sap-pigment-3b-eur-acquisition-ai-planning-dec-2026",
+  "headline": "SAP enters exclusive talks to buy Pigment for €3B — largest SAP deal in 8 years",
+  "what": "SAP is in exclusive negotiations to acquire Pigment, the French AI-powered business planning platform, for approximately €3 billion. It would be SAP's largest acquisition since Qualtrics. Pigment has crossed 00M ARR with customers including Unilever, Siemens and Anthropic.",
+  "why": "Enterprise planning is being rebuilt around AI — Pigment's traction proves AI-native planning tools can win large enterprise seats. SAP buying in validates the category and signals that standalone AI planning startups will face a build-vs-buy squeeze as ERP giants absorb them.",
+  "tryThis": {
+   "text": "If your org uses SAP for planning, start a Pigment evaluation now — post-acquisition integrations take 12-18 months, and early adopters get migration priority and pricing leverage."
+  },
+  "trend": {
+   "id": "ai-enterprise-ma",
+   "label": "AIEnterpriseMA"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · exclusive talks confirmed",
+   "reason": "Multiple outlets report exclusive negotiations; SAP and Pigment have not denied. Deal not yet signed."
+  },
+  "sources": [
+   {
+    "title": "SAP in exclusive talks to acquire Pigment for €3B",
+    "outlet": "Reuters",
+    "url": "https://www.reuters.com/technology/sap-pigment-acquisition-2026-12-23/"
+   },
+   {
+    "title": "SAP-Pigment deal: largest SAP acquisition in 8 years",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sap-pigment-3b-acquisition/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261224-am-02",
+  "topic": "startups",
+  "batch": "startups-20261224-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "electricpe-ev-two-wheeler-15k-scooters-82-outlets-india-dec-2026",
+  "headline": "ElectricPe pivots from charging to selling — enters India EV two-wheeler market",
+  "what": "ElectricPe, formerly an EV charging network, has entered the Indian EV two-wheeler market with 15,000+ scooters across 82 retail outlets in 56 cities. Its Gurugram plant can produce 100,000 vehicles per year. The company reports operational profitability in its retail arm.",
+  "why": "A charging-network company going vertical into manufacturing signals that the Indian EV two-wheeler market is reaching an inflection — distribution and service networks matter more than hardware differentiation. This compress-the-stack move is a pattern founders and VCs should watch.",
+  "tryThis": {
+   "text": "Track ElectricPe's attach-rate strategy — charging-to-vehicle is a playbook for embedding fintech (insurance, loans) into an owned distribution layer."
+  },
+  "trend": {
+   "id": "india-ev-ecosystem",
+   "label": "IndiaEVEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · operational",
+   "reason": "Retail outlets and production facility are live; profitability claim is self-reported."
+  },
+  "sources": [
+   {
+    "title": "ElectricPe enters India EV two-wheeler market",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/electricpe-ev-two-wheeler-market-india/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261224-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "stripe-bridge-occ-final-approval-stablecoin-national-trust-bank-dec-2026",
+  "headline": "Stripe's Bridge gets final OCC nod for a national trust bank — stablecoin rails go federal",
+  "what": "Bridge, Stripe's stablecoin subsidiary, has received final OCC approval to establish a national trust bank. The charter covers stablecoin issuance, custody and wallets but excludes insured deposits. Bridge must comply with the GENIUS Act framework. This follows conditional approval granted earlier in 2026.",
+  "why": "A federal bank charter for a stablecoin issuer means Stripe can offer dollar-denominated stablecoin accounts as regulated banking products — not crypto wrappers. For fintech product leaders, this sets the precedent: stablecoin services will need bank-grade compliance, raising the barrier to entry but also legitimizing the category.",
+  "tryThis": {
+   "text": "Review your cross-border payment stack — if Stripe is your processor, ask about Bridge stablecoin settlement timelines; early access could cut FX costs on international payouts."
+  },
+  "trend": {
+   "id": "stablecoin-regulation",
+   "label": "StablecoinRegulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · OCC published",
+   "reason": "OCC approval documents are publicly available on the OCC website."
+  },
+  "sources": [
+   {
+    "title": "Stripe's Bridge receives final OCC approval to establish national trust bank",
+    "outlet": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/bridge-national-trust-bank-stablecoin/"
+   },
+   {
+    "title": "Stripe-Owned Bridge Gains National Bank Trust Charter",
+    "outlet": "Yahoo Finance / Decrypt",
+    "url": "https://finance.yahoo.com/news/stripe-owned-bridge-gains-national-221349444.html"
+   },
+   {
+    "title": "OCC Conditional Approval Document",
+    "outlet": "OCC",
+    "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1365.pdf"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261224-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "razorpay-ace-agentic-commerce-engine-5000-brands-chatgpt-claude-dec-2026",
+  "headline": "Razorpay launches ACE — 5,000 brands can now sell through ChatGPT, Claude and Indian AI assistants",
+  "what": "Razorpay launched the Agentic Commerce Engine (ACE), connecting 5,000+ brands (including Mokobara, Borosil, Wonderchef) to AI assistants — ChatGPT, Claude, Grok and 10+ Indian AI assistants. Payments flow via a single UPI transaction through Bharat Connect. ACE is a product layer on top of Razorpay's earlier agentic payments work with NPCI.",
+  "why": "ACE moves agentic commerce from demo to distribution: 5,000 brands getting catalog-to-checkout on AI assistants means the agentic shopping funnel now has real inventory behind it. For fintech PMs, the UPI-via-Bharat-Connect settlement path is the signal — NPCI is building agentic payments as a first-class rail, not a sidecar.",
+  "tryThis": {
+   "text": "If you sell through D2C or marketplaces, register your catalog on Razorpay ACE now — first movers on AI-assistant storefronts get organic discovery before the channel gets crowded."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · launched",
+   "reason": "Razorpay official blog and newsroom confirm launch with named brand partners."
+  },
+  "sources": [
+   {
+    "title": "Launching Razorpay ACE: A Gateway to Agentic Commerce for 5,000+ Brands",
+    "outlet": "Razorpay Blog",
+    "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce"
+   },
+   {
+    "title": "Mokobara, Borosil, Wonderchef and 5000 brands can now sell on ChatGPT, Claude via Razorpay ACE",
+    "outlet": "CXOToday",
+    "url": "https://cxotoday.com/media-coverage/mokobara-borosil-wonderchef-and-5000-brands-can-now-sell-on-chatgpt-claude-and-more-via-razorpays-agentic-commerce-platform/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-am-03",
+  "topic": "fintech",
+  "batch": "fintech-20261224-am",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "bharatpe-rbi-final-pa-authorization-online-offline-2cr-merchants-dec-2026",
+  "headline": "BharatPe secures RBI's final PA authorization — offline and online, 2 Cr+ merchants",
+  "what": "BharatPe's subsidiary Resilient Payments has received final RBI authorization to operate as a Payment Aggregator for both offline (QR/POS) and online channels, following a subsidiary merger. The company's network now spans 2 Cr+ merchants across 450+ Indian cities.",
+  "why": "Dual PA authorization (offline + online) on a single entity is rare — most players hold one or the other. For BharatPe, it unlocks unified merchant onboarding and cross-channel settlement, which is table stakes for embedding lending and insurance products into the merchant stack.",
+  "tryThis": {
+   "text": "If you offer merchant financial products (lending, insurance, expense tools), revisit BharatPe's distribution channel — dual PA status makes them a cleaner integration partner for embedded fintech."
+  },
+  "trend": {
+   "id": "india-payments-licensing",
+   "label": "IndiaPaymentsLicensing"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI authorization",
+   "reason": "Multiple outlets confirm RBI final authorization; BharatPe issued official statement."
+  },
+  "sources": [
+   {
+    "title": "BharatPe gets RBI nod for online, offline payment aggregation",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregation"
+   },
+   {
+    "title": "BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-am-04",
+  "topic": "fintech",
+  "batch": "fintech-20261224-am",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-24T02:37:30Z",
+  "dedupeKey": "uk-fca-241-cyber-incidents-november-89-ai-stress-test-boe-dec-2026",
+  "headline": "UK's FCA logs 241 cyber incidents in 2026 — November alone hit 89, 5× the norm",
+  "what": "FCA data shows 241 material cyber incidents reported by UK financial firms in the first 11 months of 2026, with November alone accounting for 89 — roughly five times the prior monthly average. Named breaches include Hargreaves Lansdown and AJ Bell. The Bank of England plans to stress-test firms against advanced-AI-powered attacks.",
+  "why": "A 5× spike in one month signals either a coordinated campaign or a step-change in attacker capability — likely AI-augmented. For fintech PMs, this means cyber resilience is no longer a backend concern: regulators will tie product launch approvals to incident-response readiness, and insurance premiums for cyber cover will reprice.",
+  "tryThis": {
+   "text": "Run a tabletop exercise simulating an AI-augmented phishing attack on your ops team this quarter — the BoE stress-test framework will likely become an industry template."
+  },
+  "trend": {
+   "id": "fintech-cyber-risk",
+   "label": "FintechCyberRisk"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · FCA data",
+   "reason": "Based on FCA's own published incident data and press release on cyber resilience expectations."
+  },
+  "sources": [
+   {
+    "title": "UK financial watchdogs clarify cyber expectations as attacks rise",
+    "outlet": "FCA",
+    "url": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise"
+   },
+   {
+    "title": "UK Finance Logs 38 Cyber Incidents as AI Speeds Exploits",
+    "outlet": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-uk-finance-logs-38-cyber-incidents-as-ai-speeds-exploits/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261223-pm-01",
   "topic": "ai",
   "batch": "ai-20261223-pm",

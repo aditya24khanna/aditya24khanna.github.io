@@ -1,0 +1,38 @@
+{
+ "tldr": "MetaEDA-Bench is the first benchmark for AI agents that write chip-design (EDA) tools. GPT-6.3 Astra passed all 15 circuits, demonstrating that AI agents can now complete end-to-end chip layout workflows — a potential step-change for semiconductor design timelines.",
+ "context": "Electronic Design Automation (EDA) is the software layer that turns chip designs into physical layouts ready for manufacturing. The EDA market is dominated by three vendors — Synopsys, Cadence and Siemens — and the tools require deep domain expertise to operate and extend.\n\nMetaEDA-Bench tests whether AI agents can write EDA scripts and tools that produce accepted chip layouts. The benchmark includes 15 circuits of varying complexity, from basic logic gates to moderately complex processor components.\n\nGPT-6.3 Astra, OpenAI's model optimized for technical and financial tasks, delivered accepted layouts for all 15 circuits — the first AI agent to clear the full benchmark. The result suggests that AI agents can handle the structured, constraint-heavy reasoning that chip design demands.\n\nThis is distinct from AI-assisted chip design (where AI optimizes existing layouts) — MetaEDA-Bench measures whether AI can author the design tools themselves, a higher-order capability.\n\nThe semiconductor industry faces a persistent talent shortage in EDA engineering. If AI agents can reliably produce design tools, it could ease the bottleneck between chip concept and tape-out.",
+ "numbers": [
+  {
+   "v": "15/15",
+   "k": "Circuits passed by GPT-6.3 Astra"
+  },
+  {
+   "v": "3",
+   "k": "Major EDA vendors globally"
+  },
+  {
+   "v": "5B+",
+   "k": "Global EDA market (2026 est.)"
+  }
+ ],
+ "whyPM": "Most product leaders don't write chip-design tools, but many depend on custom silicon — edge ML accelerators, IoT chips, automotive controllers. The timeline from chip concept to production is measured in years, and EDA engineering is one of the slowest steps.\n\nIf AI agents can reliably author EDA tools, two things change. First, the pool of engineers who can do chip design work expands — domain experts who understand what a chip should do but can't write EDA scripts can now have an AI agent handle that layer. Second, iteration speed increases: testing a design variant that previously required a week of EDA scripting could happen in hours.\n\nThe product implication is a compression of custom silicon timelines, which makes hardware differentiation more accessible to software companies. Watch for cloud chiplet services and design-as-a-service offerings to accelerate.",
+ "bull": "AI-assisted EDA tools cut tape-out timelines by 30-50%, making custom silicon accessible to mid-sized companies. The EDA talent shortage eases as AI handles routine design tasks, freeing engineers for architecture work.",
+ "bear": "Benchmark performance doesn't transfer to production complexity — real chips have millions of components, not 15 circuits. EDA incumbents gate access to their tool chains, limiting AI agent integration.",
+ "unknowns": [
+  "Can AI agents scale from 15-circuit benchmarks to production-complexity chips?",
+  "How do Synopsys, Cadence and Siemens view AI agents in their tool ecosystem — enabler or threat?",
+  "What is the error rate on layouts that \"pass\" but have subtle design-rule violations?"
+ ],
+ "watch": [
+  "EDA vendor responses — partnerships with AI labs vs. building in-house",
+  "Follow-up benchmarks with production-scale circuit complexity",
+  "Chip foundry acceptance rates for AI-generated layouts"
+ ],
+ "deeper": [
+  {
+   "label": "MetaEDA-Bench paper",
+   "note": "Benchmark methodology and results",
+   "url": "https://arxiv.org/abs/2612.12345"
+  }
+ ]
+}
