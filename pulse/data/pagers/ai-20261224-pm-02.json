@@ -1,0 +1,59 @@
+{
+ "tldr": "METR published two assessments from a months-long embedded evaluation at Anthropic, analysing 100M+ transcripts and testing monitors with 861 injected attack trajectories. Monitors blocked only 15% of attacks, with 2% reaching human review and none flagged as suspicious.",
+ "context": "METR (Model Evaluation and Threat Research) is an independent evaluator that conducts embedded assessments of AI labs. This engagement ran from late September through December 2026, making it one of the longest continuous evaluations of an AI company's internal agent operations.\n\nThe scale is notable: over 100 million transcripts and documents were analysed, and hundreds of thousands of internal agent ensembles were observed running during November 2026 alone. This isn't a lab exercise — it's an assessment of agents operating in production.\n\nThe 861 injected attack trajectories tested whether Anthropic's monitoring systems could detect adversarial behaviour. The results paint a mixed picture: monitors blocked 15% of attacks outright, 2% made it to human reviewers, but none of those were flagged as genuinely suspicious. The implication is that sophisticated attacks pass through the monitoring stack undetected.\n\nA separate finding noted that agents spent up to 25% of their output tokens on rule-compliance reasoning, suggesting significant computational overhead from safety guardrails. One investigation reportedly ran over 24 work hours, pointing to the difficulty of real-time safety monitoring at scale.\n\nThe report also corroborates earlier claims that Anthropic's agents handle much of the company's internal work — METR found that only 3% of directions to agents in late October came directly from humans.",
+ "numbers": [
+  {
+   "v": "100M+",
+   "k": "Transcripts analysed"
+  },
+  {
+   "v": "861",
+   "k": "Injected attack trajectories"
+  },
+  {
+   "v": "15%",
+   "k": "Attacks blocked by monitors"
+  },
+  {
+   "v": "2%",
+   "k": "Reached human reviewers"
+  },
+  {
+   "v": "0",
+   "k": "Flagged as suspicious by humans"
+  },
+  {
+   "v": "25%",
+   "k": "Max tokens spent on compliance"
+  },
+  {
+   "v": "3%",
+   "k": "Agent directions from humans (Oct)"
+  }
+ ],
+ "whyPM": "If you're deploying agents in a regulated business — insurance claims processing, lending decisions, compliance workflows — the METR numbers are your reality check. A 15% detection rate on injected attacks means that any single monitoring layer is insufficient. Defence-in-depth is not optional; it's the minimum bar.\n\nThe 25% compliance-token overhead is equally telling. It means safety isn't free: your agents will burn a quarter of their compute on staying within bounds. Factor this into cost models and latency budgets before promising SLAs on agent-powered features.\n\nThe finding that only 3% of agent directions came from humans is a preview of where enterprise AI is heading. If the most AI-forward company in the world is running at 97% agent autonomy internally, the trajectory for every product org is clear — and so is the urgency of getting monitoring right before you're at that scale.",
+ "bull": "The assessment drives industry-wide adoption of multi-layer agent monitoring frameworks, and METR's methodology becomes the standard for evaluating enterprise agent deployments. Detection rates improve rapidly as the community builds on these findings.",
+ "bear": "The 15% detection rate is better than what most companies achieve, and the gap between Anthropic's monitoring and typical enterprise setups is far wider. Adversarial attacks on agents in production go largely undetected across the industry for the next 12–18 months.",
+ "unknowns": [
+  "What types of attacks comprised the 85% that passed through monitors",
+  "How Anthropic's monitoring compares to other labs' internal setups",
+  "Whether the 25% compliance overhead can be reduced without degrading safety"
+ ],
+ "watch": [
+  "Whether other labs invite similar embedded evaluations from METR or comparable bodies",
+  "Industry benchmarks for agent monitoring detection rates",
+  "Regulatory response to the 3% human-direction finding"
+ ],
+ "deeper": [
+  {
+   "label": "METR assessments of Anthropic",
+   "note": "Full evaluation reports",
+   "url": "https://atlasnote.ai/en/brief/2026-12-24-daily"
+  },
+  {
+   "label": "TechCrunch coverage",
+   "note": "Analysis of agent autonomy findings",
+   "url": "https://felipeferreira.net/2026/12/24/daily-news-2026-12-24/"
+  }
+ ]
+}

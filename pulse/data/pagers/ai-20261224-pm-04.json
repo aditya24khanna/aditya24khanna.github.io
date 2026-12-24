@@ -1,0 +1,50 @@
+{
+ "tldr": "Anthropic's open-source vulnerability scanner has enrolled 594 projects, sent over 85,000 reports, and seen 25% of findings patched — with a 36% patch rate on high/critical issues. Delivery now includes private GitHub Security Advisories.",
+ "context": "Anthropic launched its OSS security scanner as part of a broader initiative to use AI for improving open-source software security. As of December 15, 2026, the scanner has scaled to 594 enrolled projects.\n\nThe 85,077 reports represent AI-generated vulnerability findings — not traditional static analysis. The fact that maintainers have acted on 25% overall (21,337 findings patched) suggests the signal-to-noise ratio is high enough to be actionable, though three-quarters of reports remain unaddressed.\n\nThe higher 36% patch rate on the 12,253 high/critical reports indicates that maintainers prioritise severity appropriately. This aligns with how human security teams triage — critical findings get attention, lower-severity ones accumulate in backlogs.\n\nThe addition of private GitHub Security Advisories as a delivery mechanism is significant for enterprise adoption. It moves findings from email or dashboard notifications into the developer's native workflow, reducing the friction between detection and fix.\n\nThe dependency risk notification feature extends the scanner's impact beyond enrolled projects: downstream consumers of vulnerable libraries can now be alerted proactively.",
+ "numbers": [
+  {
+   "v": "594",
+   "k": "Projects enrolled"
+  },
+  {
+   "v": "85,077",
+   "k": "Reports sent"
+  },
+  {
+   "v": "25%",
+   "k": "Overall patch rate"
+  },
+  {
+   "v": "21,337",
+   "k": "Findings patched"
+  },
+  {
+   "v": "12,253",
+   "k": "High/critical reports"
+  },
+  {
+   "v": "36%",
+   "k": "High/critical patch rate"
+  }
+ ],
+ "whyPM": "If your product depends on open-source libraries — and in 2026, every product does — this scanner changes the risk profile of your dependency tree. Projects enrolled in it get vulnerabilities surfaced and fixed faster, which means your exposure decreases if your dependencies are enrolled.\n\nThe 25% patch rate also means 75% of AI-identified vulnerabilities remain open. For product leaders in regulated verticals (fintech, insurance, health), this is a supply-chain risk metric worth tracking. If a critical dependency has unpatched findings, your compliance posture may require compensating controls.\n\nThe GitHub Security Advisory integration is the kind of workflow-native delivery that drives adoption. Watch for similar AI-to-developer-workflow integrations in your own toolchain — the pattern of AI-generated findings delivered where developers already work is replicable.",
+ "bull": "Enrolment grows to 2,000+ projects in 2027 as maintainers see patch rates improve security posture. The scanner becomes a de facto standard for OSS security, and package registries start requiring enrolment as a condition of listing.",
+ "bear": "Alert fatigue sets in as the 75% unpatched rate persists. Maintainers start ignoring scanner reports, and the patch rate plateaus or declines. False positives erode trust in AI-generated findings.",
+ "unknowns": [
+  "False positive rate across the 85,077 reports",
+  "Which of the 594 projects are most critical to the broader ecosystem",
+  "Whether the scanner catches vulnerability classes that traditional SAST tools miss"
+ ],
+ "watch": [
+  "Enrolment growth rate and patch rate trends in Q1 2027",
+  "Whether GitHub, npm, or PyPI integrate scanner findings into their own security workflows",
+  "Competitive responses from Snyk, Semgrep, or GitHub's own CodeQL team"
+ ],
+ "deeper": [
+  {
+   "label": "Anthropic OSS Scanner results",
+   "note": "Published December 22, 2026",
+   "url": "https://felipeferreira.net/2026/12/24/daily-news-2026-12-24/"
+  }
+ ]
+}

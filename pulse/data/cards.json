@@ -1,5 +1,281 @@
 [
  {
+  "id": "ai-20261224-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261224-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "z-ai-glm-5-4-open-weight-754b-loop-transformer-dec-2026",
+  "headline": "Z.ai open-sources GLM-5.4: 754B parameters, Loop Transformer",
+  "what": "Z.ai released the full weights of GLM-5.4 on Hugging Face, a month after its API debut. The model uses a 'Loop Transformer' architecture with 78 physical layers where the middle 28-layer block runs twice for 106 effective layers — 754B total parameters, ~32B active per token, and a 1M-token context window.",
+  "why": "Open-weight models at this scale change the build-vs-buy calculus for anyone running AI products. GLM-5.4's MoE design means you can self-host frontier-grade intelligence at a fraction of the compute, which matters if you're in a regulated vertical where data residency or cost control drives architecture choices.",
+  "tryThis": {
+   "text": "Benchmark GLM-5.4 against your current provider on your top-5 production prompts — if quality is comparable, model the hosting cost at ~32B active params to see if self-hosting pencils out."
+  },
+  "trend": {
+   "id": "open-weight-frontier",
+   "label": "OpenWeightFrontier"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · vendor release + HuggingFace repo live",
+   "reason": "Weights are publicly available on Hugging Face with day-0 framework support from vLLM, SGLang and others."
+  },
+  "sources": [
+   {
+    "title": "GLM-5.4 release on Hugging Face",
+    "outlet": "Z.ai / Hugging Face",
+    "url": "https://atlasnote.ai/en/brief/2026-12-24-daily"
+   },
+   {
+    "title": "Daily News 24 Dec 2026",
+    "outlet": "Felipe Ferreira",
+    "url": "https://felipeferreira.net/2026/12/24/daily-news-2026-12-24/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261224-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261224-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "metr-embedded-assessment-anthropic-861-attacks-100m-transcripts-dec-2026",
+  "headline": "METR publishes embedded assessment of Anthropic: 861 injected attacks, monitors caught 15%",
+  "what": "METR released two assessments from a months-long embedded evaluation at Anthropic (Sep–Dec 2026). The team analysed over 100 million transcripts, ran hundreds of thousands of internal agent ensembles, and injected 861 attack trajectories. Monitors blocked 15% of attacks; 2% reached human reviewers, but none were flagged as suspicious.",
+  "why": "If you're deploying agents at scale, the 15% catch rate on injected attacks is a sobering benchmark. It tells product leaders that even well-resourced safety setups miss most adversarial inputs — which means your agent guardrails need defence-in-depth, not a single monitoring layer.",
+  "tryThis": {
+   "text": "Audit your own agent monitoring pipeline: how many layers sit between a prompt injection and a user-facing action? If the answer is one, add a second."
+  },
+  "trend": {
+   "id": "agent-safety-evals",
+   "label": "AgentSafetyEvals"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · independent evaluator report",
+   "reason": "METR is an independent evaluator; the report is published and covers months of embedded work."
+  },
+  "sources": [
+   {
+    "title": "METR publishes assessments of Anthropic",
+    "outlet": "Atlasnote AI",
+    "url": "https://atlasnote.ai/en/brief/2026-12-24-daily"
+   },
+   {
+    "title": "Anthropic agents run much of the company",
+    "outlet": "TechCrunch / Felipe Ferreira",
+    "url": "https://felipeferreira.net/2026/12/24/daily-news-2026-12-24/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261224-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261224-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "nvidia-70b-148-rounds-2026-investments-anthropic-10b-sp-downgrade-dec-2026",
+  "headline": "Nvidia invested $70B+ across 148 rounds in 2026; S&P cuts rating to AA−",
+  "what": "Nvidia made at least $70 billion in equity investments across 148 funding rounds in 2026 (up from 97 in 2025), including roughly $10 billion in Anthropic shares. S&P Global lowered Nvidia's credit rating to AA−, citing balance-sheet risk from the scale of strategic investments.",
+  "why": "Nvidia is becoming the de facto LP of the AI ecosystem — its capital now shapes which startups survive and which stacks win. The S&P downgrade signals that even the most profitable company in AI is stretching its balance sheet, which could tighten the capital available for the next wave of AI infrastructure deals.",
+  "tryThis": {
+   "text": "Map your key AI vendors and infrastructure partners against Nvidia's investment portfolio — if they overlap, factor in the platform-lock risk."
+  },
+  "trend": {
+   "id": "ai-capex-cycle",
+   "label": "AICapexCycle"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · aggregated from CNBC via ITHome",
+   "reason": "Figures are sourced from CNBC reporting via ITHome; the $10B Anthropic figure aligns with earlier confirmed reporting."
+  },
+  "sources": [
+   {
+    "title": "Nvidia's 2026 investments",
+    "outlet": "ITHome / CNBC",
+    "url": "https://atlasnote.ai/en/brief/2026-12-24-daily"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261224-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261224-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "anthropic-oss-scanner-594-projects-85k-reports-25pct-patched-dec-2026",
+  "headline": "Anthropic OSS Scanner: 85K reports sent, 25% patched across 594 projects",
+  "what": "Anthropic's open-source security scanner has enrolled 594 projects and sent 85,077 vulnerability reports as of Dec 15. Maintainers have patched 25% overall (21,337 findings), with a 36% patch rate on the 12,253 high/critical reports. Anthropic now delivers findings as private GitHub Security Advisories.",
+  "why": "AI-powered code scanning at this scale is a leading indicator of how security tooling evolves — from reactive CVE chasing to proactive, AI-generated fix suggestions. The 36% patch rate on critical findings shows maintainers trust the signal enough to act, which sets a baseline for enterprise adoption of similar tools.",
+  "tryThis": {
+   "text": "Check if your OSS dependencies are enrolled in the Anthropic scanner — if critical ones aren't, the patching cadence may be slower than you assume."
+  },
+  "trend": {
+   "id": "ai-security-tooling",
+   "label": "AISecurityTooling"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Anthropic published results",
+   "reason": "Anthropic published the results directly with specific numbers on enrolled projects and patch rates."
+  },
+  "sources": [
+   {
+    "title": "Anthropic OSS Scanner early results",
+    "outlet": "Felipe Ferreira",
+    "url": "https://felipeferreira.net/2026/12/24/daily-news-2026-12-24/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261224-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261224-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "chubb-assa-seguros-1-2b-cash-central-america-insurance-dec-2026",
+  "headline": "Chubb acquires ASSA Seguros for $1.2B — largest Central American insurance deal",
+  "what": "Chubb agreed to acquire ASSA Compañía Tenedora (ASSA Seguros), the #1 privately held insurer in Central America, for $1.2 billion in cash. The deal gives Chubb a dominant position across Panama, Costa Rica, El Salvador, Honduras, Nicaragua, Guatemala and the Dominican Republic.",
+  "why": "Global insurers are buying scale in underpenetrated markets while AI and digital rails make it possible to underwrite efficiently at lower premium tiers. For anyone building insurance products in emerging markets, Chubb's bet signals that the distribution-plus-data moat in LatAm is worth over a billion dollars.",
+  "tryThis": {
+   "text": "If you're building insurance in emerging markets, study ASSA's distribution model — the premium per branch economics that made Chubb pay 1.2B for a regional player."
+  },
+  "trend": {
+   "id": "global-insurance-ma",
+   "label": "GlobalInsuranceMA"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEC filing + multiple confirmations",
+   "reason": "Deal confirmed via Business Insurance, Insurance Journal, Chubb press release and multiple financial outlets."
+  },
+  "sources": [
+   {
+    "title": "Chubb to buy Central American insurer for $1.2 billion",
+    "outlet": "Business Insurance",
+    "url": "https://www.businessinsurance.com/chubb-to-buy-central-american-insurer-for-1-2-billion/"
+   },
+   {
+    "title": "Chubb to acquire ASSA Seguros for $1.2bn",
+    "outlet": "Reinsurance News",
+    "url": "https://www.reinsurancene.ws/chubb-to-acquire-assa-seguros-for-1-2bn/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261224-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261224-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "elephantech-11b-yen-series-f-ai-server-circuit-boards-globis-dec-2026",
+  "headline": "Elephantech closes ¥11B Series F for AI-server circuit board manufacturing",
+  "what": "Japanese deep-tech startup Elephantech closed an ¥11 billion (~$72M) Series F, with the second close of ~¥7 billion led by Globis Capital Partners. The funds go toward manufacturing equipment and materials for AI server circuit boards and licensing production technology to board makers.",
+  "why": "AI infrastructure demand is pulling capital into unsexy hardware layers — circuit board manufacturing is as far from the model layer as you can get, yet it's a bottleneck. This signals that the AI supply chain is maturing past chips and into the substrate layer.",
+  "tryThis": {
+   "text": "Track where AI infra funding is going beyond GPUs — power, cooling, boards, interconnects — to spot which bottlenecks will drive pricing for your next procurement cycle."
+  },
+  "trend": {
+   "id": "ai-hardware-supply-chain",
+   "label": "AIHardwareSupplyChain"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · aggregator report",
+   "reason": "Reported via AI News Brief roundup citing company announcement; amount and lead investor named."
+  },
+  "sources": [
+   {
+    "title": "Elephantech closes ¥11 billion Series F",
+    "outlet": "AI News Brief",
+    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-24-palo-alto-buys-terra-security-grammarly-settles-ai-feature-suit/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261224-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "capital-one-cars-com-993m-acquisition-embedded-auto-lending-dec-2026",
+  "headline": "Capital One to acquire Cars.com for $993M — pulls lending into car search",
+  "what": "Capital One agreed to acquire Cars.com for $993 million in cash, a 32.5% premium. The deal embeds auto lending directly into the car shopping journey. Americans are borrowing more and for longer to buy vehicles, and Capital One sees an opportunity to own the full funnel from search to financing.",
+  "why": "This is embedded finance in action at scale: a lender buying a marketplace to own the point of intent. For product leaders in lending or insurance, it's a signal that distribution is moving upstream — if you're not at the moment of purchase, you're competing on rate alone.",
+  "tryThis": {
+   "text": "Map your product's attach points — are you present at the moment of purchase decision, or only after? If after, identify which marketplace or aggregator could move you upstream."
+  },
+  "trend": {
+   "id": "embedded-lending",
+   "label": "EmbeddedLending"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEC 8-K filing + multiple outlets",
+   "reason": "Confirmed via Capital One SEC 8-K filing, Morningstar, Fox, Bloomberg, and multiple financial news outlets."
+  },
+  "sources": [
+   {
+    "title": "Capital One to Acquire Cars.com",
+    "outlet": "Morningstar / Business Wire",
+    "url": "https://www.morningstar.com/news/business-wire/20261221129816/capital-one-to-acquire-carscom"
+   },
+   {
+    "title": "Capital One agrees to purchase Cars.com for $993M",
+    "outlet": "Fox 10",
+    "url": "https://www.fox10phoenix.com/news/capital-one-agrees-purchase-cars-com-993m"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261224-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261224-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-24T12:38:20Z",
+  "dedupeKey": "fincen-whistleblower-rule-finalized-10-30pct-penalties-june-2027-dec-2026",
+  "headline": "FinCEN finalises whistleblower rule: 10–30% of penalties, payouts from June 2027",
+  "what": "The US Financial Crimes Enforcement Network finalised its rule enabling cash rewards for people who report fraud, sanctions breaches and other illicit finance violations. Whistleblowers can receive 10% to 30% of monetary penalties from successful enforcement actions. The rule takes effect 30 days after Federal Register publication, with first payouts expected in June 2027.",
+  "why": "This turns every compliance failure into a potential bounty. For fintech companies handling cross-border payments, AML or sanctions screening, the cost of a compliance gap just went up — not just in fines, but in the likelihood of being reported by insiders incentivised to do so.",
+  "tryThis": {
+   "text": "Review your AML/sanctions compliance stack for gaps that an informed insider could report. The 10–30% bounty changes the calculus on whether someone reports or stays quiet."
+  },
+  "trend": {
+   "id": "compliance-enforcement",
+   "label": "ComplianceEnforcement"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · FinCEN final rule + Treasury statement",
+   "reason": "Final rule published by FinCEN with Treasury Secretary statement; covered by FinTech Global."
+  },
+  "sources": [
+   {
+    "title": "FinCEN whistleblower payouts raise stakes for violators",
+    "outlet": "FinTech Global",
+    "url": "https://fintech.global/2026/12/24/fincen-whistleblower-payouts-raise-stakes-for-violators"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261224-am-01",
   "topic": "ai",
   "batch": "ai-20261224-am",
