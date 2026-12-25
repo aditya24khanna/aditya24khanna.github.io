@@ -1,0 +1,43 @@
+{
+ "tldr": "Bipartisan US lawmakers wrote to 48 financial organisations urging faster adoption of post-quantum encryption. Nacha issued separate guidance for payment providers to assess quantum exposure and invest in quantum-resistant security.",
+ "context": "The congressional letter came from members of both the House Intelligence Committee and the Financial Services Committee — a notable combination that signals both national security and financial regulatory concern.\n\nThe 48 recipients include major banks, payment networks, clearinghouses, and financial technology companies. While the letter creates no binding obligations, it establishes a political record that regulators can reference when crafting mandatory requirements.\n\nNacha's guidance is more immediately actionable: it asks payment providers to conduct quantum-readiness assessments, identify vulnerable encryption protocols, and begin investing in quantum-resistant alternatives. This is specific to the ACH network, which processes trillions in annual transactions.\n\nThe timing isn't coincidental. Microsoft earlier set an end-of-2027 deadline for quantum-safe migration across its products, citing AI-assisted cryptanalysis as an accelerant. The concern is that AI tools could advance quantum computing's threat to current encryption faster than traditional estimates suggest.\n\nPost-quantum cryptographic standards from NIST were finalised in 2024, but adoption across financial infrastructure has been slow. The congressional letter aims to accelerate this transition.",
+ "numbers": [
+  {
+   "v": "48",
+   "k": "Financial organisations contacted"
+  },
+  {
+   "v": "2",
+   "k": "Congressional committees involved"
+  },
+  {
+   "v": "End-2027",
+   "k": "Microsoft's quantum-safe deadline"
+  }
+ ],
+ "whyPM": "Post-quantum migration has been on the 'important but not urgent' list for most fintech PMs. This congressional letter moves it toward 'urgent'. When legislators write to your industry, mandatory requirements typically follow within 12-18 months.\n\nThe practical challenge for PMs is that quantum-safe migration touches every system that uses encryption — which is everything. Payments, authentication, data storage, API security. This isn't a feature you ship; it's a platform-level migration that needs dedicated engineering capacity.\n\nNacha's guidance gives payment-specific PMs a starting point: assess which of your encryption protocols are vulnerable, estimate migration timelines, and start budgeting. The companies that begin now will be ready when mandatory requirements arrive; those that wait will face compressed timelines and higher costs.",
+ "bull": "Early movers in post-quantum migration gain a compliance advantage and customer trust. The transition proceeds smoothly over 2-3 years as NIST standards are widely adopted.",
+ "bear": "AI-assisted cryptanalysis advances faster than expected, creating a 'harvest now, decrypt later' crisis before financial institutions complete their migrations. Consumer data exposure triggers emergency regulatory action.",
+ "unknowns": [
+  "What's the realistic timeline for mandatory post-quantum requirements in financial services?",
+  "How will quantum-safe migration interact with existing compliance frameworks like PCI-DSS?",
+  "What's the cost and performance impact of switching to post-quantum algorithms?"
+ ],
+ "watch": [
+  "Follow-up regulatory action from the OCC, Fed, or FDIC on quantum readiness",
+  "NIST's post-quantum standard adoption metrics across financial services",
+  "Whether AI-assisted cryptanalysis demonstrations accelerate the timeline"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: Post-quantum cryptography push",
+   "note": "Coverage of the congressional letter and Nacha guidance",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-24-december"
+  },
+  {
+   "label": "Microsoft quantum-safe deadline",
+   "note": "Microsoft's end-2027 migration target for reference",
+   "url": "https://www.microsoft.com/en-us/security/blog/"
+  }
+ ]
+}

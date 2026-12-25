@@ -1,0 +1,47 @@
+{
+ "tldr": "Microsoft researchers found exposed attacker servers running agentic AI frameworks that targeted 25 financial institutions, with one campaign costing approximately $30 in model tokens and recovering 19.25 million records. Cloudflare reported a 3,000% spike in incident-response calls since December 1.",
+ "context": "Microsoft's security team discovered exposed attacker infrastructure running agentic offensive frameworks — multi-step AI systems that autonomously probe targets, adapt tactics, and extract data without continuous human direction.\n\nThe economics are striking: one campaign against 25 financial institutions reportedly cost about $30 in model tokens. The attackers used off-the-shelf foundation models through API access, orchestrated by custom agent frameworks.\n\nFrom a single compromised bank, approximately 19.25 million records were recovered from the attacker's servers. The data included account details, transaction histories, and authentication credentials.\n\nSeparately, SOCRadar detailed five campaigns run through 'ARTEX' agent servers that compromised 51 US government organisations and defence suppliers, counting approximately 23,755 hosts running similar frameworks across 103 countries.\n\nCloudflare's incident response unit reported a 3,000% jump in calls for help since December 1, linking the surge directly to agentic offensive frameworks. Attackers are increasingly targeting staging and test environments as entry points.",
+ "numbers": [
+  {
+   "v": "$30",
+   "k": "Cost per multi-bank campaign"
+  },
+  {
+   "v": "19.25M",
+   "k": "Records from one bank"
+  },
+  {
+   "v": "3,000%",
+   "k": "Cloudflare IR call increase"
+  },
+  {
+   "v": "23,755",
+   "k": "Hosts running attack frameworks globally"
+  }
+ ],
+ "whyPM": "This is a paradigm shift in cybersecurity economics. When a multi-bank attack campaign costs $30, the traditional security ROI calculation breaks down — attackers can afford to run thousands of campaigns simultaneously, treating each as a low-cost experiment.\n\nFor product leaders in fintech and insurance, the implications are immediate. Your API endpoints, staging environments, and test systems are now first-strike targets. The attackers' agent frameworks are specifically designed to find and exploit the gaps between your security layers.\n\nThe defensive response requires rethinking threat models from 'sophisticated attacker with limited resources' to 'infinite attacker with near-zero marginal cost'. Rate limiting, anomaly detection, and API security need to account for AI-orchestrated attack patterns that are qualitatively different from traditional botnets.",
+ "bull": "The exposure of attacker infrastructure gives defenders a rare window into agentic attack patterns. Security vendors rapidly incorporate these patterns into detection systems, closing the gap before attacks scale further.",
+ "bear": "The $30 attack cost means the barrier to entry has collapsed. Script kiddies evolve into agentic operators overnight, and the volume of attacks overwhelms even well-funded security teams. Financial losses accelerate.",
+ "unknowns": [
+  "Which foundation model APIs are attackers using, and will providers implement usage-pattern detection?",
+  "How many banks were actually breached vs. merely targeted?",
+  "Are insurance underwriters repricing cyber policies based on this research?"
+ ],
+ "watch": [
+  "Foundation model providers' responses to offensive use",
+  "Financial sector CISO responses and emergency patching cycles",
+  "Whether agentic attack frameworks appear in open-source repositories"
+ ],
+ "deeper": [
+  {
+   "label": "Microsoft Security Blog",
+   "note": "Full technical analysis of agentic attacker conversations and infrastructure",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  {
+   "label": "CyberScoop: ARTEX campaigns",
+   "note": "SOCRadar's findings on 51 US government targets",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+  }
+ ]
+}

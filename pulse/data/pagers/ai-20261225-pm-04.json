@@ -1,0 +1,42 @@
+{
+ "tldr": "SoftBank has paused the planned IPO of SB Energy, which was meant to fund an 8 GW data-center campus in Ohio. The pause puts Nvidia's credit backstop in question and raises doubts about the $500 billion AI infrastructure commitment.",
+ "context": "SoftBank's $500 billion AI infrastructure commitment, announced with significant fanfare, centered on building massive data-center campuses in the US. The Ohio project — an 8 GW campus — was the flagship.\n\nSB Energy's IPO was designed to be the primary funding mechanism. By pausing it, SoftBank signals either a market timing concern or deeper doubts about the project's economics.\n\nNvidia's role adds complexity: the chipmaker provided a credit backstop for the Ohio project, effectively guaranteeing that GPU supply would be available. If the project's financing is uncertain, Nvidia's exposure becomes a question.\n\nThis comes amid broader signs of AI infrastructure stress. New York signed a law extending a moratorium on hyperscale data centres above 36 MW and requiring community payments of at least $1 million per megawatt. Oracle executives are reportedly considering cutting 41,000 jobs to fund AI data-centre spending.\n\nThe pause doesn't kill the project, but it delays it — and in the AI infrastructure race, timing matters. Competing projects from Microsoft, Google, and Amazon continue to advance with internal funding rather than public market capital.",
+ "numbers": [
+  {
+   "v": "8 GW",
+   "k": "Ohio campus capacity"
+  },
+  {
+   "v": "$500B",
+   "k": "Total commitment"
+  },
+  {
+   "v": "41,000",
+   "k": "Oracle jobs at risk for AI capex"
+  },
+  {
+   "v": "$1M/MW",
+   "k": "NY community payment requirement"
+  }
+ ],
+ "whyPM": "The SoftBank IPO pause is a canary in the AI infrastructure coal mine. If the largest single AI infra investor can't finance its flagship project through public markets, it raises questions about whether the industry's capex assumptions are sustainable.\n\nFor product leaders, the downstream effects matter more than the project itself. Cloud compute pricing, GPU availability, and data-centre capacity all depend on these infrastructure investments. A slowdown in buildout could mean tighter supply and higher costs in 2027-28.\n\nThe strategic question: should you lock in cloud compute contracts now at current prices, or wait and risk higher costs if supply tightens? The answer depends on your growth trajectory and how much compute headroom you need.",
+ "bull": "SoftBank is simply timing the IPO for better market conditions. The project proceeds with alternative financing, and the brief pause has no meaningful impact on AI compute supply.",
+ "bear": "The IPO pause signals that public markets won't fund AI infrastructure at the scale the industry assumes. Multiple mega-projects slow down, creating a compute supply crunch that raises costs for everyone.",
+ "unknowns": [
+  "Is SoftBank seeking alternative financing or pausing the project itself?",
+  "What happens to Nvidia's credit backstop?",
+  "Will other mega-infrastructure projects face similar funding challenges?"
+ ],
+ "watch": [
+  "SoftBank's next funding announcement for the Ohio project",
+  "Nvidia's Q4 earnings commentary on infrastructure partnerships",
+  "Cloud compute pricing trends in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "Bloomberg: SB Energy IPO pause",
+   "note": "Original reporting on the IPO pause and its implications",
+   "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "tldr": "Peru's central bank launched a pilot of TAPP, a UPI-style instant payment system built in partnership with India's NPCI. The pilot supports phone-number transfers, interoperable QR payments, and cross-institution account linking through March 2027.",
+ "context": "TAPP (a name reflecting its tap-to-pay functionality) is Peru's first attempt at building a unified national payment system. By partnering with NPCI, Peru is licensing the architecture that made UPI the world's highest-volume real-time payment system.\n\nThe pilot includes eight financial institutions and fewer than 1,000 accounts, making it small-scale by design. The March 2027 timeline allows for iteration before broader rollout. Key features include transfers by phone number (like UPI's VPA), interoperable QR payments across institutions, and multi-bank account linking.\n\nPeru joins a growing list of countries adopting UPI-style rails. NPCI International has been actively exporting UPI infrastructure, with live implementations in Singapore, UAE, and Sri Lanka, and discussions ongoing with several African and Latin American countries.\n\nLatin America's payment landscape is fragmented, with Brazil's Pix being the standout success story. Peru's adoption of UPI-style rails could accelerate interoperability across the region, particularly if neighbouring countries follow suit.\n\nThe India-Peru payment linkage also opens possibilities for bilateral remittance corridors, which is significant given the growing Indian diaspora in Latin American markets.",
+ "numbers": [
+  {
+   "v": "8",
+   "k": "Institutions in pilot"
+  },
+  {
+   "v": "<1,000",
+   "k": "Pilot accounts"
+  },
+  {
+   "v": "Mar 2027",
+   "k": "Pilot end date"
+  },
+  {
+   "v": "5+",
+   "k": "Countries with live UPI-style rails"
+  }
+ ],
+ "whyPM": "NPCI's UPI export strategy is creating a global network of interoperable payment rails — and each new country represents a market opportunity for payment orchestration, cross-border remittances, and embedded finance products.\n\nFor PM leaders in payments, Peru's pilot is worth watching not for its scale but for its architecture decisions. How they handle merchant onboarding, dispute resolution, and fraud prevention on UPI-style rails will inform implementations in other Latin American markets.\n\nThe strategic opportunity is in the cross-border layer: as more countries adopt UPI-compatible rails, the demand for interoperability products that connect these networks grows. This is the payments infrastructure equivalent of building internet backbone connections in the 1990s.",
+ "bull": "Peru's TAPP succeeds and triggers adoption across Latin America, creating a UPI-compatible payment network spanning multiple countries and enabling seamless cross-border transactions.",
+ "bear": "The pilot struggles with low adoption, mirroring challenges other countries have faced in replicating UPI's network effects. Peru defaults to Pix-style alternatives instead.",
+ "unknowns": [
+  "Will Peru's eight pilot institutions commit to full rollout?",
+  "How will TAPP interact with existing payment infrastructure in Peru?",
+  "Will other Latin American countries adopt UPI-style rails or choose Pix's model?"
+ ],
+ "watch": [
+  "TAPP pilot metrics: transaction volumes, merchant adoption, failure rates",
+  "NPCI International's expansion announcements in Latin America",
+  "Whether Brazil's Pix and Peru's TAPP explore interoperability"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech: Peru TAPP pilot",
+   "note": "Full coverage of the TAPP launch and NPCI partnership",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-24-december"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tldr": "India's MeitY is considering a framework requiring AI models to pass safety tests before release in India. A parallel consultation explores whether India needs a comprehensive AI law covering deepfakes, privacy, and model accountability.",
+ "context": "India's approach to AI regulation has been evolving from voluntary guidelines to increasingly structured frameworks. MeitY's latest proposal represents a significant shift: mandatory pre-release safety testing for AI models deployed in India.\n\nThe framework under consideration would require model developers to demonstrate safety compliance before making their models available to Indian users. This could apply to both domestically developed models and international ones serving Indian markets.\n\nThe parallel consultation on a comprehensive AI law is broader in scope, exploring regulatory coverage for deepfakes, data privacy in AI training, and model accountability. This builds on India's existing Digital Personal Data Protection Act (DPDPA) and extends the regulatory reach specifically to AI systems.\n\nIndia's AI market is growing rapidly, with the government's IndiaAI Mission establishing AI labs across the country (though only 27 of 244 planned labs are operational). The regulatory push comes as Indian startups increasingly build and deploy AI models for the domestic market.\n\nThe MeitY framework would make India one of the few countries with mandatory pre-release AI safety testing, joining the EU's AI Act approach but potentially with different scope and requirements tailored to India's market.",
+ "numbers": [
+  {
+   "v": "27/244",
+   "k": "IndiaAI labs operational"
+  },
+  {
+   "v": "2",
+   "k": "Parallel MeitY consultations"
+  },
+  {
+   "v": "1.4B",
+   "k": "Potential users affected"
+  }
+ ],
+ "whyPM": "For product leaders shipping AI features to Indian users, this is a planning signal, not a panic signal — but it demands action now. If mandatory safety testing becomes law, every AI model update will need a compliance checkpoint before deployment.\n\nThe practical question is what 'safety testing' means. If India follows the EU's risk-based approach, high-risk applications (financial advice, insurance underwriting, healthcare) will face the strictest requirements. Consumer-facing AI features like chatbots and recommendation engines may face lighter but still mandatory testing.\n\nProduct leaders should start building safety documentation and testing frameworks now. Companies that have an audit trail ready when rules crystallise will have a 3-6 month head start over those scrambling to retrofit compliance.",
+ "bull": "Clear safety testing requirements create a level playing field, forcing fly-by-night AI apps out of the market and rewarding companies that invest in responsible AI practices. India becomes an attractive market for quality AI products.",
+ "bear": "Vague or overly broad safety testing requirements create compliance uncertainty that slows AI product launches in India. International AI companies deprioritise the Indian market, reducing competition and consumer choice.",
+ "unknowns": [
+  "What specific safety tests will be required?",
+  "Will the framework apply to fine-tuned models or only base models?",
+  "What's the realistic timeline for legislation?"
+ ],
+ "watch": [
+  "MeitY consultation responses and next draft",
+  "Whether the framework includes sector-specific requirements for fintech and insurance",
+  "How Indian AI startups lobby for or against the proposals"
+ ],
+ "deeper": [
+  {
+   "label": "ThePrint: MeitY AI safety framework",
+   "note": "Original reporting on the mandatory safety testing proposal",
+   "url": "https://theprint.in/tech/meity-framework-ai-safety-tests/"
+  },
+  {
+   "label": "New Indian Express: AI law covering deepfakes",
+   "note": "Broader AI law consultation details",
+   "url": "https://www.newindianexpress.com/technology/meity-ai-law-deepfakes-privacy/"
+  }
+ ]
+}
