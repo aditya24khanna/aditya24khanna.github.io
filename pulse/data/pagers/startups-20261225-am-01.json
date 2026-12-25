@@ -1,0 +1,34 @@
+{
+ "tldr": "Antares raised $465M from Industrious Ventures, Paradigm and Shine Capital to build modular nuclear microreactors for distributed power \u2014 targeting data centres, industrial sites and remote grids hungry for baseload energy.",
+ "context": "The global AI infrastructure buildout has created an acute power problem. Data centres running GPU clusters need reliable, high-density baseload power that renewables alone can't provide consistently. This has revived investor interest in nuclear energy, particularly small modular reactors (SMRs) that can be deployed closer to the point of use.\n\nAntares builds microreactors \u2014 smaller than traditional SMRs \u2014 designed for factory fabrication and site deployment without the multi-year construction timelines of conventional nuclear plants. The pitch is a containerised power source that plugs into existing grid infrastructure or operates off-grid.\n\nThe $465M raise is one of the largest in the nuclear startup space, alongside NuScale, Oklo and Kairos Power. It reflects a broader pattern: AI infrastructure investors (many of the same firms that back compute startups) are now funding the energy layer that makes compute viable.\n\nThe timing matters because major cloud providers \u2014 Microsoft, Google, Amazon \u2014 have all signed nuclear power agreements in 2026 for their data centres, creating a demand signal that makes investor capital flow to the supply side.",
+ "numbers": [
+  {
+   "v": "$465M",
+   "k": "Funding raised"
+  },
+  {
+   "v": "3",
+   "k": "Lead investors: Industrious Ventures, Paradigm, Shine Capital"
+  }
+ ],
+ "whyPM": "If you're building AI products that depend on cloud GPU availability, the energy constraint is now your problem too. Cloud providers are capacity-constrained not by silicon but by power, and the timeline for new nuclear capacity is measured in years, not quarters.\n\nThe product implication: plan for compute scarcity and price volatility through 2028. This means designing for inference efficiency (smaller models, caching, batching), multi-cloud redundancy, and pricing models that absorb compute cost variation.\n\nThe startup signal is also worth noting: a $465M raise for a pre-revenue nuclear company shows that institutional capital considers AI power demand a generational investment thesis, not a cycle.",
+ "bull": "Microreactors reach commercial deployment by 2028-29, cloud providers sign offtake agreements, and GPU compute costs stabilise as the power bottleneck eases.",
+ "bear": "Nuclear permitting timelines slip (they always do), and the power gap widens. Cloud providers ration GPU capacity, and AI products built on the assumption of cheap abundant compute face margin compression.",
+ "unknowns": [
+  "What is Antares's regulatory pathway and expected timeline to first deployment?",
+  "Have any cloud providers signed letters of intent or offtake agreements?",
+  "How does Antares's cost per MWh compare to grid power and other SMR designs?"
+ ],
+ "watch": [
+  "NRC or DOE regulatory milestones for Antares or competitors",
+  "Cloud provider nuclear power agreements beyond the existing Microsoft-Constellation and Google-Kairos deals",
+  "Energy cost trends in major data centre regions"
+ ],
+ "deeper": [
+  {
+   "label": "AlleyWatch funding roundup",
+   "note": "Full list of notable deals for the week",
+   "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/"
+  }
+ ]
+}
