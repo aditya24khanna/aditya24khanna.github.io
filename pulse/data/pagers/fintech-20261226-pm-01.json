@@ -1,0 +1,48 @@
+{
+ "tldr": "The RBI published two major new directions on December 24 covering payment systems and digital payments customer protection, alongside eight other regulatory updates in the same week. The directions target fraud prevention, payment aggregator obligations and UPI-specific protections.",
+ "context": "On December 24, the Reserve Bank of India issued two new sets of directions: the Payment Systems — Miscellaneous Directions, 2026 (RBI ID 13808) and the Digital Payments — Customer Protection Directions, 2026 (RBI ID 13807). These are substantive regulatory instruments, not guidelines or advisories.\n\nThe Payment Systems directions cover digital payment fraud prevention, payment aggregator obligations and payment system operator (PSO) requirements. The Customer Protection directions specifically address UPI-related protections, fraud liability and dispute resolution.\n\nThese arrived as part of an unusually active week of RBI regulatory output. Between December 22 and 24, the RBI published 10 new regulatory updates:\n\n1. Payment Systems — Miscellaneous Directions (Dec 24)\n2. Digital Payments — Customer Protection Directions (Dec 24)\n3. Asset Reconstruction Companies (Second Amendment) Directions (Dec 22)\n4. Credit Information Companies (Amendment) Directions (Dec 22)\n5. NBFC — Governance (Second Amendment) Directions (Dec 22)\n6. Rural Co-operative Banks — Governance (Second Amendment) Directions (Dec 22)\n7. Urban Co-operative Banks — Governance (Second Amendment) Directions (Dec 22)\n8. All India Financial Institutions — Miscellaneous (Amendment) Directions (Dec 22)\n9. Regional Rural Banks — Governance (Amendment) Directions (Dec 22)\n10. RBI Bulletin — December 2026 (Dec 24)\n\nSeparately, the RBI December Bulletin reports strong Q2 FY2026-27 growth and includes an article on AI-assisted typology of customer grievances under the Integrated Ombudsman Scheme.",
+ "numbers": [
+  {
+   "v": "10",
+   "k": "RBI updates in one week"
+  },
+  {
+   "v": "2",
+   "k": "New payment directions"
+  },
+  {
+   "v": "8",
+   "k": "Other amendments"
+  },
+  {
+   "v": "13807",
+   "k": "Customer Protection circular ID"
+  },
+  {
+   "v": "13808",
+   "k": "Payment Systems circular ID"
+  }
+ ],
+ "whyPM": "Two new payment-specific directions in one day is a compliance event for every fintech company operating in India's payments ecosystem. The Customer Protection Directions likely tighten liability frameworks and dispute-resolution timelines for UPI transactions — this directly affects your ops team's SLAs and your product's error-handling flows.\n\nFor payment aggregators specifically, the Payment Systems Directions add new obligations around fraud prevention. If your compliance team hasn't flagged these, they need to pull the full circular text immediately and run a gap analysis against current processes.\n\nThe broader pattern is worth noting: 10 regulatory updates in one week, most with 'fraud' as a keyword, suggests the RBI is systematically strengthening its regulatory framework ahead of a new fiscal year. Plan for tighter compliance requirements across the board in Q4.",
+ "bull": "Clearer customer-protection rules could actually reduce compliance ambiguity and disputes for well-run fintech companies. Stronger fraud-prevention mandates could reduce the industry-wide fraud losses that hurt all players, and differentiate companies with robust systems.",
+ "bear": "New compliance requirements always carry implementation costs, and the timeline may be tight. If the Customer Protection Directions introduce stricter liability frameworks, payment aggregators and UPI-linked products could face higher dispute-resolution costs and shorter resolution windows.",
+ "unknowns": [
+  "Full text of both directions and their compliance timelines",
+  "Whether the Customer Protection Directions change UPI dispute-resolution SLAs",
+  "How the Payment Systems directions affect payment aggregator licensing requirements",
+  "Whether the fraud-prevention mandates require specific technology implementations"
+ ],
+ "watch": [
+  "Full circular text publication on the RBI website",
+  "Industry body (IAMAI, PCI) responses and compliance guidance",
+  "NPCI circulars that may implement UPI-specific requirements",
+  "Payment aggregator compliance timelines and industry readiness"
+ ],
+ "deeper": [
+  {
+   "label": "India Fintech Risk Atlas alert",
+   "note": "Automated regulatory tracking with circular IDs and keywords",
+   "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/66"
+  }
+ ]
+}

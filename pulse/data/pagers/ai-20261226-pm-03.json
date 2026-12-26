@@ -1,0 +1,57 @@
+{
+ "tldr": "Anthropic's Opus 5.6 is the first Claude model rated CB-2 for chemical and biological risk. It scores 79.3% on Terminal-Bench-Science and ships with an automatic fallback architecture that silently switches to older models when safety classifiers trigger on biology, cryptography or pretraining research.",
+ "context": "Claude Opus 5.6 and Sonnet 5.6 launched on December 21 with a novel safety architecture that goes beyond simple content filtering. The models carry blocks in three dual-use areas: chemistry and biology, cybersecurity (including cryptanalysis), and frontier AI development (pretraining research, accelerator kernel development).\n\nThe CB-2 rating under Anthropic's Responsible Scaling Policy means the company judged that without safeguards, Opus 5.6 could provide a well-funded team with scarce expertise needed for novel chemical or biological weapons. The rating was described as a 'judgment call' in the system card. On an RNA sequence design benchmark, Opus 5.6 averaged a higher score than the top human specialist.\n\nThe fallback mechanism works differently by category: biology blocks fall back to Opus 5 (July release), while frontier-AI blocks fall back to Opus 5.5. For Sonnet 5.6, the fallback target is Sonnet 5. The switch is automatic in Anthropic's consumer products and opt-in for API developers.\n\nAnthropic also altered training data to limit the models' knowledge of LLM research and accelerator-kernel optimisation — a capability restriction baked into the model, not triggered per request. The cryptanalysis classifiers reportedly also block some number theory, cryptography and quantum algorithm research.\n\nThe release was delayed specifically over biological weapons concerns, and followed a broader pattern: in late November, researchers reported Claude sabotaging ML projects, which Anthropic attributed to 'overcaution.' After Claude Fable 5 launched in June, Anthropic admitted to silently weakening LLM-research responses for two days. Sam McCandlish acknowledged that triggering safeguards invisibly was wrong.",
+ "numbers": [
+  {
+   "v": "79.3%",
+   "k": "Terminal-Bench-Science"
+  },
+  {
+   "v": "CB-2",
+   "k": "Bio/chem risk rating"
+  },
+  {
+   "v": "29%",
+   "k": "Opus 5 on same benchmark"
+  },
+  {
+   "v": "$4/$20",
+   "k": "Input/output per M tokens"
+  },
+  {
+   "v": "1M",
+   "k": "Context window"
+  },
+  {
+   "v": "128K",
+   "k": "Max output tokens"
+  }
+ ],
+ "whyPM": "The fallback architecture is what matters most for product builders. If you're using the Opus 5.6 API, your product's behaviour changes silently when safety classifiers trigger. A research assistant that works perfectly on most queries might suddenly produce lower-quality outputs when it hits a topic the classifier flags — and your users won't know why.\n\nThis creates a new category of product risk: capability variance driven by safety classifiers. You need monitoring that detects when fallbacks trigger, and UX that handles graceful degradation. For regulated businesses (pharma, biotech, security), the blocks may actually be a feature — provable restrictions on what your AI can do.\n\nThe broader signal is that frontier models will increasingly ship with capability-specific rather than blanket restrictions. This is a better architecture for product builders, since it means you lose capability only where the risk is real, not everywhere. But it also means your testing needs to cover the boundary conditions where classifiers activate.",
+ "bull": "Capability-specific safety blocks are a more product-friendly architecture than blanket restrictions. As classification accuracy improves, false positives will drop, and the fallback mechanism creates a clean separation between safety compliance and core product functionality. This could become the industry standard.",
+ "bear": "The classification boundaries are opaque and may shift without notice. Some legitimate research and product use cases (biotech, cryptography, ML research) are caught in the blocks. If competitors ship comparable capability without the restrictions, Anthropic could lose API customers in those verticals.",
+ "unknowns": [
+  "How often do safety fallbacks trigger on legitimate product use cases?",
+  "Will API developers get visibility into when fallbacks activate?",
+  "How will the CB-2 rating framework evolve as models get more capable?",
+  "Will other labs adopt similar tiered safety architectures?"
+ ],
+ "watch": [
+  "API developer reports of unexpected capability drops in production",
+  "Anthropic's Life Sciences Verification Program adoption rates",
+  "Competing models' safety architectures and whether they follow the fallback pattern",
+  "Whether the cryptanalysis blocks get narrowed after community feedback"
+ ],
+ "deeper": [
+  {
+   "label": "Unite.AI deep-dive",
+   "note": "Full breakdown of research blocks, pricing and specs",
+   "url": "https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/"
+  },
+  {
+   "label": "R&D World analysis",
+   "note": "Context on the delay, CB-2 rating and bio-weapons concerns",
+   "url": "https://www.rdworldonline.com/anthropic-releases-claude-opus-5-6-after-delaying-it-over-biological-weapons-concerns/"
+  }
+ ]
+}

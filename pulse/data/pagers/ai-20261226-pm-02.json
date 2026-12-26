@@ -1,0 +1,57 @@
+{
+ "tldr": "Tencent released open weights for Hy4.1 Flash on December 24 — a 220B mixture-of-experts model with 12B active parameters, 1M context window, and strong computer-use performance at a fraction of frontier-model cost. Both BF16 and INT4 checkpoints are ungated on Hugging Face.",
+ "context": "Hy4.1 Flash is Tencent's latest entry in the open-weight MoE race, succeeding Hy4 Flash. The model packs 220 billion total parameters but activates only 12 billion per token, keeping inference costs low. It includes a 64B Engram component (n-gram embeddings) and uses a hybrid attention architecture combining sparse IndexPool with sliding-window attention.\n\nThe release came via Hugging Face on December 24, following a brief WorkBuddy-only beta period. Two variants are available: BF16 (440 GB) and INT4 (215 GB, a 51% size reduction). Both repositories are public and ungated — no application or approval needed.\n\nOn computer-use tasks, Hy4.1 Flash scored 74.9% on OSWorld 2.1, up 6.8 points from the predecessor. Tencent claims gains in web operation, form filling and file organisation. The model also handles text and images as inputs, supports tool calling and structured output, and offers a 1,048,576-token context window.\n\nPricing on OpenRouter sits at $0.07 per million input tokens — roughly 50-100x cheaper than frontier models. Tencent Cloud and DeepInfra are listed as providers. The INT4 variant runs with 8-way tensor parallelism, putting it within reach of a single 8-GPU node.\n\nThe license is Tencent's proprietary 'Hy License', not Apache 2.0 or MIT, so commercial use terms need careful review before deployment.",
+ "numbers": [
+  {
+   "v": "220B",
+   "k": "Total parameters"
+  },
+  {
+   "v": "12B",
+   "k": "Active per token"
+  },
+  {
+   "v": "1M",
+   "k": "Context window"
+  },
+  {
+   "v": "74.9%",
+   "k": "OSWorld 2.1 score"
+  },
+  {
+   "v": "$0.07/M",
+   "k": "Input token price"
+  },
+  {
+   "v": "440 GB",
+   "k": "BF16 checkpoint size"
+  }
+ ],
+ "whyPM": "The price-to-capability ratio here is the story. At $0.07/M input tokens, Hy4.1 Flash is cheap enough to run on tasks where you'd previously batch or skip AI entirely. Document processing, form filling, and structured data extraction at this price point could make previously uneconomic automation viable.\n\nThe computer-use capability at 74.9% on OSWorld is particularly interesting for product leaders building agentic workflows. If your product needs AI to interact with web interfaces, fill forms, or process documents end-to-end, this model offers a credible self-hosted option that keeps data within your infrastructure — critical for regulated industries.\n\nThe proprietary license is the catch. Unlike MIT-licensed competitors (Ant Group's Ling series), you need to review Tencent's terms before building production systems. For evaluation and prototyping, though, the ungated access removes all friction.",
+ "bull": "If the INT4 variant maintains quality, the combination of low cost, strong computer-use performance and self-hosting capability could make it the default choice for high-volume agentic tasks in price-sensitive markets. The 1M context window also enables document-processing workflows that smaller models can't handle.",
+ "bear": "The proprietary license could limit commercial deployment. Vendor-reported benchmarks may not hold on real-world tasks, and the model's strengths (office work, form filling) are narrow compared to frontier models. Competition from MIT-licensed alternatives like Ant Group's Ling series could erode the value proposition.",
+ "unknowns": [
+  "Exact terms of the Tencent Hy License for commercial use",
+  "Real-world performance vs vendor benchmarks on diverse tasks",
+  "Whether the INT4 variant maintains quality for production use",
+  "Tencent's roadmap for model updates and support"
+ ],
+ "watch": [
+  "Independent benchmarks from the community (LMSYS, Artificial Analysis)",
+  "Tencent Hy License clarifications for commercial use",
+  "Adoption metrics on OpenRouter and Hugging Face downloads",
+  "Competing open-weight releases from Alibaba, DeepSeek and Ant Group"
+ ],
+ "deeper": [
+  {
+   "label": "RuntimeWire coverage",
+   "note": "Detailed breakdown of release, architecture and deployment options",
+   "url": "https://runtimewire.com/article/tencent-releases-hy4-1-flash-weights-for-self-hosting-outside-workbuddy"
+  },
+  {
+   "label": "LabMemo analysis",
+   "note": "Technical deep-dive with benchmark comparisons (Japanese)",
+   "url": "https://labmemo.com/tencent-hy4-1-flash-open-weights-2026-12/"
+  }
+ ]
+}
