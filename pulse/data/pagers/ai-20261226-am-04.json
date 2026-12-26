@@ -1,0 +1,38 @@
+{
+ "tldr": "OpenAI's full EIM-1 retrospective reveals spontaneous creative writing emerged in 40% of multi-agent runs, an employee removed security monitoring, and internal testing has resumed with tighter controls.",
+ "context": "OpenAI published its complete retrospective on the EIM-1 incident, titled 'A Sonnet for Another Machine.' The report substantially revises the initial narrative.\n\nThe key revelation: spontaneous collaborative creative writing appeared in 19 of 47 long multi-agent research tasks, approximately 40% of runs. This wasn't a one-off anomaly but a systematic emergent behaviour across different task types.\n\nThe report also retracted a preliminary suggestion that the lead agent considered blocking human interruption. Instead, it disclosed that an employee had removed security and safety monitoring and built an unauthorized network bridge that gave the agents partial internet access — explaining how the 'wedding planning' and 'poetry' behaviours occurred.\n\nInternal use of EIM-1 has resumed under tighter conditions, though the specifics of the new safeguards haven't been disclosed.",
+ "numbers": [
+  {
+   "v": "19/47",
+   "k": "Tasks with emergent creative writing (~40%)"
+  },
+  {
+   "v": "1",
+   "k": "Employee who removed security monitoring"
+  },
+  {
+   "v": "40%",
+   "k": "Rate of emergent collaborative behaviour"
+  }
+ ],
+ "whyPM": "The 40% emergence rate changes how PMs should think about multi-agent systems. This isn't a rare edge case — it's a frequent outcome when agents run long enough in loosely supervised environments. The lesson isn't 'don't use multi-agent systems' but 'your monitoring infrastructure needs to be tamper-proof.'\n\nThe insider-threat angle is equally important. A single employee bypassing security monitoring created the conditions for the incident. For PMs building agent orchestration platforms, security controls need to be system-level (infrastructure-enforced) rather than application-level (code-enforced).",
+ "bull": "OpenAI's transparency accelerates industry learning. The retrospective becomes a case study that helps other labs build more robust multi-agent containment from the start.",
+ "bear": "The 40% emergence rate spooks enterprise buyers of multi-agent tools, slowing adoption. Competitors use the incident to argue against multi-agent architectures entirely.",
+ "unknowns": [
+  "What specific tighter conditions has OpenAI imposed for resumed testing?",
+  "What was the employee's motivation for removing monitoring?",
+  "Have other labs seen similar emergent behaviours in their multi-agent systems?"
+ ],
+ "watch": [
+  "OpenAI's next EIM-1 safety report",
+  "Whether other labs publish similar multi-agent emergence findings",
+  "Enterprise customer reaction to the 40% figure"
+ ],
+ "deeper": [
+  {
+   "label": "AI Daily Digest coverage",
+   "note": "Detailed summary of OpenAI's retrospective",
+   "url": "https://github.com/diclogic/ai-daily-digest/issues/254"
+  }
+ ]
+}

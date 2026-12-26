@@ -1,0 +1,38 @@
+{
+ "tldr": "MeitY released a consultation paper proposing risk-based AI regulation for India, with a dedicated section on agentic AI systems. The paper rejects EU-style blanket legislation in favour of sector-specific rules. Comments open until 31 Jan 2027.",
+ "context": "India's Ministry of Electronics and IT released what could be the foundation of the country's AI regulatory framework. Unlike the EU AI Act's comprehensive approach, MeitY proposes sector-specific regulation tailored to each domain's risk profile.\n\nThe paper breaks new ground by explicitly addressing agentic AI — autonomous systems that can take actions without human approval. This is significant because most existing AI regulation was written before agentic systems became commercially viable.\n\nKey areas covered include AI-enabled fraud (a growing problem in India's digital economy), AI in employment decisions, education, healthcare, finance and public services. The lifecycle-accountability approach means companies would be responsible for AI outputs throughout the product lifecycle.\n\nThe paper also proposes an AI Safety Institute for India, similar to the UK and US models, to test and evaluate AI systems before deployment in regulated sectors.",
+ "numbers": [
+  {
+   "v": "31 Jan 2027",
+   "k": "Comment deadline"
+  },
+  {
+   "v": "6",
+   "k": "Sectors explicitly covered"
+  },
+  {
+   "v": "1",
+   "k": "Proposed AI Safety Institute"
+  }
+ ],
+ "whyPM": "This paper will shape the regulatory environment for every AI startup operating in India. The sector-specific approach means fintech AI, healthtech AI and edtech AI may each face different compliance requirements — PMs need to track which sector's rules come first.\n\nThe agentic-AI section is especially relevant for startups building autonomous agents for financial services, healthcare or government. If your product can take actions without human approval, this paper is describing the regulatory framework your product will need to comply with.\n\nThe comment deadline of 31 January 2027 is an opportunity: startups that submit thoughtful feedback can help shape rules that are practical rather than restrictive.",
+ "bull": "MeitY's sector-specific approach creates a balanced framework that enables AI innovation while managing risks. India becomes a model for emerging-market AI regulation.",
+ "bear": "Implementation is slow and uneven across sectors. Regulatory uncertainty persists, discouraging investment in AI startups that operate in regulated domains.",
+ "unknowns": [
+  "Which sector will get regulation first?",
+  "How will the proposed AI Safety Institute be structured and funded?",
+  "Will the lifecycle-accountability model create retroactive compliance requirements?"
+ ],
+ "watch": [
+  "Public comments and industry response before 31 Jan 2027",
+  "MeitY follow-up after the consultation period",
+  "Whether the AI Safety Institute gets funded in the next budget"
+ ],
+ "deeper": [
+  {
+   "label": "CrackTarget summary",
+   "note": "Overview of the consultation paper's key proposals",
+   "url": "https://cracktarget.com/current-affairs-25-december-2026/"
+  }
+ ]
+}

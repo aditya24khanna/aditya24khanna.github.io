@@ -1,0 +1,47 @@
+{
+ "tldr": "South Korea saw nearly 90 million personal data instances exposed in 2026, with AI-powered hacking a key driver. Banks, customs and the postal service were all breached, prompting an emergency government response.",
+ "context": "South Korea's cybersecurity crisis escalated dramatically in 2026. The Korea JoongAng Daily reports nearly 90 million personal data instances were exposed across the year — in a country of 52 million people, meaning most citizens were affected multiple times.\n\nThe customs service breach exposed approximately 860,000 travellers' partial passport numbers and birth dates, in what intelligence officials suspect was an AI-assisted attack. Major banks including Shinhan, Kookmin and Hana were also breached, with AI-powered techniques a common thread.\n\nMost striking was a case reported by Asia Economy where a hacker with no IT background used generative AI to breach multiple companies and steal 8.2 million records. This demonstrates how AI is democratising cyberattack capabilities.\n\nThe government launched an emergency response system and has pushed through tougher cybersecurity penalties. South Korea also appointed its first dedicated commissioner for personal data breaches.",
+ "numbers": [
+  {
+   "v": "~90M",
+   "k": "Personal data instances exposed in 2026"
+  },
+  {
+   "v": "860K",
+   "k": "Travellers exposed in customs breach"
+  },
+  {
+   "v": "8.2M",
+   "k": "Records stolen by non-IT hacker using AI"
+  },
+  {
+   "v": "52M",
+   "k": "South Korea's population"
+  }
+ ],
+ "whyPM": "South Korea's experience is a preview of what financial systems globally will face. The key insight isn't the scale — it's the skill-level collapse. When someone with no IT background can steal 8.2 million records using generative AI, every assumption about attacker sophistication needs updating.\n\nFor fintech PMs, this means fraud-detection systems tuned for 'sophisticated attacker' profiles will miss the new wave of AI-enabled amateurs. Your threat model needs to account for high-volume, low-skill attacks that use AI to look professional.",
+ "bull": "South Korea's emergency response and tougher penalties create a template other countries adopt. Financial-sector cybersecurity standards improve globally.",
+ "bear": "AI-powered attacks scale faster than defences. The barrier to entry for financial-system attacks continues to fall, creating a permanent arms race.",
+ "unknowns": [
+  "What specific AI tools and techniques were used in the bank breaches?",
+  "Will South Korea's tougher penalties actually deter AI-assisted attacks?",
+  "How are insurers pricing cyber risk in light of 2026's breach scale?"
+ ],
+ "watch": [
+  "South Korea's new cybersecurity penalty framework implementation",
+  "Whether the customs breach is linked to state-sponsored actors",
+  "Global financial regulators' response to AI-assisted attack patterns"
+ ],
+ "deeper": [
+  {
+   "label": "Korea JoongAng Daily — year of breaches",
+   "note": "Full 2026 breach timeline",
+   "url": "https://www.koreajoongangdaily.com/business/koreas-year-of-data-breaches-nearly-90-million-instances-and-counting/13028150"
+  },
+  {
+   "label": "AI-powered hacking surge",
+   "note": "Government emergency response",
+   "url": "https://www.koreajoongangdaily.com/korea/korea-launches-emergency-response-as-aipowered-hacking-surges/12994712"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tldr": "BBVA has banned customers from sharing banking credentials with AI agents, effective Feb 2027. Customers are liable for AI agent actions. HSBC and Wells Fargo are drafting similar clauses.",
+ "context": "BBVA's new contract clause, effective 24 February 2027, explicitly prohibits customers from providing their banking credentials to third-party AI agents. The bank holds the customer fully liable for any transactions or actions performed by AI agents using their accounts.\n\nThis isn't an isolated move. HSBC and Wells Fargo are both drafting their own terms around AI agent access, creating what could become an industry-wide standard for how banks handle the emerging 'agentic finance' category.\n\nThe clause comes at a time when AI agents are increasingly capable of performing financial tasks — from paying bills to managing investments. Companies like Anthropic, OpenAI and others have demonstrated agents that can interact with banking interfaces, raising questions about liability and security.\n\nThe move effectively forces a choice: either AI agents access bank accounts through sanctioned API channels (like open banking) or they don't access them at all. Screen-scraping and credential-sharing approaches are being contractually killed.",
+ "numbers": [
+  {
+   "v": "24 Feb 2027",
+   "k": "BBVA clause effective date"
+  },
+  {
+   "v": "3",
+   "k": "Major banks drafting similar terms"
+  },
+  {
+   "v": "100%",
+   "k": "Customer liability for AI agent actions"
+  }
+ ],
+ "whyPM": "This is a defining moment for agentic finance. The credential-sharing model that many early AI-agent demos relied on is being shut down by the institutions those agents interact with. For fintech PMs, the strategic implication is clear: build on open-banking APIs and consent-based data sharing, not on credential forwarding.\n\nThe liability clause also creates a new risk vector for insurance and compliance products. If customers are fully liable for AI agent actions, there's a market for 'AI agent insurance' or 'agent action audit' products that verify what an agent did before the customer is held responsible.",
+ "bull": "The ban accelerates open-banking adoption. AI agent developers standardise on API-based access, creating a safer and more transparent agentic finance ecosystem.",
+ "bear": "Banks use the ban as a moat against fintech disruption. AI agents can't access banking services at all in practice, because open-banking APIs remain too limited for real agentic workflows.",
+ "unknowns": [
+  "Will regulators enforce the ban, or is it purely contractual?",
+  "How will HSBC and Wells Fargo's terms differ from BBVA's?",
+  "Will open-banking APIs be expanded to support agentic use cases?"
+ ],
+ "watch": [
+  "HSBC and Wells Fargo terms publication dates",
+  "Open-banking API extensions for agent-based access",
+  "Regulatory response in EU, UK and US"
+ ],
+ "deeper": [
+  {
+   "label": "The Paypers coverage",
+   "note": "Multi-bank comparison of AI agent terms",
+   "url": "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access"
+  },
+  {
+   "label": "American Banker analysis",
+   "note": "Whether bank AI agent blocks are sustainable",
+   "url": "https://www.americanbanker.com/news/banks-are-blocking-external-ai-agents-is-this-sustainable"
+  }
+ ]
+}
