@@ -1,0 +1,52 @@
+{
+ "tldr": "The US Treasury finalised rules under the GENIUS Act creating a safe harbour for state-licensed stablecoin issuers with under $10B in outstanding stablecoins. Eligible issuers get 12 months of transitional relief while a new federal committee reviews state frameworks.",
+ "context": "The GENIUS Act (Government Establishing National Unified Stablecoin) was signed into law in July 2025 and takes effect on January 18, 2027. It requires stablecoin issuers to hold 100% reserves in high-quality liquid assets such as cash and short-term US Treasuries.\n\nThe Treasury's final rule, released around December 23-24, 2026, addresses a key implementation question: what happens to existing state-regulated issuers when federal oversight kicks in? The answer is a two-tier system.\n\nIssuers with up to $10 billion in outstanding stablecoins can opt for state oversight if the state framework is 'substantially similar' to federal standards. The criteria cover capital adequacy, liquidity, reserve backing, redemption rights, and AML/sanctions safeguards. States must get certification from the new Stablecoin Certification Review Committee (Treasury, Federal Reserve, FDIC).\n\nThe safe harbour is for existing issuers who had state approval before December 1, 2026 and remain under state supervision. New issuance during the harbour period can't exceed twice the amount issued between December 2025 and November 2026 — a cap designed to prevent gaming.\n\nThe rule was first proposed in April 2026, and the OCC separately began accepting stablecoin issuer applications on December 14. Separately, the OCC is considering reducing its 12-month expense reserve requirement for stablecoin issuers.",
+ "numbers": [
+  {
+   "v": "$10B",
+   "k": "Threshold for state oversight eligibility"
+  },
+  {
+   "v": "12 months",
+   "k": "Transitional safe harbour duration"
+  },
+  {
+   "v": "100%",
+   "k": "Reserve requirement (HQLA)"
+  },
+  {
+   "v": "Jan 18, 2027",
+   "k": "GENIUS Act effective date"
+  }
+ ],
+ "whyPM": "This rule shapes the competitive landscape for stablecoin-based payments products. The $10B threshold creates a natural segmentation: smaller, agile issuers can operate under lighter state oversight, while larger players face federal scrutiny. For product teams, this means stablecoin payment rails are becoming legally viable at scale.\n\nThe safe harbour window is particularly interesting. For 12 months, state-licensed issuers can keep operating while the federal framework is set up. This gives fintech product teams a window to build and launch stablecoin-based features (payroll, cross-border transfers, merchant payments) before the regulatory dust settles.\n\nThe reserve and AML requirements also set a compliance floor that product teams need to build into their infrastructure now — these won't get lighter.",
+ "bull": "The two-tier system unlocks a wave of stablecoin innovation from state-regulated fintechs. The 12-month safe harbour becomes a launching pad for products that become too embedded to shut down when federal review concludes.",
+ "bear": "The Certification Review Committee moves slowly, leaving issuers in regulatory limbo past the 12-month window. States compete on laxness to attract issuers, creating an arbitrage problem that Congress has to fix with stricter rules.",
+ "unknowns": [
+  "When will the Certification Review Committee start accepting state certifications?",
+  "What happens if the 12-month harbour expires without a committee decision?",
+  "Will major banks enter stablecoin issuance under the OCC pathway?"
+ ],
+ "watch": [
+  "OCC stablecoin issuer applications and approvals (started Dec 14)",
+  "State-by-state framework submissions to the certification committee",
+  "Circle, Paxos and other major issuers' regulatory strategy shifts"
+ ],
+ "deeper": [
+  {
+   "label": "Cointelegraph analysis",
+   "note": "Detailed breakdown of $10B threshold and state oversight criteria",
+   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+  },
+  {
+   "label": "Bloomberg Gov coverage",
+   "note": "Legal and regulatory context",
+   "url": "https://news.bgov.com/banking-law/treasury-sets-safe-harbor-for-state-licensed-stablecoin-issuers"
+  },
+  {
+   "label": "Treasury final rule PDF",
+   "note": "Primary source document",
+   "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
+  }
+ ]
+}

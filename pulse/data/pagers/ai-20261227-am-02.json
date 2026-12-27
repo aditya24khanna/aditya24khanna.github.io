@@ -1,0 +1,52 @@
+{
+ "tldr": "Moonshot AI shipped Kimi K3.2 Flash, a small model priced at $0.30/$1.20 per million tokens with a 1M context window. It scores 83.9 on MMMU-Pro — about 4 points behind frontier models but at 7-8x lower cost. It runs on Chinese-made chips.",
+ "context": "Moonshot AI, the Beijing-based lab behind the Kimi assistant, has released its first \"Flash\" tier model. K3.2 Flash is positioned below the flagship K3.1 Pro (which has a 3T parameter architecture) as a speed-and-cost-optimised option for high-volume tasks.\n\nThe pricing is aggressive: $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006/M. For comparison, OpenAI's GPT-6.2 Sol charges $2/$10, making K3.2 Flash roughly 7x cheaper on input and 8x on output.\n\nOn MMMU-Pro (a multimodal reasoning benchmark), K3.2 Flash scores 83.9 — about 4 points behind Claude Opus 5.5 (87.7) and GPT-6.2 Sol (87.6). No other benchmarks were published, and the MMMU-Pro score is from Moonshot's own internal testing.\n\nOne red flag from independent analysis: Artificial Analysis found K3.2 Flash generates 277K tokens per task versus a median of 79.7K — it's extremely verbose. This could inflate real-world costs despite the low per-token price.\n\nThe model supports native image and video input and is designed for parallel use with K3.1 Pro — the flagship orchestrates while Flash runs subagent tasks. Notably, it's built to run on Huawei Ascend 950DT and Alibaba Zhenwu M890 chips, reducing dependence on NVIDIA hardware.",
+ "numbers": [
+  {
+   "v": "$0.30",
+   "k": "Input price per million tokens"
+  },
+  {
+   "v": "83.9",
+   "k": "MMMU-Pro score (vendor-reported)"
+  },
+  {
+   "v": "1M",
+   "k": "Context window (tokens)"
+  },
+  {
+   "v": "7x",
+   "k": "Cheaper than GPT-6.2 Sol (input)"
+  }
+ ],
+ "whyPM": "Flash-tier models from Chinese labs are compressing the cost floor for commodity AI tasks. If your product runs high-volume, low-complexity workloads — ticket classification, document summarisation, entity extraction — the economics of K3.2 Flash are hard to ignore.\n\nThe strategic wrinkle is the chip story. Models built for Huawei Ascend and Alibaba Zhenwu chips aren't subject to US export controls on NVIDIA hardware. For product leaders evaluating supply-chain risk in their AI stack, this is a hedge worth understanding.\n\nThe verbosity issue matters, though. If the model generates 3.5x more tokens than peers, the cost advantage shrinks from 7x to roughly 2x on output-heavy tasks. Test with your actual prompts before committing.",
+ "bull": "K3.2 Flash captures the high-volume, latency-sensitive market segment where accuracy gaps don't matter — think chat triage, content moderation, extraction pipelines — and forces Western labs to cut Flash-tier pricing further.",
+ "bear": "The 3.5x verbosity problem is structural, not a prompt-engineering fix. Real-world costs end up comparable to competitors, and without independent benchmark validation, the quality gap could be wider than 4 points.",
+ "unknowns": [
+  "What's the actual parameter count? Moonshot hasn't disclosed it.",
+  "Will independent coding and agentic benchmarks show the same relative performance?",
+  "How does latency compare to Gemini Flash and Claude Haiku on equivalent hardware?"
+ ],
+ "watch": [
+  "Independent benchmark results from Artificial Analysis and LMSYS Chatbot Arena",
+  "Whether Moonshot publishes verbosity-aware cost comparisons",
+  "Adoption by Chinese enterprise customers as a signal of real-world quality"
+ ],
+ "deeper": [
+  {
+   "label": "SiliconAngle coverage",
+   "note": "Detailed specs, pricing and benchmark context",
+   "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work"
+  },
+  {
+   "label": "CryptoBriefing analysis",
+   "note": "Focus on 1M context window and pricing strategy",
+   "url": "https://cryptobriefing.com/moonshot-kimi-k3-2-flash-launch/"
+  },
+  {
+   "label": "Moonshot AI strategy article",
+   "note": "Strategic signals behind the $0.30 price tag",
+   "url": "https://www.winzheng.com/en/article/kimi-k3-2-flash-launch-december-2026"
+  }
+ ]
+}

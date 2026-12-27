@@ -71,17 +71,18 @@
   "topic": "fintech",
   "label": "Stablecoin regulation",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-12-13T02:31:00Z",
-  "lastSeen": "2026-12-24T02:42:13Z",
-  "summary": "Stablecoin issuers receiving federal bank charters under GENIUS Act framework",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
+  "summary": "US stablecoin regulatory framework taking shape — GENIUS Act final rules create two-tier state/federal oversight with safe harbour.",
   "cardIds": [
    "fintech-20261213-am-01",
    "fintech-20261216-am-02",
    "fintech-20261216-pm-02",
    "fintech-20261217-pm-01",
    "fintech-20261218-pm-02",
-   "fintech-20261224-am-01"
+   "fintech-20261224-am-01",
+   "fintech-20261227-am-01"
   ]
  },
  {
@@ -164,10 +165,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 28,
+  "mentions": 29,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-25T12:42:35.154250Z",
-  "summary": "Visa demos AI agent payments in Hong Kong; JCB and Google Cloud test agent authorisation",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
+  "summary": "AI agent-initiated payments going live — Checkout.com + Twin partnership shows single-use credentials and 10x volume growth.",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -196,7 +197,8 @@
    "fintech-20261220-am-01",
    "fintech-20261222-am-01",
    "fintech-20261224-am-02",
-   "fintech-20261225-pm-01"
+   "fintech-20261225-pm-01",
+   "fintech-20261227-am-02"
   ]
  },
  {
@@ -269,17 +271,18 @@
  {
   "id": "india-deeptech-funding",
   "label": "IndiaDeeptechFunding",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-21T02:50:00Z",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
   "status": "rising",
-  "summary": "Indian deeptech funding trends, record rounds, and new fund launches",
+  "summary": "Dedicated deeptech and AI funds proliferating in India — Longshot Capital, CortexSpark, Shastra VC, Unicorn India all raising.",
   "cardIds": [
    "startups-20261201-pm-02",
    "startups-20261205-am-02",
    "startups-20261205-pm-01",
    "startups-20261217-am-04",
-   "startups-20261221-am-02"
+   "startups-20261221-am-02",
+   "startups-20261227-am-02"
   ],
   "topic": "startups"
  },
@@ -772,10 +775,10 @@
   "topic": "fintech",
   "label": "India fintech IPO wave",
   "status": "rising",
-  "mentions": 8,
+  "mentions": 9,
   "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-22T12:43:05.636942Z",
-  "summary": "Acko files DRHP for Rs 1,250 Cr IPO; Amazon and Lightspeed among OFS sellers; targets $2-2.5B valuation.",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
+  "summary": "India's tech and fintech IPO pipeline growing — Battery Smart, Acko, Scripbox all filing DRHPs in December 2026.",
   "cardIds": [
    "fintech-20261207-pm-01",
    "fintech-20261208-am-01",
@@ -784,7 +787,8 @@
    "startups-20261211-pm-01",
    "startups-20261213-pm-01",
    "startups-20261221-pm-01",
-   "fintech-20261222-pm-02"
+   "fintech-20261222-pm-02",
+   "startups-20261227-am-01"
   ]
  },
  {
@@ -2784,6 +2788,30 @@
   "summary": "IRDAI's intensifying enforcement actions targeting pricing integrity, distribution compliance and governance.",
   "cardIds": [
    "fintech-20261226-pm-03"
+  ]
+ },
+ {
+  "id": "multi-agent-orchestration",
+  "label": "MultiAgentOrchestration",
+  "mentions": 1,
+  "firstSeen": "2026-12-27T02:41:52.369448Z",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
+  "status": "new",
+  "summary": "Multi-agent systems moving from research to production — Microsoft's Agensh shows teams of agents beating solo runs on cost and speed.",
+  "cardIds": [
+   "ai-20261227-am-01"
+  ]
+ },
+ {
+  "id": "flash-model-cost-war",
+  "label": "FlashModelCostWar",
+  "mentions": 1,
+  "firstSeen": "2026-12-27T02:41:52.369448Z",
+  "lastSeen": "2026-12-27T02:41:52.369448Z",
+  "status": "new",
+  "summary": "Chinese and Western labs competing on Flash-tier model pricing — Moonshot's K3.2 at $0.30/M undercuts GPT-6.2 Sol by 7x.",
+  "cardIds": [
+   "ai-20261227-am-02"
   ]
  }
 ]

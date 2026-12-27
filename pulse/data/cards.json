@@ -17604,5 +17604,232 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261227-am-01",
+  "topic": "ai",
+  "batch": "ai-20261227-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "microsoft-agensh-1-5-multi-agent-16-peers-43pct-cheaper-dec-2026",
+  "headline": "Microsoft's Agensh 1.5: 16 coding agents match a solo agent in 4 hours at 43% less cost",
+  "what": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness that lets up to 1,024 peer agents tackle a programming task without a central controller. On ProgramBench, 16 Claude Opus 5.5 agents reached 75.7% of tests in 6 hours each at ~$2,140/job, matching a single agent's 96-hour score at 43% lower cost. The MIT-licensed code is on GitHub.",
+  "why": "Multi-agent swarms are moving from research curiosity to production economics. If teams of cheap agents reliably outperform expensive single-agent runs, the build-vs-buy calculus shifts: orchestration infra (agent spawning, consensus, budget caps) becomes a first-class product concern, and unit economics of AI-powered features improve overnight.",
+  "tryThis": {
+   "text": "Benchmark a multi-agent vs single-agent run on your hardest internal task (e.g. complex bug fix) and compare cost and time-to-solution."
+  },
+  "trend": {
+   "id": "multi-agent-orchestration",
+   "label": "MultiAgentOrchestration"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · preprint + open-source repo",
+   "reason": "Paper on arXiv with MIT-licensed code on GitHub; benchmarked on ProgramBench with specific reproducible numbers."
+  },
+  "sources": [
+   {
+    "title": "Microsoft's 16 AI Agents Beat One Agent for 43% Less Money",
+    "outlet": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-microsoft-agensh-1-5-16-agents-beat-one-for-43-less/"
+   },
+   {
+    "title": "Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents",
+    "outlet": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/10/24/microsoft-agensh-multi-agent-harness-1024-agents/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261227-am-02",
+  "topic": "ai",
+  "batch": "ai-20261227-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "moonshot-kimi-k3-2-flash-030-1m-context-83-9-mmmu-pro-dec-2026",
+  "headline": "Moonshot AI launches Kimi K3.2 Flash: $0.30/M input tokens with 1M context window",
+  "what": "Beijing-based Moonshot AI shipped Kimi K3.2 Flash, its first small \"Flash\" model optimised for speed and cost. It prices at $0.30 input / $1.20 output per million tokens with a 1-million-token context window and native image/video support. It scored 83.9 on MMMU-Pro, about 4 points behind Opus 5.5 and GPT-6.2 Sol but at a fraction of the price. The model runs on Huawei Ascend and Alibaba Zhenwu chips.",
+  "why": "Flash-tier models from Chinese labs keep compressing the cost floor for everyday AI tasks (summarisation, extraction, classification). For product teams running high-volume, latency-sensitive workloads, the choice set now includes domestic-chip models that dodge export-control supply risk — a strategic consideration for any team sourcing inference at scale.",
+  "tryThis": {
+   "text": "Evaluate K3.2 Flash on your highest-volume, lowest-complexity AI pipeline (e.g. ticket classification) against your current model — compare latency, accuracy and cost per 1K calls."
+  },
+  "trend": {
+   "id": "flash-model-cost-war",
+   "label": "FlashModelCostWar"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · vendor benchmarks only",
+   "reason": "MMMU-Pro score is from Moonshot's own reports; independent evaluation by Artificial Analysis is still underway. Model is live on Kimi.ai."
+  },
+  "sources": [
+   {
+    "title": "Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work",
+    "outlet": "SiliconAngle",
+    "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work"
+   },
+   {
+    "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+    "outlet": "TestingCatalog",
+    "url": "https://testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261227-am-01",
+  "topic": "startups",
+  "batch": "startups-20261227-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "battery-smart-drhp-1650cr-ipo-tiger-global-ev-battery-swapping-dec-2026",
+  "headline": "Battery Smart files DRHP for ₹1,650 Cr IPO — India's first EV battery-swapping listing",
+  "what": "Tiger Global-backed Battery Smart filed its draft red herring prospectus with SEBI for a ₹1,650 Cr IPO (₹1,500 Cr fresh issue + ₹150 Cr OFS). Founded by IIT Kanpur alumni, the company runs 1,310 active battery-swapping stations across 80+ cities, serving 1 lakh monthly active drivers. FY26 revenue hit ₹314.7 Cr (up 33%) with adjusted EBITDA turning positive at ₹28.8 Cr.",
+  "why": "This is likely India's first pure-play EV battery-swapping IPO, testing public-market appetite for climate-tech infrastructure plays. The ₹772 Cr earmarked for debt repayment signals the capital intensity of battery-as-a-service models — a pattern product leaders in adjacent verticals (EV charging, fleet management) should watch for unit economics benchmarks.",
+  "tryThis": {
+   "text": "Read the DRHP's risk factors section for battery degradation, driver churn and regulatory risks — it's a masterclass in infrastructure product risks."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "IndiaIPOWave"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · SEBI filing",
+   "reason": "DRHP is a regulatory filing with SEBI — audited financials and verified investor details."
+  },
+  "sources": [
+   {
+    "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
+   },
+   {
+    "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+    "outlet": "YourStory",
+    "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261227-am-02",
+  "topic": "startups",
+  "batch": "startups-20261227-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "longshot-capital-unacademy-founders-700cr-ai-deeptech-fund-dec-2026",
+  "headline": "Unacademy co-founders launch Longshot Capital: ₹700 Cr fund for AI and deeptech",
+  "what": "Roman Saini and Sumit Jain, co-founders of Unacademy (acquired by upGrad for ₹1,955 Cr), have launched Longshot Capital, a ₹700 Cr Category II AIF targeting seed and pre-Series A AI and deeptech startups. Gaurav Munjal joins as advisory partner. The fund plans 25-28 investments with $500K-$1.5M initial cheques targeting 8-12% ownership, deployed over three years.",
+  "why": "India's founder-to-VC pipeline is thickening — especially in AI/deeptech, where operator context matters. Longshot's focus on seed-stage AI + defence + robotics, combined with the founders' 200+ angel investments, signals growing conviction that India's deeptech ecosystem can sustain dedicated early-stage capital at scale.",
+  "tryThis": {
+   "text": "If you're evaluating AI/deeptech vendors or partners, track the startups Longshot backs — their thesis filters for India-origin, technically differentiated plays."
+  },
+  "trend": {
+   "id": "india-deeptech-funding",
+   "label": "IndiaDeeptechFunding"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · press reports + fund registration",
+   "reason": "Category II AIF registration and multiple press reports confirm the launch; committed capital figure (₹250-300 Cr) is from unnamed sources."
+  },
+  "sources": [
+   {
+    "title": "Unacademy Cofounders Plan ₹700 Cr AI, Deeptech Fund",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/unacademy-cofounders-plan-₹700-cr-ai-deeptech-fund-longshot-capital/"
+   },
+   {
+    "title": "Unacademy's Roman Saini, Sumit Jain launch AI fund Longshot Capital",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261227-am-01",
+  "topic": "fintech",
+  "batch": "fintech-20261227-am",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "us-treasury-stablecoin-safe-harbor-genius-act-10b-state-oversight-dec-2026",
+  "headline": "US Treasury finalises stablecoin safe harbour: state issuers under $10B get 12-month relief",
+  "what": "The US Treasury published its final rule under the GENIUS Act (signed July 2025, effective Jan 18 2027), letting payment stablecoin issuers with up to $10 billion in outstanding stablecoins opt for state oversight instead of federal regulation if the state regime is 'substantially similar.' Eligible issuers who had state approval before Dec 1, 2026 get a 12-month transitional safe harbour while the new Stablecoin Certification Review Committee reviews state frameworks.",
+  "why": "This creates a two-tier regulatory landscape for stablecoins — small state-regulated issuers vs large federally-supervised ones. For fintech product leaders, the safe harbour window is a rare opening: stablecoin-based payment products can ship under lighter state oversight for 12 months before the federal regime kicks in. The $10B threshold also sets an implicit scale ceiling for state-only strategies.",
+  "tryThis": {
+   "text": "Map your stablecoin payment flows against the GENIUS Act's reserve and AML requirements now — the 12-month clock starts soon and compliance gaps take months to close."
+  },
+  "trend": {
+   "id": "stablecoin-regulation",
+   "label": "StablecoinRegulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Treasury final rule",
+   "reason": "Published final rule from US Treasury with specific regulatory framework details; GENIUS Act is enacted law."
+  },
+  "sources": [
+   {
+    "title": "Treasury's GENIUS Act Rule: Stablecoin Issuers Get $10B State Oversight",
+    "outlet": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+   },
+   {
+    "title": "Treasury Sets Safe Harbor for State-Licensed Stablecoin Issuers",
+    "outlet": "Bloomberg Gov",
+    "url": "https://news.bgov.com/banking-law/treasury-sets-safe-harbor-for-state-licensed-stablecoin-issuers"
+   },
+   {
+    "title": "US Treasury stablecoin rules states",
+    "outlet": "Payment Expert",
+    "url": "https://paymentexpert.com/2026/12/24/us-treasury-stablecoin-rules-states/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261227-am-02",
+  "topic": "fintech",
+  "batch": "fintech-20261227-am",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T02:41:52.369448Z",
+  "dedupeKey": "checkout-com-twin-agentic-commerce-single-use-credentials-10x-growth-dec-2026",
+  "headline": "Checkout.com powers Twin's AI agent payments: single-use credentials, 10x volume growth since October",
+  "what": "Checkout.com partnered with French AI assistant Twin to enable agentic commerce on WhatsApp. Twin's AI agent compares prices across retailers, builds baskets and makes purchases on behalf of users — each payment uses a single-use credential that never exposes real card details. Checkout.com's CRO said agent-led payment volumes have grown roughly 10-fold since October 2026.",
+  "why": "This is agentic payments moving from concept to live transactions. The single-use credential model solves the trust gap — users never share card details with the AI agent, and merchants see standard payments. For PM teams building commerce features, this pattern (agent browses → user approves → disposable credential pays) is likely the emerging standard for AI-initiated purchases.",
+  "tryThis": {
+   "text": "Audit your checkout flow for agent-readiness: can an external AI agent complete a purchase programmatically via your APIs without screen-scraping?"
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · company press release",
+   "reason": "Press release from Checkout.com with specific partnership details; 10x volume growth claim is from the CRO, not independently verified."
+  },
+  "sources": [
+   {
+    "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
+    "outlet": "Checkout.com",
+    "url": "https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe"
+   },
+   {
+    "title": "AI agents start spending as Checkout.com powers Twin",
+    "outlet": "Fintech Global",
+    "url": "https://fintech.global/2026/12/23/ai-agents-start-spending-as-checkout-com-powers-twin/"
+   }
+  ],
+  "hasPager": true
  }
 ]

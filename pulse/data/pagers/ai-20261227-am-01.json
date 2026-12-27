@@ -1,0 +1,52 @@
+{
+ "tldr": "Microsoft's Agensh 1.5 shows that 16 peer coding agents, working in parallel without a central controller, can match a single agent's performance in 4 hours instead of 96 at 43% lower cost. The MIT-licensed framework scales to 1,024 agents.",
+ "context": "Multi-agent systems have been a research curiosity since early 2025, but cost and coordination overhead kept them impractical. Microsoft Research's Agensh project, first open-sourced in October 2026, introduced a decentralised harness where agents share a codebase but make independent decisions.\n\nVersion 1.5, released in mid-December 2026, refines the coordination protocol and cost allocation. The key insight: instead of one powerful agent running for 96 hours, the same budget buys 16 agents running 6 hours each. On ProgramBench — a suite of hard tasks like rebuilding FFmpeg and PHP — the team scored 75.7% at ~$2,140/job versus a single Claude Opus 5.5 agent's 72% at ~$2,590/job.\n\nThe cost advantage varies by model. With GPT-6.1 Sol, 16 agents cost 13% more than one but scored 7 points higher. The team reached the single agent's final score by hour 3, spending 46% less. The single agent led early (54% vs 31% after 16 agent-hours), but the team caught up and pulled ahead.\n\nOn DeepSWE (20 hard software tasks), 8 agents solved 43.3% vs 33.3% for one — but at $72/task vs $11. The economics depend heavily on task complexity: swarms shine on hard, parallelisable problems.\n\nThe paper is a preprint with a small sample (5 main ProgramBench tasks), so the numbers need broader validation. But the direction is clear: multi-agent orchestration is becoming an engineering discipline, not just a research curiosity.",
+ "numbers": [
+  {
+   "v": "75.7%",
+   "k": "16-agent score on ProgramBench"
+  },
+  {
+   "v": "43%",
+   "k": "Cost reduction vs single agent"
+  },
+  {
+   "v": "4 hrs",
+   "k": "Time to match single agent's 96-hr score"
+  },
+  {
+   "v": "1,024",
+   "k": "Max agents supported by Agensh"
+  }
+ ],
+ "whyPM": "If you're building AI-powered features, multi-agent orchestration changes your cost model. Today most teams run one large model per task. Agensh suggests a fleet of smaller, cheaper agents can deliver the same quality faster — if you invest in orchestration infrastructure.\n\nThe product implications are concrete: agent spawning, budget caps, consensus mechanisms and failure handling become first-class product concerns. Teams that build this orchestration layer internally get a cost advantage on complex AI features.\n\nThe catch: swarms add coordination overhead that only pays off on hard, parallelisable tasks. For simple classification or extraction, a single fast model is still cheaper. The PM decision is knowing which of your AI workloads are complex enough to benefit from multi-agent runs.",
+ "bull": "Multi-agent orchestration becomes a standard infra pattern within 12 months. Teams that build it early get 2-3x cost advantages on complex AI features, and Agensh's MIT licence accelerates adoption.",
+ "bear": "The small sample (5 tasks) overfits to parallelisable programming problems. Real-world product tasks with tight coupling and shared state resist decomposition, and coordination overhead eats the cost savings.",
+ "unknowns": [
+  "How do swarms perform on tasks with heavy shared state (e.g. database migrations)?",
+  "What's the failure mode when agents disagree — does quality degrade gracefully or catastrophically?",
+  "Will cloud providers offer managed multi-agent orchestration, or does each team build its own?"
+ ],
+ "watch": [
+  "Agensh adoption metrics on GitHub (stars, forks, enterprise contributors)",
+  "Whether Anthropic, OpenAI or Google ship native multi-agent APIs that make standalone harnesses obsolete",
+  "Cost benchmarks on non-coding tasks (data analysis, content generation, customer support)"
+ ],
+ "deeper": [
+  {
+   "label": "Agensh 1.5 paper (arXiv)",
+   "note": "Song et al., 'Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence'",
+   "url": "https://arxiv.org/abs/2612.26966"
+  },
+  {
+   "label": "FourWeekMBA analysis",
+   "note": "Detailed breakdown of cost and performance comparisons",
+   "url": "https://fourweekmba.com/ai-microsoft-agensh-1-5-16-agents-beat-one-for-43-less/"
+  },
+  {
+   "label": "Agensh GitHub repo",
+   "note": "MIT-licensed code for multi-agent harness",
+   "url": "https://github.com/microsoft/Agensh"
+  }
+ ]
+}
