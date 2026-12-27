@@ -1,0 +1,52 @@
+{
+ "tldr": "OpenAI released GPT-6.2 Cyber, a cybersecurity-specialised model that scores 93.3% on Binary ExploitBench and can find and patch vulnerabilities in compiled binaries without source code. Available only to vetted defenders through the Daybreak Red programme.",
+ "context": "OpenAI has been building specialised models alongside its general-purpose GPT line. GPT-6.2 Cyber is the first model purpose-built for offensive and defensive security research, trained to analyse compiled binaries — not just source code — for exploitable vulnerabilities.\n\nThe model scores 93.3% on Binary ExploitBench, a benchmark that tests the ability to find vulnerabilities in compiled programs, and 82.7% on ExploitBench Plus, which measures end-to-end exploit development including patch generation. OpenAI claims it outperforms Google's Gemini Titanium on these benchmarks while using 80% fewer output tokens.\n\nAccess is restricted to the Daybreak Red programme, which requires vetting. This is OpenAI's first model with a formal access-control tier beyond API keys, reflecting the dual-use nature of a tool that can both find and exploit security flaws.\n\nThe release comes as AI-driven cyberattacks have surged globally, with the UK FCA reporting 241 cyber incidents in November alone. The timing positions GPT-6.2 Cyber as both a response to and a potential accelerant of the AI security arms race.",
+ "numbers": [
+  {
+   "v": "93.3%",
+   "k": "Binary ExploitBench score"
+  },
+  {
+   "v": "82.7%",
+   "k": "ExploitBench Plus score"
+  },
+  {
+   "v": "80%",
+   "k": "Fewer output tokens vs Gemini Titanium"
+  },
+  {
+   "v": "241",
+   "k": "UK FCA cyber incidents in Nov 2026"
+  }
+ ],
+ "whyPM": "For product leaders, GPT-6.2 Cyber represents a step-change in what AI can do to your product's security posture — both offensively and defensively.\n\nIf you're building consumer-facing products with sensitive data (fintech, health, identity), the existence of this model means that vulnerability discovery is now faster and cheaper for both defenders and attackers. The security baseline for shipping product just went up. PMs should pressure their security teams to adopt AI-driven pen-testing as a standard part of the release cycle, not a quarterly exercise.\n\nThe Daybreak Red access model is also worth studying. OpenAI is effectively building a trusted-tester network for dangerous capabilities — a pattern that other AI companies will likely follow. For PMs at platform companies, this is a template for how to gate access to powerful but risky features.",
+ "bull": "GPT-6.2 Cyber democratises elite-level security research, letting smaller companies defend themselves at a level previously available only to Fortune 500 security teams. The 80% token efficiency means security scanning becomes cheap enough to run continuously.",
+ "bear": "The same model that finds exploits can help attackers develop them faster. OpenAI's access controls are only as good as their vetting process, and the model's capabilities will eventually leak to or be replicated by less careful labs.",
+ "unknowns": [
+  "How rigorous is the Daybreak Red vetting process, and how many teams have access?",
+  "Can the model's exploit-generation capabilities be reproduced by fine-tuning open-weight models?",
+  "What is OpenAI's liability framework if the model is used to develop zero-day exploits?"
+ ],
+ "watch": [
+  "Whether Google and Anthropic release competing cybersecurity-specialised models",
+  "Adoption rate among enterprise security teams in Q1 2027",
+  "Any reported misuse incidents or access-control breaches in the Daybreak programme"
+ ],
+ "deeper": [
+  {
+   "label": "SiliconAngle deep-dive",
+   "note": "Full technical breakdown of GPT-6.2 Cyber's architecture and benchmarks",
+   "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/"
+  },
+  {
+   "label": "CSO Online analysis",
+   "note": "Safety concerns and industry reactions",
+   "url": "https://csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html"
+  },
+  {
+   "label": "Neowin benchmark comparison",
+   "note": "Head-to-head vs Gemini Titanium and Claude Mythos 5.2",
+   "url": "https://neowin.net/news/openais-gpt-62-cyber-beats-googles-gemini-titanium-while-using-80-fewer-output-tokens"
+  }
+ ]
+}

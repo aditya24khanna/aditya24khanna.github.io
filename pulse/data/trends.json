@@ -483,13 +483,14 @@
  {
   "id": "eu-payments-regulation",
   "label": "EUPaymentsRegulation",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-16T02:32:00Z",
-  "lastSeen": "2026-12-16T02:32:00Z",
-  "summary": "EU payments regulation evolves with PSD3/PSR, shifting fraud liability and strengthening open banking.",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "summary": "EU regulatory developments in payments and digital identity",
   "cardIds": [
-   "fintech-20261216-am-01"
+   "fintech-20261216-am-01",
+   "fintech-20261227-pm-03"
   ]
  },
  {
@@ -660,18 +661,19 @@
  {
   "id": "cross-border-payments-infra",
   "label": "CrossBorderPaymentsInfra",
-  "mentions": 6,
+  "mentions": 7,
   "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-21T12:48:12Z",
-  "summary": "International payment rail linkages and cross-border settlement infrastructure",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "summary": "Blockchain and instant settlement infrastructure for cross-border payments",
   "cardIds": [
    "fintech-20261128-pm-02",
    "fintech-20261202-pm-01",
    "fintech-20261204-pm-02",
    "fintech-20261205-pm-02",
    "fintech-20261214-pm-01",
-   "fintech-20261221-pm-03"
+   "fintech-20261221-pm-03",
+   "fintech-20261227-pm-01"
   ],
   "topic": "fintech"
  },
@@ -1208,15 +1210,16 @@
  {
   "id": "open-weight-multimodal",
   "label": "OpenWeightMultimodal",
-  "mentions": 3,
+  "mentions": 4,
   "status": "rising",
   "firstSeen": "2026-11-28T12:49:49Z",
-  "lastSeen": "2026-12-08T12:51:41Z",
-  "summary": "Mistral's 1.2B multimodal embedding model claims to beat 4B rivals on retrieval, pushing the efficiency frontier for open-weight multimodal search and RAG infrastructure.",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "summary": "Open-weight models expanding into multimodal capabilities",
   "cardIds": [
    "ai-20261128-pm-04",
    "ai-20261202-am-04",
-   "ai-20261208-pm-01"
+   "ai-20261208-pm-01",
+   "ai-20261227-pm-02"
   ]
  },
  {
@@ -2283,13 +2286,14 @@
  {
   "id": "india-d2c-premium-brands",
   "label": "IndiaD2cPremiumBrands",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-23T12:41:59Z",
-  "lastSeen": "2026-12-23T12:41:59Z",
-  "status": "new",
-  "summary": "Indian D2C consumer brands raising large rounds and scaling offline distribution",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "status": "rising",
+  "summary": "Premium D2C brands in India raising institutional growth capital",
   "cardIds": [
-   "startups-20261223-pm-01"
+   "startups-20261223-pm-01",
+   "startups-20261227-pm-02"
   ]
  },
  {
@@ -2370,13 +2374,14 @@
   "id": "embodied-ai",
   "topic": "ai",
   "label": "EmbodiedAI",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-24T02:42:13Z",
-  "lastSeen": "2026-12-24T02:42:13Z",
-  "summary": "Vision-language-action models achieving practical dexterous manipulation",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "summary": "Humanoid robots and embodied AI agents in consumer-facing roles",
   "cardIds": [
-   "ai-20261224-am-03"
+   "ai-20261224-am-03",
+   "ai-20261227-pm-03"
   ]
  },
  {
@@ -2396,13 +2401,14 @@
   "id": "india-ev-ecosystem",
   "topic": "startups",
   "label": "IndiaEVEcosystem",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-24T02:42:13Z",
-  "lastSeen": "2026-12-24T02:42:13Z",
-  "summary": "Indian EV ecosystem maturing with vertical integration from charging to manufacturing",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "summary": "India's EV infrastructure and cleantech startup ecosystem",
   "cardIds": [
-   "startups-20261224-am-02"
+   "startups-20261224-am-02",
+   "startups-20261227-pm-01"
   ]
  },
  {
@@ -2541,14 +2547,15 @@
  {
   "id": "tokenized-securities",
   "label": "TokenizedSecurities",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-25T02:44:06Z",
-  "lastSeen": "2026-12-25T02:44:06Z",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
   "cardIds": [
-   "fintech-20261225-am-02"
+   "fintech-20261225-am-02",
+   "fintech-20261227-pm-02"
   ],
-  "summary": "Traditional securities moving onchain via tokenization, with regulatory frameworks catching up to enable dual-form distribution.",
-  "status": "new"
+  "summary": "Tokenisation of financial instruments and regulatory frameworks",
+  "status": "rising"
  },
  {
   "id": "ai-hardware-devices",
@@ -2601,13 +2608,14 @@
  {
   "id": "agentic-cybersecurity",
   "label": "AgenticCybersecurity",
-  "mentions": 1,
+  "mentions": 2,
   "firstSeen": "2026-12-26T02:42:35.552363Z",
-  "lastSeen": "2026-12-26T02:42:35.552363Z",
-  "status": "new",
-  "summary": "Palo Alto Networks acquires Terra Security for agentic offensive security via AI agent swarms.",
+  "lastSeen": "2026-12-27T12:45:54.285058+00:00",
+  "status": "rising",
+  "summary": "AI models purpose-built for offensive and defensive cybersecurity",
   "cardIds": [
-   "ai-20261226-am-02"
+   "ai-20261226-am-02",
+   "ai-20261227-pm-01"
   ]
  },
  {

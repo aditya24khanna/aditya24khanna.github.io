@@ -1,0 +1,43 @@
+{
+ "tldr": "The Banque de France's GIST published a comprehensive tokenisation roadmap on December 22, recommending regulated euro stablecoins, tokenised deposits, ECB Pontes integration, and 24/7 capital markets operations.",
+ "context": "The Strategic Group on Innovation and Tokenisation (GIST) was established by the Banque de France to chart Europe's path toward tokenised financial markets. Its December 22 report is the most concrete official roadmap yet from a eurozone central bank.\n\nThe key recommendations span four areas. First, regulated euro stablecoins — moving beyond the current MiCA framework to create stablecoins that can serve as settlement assets in tokenised markets. Second, tokenised deposits from commercial banks as a complementary settlement layer. Third, integration with the ECB's Pontes platform, which is being built to bridge traditional and DLT-based settlement systems. Fourth, extending trading hours toward 24/7 operations and raising transaction limits for DLT-based instruments.\n\nThis report matters because it comes from the Banque de France — not a fintech lobby or crypto advocacy group. France has been Europe's most active central bank in blockchain experimentation, having run multiple CBDC pilots and DLT bond issuances. The GIST report turns those experiments into policy recommendations.\n\nThe report also implicitly addresses the competitive threat from US dollar stablecoins (USDT, USDC) by pushing for a European alternative anchored to the euro, reinforcing monetary sovereignty.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "Key recommendation areas"
+  },
+  {
+   "v": "24/7",
+   "k": "Proposed market operations window"
+  },
+  {
+   "v": "Dec 22",
+   "k": "Publication date"
+  }
+ ],
+ "whyPM": "Central bank reports are usually filed under \"will matter in five years.\" This one is different because it arrives with infrastructure already being built.\n\nThe ECB's Pontes platform is real and in development. MiCA is already law. France has run live DLT bond settlements. The GIST report connects these dots into a timeline that fintech PMs can plan against.\n\nIf you're building payment, lending, or capital-markets products for European users, three things change. First, euro stablecoins will become regulated instruments you can build on — not grey-area assets you have to avoid. Second, tokenised deposits mean that the deposit-taking banks you partner with may start offering programmable settlement assets. Third, 24/7 markets mean your product's uptime and settlement architecture need to match — batch processing and business-hours-only operations become a liability.\n\nThe product opportunity is in the infrastructure layer: compliance tooling for tokenised assets, settlement orchestration between Pontes and existing rails, and treasury management for institutions holding both traditional and tokenised deposits.",
+ "bull": "France's recommendations catalyse a pan-European tokenisation push. Regulated euro stablecoins launch by mid-2027, creating a massive new market for fintech infrastructure providers. Europe leapfrogs the US in tokenised finance regulation.",
+ "bear": "The report stays a report. Cross-border coordination across 27 EU member states stalls implementation, and US dollar stablecoins continue to dominate tokenised settlement. The eIDAS wallet delay (see today's other story) is a warning signal for European infrastructure ambitions.",
+ "unknowns": [
+  "What timeline does the GIST propose for implementing these recommendations?",
+  "How will euro stablecoins interact with the existing MiCA framework?",
+  "Will other eurozone central banks endorse these recommendations?"
+ ],
+ "watch": [
+  "ECB Pontes platform development milestones in 2027",
+  "Whether other EU central banks publish similar or divergent recommendations",
+  "Euro stablecoin projects that position for the regulatory opportunity"
+ ],
+ "deeper": [
+  {
+   "label": "GIST press release (English)",
+   "note": "Official Banque de France announcement",
+   "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+  },
+  {
+   "label": "Full GIST report (English PDF)",
+   "note": "Complete recommendations document",
+   "url": "https://www.banque-france.fr/system/files/2026-12/Groupe-Strategique-Innovation-et-Tokenisation_EN_0.pdf"
+  }
+ ]
+}

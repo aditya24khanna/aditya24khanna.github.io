@@ -1,0 +1,39 @@
+{
+ "tldr": "DeepSeek added image-search capabilities to its Search API, supporting text-to-image queries and region-based image lookups. The update extends DeepSeek's developer toolkit into multimodal territory.",
+ "context": "DeepSeek has been steadily expanding its API offerings beyond the text and code models that made its name. The Search API, which previously handled text-only queries, now supports two new image-search modes.\n\nText-to-image search lets developers send a text description and receive matching images from the web. Region-based image queries allow developers to send an image with a highlighted region and get information or matches for that specific area — useful for visual commerce, content moderation, and augmented reality applications.\n\nThis follows DeepSeek's earlier launch of a standalone image generator that benchmarked competitively against DALL-E 3. The API update moves image capabilities from consumer-facing tools into developer infrastructure.\n\nThe timing is notable: Google, OpenAI, and Anthropic all offer multimodal APIs, but DeepSeek's pricing has consistently undercut Western competitors by 5-10x, making it attractive for high-volume applications in price-sensitive markets.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "New search modes (text-to-image, region-based)"
+  },
+  {
+   "v": "5-10x",
+   "k": "Typical DeepSeek price advantage vs Western APIs"
+  }
+ ],
+ "whyPM": "Multimodal search is becoming table stakes for developer platforms. DeepSeek's move matters for two reasons.\n\nFirst, it adds another credible option for PMs building visual features — search, moderation, commerce — who need to keep API costs low. If you're serving Indian or Southeast Asian markets where margins are thin, a 5-10x cost difference on image API calls changes your unit economics.\n\nSecond, region-based image queries are an underrated capability. Think: a user circles a product in a photo and gets instant matching results. This is the kind of feature that sounds like a demo but becomes a retention driver in e-commerce and social commerce products.",
+ "bull": "DeepSeek establishes itself as the default multimodal API for cost-conscious developers, capturing the long tail of applications that can't afford premium pricing. Region-based search becomes a standard feature in visual commerce apps.",
+ "bear": "Limited sources for this announcement raise reliability questions. DeepSeek's API availability and rate limits in production remain untested at scale for image workloads.",
+ "unknowns": [
+  "What are the rate limits and pricing for the new image-search endpoints?",
+  "How does accuracy compare to Google Vision and OpenAI's CLIP-based search?",
+  "Is this available globally or restricted to certain regions?"
+ ],
+ "watch": [
+  "DeepSeek's official blog or docs for detailed pricing and benchmarks",
+  "Developer adoption metrics in the first 30 days",
+  "Whether competitors respond with price cuts on their multimodal APIs"
+ ],
+ "deeper": [
+  {
+   "label": "KuCoin Flash announcement",
+   "note": "First report of the API update",
+   "url": "https://www.kucoin.com/news/flash/deepseek-search-api-adds-image-search-support"
+  },
+  {
+   "label": "DeepSeek image generator review",
+   "note": "Earlier image capabilities context",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/deepseek-stuns-tech-industry-with-new-ai-image-generator-that-beats-openais-dall-e-3"
+  }
+ ]
+}

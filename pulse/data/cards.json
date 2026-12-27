@@ -1,5 +1,291 @@
 [
  {
+  "id": "ai-20261227-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261227-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "openai-gpt-6-2-cyber-daybreak-exploitbench-93-3-dec-2026",
+  "headline": "OpenAI ships GPT-6.2 Cyber — a model built to hack, then patch",
+  "what": "OpenAI released GPT-6.2 Cyber, a specialised cybersecurity model that scores 93.3% on Binary ExploitBench and 82.7% on ExploitBench Plus. The model can discover vulnerabilities in compiled binaries without source code and generate patches. It is available only to vetted security teams through OpenAI's Daybreak Red programme.",
+  "why": "A model that finds and fixes exploits in production binaries moves AI-assisted security from scanning to full offensive-plus-defensive coverage. For PMs building on third-party APIs, this raises the security baseline competitors will be measured against and accelerates the shift toward continuous AI-driven pen-testing as table stakes.",
+  "tryThis": {
+   "text": "Ask your security team whether they can get Daybreak Red access and run GPT-6.2 Cyber against your most critical API endpoints — before someone else's AI does."
+  },
+  "trend": {
+   "id": "agentic-cybersecurity",
+   "label": "AgenticCybersecurity"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · multi-source confirmed",
+   "reason": "Covered by SiliconAngle, CSO Online, Unite.ai, Neowin, and CryptoBriefing with consistent benchmark numbers."
+  },
+  "sources": [
+   {
+    "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch bugs",
+    "outlet": "SiliconAngle",
+    "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/"
+   },
+   {
+    "title": "OpenAI releases powerful GPT-6.2 Cyber",
+    "outlet": "CSO Online",
+    "url": "https://csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html"
+   },
+   {
+    "title": "OpenAI releases GPT-6.2 Cyber for vetted security teams",
+    "outlet": "Unite.ai",
+    "url": "https://unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261227-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261227-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "deepseek-search-api-image-text-region-queries-dec-2026",
+  "headline": "DeepSeek adds image search to its API — text-to-image and region queries go live",
+  "what": "DeepSeek updated its Search API with image-search capabilities, letting developers run text-to-image queries and region-based image lookups programmatically. The feature extends DeepSeek's multimodal stack beyond its existing text and code models.",
+  "why": "Multimodal search APIs are becoming a commodity. For product teams building visual commerce, content moderation, or design tools, DeepSeek's move adds a credible open-weight alternative to Google and OpenAI vision APIs — particularly relevant in price-sensitive markets like India.",
+  "tryThis": {
+   "text": "If your product has a visual search or image-matching feature on the roadmap, benchmark DeepSeek's new image API against your current provider on cost and latency."
+  },
+  "trend": {
+   "id": "open-weight-multimodal",
+   "label": "OpenWeightMultimodal"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · limited sources",
+   "reason": "Reported by KuCoin Flash News and Phemex with consistent details; no official DeepSeek blog post found yet."
+  },
+  "sources": [
+   {
+    "title": "DeepSeek Search API adds image search support",
+    "outlet": "KuCoin",
+    "url": "https://www.kucoin.com/news/flash/deepseek-search-api-adds-image-search-support"
+   },
+   {
+    "title": "DeepSeek adds image search to API",
+    "outlet": "Phemex",
+    "url": "https://phemex.com/news/article/deepseek-adds-image-search-to-api-supporting-texttoimage-and-regionbased-queries-107658"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261227-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261227-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "soop-supers-humanoid-robot-livestream-streamer-awards-seoul-dec-2026",
+  "headline": "Korean streaming platform SOOP unveils Supers — a humanoid robot that livestreams",
+  "what": "SOOP, South Korea's largest streaming platform (formerly AfreecaTV), debuted its Supers humanoid robot at the 2026 Streamer Awards in Seoul on December 26. The two-tonne robot is equipped with cameras, can film broadcasts autonomously, and reacts to live donations. SOOP says the robot builds on 5 billion interaction data points from its platform.",
+  "why": "A streaming platform building a humanoid robot sounds like a stunt, but it signals where embodied AI is headed next — from factory floors to consumer-facing entertainment. For product leaders in content platforms, it previews a future where AI-driven physical agents create and moderate live content without human streamers.",
+  "tryThis": {
+   "text": "Map which parts of your content or customer-interaction pipeline could plausibly be handled by an embodied AI agent, even if only as a thought exercise for your next strategy offsite."
+  },
+  "trend": {
+   "id": "embodied-ai",
+   "label": "EmbodiedAI"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible · event coverage",
+   "reason": "Covered by Seoul Economic Daily and emergent.sh with event photos; SOOP's AI streaming ambitions previously reported by the same outlet."
+  },
+  "sources": [
+   {
+    "title": "AI becomes the streamer: SOOP leaps forward on 5 billion interaction data points",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/technology/2026/06/13/ai-becomes-the-streamer-soop-leaps-forward-on-5-billion"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261227-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261227-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "bounce-27m-sofina-eicher-accel-ev-cleantech-dec-2026",
+  "headline": "Bounce raises $27M from Sofina, Eicher Motors and Accel for EV cleantech",
+  "what": "Bengaluru-based Bounce raised $27 million in a round led by Sofina, with participation from Eicher Motors, Accel, and B Capital. The company, which operates electric scooter sharing and EV infrastructure, will use the funds to expand its cleantech vertical and battery-swapping network.",
+  "why": "Eicher Motors joining a cleantech round signals that legacy auto OEMs are actively hedging into EV infrastructure via startup investments, not just in-house R&D. For startup founders, Bounce's ability to raise in a cautious market underlines that capital still flows to asset-heavy models with clear unit economics.",
+  "tryThis": {
+   "text": "If you're building in EV or cleantech, study Bounce's investor mix — strategic (Eicher) + financial (Sofina, Accel) — as a template for your own fundraise narrative."
+  },
+  "trend": {
+   "id": "india-ev-ecosystem",
+   "label": "IndiaEVEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · multi-source",
+   "reason": "Reported consistently by Inc42, TechStory, and YourStory with matching figures."
+  },
+  "sources": [
+   {
+    "title": "Bounce raises $27M from Sofina, Eicher Motors, Accel",
+    "outlet": "TechStory",
+    "url": "https://techstory.in/weekly-startup-funding-news-indian-startup-funding-slows-as-weekly-capital-inflows-fall-74/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261227-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261227-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "zouk-14-6m-series-c-tata-capital-d2c-bags-accessories-dec-2026",
+  "headline": "Zouk closes $14.6M Series C from Tata Capital for vegan bags play",
+  "what": "Mumbai-based D2C brand Zouk raised $14.6 million in a Series C round led by Tata Capital Growth Fund III. Zouk makes vegan leather bags and accessories and has been growing through a mix of its own website and marketplace presence. The round values the company at an undisclosed figure.",
+  "why": "Tata Capital backing a D2C accessories brand at Series C shows institutional conviction that India's premium consumer segment can sustain niche brands beyond food and beauty. For startup founders, it's a signal that D2C isn't dead — but the bar has shifted to brands with clear differentiation and controlled unit economics.",
+  "tryThis": {
+   "text": "If you're evaluating D2C investments or partnerships, look at Zouk's playbook: a narrow category (vegan bags), clear brand positioning, and a strategic investor who opens retail distribution."
+  },
+  "trend": {
+   "id": "india-d2c-premium-brands",
+   "label": "IndiaD2cPremiumBrands"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · reported by Inc42",
+   "reason": "Reported by Inc42 with specific round size, investor name, and series designation."
+  },
+  "sources": [
+   {
+    "title": "Zouk raises $14.6M Series C from Tata Capital Growth Fund III",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261227-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261227-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "jpmorgan-kinexys-japan-banks-24-7-usd-jpy-10b-daily-dec-2026",
+  "headline": "JPMorgan opens Kinexys blockchain deposits to Japanese banks — $10B/day volume",
+  "what": "JPMorgan is extending its Kinexys blockchain deposit platform to Japanese banks, enabling 24/7 instant USD/JPY cross-border transfers. The platform now handles over $10 billion in daily transaction volume (up from $5 billion in March 2026) across 8 currencies, with major Japanese lenders joining the network.",
+  "why": "Kinexys doubling its daily volume in nine months — and crossing $10B — proves that institutional blockchain rails are no longer a pilot-stage curiosity. For fintech PMs, the question isn't whether blockchain payments scale, but whether your cross-border product can compete with a JPMorgan-backed 24/7 settlement layer.",
+  "tryThis": {
+   "text": "Review your product's cross-border payment latency and FX spread against what 24/7 blockchain settlement offers — if you're still on T+1 rails, quantify the cost gap for your users."
+  },
+  "trend": {
+   "id": "cross-border-payments-infra",
+   "label": "CrossBorderPaymentsInfra"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · multi-source",
+   "reason": "Reported by CoinTelegraph and FinanceFeeds with matching volume and currency figures."
+  },
+  "sources": [
+   {
+    "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+    "outlet": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
+   },
+   {
+    "title": "JPMorgan opens blockchain payment platform to Japanese banks",
+    "outlet": "FinanceFeeds",
+    "url": "https://financefeeds.com/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks-for-instant-cross-border-transfers/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261227-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261227-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "france-gist-tokenisation-recommendations-euro-stablecoins-pontes-dec-2026",
+  "headline": "France's central bank publishes tokenisation roadmap — euro stablecoins, 24/7 markets",
+  "what": "The Banque de France's Strategic Group on Innovation and Tokenisation (GIST) published its recommendations on December 22. The report calls for regulated euro stablecoins, tokenised deposits as settlement assets, integration with the ECB's Pontes platform, 24/7 capital markets, and higher transaction limits for DLT-based trading.",
+  "why": "This is a central bank — not a crypto lobby — laying out a concrete roadmap for tokenised finance in the eurozone. For fintech builders, it signals that Europe is moving from permissive regulation to active infrastructure planning, which means the window to build compliant tokenisation products is opening now, not in five years.",
+  "tryThis": {
+   "text": "Read the GIST report's section on tokenised deposits and map it against your product's settlement architecture — if you handle European payments, Pontes integration will likely become a requirement."
+  },
+  "trend": {
+   "id": "tokenized-securities",
+   "label": "TokenizedSecurities"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · official source",
+   "reason": "Published directly by the Banque de France with the full report available on their website."
+  },
+  "sources": [
+   {
+    "title": "GIST publishes recommendations for strengthening Europe's tokenised markets",
+    "outlet": "Banque de France",
+    "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+   },
+   {
+    "title": "GIST Recommendations (full report)",
+    "outlet": "Banque de France",
+    "url": "https://www.banque-france.fr/system/files/2026-12/Groupe-Strategique-Innovation-et-Tokenisation_EN_0.pdf"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261227-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20261227-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-27T12:45:54.285058+00:00",
+  "dedupeKey": "eu-eidas-digital-identity-wallet-deadline-miss-24-of-27-dec-2026",
+  "headline": "EU digital identity wallet misses its deadline — 24 of 27 member states not ready",
+  "what": "The EU's December 24, 2026 deadline for certified digital identity wallets under eIDAS 2.0 passed with no wallet on the official register. At least 24 of 27 member states are not ready, with national wallets now expected to roll out through 2027. Banks must accept the wallets from December 2027, but the lack of certified options raises questions about that timeline.",
+  "why": "Europe's identity wallet was supposed to be the foundation for seamless KYC, age verification, and credential sharing across the bloc. The miss doesn't kill the mandate — banks still have to accept it by Dec 2027 — but it pushes the ecosystem into a messy transition where fintechs must prepare for a standard that doesn't have a working implementation yet.",
+  "tryThis": {
+   "text": "If your product serves European users, audit your KYC and identity flows for eIDAS wallet readiness — but plan for the wallets arriving unevenly across countries through 2027, not all at once."
+  },
+  "trend": {
+   "id": "eu-payments-regulation",
+   "label": "EUPaymentsRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · regulatory deadline",
+   "reason": "Covered by Euronews, Brussels Signal, and Atlantic Council; the deadline is a matter of public EU regulation record."
+  },
+  "sources": [
+   {
+    "title": "EU digital wallet: 24 of 27 members will miss the deadline",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/09/16/eu-digital-wallet-24-of-27-members-will-miss-the-deadline"
+   },
+   {
+    "title": "EU digital identity wallet stalls in 24 member states",
+    "outlet": "Brussels Signal",
+    "url": "https://brusselssignal.eu/2026/09/eu-digital-identity-wallet-stalls-in-24-member-states-as-brussels-reopens-its-privacy-rulebook/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261226-am-01",
   "topic": "ai",
   "batch": "ai-20261226-am",

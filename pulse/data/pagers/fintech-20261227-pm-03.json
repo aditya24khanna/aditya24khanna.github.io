@@ -1,0 +1,52 @@
+{
+ "tldr": "The EU's December 24 deadline for certified digital identity wallets under eIDAS 2.0 passed without any wallet on the official register. 24 of 27 member states are not ready, with rollouts now expected through 2027.",
+ "context": "The eIDAS 2.0 regulation (Electronic Identification, Authentication and Trust Services) was revised in 2024 to mandate that every EU member state offer its citizens a digital identity wallet by December 24, 2026. These wallets were supposed to allow citizens to store and share identity credentials — from government IDs to university diplomas — across borders.\n\nThe deadline has now passed with zero certified wallets on the EU's official register. At least 24 of 27 member states have failed to deliver a certified solution, with only partial implementations in a handful of countries.\n\nThe implications cascade forward. Banks across the EU are required to accept digital identity wallets for customer verification by December 2027 — but how do you build acceptance for a wallet that doesn't exist yet? National implementations are now expected to roll out unevenly through 2027, creating a fragmented landscape instead of the unified identity layer the regulation envisioned.\n\nThe delay also reopens debates about privacy architecture. Brussels is reportedly revisiting its privacy rulebook for the wallets, which could further slow certification as technical specifications shift under member states' feet.",
+ "numbers": [
+  {
+   "v": "24/27",
+   "k": "Member states not ready"
+  },
+  {
+   "v": "0",
+   "k": "Wallets on official certified register"
+  },
+  {
+   "v": "Dec 2027",
+   "k": "Bank acceptance deadline (still standing)"
+  },
+  {
+   "v": "Dec 24, 2026",
+   "k": "Original wallet availability deadline (missed)"
+  }
+ ],
+ "whyPM": "Europe's digital identity wallet was supposed to be the \"UPI moment\" for European KYC — a unified, government-backed identity layer that every fintech could build on. The miss doesn't kill that vision, but it creates a messy transition period that PMs need to plan for.\n\nIf your product serves European users and requires identity verification, you're now in a planning paradox. The regulation mandates that banks accept eIDAS wallets from December 2027, so you need to build wallet-acceptance flows. But there are no certified wallets to test against, national implementations will differ, and the privacy architecture may still change.\n\nThe pragmatic move: build your eIDAS integration as a modular layer that can adapt to different national wallet implementations, not a monolithic integration with a single wallet spec. Plan for a 2027-2028 transition where some countries have wallets and others don't. And budget for multiple integration cycles, not one clean launch.\n\nThe broader lesson for product leaders: regulatory deadlines in multi-country markets are aspirational, not operational. Plan your roadmap accordingly.",
+ "bull": "The delay forces a more thoughtful implementation. Wallets that launch in 2027 benefit from additional privacy protections and interoperability standards, creating a stronger foundation for pan-European identity infrastructure.",
+ "bear": "The miss signals deeper structural problems with EU tech regulation execution. The December 2027 bank acceptance deadline also slips, and Europe's identity infrastructure remains fragmented for years. National wallets become walled gardens instead of an interoperable layer.",
+ "unknowns": [
+  "Will the December 2027 bank acceptance deadline hold, or will it be extended?",
+  "How will the privacy rulebook revisions affect technical specifications?",
+  "Which 3 member states are closest to launching certified wallets?"
+ ],
+ "watch": [
+  "First certified wallet to appear on the EU register",
+  "Whether the European Commission extends the bank acceptance deadline",
+  "National wallet pilots and beta launches across major markets (Germany, France, Netherlands)"
+ ],
+ "deeper": [
+  {
+   "label": "Euronews coverage",
+   "note": "24 of 27 states will miss deadline",
+   "url": "https://www.euronews.com/2026/09/16/eu-digital-wallet-24-of-27-members-will-miss-the-deadline"
+  },
+  {
+   "label": "Brussels Signal analysis",
+   "note": "Privacy rulebook reopening implications",
+   "url": "https://brusselssignal.eu/2026/09/eu-digital-identity-wallet-stalls-in-24-member-states-as-brussels-reopens-its-privacy-rulebook/"
+  },
+  {
+   "label": "Atlantic Council analysis",
+   "note": "Europe's digital sovereignty test",
+   "url": "https://www.atlanticcouncil.org/dispatches/who-owns-the-identity-layer-europes-wallet-deadline-and-the-digital-sovereignty-test/"
+  }
+ ]
+}
