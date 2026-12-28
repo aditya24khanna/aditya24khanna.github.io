@@ -1,0 +1,38 @@
+{
+ "tldr": "Razorpay launched its Agentic Commerce Engine (ACE), connecting 5,000+ brands to AI agents (ChatGPT, Claude, Grok) with single UPI payments across brands and Bharat Connect bill payments. This is the first major Indian payments infrastructure for agent-driven commerce.",
+ "context": "Agentic commerce \u2014 where AI agents browse, compare, and purchase on behalf of users \u2014 is emerging as a new commerce paradigm. Several companies are positioning for it: Amazon recently opened to Instinct (its first third-party AI shopping agent), Visa and JCB announced agentic commerce pilots, and Checkout.com launched agent-specific payment credentials with Twin.\n\nRazorpay's ACE enters this space from the payments infrastructure angle. Rather than building a consumer-facing agent, Razorpay is providing the rails that any AI agent can use to complete transactions. The 5,000+ brand integrations mean an agent using ACE can search, compare, and purchase across multiple merchants through a single API.\n\nThe UPI integration is strategically important for India. ACE enables a single UPI payment flow that spans multiple brands \u2014 an agent could, for instance, book a flight, hotel, and cab in one conversation with one payment authorisation. Bharat Connect (formerly BBPS) integration adds bill payments to the agent's capability set.\n\nThe named AI platform integrations \u2014 ChatGPT, Claude, and Grok \u2014 suggest that ACE is designed to be model-agnostic. Any AI agent, regardless of the underlying model, can plug into Razorpay's commerce infrastructure.",
+ "numbers": [
+  {
+   "v": "5,000+",
+   "k": "Connected brands"
+  },
+  {
+   "v": "3+",
+   "k": "AI platforms integrated"
+  },
+  {
+   "v": "UPI",
+   "k": "Payment rail"
+  }
+ ],
+ "whyPM": "ACE is the clearest signal yet that payments infrastructure needs an agentic layer. Today's payment flows assume a human clicking buttons; agent-initiated transactions need different primitives \u2014 programmatic discovery, automated comparison, single-authorisation multi-merchant payments, and machine-readable product catalogues.\n\nFor Indian fintech PMs, the implications are immediate. If Razorpay's ACE gains traction, it becomes the default commerce rail for AI agents in India. Products that want to sell through AI agents will need to be on ACE or similar platforms. This is analogous to how businesses needed to be on Google Shopping or Amazon Marketplace to be discoverable \u2014 except the discovery interface is now a conversation.\n\nThe single UPI payment across brands is a genuinely novel capability. In the current UPI model, each merchant transaction is separate. ACE's approach of bundling multiple brand purchases into one payment flow removes friction from agent-driven multi-step purchases.\n\nFor PMs building consumer products, the question becomes: is your product's catalogue and checkout flow agent-accessible? If an AI agent can't programmatically browse, select, and pay through your product, you're invisible to this new channel.",
+ "bull": "ACE becomes the default agentic commerce layer in India, capturing a percentage of every AI-initiated transaction. Razorpay's first-mover advantage in agent payments becomes a durable moat.",
+ "bear": "Agent-driven commerce adoption is slower than expected because users are reluctant to delegate purchase decisions. The 5,000 brands see minimal incremental volume from AI agents.",
+ "unknowns": [
+  "What is the transaction volume through ACE so far?",
+  "How does user authorisation work for agent-initiated purchases?",
+  "What's the merchant onboarding process?"
+ ],
+ "watch": [
+  "ACE transaction volumes in Q1 2027",
+  "Competing agentic payment platforms from PhonePe, Paytm, or Google Pay",
+  "Consumer adoption of AI-driven purchasing in India"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech newsletter",
+   "note": "Coverage of ACE launch alongside global agentic commerce developments",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-306"
+  }
+ ]
+}

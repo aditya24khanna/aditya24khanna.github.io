@@ -1,0 +1,38 @@
+{
+ "tldr": "DeepSeek and Moonshot AI are adopting Huawei's Ascend chips to reduce Nvidia dependence, per Nikkei Asia. This accelerates the split in the global AI hardware stack driven by US export controls.",
+ "context": "The US has progressively tightened export controls on advanced AI chips to China since October 2022. The latest rules, signed into law as the Export Controls Modernisation Act in December 2026, further restrict Nvidia's ability to sell its most capable GPUs to Chinese buyers.\n\nDeepSeek, known for its efficient open-weight models like DeepSeek-V3 and V4, has been one of China's most prominent AI labs. Moonshot AI, the maker of the Kimi chatbot and K3 model series, is another leading player. Both have historically relied on stockpiled Nvidia A100 and H100 GPUs.\n\nHuawei's Ascend 910B and 910C chips are China's most advanced domestically produced AI accelerators. While they trail Nvidia's latest hardware in raw performance, they offer a supply-chain hedge against further US restrictions. Huawei has been investing heavily in its CANN software stack to close the ecosystem gap with Nvidia's CUDA.\n\nThis shift is part of a broader pattern. Several Chinese companies, including Baidu and Alibaba, have been qualifying Huawei chips alongside Nvidia hardware. The Chinese government has also been pushing for domestic chip adoption through procurement policies and subsidies.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "Major Chinese AI labs shifting"
+  },
+  {
+   "v": "910B/C",
+   "k": "Huawei Ascend chip models"
+  },
+  {
+   "v": "2022",
+   "k": "US chip export controls began"
+  }
+ ],
+ "whyPM": "The AI stack is bifurcating along geopolitical lines, and PMs need to understand what this means for their products. If you use Chinese open-weight models (DeepSeek, Qwen, Kimi), those models will increasingly be optimised for Huawei hardware. Performance characteristics, available context lengths, and inference costs may diverge from their Nvidia-optimised counterparts.\n\nFor PMs at global companies, the question is whether your AI supply chain is resilient to this split. If you've built on a Chinese model that shifts its primary optimisation target to Huawei, your Nvidia-hosted inference may gradually fall behind in performance or stop receiving first-class support.\n\nFor Indian PMs specifically, India sits between both ecosystems. Understanding which models are optimised for which hardware becomes a procurement and architecture decision, not just a model selection one.",
+ "bull": "Huawei's ecosystem matures faster than expected, creating genuine competition for Nvidia and driving down AI compute costs globally. Chinese models optimised for both stacks maintain interoperability.",
+ "bear": "The hardware split creates a persistent model quality gap. Chinese models optimised for Huawei underperform on Nvidia and vice versa, forcing companies to choose sides and fragmenting the open-weight ecosystem.",
+ "unknowns": [
+  "What percentage of DeepSeek's training fleet is now Huawei vs Nvidia?",
+  "How does Ascend 910C performance compare on current-gen model training?",
+  "Will Huawei's CANN software stack achieve CUDA-level maturity?"
+ ],
+ "watch": [
+  "DeepSeek's next model release and which hardware it's benchmarked on",
+  "Huawei Ascend 920 development timeline",
+  "Further US export control tightening"
+ ],
+ "deeper": [
+  {
+   "label": "Nikkei Asia report",
+   "note": "Original report on the hardware shift",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+  }
+ ]
+}

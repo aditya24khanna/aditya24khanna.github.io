@@ -1,0 +1,42 @@
+{
+ "tldr": "OpenAI claims one of its models proved the stronger form of the Birch and Swinnerton-Dyer conjecture in six days. If verified, it would be the first AI-driven solution to a Millennium Prize problem, signalling a qualitative leap in AI mathematical reasoning.",
+ "context": "The Birch and Swinnerton-Dyer (BSD) conjecture is one of seven Millennium Prize Problems set by the Clay Mathematics Institute in 2000, each carrying a $1 million prize. The 'stronger form' goes beyond the original conjecture's statement about elliptic curves and their L-functions, making a more precise claim about the relationship between the rank of an elliptic curve and the behaviour of its L-function at s=1.\n\nOpenAI previously demonstrated strong mathematical reasoning with its o-series models, but solving an open conjecture \u2014 rather than known competition problems \u2014 represents a fundamentally different capability. The company says the model worked for six days, producing intermediate theories along the way.\n\nMathematician Abhishek Saha, who reviewed the output, noted two novel theoretical contributions and described signs of what he called recursive self-improvement \u2014 the model building on its own intermediate results. However, the proof has not been submitted to a journal or verified by the broader mathematics community.\n\nThe claim has drawn both excitement and scepticism. Critics point out that AI-generated proofs have previously contained subtle errors that only surfaced during rigorous peer review. The formal verification community has stressed that machine-checked proofs (using systems like Lean) would provide stronger guarantees than natural-language proofs reviewed by individuals.",
+ "numbers": [
+  {
+   "v": "6 days",
+   "k": "Time to proof"
+  },
+  {
+   "v": "$1M",
+   "k": "Millennium Prize value"
+  },
+  {
+   "v": "7",
+   "k": "Total Millennium problems"
+  },
+  {
+   "v": "2",
+   "k": "New theories produced"
+  }
+ ],
+ "whyPM": "This signals a shift in how product organisations should think about R&D bottlenecks. If frontier models can generate novel mathematical theories, the constraint in research-heavy product work moves from 'can we solve this?' to 'can we verify and ship what AI solves?'\n\nFor PMs in fintech, insurance, and logistics \u2014 domains with deep actuarial, pricing, or optimisation problems \u2014 the implication is that AI co-pilots for quantitative research are becoming viable. The bottleneck shifts to verification infrastructure: how do you validate AI-generated proofs, models, or algorithms before putting them into production?\n\nThe recursive self-improvement angle is especially worth watching. If models can build on their own intermediate outputs across multi-day runs, agentic research workflows become a real product category \u2014 not just faster search, but genuinely novel discovery.",
+ "bull": "The proof withstands peer review, establishing AI as a legitimate co-researcher in pure mathematics. This accelerates adoption of AI-assisted R&D in applied fields like drug discovery, materials science, and financial modelling.",
+ "bear": "The proof contains a subtle error that surfaces during formal review, echoing past cases. The hype cycle around AI mathematical reasoning inflates expectations and diverts attention from more immediately useful but less dramatic capabilities.",
+ "unknowns": [
+  "Has the proof been submitted for formal peer review?",
+  "Will it be verified using a formal proof assistant like Lean?",
+  "Which specific model was used and what computational resources were required?"
+ ],
+ "watch": [
+  "Clay Mathematics Institute's official response",
+  "Formal verification attempts by the Lean community",
+  "Whether other labs replicate similar breakthroughs on open problems"
+ ],
+ "deeper": [
+  {
+   "label": "The Decoder coverage",
+   "note": "Original report with mathematician's comments",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+  }
+ ]
+}

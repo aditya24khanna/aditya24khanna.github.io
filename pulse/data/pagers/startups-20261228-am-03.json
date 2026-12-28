@@ -1,0 +1,38 @@
+{
+ "tldr": "Nearly 30 Chinese humanoid robot companies have failed in two years despite heavy funding and government subsidies, per the Financial Times. The failures highlight the gap between demo-stage prototypes and commercial viability in physical AI.",
+ "context": "China saw a surge of humanoid robot startups beginning around 2023-2024, driven by government policy support (robotics was highlighted in multiple Five-Year Plan priority lists), cheap capital, and the global excitement around Tesla's Optimus and Figure AI's humanoid robots.\n\nThe Chinese government offered subsidies, preferential land deals, and guaranteed purchase orders to stimulate the sector. Venture capital followed, with multiple companies raising tens of millions of dollars based on impressive demo videos and prototypes.\n\nHowever, the gap between a demo-ready prototype and a commercially viable product proved enormous. Humanoid robots face challenges at every layer: reliable hardware (actuators, sensors, power systems that work for a full shift), dexterous manipulation (handling diverse objects in unstructured environments), navigation in human spaces, and \u2014 crucially \u2014 a business case that justifies the cost over simpler automation.\n\nThe roughly 30 failures span a range of companies, from well-funded startups to smaller ventures that never got past the prototype stage. The survivors are those that found specific, narrow use cases (factory line work, warehouse logistics) rather than pursuing general-purpose humanoid capability.\n\nThis mirrors historical patterns in other hardware-AI convergence categories: autonomous vehicles saw a similar shakeout in 2022-2023, and commercial drone companies faced it around 2018-2019.",
+ "numbers": [
+  {
+   "v": "~30",
+   "k": "Companies failed"
+  },
+  {
+   "v": "2 years",
+   "k": "Failure window"
+  },
+  {
+   "v": "2023-24",
+   "k": "Peak funding period"
+  }
+ ],
+ "whyPM": "This is a pattern-recognition story for PMs. Every hardware-AI category follows a similar arc: hype \u2192 funding surge \u2192 demo-stage prototypes \u2192 commercialisation gap \u2192 shakeout \u2192 survivors with narrow focus.\n\nThe lesson isn't that humanoid robots don't work \u2014 it's that the path from 'impressive demo' to 'deployed at 1,000 sites' requires solving a completely different set of problems. The demo proves the technology. The deployment proves the business model, the supply chain, the maintenance infrastructure, and the unit economics.\n\nFor PMs evaluating any physical AI partnership or investment, the key questions are: What specific task does this solve? What's the total cost of deployment (not just the robot)? What happens when it breaks at 2 AM? The Chinese humanoid robot wave failed because most companies answered the first question compellingly and ignored the rest.",
+ "bull": "The shakeout clears the field for 2-3 survivors who've found viable niches. These become the incumbents as the technology matures, similar to how the AV shakeout produced Waymo and Cruise as survivors.",
+ "bear": "Investor scepticism spreads from Chinese humanoid robots to the broader embodied AI category, chilling funding for companies like Figure AI and 1X even if their approaches are more commercially grounded.",
+ "unknowns": [
+  "Which specific companies survived and what niches did they target?",
+  "How much total capital was lost?",
+  "Are the failed companies' patents and IP being acquired by survivors?"
+ ],
+ "watch": [
+  "Figure AI's production ramp (400 robots on dish duty is a signal)",
+  "Tesla Optimus production timeline and pricing",
+  "Surviving Chinese humanoid companies' next funding rounds"
+ ],
+ "deeper": [
+  {
+   "label": "The Next Web coverage (via FT)",
+   "note": "Failure count and context",
+   "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed"
+  }
+ ]
+}

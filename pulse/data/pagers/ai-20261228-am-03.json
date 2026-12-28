@@ -1,0 +1,42 @@
+{
+ "tldr": "SK Hynix has started early mass production of 32 GB 8-high HBM4E, the first production run of the next-gen high-bandwidth memory for AI accelerators. This intensifies the memory rivalry with Samsung and signals continued AI infrastructure buildout.",
+ "context": "High-Bandwidth Memory (HBM) is the specialised memory technology that sits on-package with AI accelerators like Nvidia's H100 and B200 GPUs. Each generation increases bandwidth and capacity, directly enabling larger and faster AI models.\n\nHBM4E is the 'extended' variant of the HBM4 standard, offering higher capacity per stack. SK Hynix's 32 GB 8-high configuration means eight memory dies stacked vertically, delivering significantly more bandwidth than the current HBM3E generation.\n\nSK Hynix has been the dominant supplier of HBM to Nvidia, capturing an estimated 50%+ of the market. Samsung has been playing catch-up, with its HBM3E qualification for Nvidia reportedly delayed. The early mass production of HBM4E by SK Hynix is a move to maintain this lead.\n\nThe timing matters: AI infrastructure spending by hyperscalers (Microsoft, Google, Meta, Amazon) is expected to exceed $250 billion in 2027. Memory is a key constraint in AI accelerator design, and faster availability of HBM4E could accelerate the deployment of next-gen training and inference clusters.",
+ "numbers": [
+  {
+   "v": "32 GB",
+   "k": "Capacity per stack"
+  },
+  {
+   "v": "8-high",
+   "k": "Die stack height"
+  },
+  {
+   "v": "50%+",
+   "k": "SK Hynix est. HBM market share"
+  },
+  {
+   "v": "$250B+",
+   "k": "2027 est. hyperscaler AI capex"
+  }
+ ],
+ "whyPM": "Memory bandwidth is one of the binding constraints on AI inference cost. Each HBM generation reduces the cost-per-token for running large models, which directly affects the unit economics of AI-powered product features.\n\nFor PMs building AI products, the practical takeaway is that the hardware cost curve continues to bend downward. Features that are currently too expensive to run at scale \u2014 real-time personalisation, complex multi-step reasoning, or large-context retrieval \u2014 become economically viable as HBM4E-equipped hardware enters data centres.\n\nThe Samsung rivalry is also worth watching. Competition between memory suppliers keeps prices lower and accelerates innovation, which benefits everyone building on cloud AI infrastructure.",
+ "bull": "HBM4E-equipped accelerators reach production volumes by mid-2027, driving a step-change in inference throughput that makes real-time agentic AI features cost-effective at consumer scale.",
+ "bear": "Early mass production hits yield issues, delaying volume ramp. Samsung closes the gap, fragmenting the supply chain and creating compatibility complexity for accelerator designers.",
+ "unknowns": [
+  "Which AI accelerator will be the first to ship with HBM4E?",
+  "What is the yield rate on the 8-high stack?",
+  "When will volume production (not early mass production) begin?"
+ ],
+ "watch": [
+  "Nvidia's next-gen GPU announcement and HBM4E integration",
+  "Samsung's HBM4 qualification timeline",
+  "Cloud provider pricing for next-gen GPU instances"
+ ],
+ "deeper": [
+  {
+   "label": "Unite AI coverage",
+   "note": "Production details and market context",
+   "url": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
+  }
+ ]
+}

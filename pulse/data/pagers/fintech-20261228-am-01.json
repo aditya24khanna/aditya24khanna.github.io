@@ -1,0 +1,38 @@
+{
+ "tldr": "Stripe's Bridge has received final OCC approval for a US national trust bank charter, enabling it to issue dollar stablecoins under the GENIUS Act. This marks the first major payments company to enter regulated stablecoin issuance via acquisition.",
+ "context": "Stripe acquired Bridge, a stablecoin infrastructure company, for $1.1 billion in late 2024 \u2014 Stripe's largest acquisition ever. Bridge provides APIs for businesses to accept, store, and transfer stablecoins, primarily USDC.\n\nThe OCC (Office of the Comptroller of the Currency) approval grants Bridge a national trust bank charter, a specific type of banking licence that allows custody and fiduciary activities but not traditional deposit-taking. This is significant because it provides a regulated framework for issuing stablecoins backed by reserves held in the trust.\n\nThe GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) provides the legislative framework for stablecoin issuance in the US. It requires issuers to maintain 1:1 reserves, submit to regular audits, and meet capital requirements. Bridge's trust bank charter positions it to issue stablecoins that are compliant with this framework.\n\nThe 'no insured deposits' distinction is important: Bridge's trust bank cannot offer FDIC-insured savings or checking accounts. It's a stablecoin issuance and custody vehicle, not a full-service bank. This aligns with Stripe's strategy of being payments infrastructure, not a consumer bank.\n\nThis follows Circle's existing framework for USDC and Tether's offshore model for USDT. The difference is that Bridge sits inside Stripe, which processes over $1 trillion in annual payment volume \u2014 giving it immediate distribution at scale.",
+ "numbers": [
+  {
+   "v": "$1.1B",
+   "k": "Stripe's acquisition price for Bridge"
+  },
+  {
+   "v": "$1T+",
+   "k": "Stripe annual payment volume"
+  },
+  {
+   "v": "1:1",
+   "k": "GENIUS Act reserve requirement"
+  }
+ ],
+ "whyPM": "This is one of the most consequential fintech developments of the year. Stripe, the dominant payments infrastructure company, now has a regulated path to issue its own stablecoins. The implications cascade through the entire payments stack.\n\nFor cross-border payments, stablecoin settlement can be near-instant and dramatically cheaper than correspondent banking. If Stripe routes even a fraction of its international volume through stablecoin rails, it undercuts traditional FX and remittance players on both speed and cost.\n\nFor PMs building payments products, the strategic question is: does stablecoin settlement become a default option alongside card and bank transfer? If Stripe offers it natively in its APIs, adoption by merchants could be rapid \u2014 merchants don't need to understand crypto, they just see faster settlement and lower fees.\n\nFor Indian fintech PMs, this matters because UPI already solves for domestic speed, but cross-border UPI corridors are still expensive and slow. Stablecoin-based settlement could become the competitive alternative for international payments.",
+ "bull": "Stripe issues a Bridge stablecoin that becomes the third major dollar stablecoin alongside USDC and USDT. Its distribution advantage (millions of merchants already on Stripe) drives rapid adoption for cross-border settlement.",
+ "bear": "Regulatory complexity slows Bridge's stablecoin launch. Existing stablecoins (USDC, USDT) have too much network effect for a new entrant to displace, even one backed by Stripe.",
+ "unknowns": [
+  "When will Bridge's stablecoin launch?",
+  "Will it be a new stablecoin or will Bridge continue issuing USDC?",
+  "How will Stripe integrate stablecoin settlement into its merchant APIs?"
+ ],
+ "watch": [
+  "Bridge stablecoin launch timeline and initial use cases",
+  "Stripe API updates for stablecoin payment methods",
+  "Circle and Tether competitive responses"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech newsletter",
+   "note": "Analysis of the OCC approval",
+   "url": "https://pkriaris.substack.com/p/the-week-in-review-behind-fintech-306"
+  }
+ ]
+}
