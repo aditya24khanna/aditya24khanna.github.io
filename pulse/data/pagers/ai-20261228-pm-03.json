@@ -1,0 +1,38 @@
+{
+ "tldr": "China's first comprehensive AI law had its first reading at the NPC Standing Committee on Dec 28. The draft covers safety oversight, international cooperation, and creates special rules for 'critical' AI systems, though the definition remains unclear.",
+ "context": "China has regulated AI through a patchwork of rules — the 2023 generative AI rules, algorithm recommendation regulations, deepfake rules, and sector-specific guidelines. This draft law would be the first unified, comprehensive legislative framework.\n\nThe six-chapter, 81-article draft covers safety oversight and international cooperation. The most significant provision is special rules for 'core' or 'key' AI — a category that could encompass foundation models, critical infrastructure AI, or high-risk applications. The full text has not defined these terms yet.\n\nA first NPC reading is the beginning of the legislative process, not the end. Chinese laws typically go through two or three readings before adoption, with public comment periods between readings. The timeline from first reading to adoption can range from months to years.\n\nThis law would sit above existing AI-specific regulations and potentially reshape the compliance landscape for any AI product operating in China. The international cooperation provisions could also affect cross-border AI development partnerships.",
+ "numbers": [
+  {
+   "v": "6",
+   "k": "chapters in draft law"
+  },
+  {
+   "v": "81",
+   "k": "articles"
+  },
+  {
+   "v": "1st",
+   "k": "NPC reading (of typically 2-3)"
+  }
+ ],
+ "whyPM": "If you're building AI products for the Chinese market or have Chinese users, this law will eventually define your compliance obligations. The 'critical AI' category is the one to watch — if it encompasses customer-facing AI products (chatbots, recommendation engines, automated decision-making), it could require licensing, safety assessments, or data localisation.\n\nThe international cooperation provisions matter for cross-border product teams. If the law restricts how AI models trained on Chinese data can be used internationally, or requires foreign AI products to meet Chinese safety standards, it creates compliance overhead for global products.\n\nThe good news is that first readings are early — there's time to track the draft and prepare. But waiting until adoption to react is too late. Set up a tracker now.",
+ "bull": "A unified legal framework creates clarity, replacing the current patchwork. Companies that comply early get a competitive advantage in the Chinese market.",
+ "bear": "Broad definitions of 'critical AI' could subject most AI products to heavy compliance requirements. The law could restrict cross-border AI collaboration and data flows.",
+ "unknowns": [
+  "What qualifies as 'core' or 'key' AI under the draft",
+  "Timeline to second reading and adoption",
+  "Whether existing AI regulations will be superseded or supplemented"
+ ],
+ "watch": [
+  "Full text release and public comment period",
+  "Industry lobby responses, especially from Chinese tech companies",
+  "How 'critical AI' is defined in subsequent drafts"
+ ],
+ "deeper": [
+  {
+   "label": "Startup Fortune report",
+   "note": "Coverage of the NPC reading",
+   "url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/"
+  }
+ ]
+}

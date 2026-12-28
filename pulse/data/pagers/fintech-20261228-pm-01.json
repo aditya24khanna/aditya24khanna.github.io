@@ -1,0 +1,46 @@
+{
+ "tldr": "RBI's new digital fraud compensation framework takes effect Jan 1, 2027. Individual customers get 85% compensation (capped at Rs 25,000) for fraudulent transactions up to Rs 50,000, plus zero liability for bank negligence or timely reporting. Banks must pay Rs 100/day for delayed refunds.",
+ "context": "The Reserve Bank of India issued the 'Digital Payments – Customer Protection Directions, 2026' on December 24, 2026, consolidating several existing customer protection measures into a unified framework.\n\nThe key provisions are layered. For fraud compensation: eligible individual customers (including sole proprietors) get 85% of net loss or Rs 25,000, whichever is lower, for losses up to Rs 50,000. This is a one-time lifetime benefit. Zero liability applies if the fraud is due to bank negligence, and also if reported within 5 calendar days for third-party fraud.\n\nFor failed transactions: banks and payment system participants must pay Rs 100 per day if refunds exceed the turnaround time (TAT). UPI reversals have a TAT of T+1; ATM debit without cash dispensed is T+5. This compensation is credited automatically — no customer claim needed.\n\nThe framework also mandates SMS alerts for all electronic transactions of Rs 500 and above starting Jan 1, 2027. The Integrated Ombudsman scheme has been overhauled with higher compensation limits: consequential loss up to Rs 30 lakh (from Rs 20 lakh) and harassment claims up to Rs 3 lakh (from Rs 1 lakh).\n\nFraud reporting goes through the National Cyber Crime Reporting Portal or helpline 1930.",
+ "numbers": [
+  {
+   "v": "₹25,000",
+   "k": "max fraud compensation per claim"
+  },
+  {
+   "v": "85%",
+   "k": "of net loss covered"
+  },
+  {
+   "v": "₹100/day",
+   "k": "penalty for delayed refunds"
+  },
+  {
+   "v": "5 days",
+   "k": "zero-liability reporting window"
+  },
+  {
+   "v": "₹30L",
+   "k": "new Ombudsman consequential loss cap"
+  }
+ ],
+ "whyPM": "This is a P&L event for every payments company in India. The Rs 100/day delayed refund penalty turns failed transaction handling from a customer service metric into a direct cost centre. If your UPI reversal TAT exceeds T+1 for even 1% of transactions at scale, the daily penalties add up fast.\n\nFor insurance product leaders: the Rs 50,000 fraud compensation framework creates a natural gap. Losses above Rs 50,000 aren't covered. This is a product opportunity — a cyber-fraud insurance add-on that kicks in above the RBI threshold.\n\nFor fraud teams: the 5-day reporting window for zero liability means your fraud detection needs to alert customers fast enough that they can report within 5 days. Any delay in fraud notification to the customer now has a direct financial consequence.",
+ "bull": "Framework increases consumer confidence in digital payments. Banks invest heavily in fraud detection, reducing overall fraud rates. The Rs 100/day penalty forces faster resolution of failed transactions.",
+ "bear": "Banks pass compliance costs to customers through higher fees. The one-time lifetime limit on fraud compensation is restrictive for repeat victims. Small banks and payment companies struggle with the automatic compensation infrastructure.",
+ "unknowns": [
+  "How the Rs 100/day penalty will be enforced and audited",
+  "Whether the framework covers all payment types equally",
+  "Implementation readiness of banks by Jan 1 deadline"
+ ],
+ "watch": [
+  "Bank compliance readiness by Jan 1, 2027",
+  "Impact on failed transaction volumes and reversal TATs",
+  "Whether fraud compensation claims spike in January"
+ ],
+ "deeper": [
+  {
+   "label": "Business Standard analysis",
+   "note": "7 key RBI rules for 2027",
+   "url": "https://www.business-standard.com/finance/personal-finance/rbi-s-2026-banking-changes-7-new-rules-customers-should-know-for-2027-126122800834_1.html"
+  }
+ ]
+}

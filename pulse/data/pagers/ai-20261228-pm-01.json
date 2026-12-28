@@ -1,0 +1,47 @@
+{
+ "tldr": "China's Big Four tech companies — Baidu, Tencent, Alibaba and ByteDance — are shutting down their standalone no-code AI agent builder platforms. Agent capabilities are being folded into their existing cloud and office productivity suites rather than abandoned.",
+ "context": "Throughout 2025-2026, Chinese tech giants launched standalone platforms for building AI agents without code, mirroring the global rush to democratise agent development. Baidu had Wenxin AgentBuilder, Tencent had Yuanqi and QClaw, Alibaba had JVS Claw along with QoderWork and others, and ByteDance offered Coze.\n\nThe consolidation is happening in quick succession. Tencent's Yuanqi stopped on Nov 9, QClaw on Dec 24. Baidu's Wenxin AgentBuilder shuts Dec 31, redirecting users to its digital-human platform. Alibaba's JVS Claw will close by March 2027, with capabilities merging into an office AI product. ByteDance's Coze enterprise edition has stopped onboarding new customers.\n\n36Kr's analysis frames this as a natural evolution: standalone no-code entry points are fading, but agent technology itself is not retreating. The capabilities are being absorbed into larger platforms where they can be monetised as features rather than maintained as independent products.\n\nThis mirrors a pattern seen in the West with tool and plugin ecosystems being absorbed into core platforms (e.g., ChatGPT plugins being replaced by GPTs, then by agents within the main product).\n\nThe migration timelines are tight — Baidu gives users until Dec 31 to back up agents, plugins, workflows and knowledge bases, leaving barely a week.",
+ "numbers": [
+  {
+   "v": "4",
+   "k": "major platforms shutting down"
+  },
+  {
+   "v": "Dec 31",
+   "k": "Baidu AgentBuilder shutdown"
+  },
+  {
+   "v": "Mar 2027",
+   "k": "Alibaba JVS Claw shutdown"
+  },
+  {
+   "v": "Nov 9",
+   "k": "Tencent Yuanqi already stopped"
+  }
+ ],
+ "whyPM": "The standalone-to-feature arc matters for two reasons. First, it validates the thesis that horizontal agent builders are hard to monetise on their own. If Baidu and Alibaba couldn't make them work as standalone products with their scale, most startups won't either. The value accrues to whoever owns the workflow the agent operates within — the office suite, the cloud platform, the CRM.\n\nSecond, this affects anyone building on Chinese agent platforms. Migration paths exist but are not trivial: moving from Wenxin AgentBuilder to Baidu's digital-human platform means re-architecting agents for a different runtime. Product teams with China exposure should audit their agent dependencies now, not after the shutdown dates.\n\nThe broader pattern is instructive: build agents into your core product, don't build a separate agent platform. The standalone agent builder is becoming a feature, not a category.",
+ "bull": "Agent capabilities become more powerful as features within cloud/office platforms than they were standalone. Enterprise adoption accelerates because agents are now embedded where work happens.",
+ "bear": "Migration breaks existing agent deployments. Some use cases that worked on standalone platforms don't translate well to the new homes, and the consolidation reduces competition and experimentation.",
+ "unknowns": [
+  "Will ByteDance eventually shut Coze entirely or just freeze it at current scale?",
+  "How many active agents and workflows are affected across all platforms?",
+  "Will any independent Chinese agent platforms emerge to fill the gap?"
+ ],
+ "watch": [
+  "Baidu's Dec 31 shutdown and actual migration completion rates",
+  "Whether similar consolidation happens in the West (e.g., Microsoft/Google agent platforms)",
+  "ByteDance Coze's status beyond the new-customer freeze"
+ ],
+ "deeper": [
+  {
+   "label": "Emergent coverage",
+   "note": "Full report with 36Kr analysis",
+   "url": "https://emergent.sh/news/chinese-tech-giants-scale-back-agent-platforms"
+  },
+  {
+   "label": "Pandaily report",
+   "note": "Original Chinese tech coverage",
+   "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+  }
+ ]
+}

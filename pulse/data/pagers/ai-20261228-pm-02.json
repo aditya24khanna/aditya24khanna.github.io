@@ -1,0 +1,38 @@
+{
+ "tldr": "The US Export Controls Modernization Act of 2026 becomes law without Trump's signature, banning Nvidia Blackwell chips from China and requiring location verification on exported AI chips. This codifies chip controls into statute, making them harder to reverse.",
+ "context": "The Export Controls Modernization Act represents a shift from executive-order-based chip controls to statutory law. Previous restrictions on AI chip exports to China relied on Commerce Department rules and executive action, which could be reversed by a future administration.\n\nThe bill specifically bars Nvidia's Blackwell line from Chinese buyers. Blackwell GPUs (B100, B200, GB200) represent the current cutting edge for AI training and inference. The location verification requirement adds a tracking mechanism to ensure exported chips end up where buyers say they will.\n\nTrump's decision to let the bill become law without his signature is notable — it suggests political consensus on chip controls even when the president is not enthusiastic. His statement indicated concerns about economic damage but not enough to exercise a veto.\n\nThe bill reportedly takes effect Jan 1, 2027. This follows the Commerce Department's earlier framework and multiple rounds of export restrictions dating back to 2022. The statutory basis makes future rollbacks require Congressional action rather than a simple executive order.",
+ "numbers": [
+  {
+   "v": "Jan 1",
+   "k": "reported effective date"
+  },
+  {
+   "v": "Blackwell",
+   "k": "Nvidia GPU line barred"
+  },
+  {
+   "v": "2022",
+   "k": "first US chip export controls began"
+  }
+ ],
+ "whyPM": "For product leaders building with AI, this cements the two-track compute world. GPU availability and pricing outside China will continue to be shaped by export controls — high-end chips stay expensive because supply is artificially constrained.\n\nThe location verification requirement is particularly interesting for infrastructure teams. If you're procuring GPUs through cloud providers or co-location facilities, expect additional compliance steps. The verification mechanism could also create latency in procurement processes.\n\nFor anyone building AI products for the Chinese market, this further entrenches the need for separate model stacks — one built on Nvidia silicon for US-allied markets, another on domestic Chinese chips (Huawei Ascend, etc.) for China.",
+ "bull": "Statutory certainty gives chip companies and their customers a stable planning horizon. US-allied AI infrastructure investment accelerates because the rules are now clear and durable.",
+ "bear": "China accelerates domestic chip development. GPU prices for everyone rise as supply constraints tighten. The two-track compute world fragments the AI ecosystem permanently.",
+ "unknowns": [
+  "Exact text of the bill and whether it covers inference-only chips",
+  "How location verification will work in practice for cloud deployments",
+  "Whether allies (Japan, Netherlands) will align their controls to match"
+ ],
+ "watch": [
+  "Commerce Department implementation guidelines expected early 2027",
+  "Nvidia's response and any product line adjustments for export-compliant chips",
+  "China's retaliatory measures on critical mineral exports"
+ ],
+ "deeper": [
+  {
+   "label": "Benzinga report",
+   "note": "Coverage of Trump's decision",
+   "url": "https://benzinga.com/markets/tech/26/12/64443171/trump-wont-sign-chip-export-bill-serious-damage-china-chris-mcguire-uncertainty"
+  }
+ ]
+}

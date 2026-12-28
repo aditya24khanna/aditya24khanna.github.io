@@ -1,0 +1,42 @@
+{
+ "tldr": "European payments firms — PPRO, BLIK, Bancontact, EPI (Wero), and DIAS — launched the Local Payments Council for Agentic Commerce to standardise how AI agents interact with local payment systems. Meanwhile, Santander completed agentic payments pilots across five Latin American countries with Visa.",
+ "context": "The Local Payments Council for Agentic Commerce was launched in October 2026 by a group of European local payment networks. PPRO (UK-based, connects local payment methods globally), BLIK (Poland), Bancontact (Belgium), the European Payments Initiative (EPI, behind the Wero payment brand), and DIAS (Greece's clearing house) are founding members.\n\nThe council's mandate is to develop industry standards for agentic commerce — how AI agents initiate, authorise, and complete payments through local European payment systems. This is distinct from the card networks' approach (Visa's Intelligent Commerce) in that it focuses on account-to-account and local payment methods.\n\nSeparately, Santander completed a 'first controlled pilot' of agentic commerce across Argentina, Chile, Mexico, Uruguay, and Brazil in March 2026, using Visa's Intelligent Commerce platform. AI agents bought books and chocolates — simple transactions, but through a regulated payment network.\n\nThe ECB is also moving in this direction: in April 2026, it agreed with Nexo Standards, the Berlin Group, and ECPC to base digital euro payments on existing open technical standards, including ISO 20022 for merchant-to-PSP flows and NFC-based contactless standards.\n\nTaken together, these developments show that agentic payments are transitioning from concept to infrastructure.",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "founding members of the council"
+  },
+  {
+   "v": "5",
+   "k": "LatAm countries in Santander pilot"
+  },
+  {
+   "v": "Oct 2026",
+   "k": "council launch date"
+  },
+  {
+   "v": "Mar 2026",
+   "k": "Santander pilot completion"
+  }
+ ],
+ "whyPM": "Agentic commerce is the next platform shift in payments. When AI agents can autonomously initiate purchases — comparison shopping, negotiating, and paying — the payment rail that agents default to wins. This council exists because local European payment networks don't want to cede that ground to Visa and Mastercard.\n\nFor payment product leaders: your API needs to be agent-compatible. That means machine-readable pricing, programmatic auth flows, and APIs designed for agent consumption, not human interfaces. If your payment flow requires a human to click 'confirm', agents will route around you.\n\nThe Santander-Visa pilot is the proof of concept. It's small (books and chocolates), but it ran through a regulated payment network in five countries. The next version won't be buying books — it'll be procurement, B2B payments, and financial services.",
+ "bull": "Standards emerge quickly, creating an open ecosystem where any payment method can participate in agentic commerce. First movers in agent-compatible payments win significant market share.",
+ "bear": "Fragmentation between council standards and Visa/Mastercard approaches. Regulatory uncertainty about agent liability for payments slows adoption. Consumer trust in agent-initiated payments takes years to build.",
+ "unknowns": [
+  "What specific standards the council will produce",
+  "Timeline for the first agent-compatible payment standard",
+  "How liability works when an agent makes a payment on behalf of a consumer"
+ ],
+ "watch": [
+  "Council's first published standards or specifications",
+  "Visa and Mastercard response to the European council",
+  "ECB digital euro integration with agentic commerce standards"
+ ],
+ "deeper": [
+  {
+   "label": "FinTech Futures year-end review",
+   "note": "Coverage of payments industry developments",
+   "url": "https://www.fintechfutures.com/paytech/2026-top-five-payments-stories-of-the-year"
+  }
+ ]
+}
