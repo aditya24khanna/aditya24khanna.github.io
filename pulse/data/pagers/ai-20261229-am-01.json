@@ -1,0 +1,38 @@
+{
+ "tldr": "Oracle's CFO letter reveals Safe Superintelligence (SSI), Ilya Sutskever's AI safety lab, is running on Oracle Cloud. Oracle signed $42B in new cloud contracts in the quarter, mostly prepaid, alongside River AI and Advanced Machine Intelligence Labs as new AI customers.",
+ "context": "Safe Superintelligence Inc. (SSI) was founded by Ilya Sutskever after his departure from OpenAI. The lab has been deliberately low-profile, focusing on building safe superintelligent AI without the pressure of shipping commercial products.\n\nOracle's cloud business has been aggressively courting AI workloads, positioning itself as a third option to AWS and Azure. The $42B in new cloud contracts \u2014 mostly prepaid \u2014 suggests customers are committing to multi-year deals, not just testing.\n\nThe disclosure came in Oracle's CFO letter for Q2 FY2027 (calendar Q4 2026), alongside 77 projects in seven countries in the first half of the fiscal year. The fact that SSI chose Oracle over hyperscalers suggests either competitive pricing, specific GPU availability, or infrastructure flexibility that the bigger clouds couldn't match.\n\nFor context, Oracle's cloud has been winning AI deals from labs that need large contiguous GPU clusters. Larry Ellison has repeatedly stated that Oracle's data center architecture is optimised for AI training workloads, with lower latency between GPU clusters.",
+ "numbers": [
+  {
+   "v": "$42B",
+   "k": "New cloud contracts (quarter)"
+  },
+  {
+   "v": "77",
+   "k": "Projects in 7 countries (H1 FY27)"
+  },
+  {
+   "v": "3",
+   "k": "New AI lab customers disclosed"
+  }
+ ],
+ "whyPM": "The cloud infrastructure market for AI workloads is no longer a two-horse race. If Oracle can win frontier labs like SSI, enterprise AI teams have genuine leverage in cloud negotiations.\n\nFor product leaders running AI workloads, this is a signal to benchmark Oracle Cloud seriously. The prepaid contract structure suggests Oracle is offering significant discounts for commitment \u2014 which could translate to 30-50% savings on comparable GPU hours versus AWS or Azure spot pricing.\n\nThe broader implication: as more AI labs diversify their cloud providers, the market moves from vendor lock-in toward multi-cloud AI infrastructure. Product teams should design their ML pipelines to be cloud-portable.",
+ "bull": "Oracle becomes the preferred cloud for AI training, forcing AWS and Azure to cut prices. Enterprise AI teams get better economics and more negotiating power.",
+ "bear": "SSI's workload is small and experimental. Oracle's AI cloud wins remain niche, and the $42B in contracts is mostly non-AI enterprise cloud migration.",
+ "unknowns": [
+  "What GPU configurations is SSI running on Oracle Cloud?",
+  "How much of the $42B in contracts is AI-specific versus general cloud?",
+  "Is SSI's choice driven by pricing, availability, or technical architecture?"
+ ],
+ "watch": [
+  "Oracle's next earnings for AI cloud revenue breakdown",
+  "SSI's first public research output \u2014 will it acknowledge Oracle infrastructure?",
+  "Competing cloud deals from AWS and Azure targeting frontier AI labs"
+ ],
+ "deeper": [
+  {
+   "label": "RIO Rundown: AI News Dec 28",
+   "note": "Full roundup including Oracle disclosure context",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation"
+  }
+ ]
+}

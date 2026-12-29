@@ -1,0 +1,45 @@
+{
+ "tldr": "Indian banks are restricting automated corporate payout APIs after RBI cybersecurity advisories (Nov 3 and Nov 16) and a Rs 92.54 Cr cyber fraud at Bank of Maharashtra. Consumer lenders, e-commerce platforms, and banking correspondents must now manually approve bulk payments.",
+ "context": "The Reserve Bank of India issued two API-related cybersecurity advisories in November 2026, following a Rs 92.54 Cr cyber fraud at Bank of Maharashtra. The advisories prompted banks to tighten controls on payout APIs \u2014 the programmatic interfaces that fintechs, e-commerce platforms, and lenders use for instant bulk disbursements.\n\nThe new restrictions require manual authorisation through banking portals with passwords and OTPs for many categories of payout API users. Straight-Through Processing (STP) \u2014 where payments go through without human intervention \u2014 is being limited to large corporates with demonstrated cybersecurity capabilities.\n\nConsumer lenders, e-commerce platforms, banking correspondents, and some insurers are the most affected categories. These companies rely on STP for instant loan disbursements, merchant settlements, and claims payments.\n\nThe restrictions are not uniform across banks. Each bank is implementing its own version, creating a patchwork of requirements. Some banks are limiting transaction sizes, others are adding approval layers, and some are restricting API access entirely for certain customer categories.\n\nThe discussions between RBI and banks took place in December 2026, and the changes are being rolled out without a formal circular \u2014 making them harder to track and comply with.",
+ "numbers": [
+  {
+   "v": "Rs 92.54 Cr",
+   "k": "Bank of Maharashtra cyber fraud"
+  },
+  {
+   "v": "Nov 3 & 16",
+   "k": "RBI cybersecurity advisories"
+  },
+  {
+   "v": "2",
+   "k": "RBI API cybersecurity advisories"
+  }
+ ],
+ "whyPM": "If your product uses payout APIs for disbursements, this is an operational risk that needs immediate attention. The move from STP to manual approval changes the economics of instant payouts \u2014 adding friction, latency, and operational cost.\n\nFor insurance product leaders: instant claims settlement is built on STP payout APIs. If your banking partner adds manual approval layers, your 'settled in 30 seconds' promise breaks. You need to identify which banks are restricting access, build fallback queues, and communicate potential delays to customers.\n\nFor lending product leaders: instant disbursement is a key competitive advantage. Manual approval layers could add hours to loan disbursement times, affecting conversion rates and customer satisfaction.\n\nThe patchwork implementation \u2014 different rules at different banks \u2014 means you need to audit each banking relationship separately. Building bank-agnostic payment orchestration becomes more important.",
+ "bull": "The restrictions are temporary and proportionate. Banks implement risk-based controls that maintain STP for trusted, well-secured partners. The fraud reduction justifies the friction.",
+ "bear": "Banks use cybersecurity as a pretext to slow fintech disbursements. The patchwork of rules creates compliance chaos. Instant payout becomes a premium feature only large companies can offer.",
+ "unknowns": [
+  "Which banks are restricting which categories of customers?",
+  "Will RBI issue a formal circular standardising the requirements?",
+  "What cybersecurity certification will banks require for STP access?",
+  "How long will the restrictions last?"
+ ],
+ "watch": [
+  "RBI formal circular on API cybersecurity (expected Q1 2027)",
+  "Impact on fintech disbursement times \u2014 watch for customer complaints",
+  "Banking partner communications about API access changes",
+  "Whether NPCI introduces additional controls on UPI-linked payouts"
+ ],
+ "deeper": [
+  {
+   "label": "RMA India: Banks Tighten Controls",
+   "note": "Trade body analysis of the restrictions",
+   "url": "https://rmaindia.org/banks-tighten-corporate-payment-controls-amid-rising-cybersecurity-threats/"
+  },
+  {
+   "label": "The420: RBI Bulk Payment Controls",
+   "note": "Coverage of RBI advisories and bank responses",
+   "url": "https://the420.in/banks-rbi-bulk-payment-cybersecurity-controls/"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "tldr": "MeitY released a consultation paper on liability when AI agents make payments, share personal data, or give consent on behalf of users. Proposed safeguards include verifiable agent identities, restricted permissions, action logs, and human approval for consequential actions. Comments close January 31, 2027.",
+ "context": "This consultation paper is distinct from MeitY's earlier safety-testing framework. While the previous paper focused on mandatory safety tests for AI models, this one specifically targets AI agents operating in financial and data-sharing workflows.\n\nThe paper addresses a gap that India's existing regulations don't cover: who is liable when an AI agent exceeds its delegated authority, makes an unintended transaction, or is manipulated by a third party? Current frameworks like the IT Act and RBI's payment regulations were written for human actors.\n\nThe timing is notable. Cashfree launched 'Checkout for Agents' in November 2026. Razorpay launched ACE (Agentic Commerce Engine) for 5,000+ brands. NPCI is examining protocols for digital agents on UPI. The regulatory consultation is catching up with products already in market.\n\nThe proposed safeguards \u2014 verifiable identities, restricted permissions, action logs, human approval \u2014 mirror patterns from open banking (consent managers, purpose limitation) and could become the foundation of India's agentic commerce regulatory framework.",
+ "numbers": [
+  {
+   "v": "Jan 31, 2027",
+   "k": "Comment deadline"
+  },
+  {
+   "v": "5,000+",
+   "k": "Brands on Razorpay ACE (context)"
+  },
+  {
+   "v": "4",
+   "k": "Proposed safeguard categories"
+  }
+ ],
+ "whyPM": "If you're building agentic payments or AI-powered transaction flows, this paper is your compliance roadmap draft. The proposed 'consequential action' category \u2014 requiring human approval \u2014 will determine how much autonomy your agent can have.\n\nFor insurance product leaders: AI agents that auto-approve claims, initiate refunds, or share policyholder data will fall squarely under these rules. Your agent architecture needs audit trails, permission scoping, and fallback-to-human flows that can survive regulatory scrutiny.\n\nFor fintech product leaders: the verifiable agent identity requirement could mean each AI agent needs a registered identity on UPI or similar rails \u2014 a new integration layer. The action log requirement means you'll need to store and surface every agent decision for a defined retention period.\n\nThe January 31 deadline is tight. Submitting comments now gives you a seat at the table as these rules take shape.",
+ "bull": "India creates a clear, workable framework for agentic commerce that becomes a model for other markets. First movers who build compliant agents get regulatory blessing and market trust.",
+ "bear": "The rules are overly restrictive, requiring human approval for too many actions and killing the efficiency gains that make agents valuable. Implementation timelines are aggressive.",
+ "unknowns": [
+  "What actions will be classified as 'consequential' requiring human approval?",
+  "How will verifiable agent identities work on existing payment rails?",
+  "Will the final rules differ significantly from the consultation paper?",
+  "How will liability be split between the agent builder, deployer, and user?"
+ ],
+ "watch": [
+  "Industry submissions before the Jan 31 deadline",
+  "NPCI's parallel work on UPI agent protocols",
+  "RBI's stance on agent-initiated transactions under existing PSS Act",
+  "Whether Cashfree, Razorpay and others modify their products preemptively"
+ ],
+ "deeper": [
+  {
+   "label": "Inc42: MeitY AI Agent Rules",
+   "note": "Detailed coverage of the consultation paper",
+   "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+  },
+  {
+   "label": "eGov: MeitY AI Framework",
+   "note": "Broader context of India's AI regulatory approach",
+   "url": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+  }
+ ]
+}

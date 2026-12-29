@@ -1,0 +1,58 @@
+{
+ "tldr": "SBI Group will enable JPYSC stablecoin transfers on Ethereum mainnet from January 6, 2027. The yen-backed stablecoin, issued by SBI Shinsei Trust Bank, has \u00a532.5B (~$201M) outstanding. No fees, Ethereum-only at launch, with a tokenized yen money market fund planned for January 15.",
+ "context": "JPYSC launched on June 24, 2026, but until now could only be used within SBI VC Trade \u2014 SBI's crypto exchange. Moving to Ethereum mainnet means holders can send JPYSC to any Ethereum wallet, use it in DeFi protocols, and potentially settle cross-border transactions.\n\nThis follows Japan's regulatory framework for trust-type stablecoins, which requires bank-grade reserves and oversight. Japan has been among the most progressive major economies in stablecoin regulation, with the Cabinet approving a fiscal 2027 tax reform that removes reporting barriers for trust-based stablecoins.\n\nThe \u00a532.5B outstanding is modest compared to USDT ($140B+) or USDC ($43B+), but it's the first trust-bank stablecoin to reach a public blockchain. SBI Chairman Yoshitaka Kitao's statement that 'payment methods must also be tokenised' signals this is a strategic bet, not an experiment.\n\nA tokenised yen money market fund (JYM) with DigiFT and SBI Global Asset Management is planned for January 15 \u2014 combining stablecoin payments with yield-generating tokenised assets. SBI also signed a preliminary remittance agreement with Cambodia's National Bank in November.",
+ "numbers": [
+  {
+   "v": "\u00a532.5B",
+   "k": "Outstanding supply (~$201M)"
+  },
+  {
+   "v": "Jan 6, 2027",
+   "k": "Ethereum launch date"
+  },
+  {
+   "v": "Jan 15",
+   "k": "Planned tokenised money market fund (JYM)"
+  },
+  {
+   "v": "0",
+   "k": "Deposit/withdrawal fees"
+  },
+  {
+   "v": "~\u00a51B",
+   "k": "Per-transaction withdrawal cap"
+  }
+ ],
+ "whyPM": "This is the proof-of-concept for regulated stablecoins on public chains. If JPYSC gets traction, every major banking group in Asia will face pressure to launch their own \u2014 including in India, where UPI's domestic success hasn't solved cross-border payments.\n\nFor fintech product leaders, the implications are concrete. Insurance settlements in stablecoins could reduce processing time from days to minutes. B2B payments could bypass correspondent banking. Cross-border remittances could move on-chain at near-zero cost.\n\nThe pairing with a tokenised money market fund (JYM) is the more interesting signal. It blurs the line between payments and investments \u2014 holding a stablecoin that earns yield. This model could reshape how float is managed in insurance, lending, and payments products.",
+ "bull": "JPYSC becomes a standard payment rail for Japan-Asia trade. Other Asian central banks follow with their own regulated stablecoins. DeFi composability creates new financial products.",
+ "bear": "On-chain adoption is minimal. Institutional and retail users prefer the safety of SBI VC Trade's walled garden. Ethereum gas costs and UX friction limit uptake.",
+ "unknowns": [
+  "Will Japanese exchanges beyond SBI VC Trade list JPYSC?",
+  "What DeFi protocols will integrate JPYSC?",
+  "How does the Cambodia remittance pilot work operationally?",
+  "Will Layer 2 support be added, and when?"
+ ],
+ "watch": [
+  "JPYSC on-chain volume and wallet count in the first month",
+  "JYM (tokenised money market fund) launch on Jan 15",
+  "Competitive response from MUFG, Mizuho, and other Japanese megabanks",
+  "India's RBI stance on trust-type stablecoin frameworks"
+ ],
+ "deeper": [
+  {
+   "label": "CoinGape: SBI JPYSC on Ethereum",
+   "note": "Detailed coverage of the Jan 6 launch",
+   "url": "https://coingape.com/sbi-and-startale-to-launch-jpysc-stablecoin-on-ethereum-on-january-6/"
+  },
+  {
+   "label": "crypto.news: JPYSC supply hits \u00a532.5B",
+   "note": "Supply data and tax reform context",
+   "url": "https://crypto.news/sbi-to-open-jpysc-transfers-on-ethereum-as-supply-hits-%c2%a532-5-billion/"
+  },
+  {
+   "label": "SBI Group Joins Japan's Megabank Stablecoin Race",
+   "note": "Competitive landscape analysis",
+   "url": "https://finance.yahoo.com/news/sbi-group-joins-japans-megabank-112215111.html"
+  }
+ ]
+}
