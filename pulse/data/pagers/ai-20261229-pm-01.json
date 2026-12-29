@@ -1,0 +1,54 @@
+{
+ "tldr": "Mistral confirmed that an unidentified intruder accessed a limited number of Vibe coding sandboxes on November 3–4. Source code, files, session history and credentials may have been copied. Users were notified on December 24 — 50 days after the incident.",
+ "context": "Vibe (formerly Le Chat) is Mistral's AI coding assistant. When users start a Vibe Code Web session, the platform creates a temporary cloud sandbox and grants it a GitHub token that can read selected repositories and push code in the user's name.\n\nThe intrusion targeted these sandboxes during a two-day window in early November. Mistral's email to affected users said the company 'cannot confirm precisely what data was present in each sandbox,' meaning the blast radius is uncertain.\n\nThis is not Mistral's first security incident in 2026. In May, the company disclosed a separate breach involving source code that was later put up for sale. In a parallel supply-chain attack, TanStack packages used by Mistral's SDK were compromised.\n\nThe breach sits in a broader pattern that security firm Wiz has labelled 'Black October' — a wave of attacks on AI developer platforms including Fireworks AI, Railway, and Trigger.dev, primarily targeting model access keys.\n\nMistral revoked the access, says sandboxes created before or after the November 3–4 window are not at risk, and advises rotating any passwords or secrets that were in a sandbox during that period.",
+ "numbers": [
+  {
+   "v": "2 days",
+   "k": "Intrusion window (Nov 3–4)"
+  },
+  {
+   "v": "50 days",
+   "k": "Disclosure delay"
+  },
+  {
+   "v": "Dec 24",
+   "k": "User notification date"
+  },
+  {
+   "v": "3rd",
+   "k": "Mistral security incident in 2026"
+  }
+ ],
+ "whyPM": "AI coding assistants are becoming part of the development stack, and with that comes a new surface area for supply-chain risk. When a sandbox has a GitHub token that can push code in your name, a breach there is functionally a breach of your repository.\n\nFor product leaders evaluating AI dev tools, the question is no longer just 'is the model good' — it's 'what credentials does this tool hold, and what happens when the provider gets breached.' The 50-day disclosure gap adds urgency: your team may have been exposed for weeks without knowing.\n\nThis is a forcing function to treat AI coding tools with the same security posture as CI/CD systems: test credentials only, least-privilege tokens, audit trails on what the tool pushes.",
+ "bull": "Mistral contained the intrusion quickly, the sandbox model limits blast radius by design, and the company's transparency (albeit delayed) lets affected users take remedial action. This could accelerate industry-wide standards for AI tool security.",
+ "bear": "The 50-day gap between intrusion and disclosure suggests detection or response weaknesses. If GitHub tokens were compromised, malicious commits may already be in production codebases. The pattern of repeated incidents at Mistral erodes trust in the platform.",
+ "unknowns": [
+  "How many users were actually affected?",
+  "Were any GitHub tokens used to push malicious code?",
+  "What was the attack vector — Vibe platform vulnerability or cloud infrastructure?",
+  "Why the 50-day disclosure delay?"
+ ],
+ "watch": [
+  "Mistral's formal post-incident report and any CNIL investigation",
+  "Reports of malicious commits traced to Vibe GitHub tokens",
+  "Whether competitors (Cursor, Replit, GitHub Copilot) publish security audits in response",
+  "Enterprise adoption impact on Mistral's Vibe platform"
+ ],
+ "deeper": [
+  {
+   "label": "ActuIA coverage",
+   "note": "Detailed report on the Vibe intrusion and Mistral's response",
+   "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+  },
+  {
+   "label": "TechRadar on broader Mistral breaches",
+   "note": "Covers the May 2026 source code leak and ongoing threats",
+   "url": "https://techradar.com/pro/security/hackers-threaten-to-leak-mistral-files-online-ai-giant-confirms-breach-but-not-what-data-is-involved"
+  },
+  {
+   "label": "Mistral security advisories",
+   "note": "Official security advisory page including TanStack supply-chain attack",
+   "url": "https://docs.mistral.ai/resources/security-advisories"
+  }
+ ]
+}

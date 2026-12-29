@@ -1,0 +1,54 @@
+{
+ "tldr": "China's Ministry of Commerce export controls on legged robots, integrated joints, robot software and related technologies take effect December 29. Exporters now need government licences for quadruped and wheeled-legged robots above 80 kg, high-torque joints, and all robot operating systems and training pipelines.",
+ "context": "MOFCOM's Announcement No. 63 of 2026 adds legged robot technologies to China's Export Control List of Dual-Use Items. The controls cover four categories: robots themselves (quadruped and wheeled-legged meeting technical thresholds), integrated joints (>200 Nm torque, >100 Nm/kg density), software (OS, simulation, cloud-edge platforms, data acquisition and training systems), and core technologies (dexterous-hand design, motion control, sensor fusion, multi-robot coordination).\n\nThe robot hardware thresholds are specific: 80+ kg under rated load, operating temperature extremes (above 55°C or below -30°C), speed of 20+ km/h for legged and 25+ km/h for wheeled-legged, and operating range of 15+ km. Products below these thresholds must still declare specifications to customs.\n\nThe controls come amid escalating US-China tech rivalry. The FCC added advanced robotic devices to its national security risk list in July, and the US has been tightening scrutiny of foreign-made robots. Reports suggest Chinese humanoid robots made up 97% of global shipments in the first three quarters of 2026.\n\nBasic research applications are exempted, and MOFCOM says licence applications meeting requirements will be approved, suggesting the intent is oversight rather than outright ban.\n\nThe timing — effective the same day as China's first national AI law draft enters NPC first reading — signals a coordinated push to establish regulatory control over China's AI and robotics ecosystem.",
+ "numbers": [
+  {
+   "v": "80 kg",
+   "k": "Min robot weight threshold (rated load)"
+  },
+  {
+   "v": "200 Nm",
+   "k": "Joint torque threshold"
+  },
+  {
+   "v": "4",
+   "k": "Categories covered (robots, joints, software, tech)"
+  },
+  {
+   "v": "97%",
+   "k": "China's share of global robot shipments (Q1-Q3 2026, reported)"
+  }
+ ],
+ "whyPM": "If your product roadmap includes robotics, warehouse automation, or any physical AI system, your component supply chain just got a new chokepoint. Chinese actuators and joints power a large fraction of the world's legged robots, and the software controls mean even simulation tools and training pipelines sourced from China need licences.\n\nFor product leaders outside China, this is a supply-chain diversification event. For those inside China, it's a compliance overhead that may slow international partnerships. The exemption for basic research suggests commercial products are the target.\n\nThe broader signal: both the US and China are now treating advanced robotics as a dual-use strategic asset. Product decisions about where to source robot components are increasingly geopolitical decisions.",
+ "bull": "The licensing regime (not an outright ban) keeps trade flowing while giving China oversight. MOFCOM's statement that compliant applications will be approved suggests minimal disruption for legitimate commercial use. This could accelerate domestic robotics supply chains in the US, Europe and India.",
+ "bear": "Licence processing times and uncertainty could delay product launches for companies dependent on Chinese actuators and robot software. If the US retaliates with mirror controls, the global robotics supply chain fragments further, raising costs and slowing innovation.",
+ "unknowns": [
+  "Average licence processing time — will it be days or months?",
+  "Whether bipedal humanoid robots are truly excluded or fall under separate rules",
+  "How China will enforce software export controls (code, models, or both?)",
+  "Whether US companies like Boston Dynamics or Agility are sourcing controlled components from China"
+ ],
+ "watch": [
+  "MOFCOM licence processing timelines and denial rates",
+  "US Commerce Department response — mirror controls on US robotics tech?",
+  "Chinese robot companies' export revenue in Q1 2027",
+  "Component sourcing shifts by non-Chinese robotics firms"
+ ],
+ "deeper": [
+  {
+   "label": "Analytics India Magazine",
+   "note": "Detailed breakdown of controlled categories, thresholds and implications",
+   "url": "https://analyticsindiamag.com/ai-news/china-imposes-export-controls-on-advanced-legged-robots-and-related-innovations"
+  },
+  {
+   "label": "Asian News Network",
+   "note": "Regional perspective on the export curbs",
+   "url": "https://asianews.network/china-imposes-export-curbs-on-legged-robots/"
+  },
+  {
+   "label": "Business Today MY",
+   "note": "Early reporting on the December 29 effective date",
+   "url": "https://www.businesstoday.com.my/2026/11/30/china-to-impose-export-ban-on-certain-legged-robot-technology-from-dec-29/"
+  }
+ ]
+}

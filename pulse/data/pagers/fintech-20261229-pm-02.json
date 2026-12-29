@@ -1,0 +1,58 @@
+{
+ "tldr": "Sixteen US attorneys general including California, New York and Illinois urged the OCC and Fed to reject fintech Dave's application for a national bank charter. Filed November 16, the charter would let Dave lend directly — but AGs argue it would let the company bypass state interest-rate caps and could encourage other high-cost lenders to do the same.",
+ "context": "Dave Inc. (NASDAQ: DAVE) filed to establish Dave Bank, N.A., an insured national bank, on November 16, 2026. The company currently relies on external banking partners for deposit accounts, debit cards and funding for its cash advance business.\n\nDave's core product is ExtraCash, a cash advance service that generated $168.9M in Q3 2026 — roughly 85% of its $197.7M total quarterly revenue. The company also offers Dave Flex, a newer credit product. It had 3.15 million monthly transacting members.\n\nThe AG coalition's letter, dated December 21 and made public December 24 by California AG Rob Bonta, argues that under federal law, national banks can charge the interest rates allowed in their home state when lending to customers in all other states. This 'rate exportation' privilege could let Dave circumvent state-level interest-rate limits.\n\nThe AGs' concern extends beyond Dave itself: they argue approving the charter could encourage other nonbank lenders to seek the same structure, effectively using a federal charter to avoid state consumer-protection rules at scale.\n\nDave also faces an ongoing DOJ/FTC case over alleged misleading advertising and fees, with a motion to dismiss denied in September 2025. The company maintains its products offer consumers more affordable alternatives to conventional overdraft charges.",
+ "numbers": [
+  {
+   "v": "16",
+   "k": "State AGs opposing the charter"
+  },
+  {
+   "v": "85%",
+   "k": "Dave revenue from ExtraCash"
+  },
+  {
+   "v": "$198M",
+   "k": "Dave Q3 2026 revenue"
+  },
+  {
+   "v": "3.15M",
+   "k": "Monthly transacting members"
+  },
+  {
+   "v": "Nov 16",
+   "k": "Charter application filed"
+  }
+ ],
+ "whyPM": "This fight is a proxy war for the entire fintech lending stack. The 'rent-a-bank' model — where fintechs partner with state-chartered banks to access rate exportation — has been the dominant architecture for consumer lending startups. Dave's charter bid is an attempt to cut out the middleman.\n\nIf 16 AGs can block a fintech from getting a national bank charter, it strengthens the argument for the partner-bank model (even with its own regulatory risks). If Dave gets the charter despite the opposition, it opens a template every lending fintech will want to follow.\n\nFor PMs in lending or credit, the strategic question is whether to build on a partner-bank model (faster but politically exposed) or invest in your own charter (slower but structurally defensible). This letter makes the charter path harder and noisier than Dave expected.",
+ "bull": "Dave's charter would simplify its operating model, reduce partner-bank dependency, and could lower costs for consumers if it passes regulatory scrutiny. The OCC has historically been more permissive than state regulators on fintech charters.",
+ "bear": "With 16 AGs, an open DOJ/FTC case, and an 85% revenue dependency on a single product that regulators view sceptically, Dave's charter path is uphill. A denial would signal that the OCC is deferring to state consumer-protection concerns, making future fintech charters harder to get.",
+ "unknowns": [
+  "Full list of 16 signatory states (only CA, NY, IL, MA and DC named publicly)",
+  "OCC's timeline for ruling on the application",
+  "Whether the DOJ/FTC case outcome will influence the charter decision",
+  "Dave's contingency plan if the charter is denied"
+ ],
+ "watch": [
+  "OCC response or public comment period on the Dave Bank N.A. application",
+  "DOJ/FTC case developments — trial date and outcome",
+  "Whether other fintechs (Chime, Current) follow Dave's charter route",
+  "State-level legislative action on rate exportation"
+ ],
+ "deeper": [
+  {
+   "label": "FinanceFeeds",
+   "note": "Full coverage of the AG coalition letter with Dave's business context",
+   "url": "https://financefeeds.com/16-us-states-urge-regulators-to-reject-fintech-daves-national-bank-charter-bid/"
+  },
+  {
+   "label": "24/7 Wall St",
+   "note": "Analysis of market impact and Dave's regulatory exposure",
+   "url": "https://247wallst.com/investing/2026/12/25/dave-stock-faces-a-wall-of-states-15-plus-d-c-ask-regulators-to-reject-its-bank-bid/"
+  },
+  {
+   "label": "Illinois AG announcement",
+   "note": "Official press release on denying banking charters for high-risk fintechs",
+   "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-calls-on-federal-regulators-to-deny-banking-charters-for-high-risk-or-predatory-financial-technology-companies"
+  }
+ ]
+}
