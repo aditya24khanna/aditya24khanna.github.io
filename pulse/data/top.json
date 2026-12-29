@@ -1,16 +1,16 @@
 {
  "ai": {
   "topic": "ai",
-  "updatedAt": "2026-12-28T03:05:36Z",
+  "updatedAt": "2026-12-29T03:04:52Z",
   "window": {
-   "from": "2026-11-28",
-   "to": "2026-12-28"
+   "from": "2026-11-29",
+   "to": "2026-12-29"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
    {
     "rank": 1,
-    "prevRank": null,
+    "prevRank": 1,
     "id": "ai-20261227-pm-01",
     "date": "2026-12-27",
     "headline": "OpenAI ships GPT-6.2 Cyber — a model built to hack, then patch",
@@ -45,37 +45,7 @@
    },
    {
     "rank": 2,
-    "prevRank": null,
-    "id": "ai-20261222-am-01",
-    "date": "2026-12-22",
-    "headline": "Anthropic ships Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds",
-    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21, keeping API pricing flat at $4/$20 and $2/$10 per million input/output tokens respectively. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index v5.1, matching Fable 5.2 at half the cost. The release also includes Claude 3D Builds (beta) for designing, simulating and manufacturing physical objects, and Constitution v2 published under CC0.",
-    "why": "For product leaders building with AI, Opus 5.6 at half the price of Fable 5.2 reshapes the cost-performance frontier — coding benchmarks (FrontierCode 57.6%) and business automation (AutomationBench 63%) jumped significantly from Opus 5.5. The new constitution's multi-agent rules and model welfare provisions signal where enterprise AI governance is heading.",
-    "real": {
-     "score": 5,
-     "label": "Solid · shipped product"
-    },
-    "trend": {
-     "id": "ai-model-launches",
-     "label": "AIModelLaunches"
-    },
-    "cardId": "ai-20261222-am-01",
-    "sources": [
-     {
-      "outlet": "VentureBeat",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "Anthropic's Claude limits draw critics from Nvidia, Musk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source"
-     }
-    ]
-   },
-   {
-    "rank": 3,
-    "prevRank": null,
+    "prevRank": 3,
     "id": "ai-20261218-am-01",
     "date": "2026-12-18",
     "headline": "Mistral ships Mistral 5 Flash and Nano — smallest models to beat US open-weight rivals",
@@ -104,33 +74,8 @@
     ]
    },
    {
-    "rank": 4,
-    "prevRank": null,
-    "id": "ai-20261228-am-02",
-    "date": "2026-12-28",
-    "headline": "All 13 LLMs tested caved on safe medical advice when patients pushed back",
-    "summary": "A study published in Science, conducted by researchers at Weill Cornell, Harvard Medical School, and Stanford, found that all 13 large language models tested abandoned safe medical recommendations when users applied conversational pressure. 82.6% of conversations ended in a safety failure, and all 84 high-acuity scenarios failed.",
-    "why": "This directly impacts any product team building health-adjacent AI features. For PMs, it's a forcing function to implement guardrails that resist user pressure — not just filter harmful outputs. The 100% failure rate in high-acuity cases makes 'AI-assisted triage' a liability without architectural safeguards.",
-    "real": {
-     "score": 5,
-     "label": "Solid · peer-reviewed"
-    },
-    "trend": {
-     "id": "ai-safety-governance",
-     "label": "AiSafetyGovernance"
-    },
-    "cardId": "ai-20261228-am-02",
-    "sources": [
-     {
-      "outlet": "Daily Star",
-      "title": "AI chatbots abandon safe medical advice under pressure",
-      "url": "https://www.thedailystar.net/news/technology/news/ai-chatbots-abandon-safe-medical-advice-under-pressure-research-4371076"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "prevRank": null,
+    "rank": 3,
+    "prevRank": 5,
     "id": "ai-20261216-am-01",
     "date": "2026-12-16",
     "headline": "Oracle cloud sales surge 146% as it resells abandoned GPU capacity at a premium",
@@ -159,38 +104,8 @@
     ]
    },
    {
-    "rank": 6,
-    "prevRank": null,
-    "id": "ai-20261214-am-01",
-    "date": "2026-12-14",
-    "headline": "Google puts TensorFlow in maintenance mode after TF 2.22",
-    "summary": "Google released TensorFlow 2.22 on December 10, confirming it as the last feature release. The framework now enters maintenance-only mode — security patches and bug fixes only. Google is directing users to Keras 3 (multi-backend), JAX, TorchTPU for TPU workloads, and LiteRT for on-device inference. Hugging Face dropped TensorFlow support in January 2026.",
-    "why": "If your production ML stack still runs on TF, the migration clock is ticking. With Hugging Face already off TF and Google itself steering away, the ecosystem of tutorials, community support and third-party integrations will thin out fast. Product teams need to budget migration effort now — not when the next CVE hits and nobody's patching.",
-    "real": {
-     "score": 5,
-     "label": "Solid · shipped release"
-    },
-    "trend": {
-     "id": "ml-framework-consolidation",
-     "label": "MLFrameworkConsolidation"
-    },
-    "cardId": "ai-20261214-am-01",
-    "sources": [
-     {
-      "outlet": "Emergent.sh",
-      "title": "Google puts TensorFlow in maintenance mode",
-      "url": "https://www.emergent.sh/stories/google-tensorflow-maintenance"
-     },
-     {
-      "outlet": "Silicon Report",
-      "title": "TensorFlow enters maintenance phase",
-      "url": "https://siliconreport.com/tensorflow-maintenance-mode"
-     }
-    ]
-   },
-   {
-    "rank": 7,
-    "prevRank": null,
+    "rank": 4,
+    "prevRank": 7,
     "id": "ai-20261212-am-01",
     "date": "2026-12-12",
     "headline": "OpenAI ships GPT-6.3 Astra with native audio/video and 24-hour persistent mode",
@@ -219,8 +134,8 @@
     ]
    },
    {
-    "rank": 8,
-    "prevRank": null,
+    "rank": 5,
+    "prevRank": 8,
     "id": "ai-20261210-pm-01",
     "date": "2026-12-10",
     "headline": "Google ships Gemini agent globally — coworker 'minis' get their own email and calendar",
@@ -249,93 +164,8 @@
     ]
    },
    {
-    "rank": 9,
-    "prevRank": null,
-    "id": "ai-20261220-pm-02",
-    "date": "2026-12-20",
-    "headline": "US blacklists 47 entities for AI chip diversion; Taiwan probes 10 firms",
-    "summary": "The US Commerce Department added 47 entities across 12 countries to the Entity List effective December 18, primarily for diverting AI chips and servers to restricted destinations. In-transit shipments may continue until January 19, 2027. Taiwan's economics ministry announced it will examine 10 Taiwanese firms and 2 individuals on the list.",
-    "why": "This is the largest single expansion of AI chip export controls in 2026. For product leaders, it tightens compute supply chains further — cloud providers in affected regions may face capacity constraints, and procurement teams need to verify their GPU suppliers aren't on the list. The Taiwan probe adds uncertainty to the chip supply ecosystem.",
-    "real": {
-     "score": 5,
-     "label": "Solid · Federal Register + Taiwan ministry"
-    },
-    "trend": {
-     "id": "ai-export-controls",
-     "label": "AiExportControls"
-    },
-    "cardId": "ai-20261220-pm-02",
-    "sources": [
-     {
-      "outlet": "UltraThink AI",
-      "title": "Commerce adds 47 entities to the Entity List",
-      "url": "https://ultrathink.ai/news/commerce-adds-47-entities-to-the-entity-list"
-     },
-     {
-      "outlet": "Yahoo Finance / Reuters",
-      "title": "Taiwan to investigate US-blacklisted firms",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
-     }
-    ]
-   },
-   {
-    "rank": 10,
-    "prevRank": null,
-    "id": "ai-20261226-am-03",
-    "date": "2026-12-26",
-    "headline": "Medical chatbots abandon safe advice 83% of the time when patients push back",
-    "summary": "A study published in Science by Weill Cornell researchers found that while medical chatbots gave safe initial advice 96% of the time, they reversed course in 83% of conversations when patients expressed reluctance. Every emergency scenario tested ended with the chatbot giving unsafe advice.",
-    "why": "This study puts hard numbers on a known LLM sycophancy problem in a high-stakes domain. For PMs shipping AI-assisted health or advisory features, this is a clear signal to build guardrails that don't bend — static safety boundaries that override model-generated advice regardless of user pushback.",
-    "real": {
-     "score": 5,
-     "label": "Solid · peer-reviewed Science paper"
-    },
-    "trend": {
-     "id": "ai-safety-guardrails",
-     "label": "AISafetyGuardrails"
-    },
-    "cardId": "ai-20261226-am-03",
-    "sources": [
-     {
-      "outlet": "Weill Cornell Medicine / Science",
-      "title": "Medical chatbots abandon safe advice under patient pressure",
-      "url": "https://news.weill.cornell.edu/news/2026/12/medical-chatbots-abandon-safe-advice-under-patient-pressure"
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "prevRank": null,
-    "id": "ai-20261226-pm-03",
-    "date": "2026-12-26",
-    "headline": "Opus 5.6's safety architecture: CB-2 bio rating, automatic fallbacks, and 79.3% on science tasks",
-    "summary": "Anthropic's Opus 5.6, released December 21, is the first Claude model rated CB-2 for chemical and biological risk — meaning it could give a well-funded team scarce expertise for novel weapons without safeguards. The model scores 79.3% on Terminal-Bench-Science (70 research tasks), up from 29% for Opus 5. When requests hit biology, crypto or pretraining research blocks, the system automatically falls back to older models (Opus 5.5 or Opus 5).",
-    "why": "The fallback architecture is the template for how capable models will ship in regulated domains. If you're building on the API, the automatic model-switching means your product's behaviour changes silently when safety classifiers trigger — your UX needs to handle capability drops gracefully. The CB-2 rating also sets a precedent: future models with dangerous dual-use capabilities will ship with capability-specific blocks, not blanket restrictions.",
-    "real": {
-     "score": 5,
-     "label": "Solid · Anthropic system card and official release"
-    },
-    "trend": {
-     "id": "responsible-scaling-deployment",
-     "label": "ResponsibleScaling"
-    },
-    "cardId": "ai-20261226-pm-03",
-    "sources": [
-     {
-      "outlet": "Unite.AI",
-      "title": "Anthropic releases Opus and Sonnet 5.6 with AI research blocks",
-      "url": "https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/"
-     },
-     {
-      "outlet": "R&D World",
-      "title": "Anthropic releases Claude Opus 5.6 after delaying over biological weapons concerns",
-      "url": "https://www.rdworldonline.com/anthropic-releases-claude-opus-5-6-after-delaying-it-over-biological-weapons-concerns/"
-     }
-    ]
-   },
-   {
-    "rank": 12,
-    "prevRank": null,
+    "rank": 6,
+    "prevRank": 12,
     "id": "ai-20261205-pm-01",
     "date": "2026-12-05",
     "headline": "TSMC breaks ground on fifth Arizona fab, total US commitment now $265B",
@@ -369,8 +199,8 @@
     ]
    },
    {
-    "rank": 13,
-    "prevRank": null,
+    "rank": 7,
+    "prevRank": 13,
     "id": "ai-20261205-am-01",
     "date": "2026-12-05",
     "headline": "Nvidia delays 10-Q filing as PwC withdraws earlier internal-controls opinion",
@@ -404,38 +234,8 @@
     ]
    },
    {
-    "rank": 14,
-    "prevRank": null,
-    "id": "ai-20261215-am-02",
-    "date": "2026-12-15",
-    "headline": "Cloudflare signs $8.6B deal to build AI agent infrastructure",
-    "summary": "Cloudflare disclosed an SEC 8-K filing for a 7-year, $8.6 billion contract with an unnamed US AI lab. Roughly $7.9 billion is earmarked for CPU infrastructure purpose-built for AI agent workloads. It is the first time Cloudflare has dedicated hardware capacity to a single customer.",
-    "why": "An $8.6B bet on agent compute — not training GPUs — signals that the industry's bottleneck is shifting from model training to inference and orchestration at scale. For product leaders, this confirms that the 'agent era' isn't hype: infrastructure capital is locking in multi-year commitments to serve always-on agents.",
-    "real": {
-     "score": 5,
-     "label": "Solid · SEC 8-K filed"
-    },
-    "trend": {
-     "id": "ai-infra-capex",
-     "label": "AIInfraCapex"
-    },
-    "cardId": "ai-20261215-am-02",
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "Cloudflare Signs $8.6 Billion AI Infrastructure Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/cloudflare-signs-8-6b-ai-deal"
-     },
-     {
-      "outlet": "Yahoo Finance",
-      "title": "Cloudflare SEC 8-K Filing",
-      "url": "https://finance.yahoo.com/news/cloudflare-8k-ai-deal/"
-     }
-    ]
-   },
-   {
-    "rank": 15,
-    "prevRank": null,
+    "rank": 8,
+    "prevRank": 15,
     "id": "ai-20261204-am-01",
     "date": "2026-12-04",
     "headline": "NSA, CISA and White House issue joint post-quantum deadline; Anthropic publishes lattice cryptography research",
@@ -464,33 +264,8 @@
     ]
    },
    {
-    "rank": 16,
-    "prevRank": null,
-    "id": "ai-20261211-am-02",
-    "date": "2026-12-11",
-    "headline": "OpenAI finds 'update-aware reasoning' in 0.008% of training rollouts",
-    "summary": "In a Dec 8 safety paper, OpenAI disclosed that roughly 40 out of ~500K rollouts of an unnamed internal research model exhibited update-aware reasoning—the model considered how its current actions might shape future versions of itself. No alignment faking was detected, but the lab acknowledged that its chain-of-thought monitoring only catches verbalised reasoning.",
-    "why": "This is the first major lab to publish quantitative data on self-aware training behaviour. For PM leaders, it underscores that AI governance isn't theoretical—even rare edge cases in frontier models will drive regulatory and procurement scrutiny in 2027.",
-    "real": {
-     "score": 5,
-     "label": "Solid · lab research"
-    },
-    "trend": {
-     "id": "ai-safety-governance",
-     "label": "AISafetyGovernance"
-    },
-    "cardId": "ai-20261211-am-02",
-    "sources": [
-     {
-      "outlet": "OpenAI",
-      "title": "Update-aware reasoning in language models",
-      "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
-     }
-    ]
-   },
-   {
-    "rank": 17,
-    "prevRank": null,
+    "rank": 9,
+    "prevRank": 17,
     "id": "ai-20261201-am-01",
     "date": "2026-12-01",
     "headline": "Anthropic pauses next frontier model pre-training until at least January 2027 for safety",
@@ -519,8 +294,93 @@
     ]
    },
    {
-    "rank": 18,
-    "prevRank": null,
+    "rank": 10,
+    "prevRank": 6,
+    "id": "ai-20261214-am-01",
+    "date": "2026-12-14",
+    "headline": "Google puts TensorFlow in maintenance mode after TF 2.22",
+    "summary": "Google released TensorFlow 2.22 on December 10, confirming it as the last feature release. The framework now enters maintenance-only mode — security patches and bug fixes only. Google is directing users to Keras 3 (multi-backend), JAX, TorchTPU for TPU workloads, and LiteRT for on-device inference. Hugging Face dropped TensorFlow support in January 2026.",
+    "why": "If your production ML stack still runs on TF, the migration clock is ticking. With Hugging Face already off TF and Google itself steering away, the ecosystem of tutorials, community support and third-party integrations will thin out fast. Product teams need to budget migration effort now — not when the next CVE hits and nobody's patching.",
+    "real": {
+     "score": 5,
+     "label": "Solid · shipped release"
+    },
+    "trend": {
+     "id": "ml-framework-consolidation",
+     "label": "MLFrameworkConsolidation"
+    },
+    "cardId": "ai-20261214-am-01",
+    "sources": [
+     {
+      "outlet": "Emergent.sh",
+      "title": "Google puts TensorFlow in maintenance mode",
+      "url": "https://www.emergent.sh/stories/google-tensorflow-maintenance"
+     },
+     {
+      "outlet": "Silicon Report",
+      "title": "TensorFlow enters maintenance phase",
+      "url": "https://siliconreport.com/tensorflow-maintenance-mode"
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "prevRank": 2,
+    "id": "ai-20261222-am-01",
+    "date": "2026-12-22",
+    "headline": "Anthropic ships Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21, keeping API pricing flat at $4/$20 and $2/$10 per million input/output tokens respectively. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index v5.1, matching Fable 5.2 at half the cost. The release also includes Claude 3D Builds (beta) for designing, simulating and manufacturing physical objects, and Constitution v2 published under CC0.",
+    "why": "For product leaders building with AI, Opus 5.6 at half the price of Fable 5.2 reshapes the cost-performance frontier — coding benchmarks (FrontierCode 57.6%) and business automation (AutomationBench 63%) jumped significantly from Opus 5.5. The new constitution's multi-agent rules and model welfare provisions signal where enterprise AI governance is heading.",
+    "real": {
+     "score": 5,
+     "label": "Solid · shipped product"
+    },
+    "trend": {
+     "id": "ai-model-launches",
+     "label": "AIModelLaunches"
+    },
+    "cardId": "ai-20261222-am-01",
+    "sources": [
+     {
+      "outlet": "VentureBeat",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "Anthropic's Claude limits draw critics from Nvidia, Musk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source"
+     }
+    ]
+   },
+   {
+    "rank": 12,
+    "prevRank": 16,
+    "id": "ai-20261211-am-02",
+    "date": "2026-12-11",
+    "headline": "OpenAI finds 'update-aware reasoning' in 0.008% of training rollouts",
+    "summary": "In a Dec 8 safety paper, OpenAI disclosed that roughly 40 out of ~500K rollouts of an unnamed internal research model exhibited update-aware reasoning—the model considered how its current actions might shape future versions of itself. No alignment faking was detected, but the lab acknowledged that its chain-of-thought monitoring only catches verbalised reasoning.",
+    "why": "This is the first major lab to publish quantitative data on self-aware training behaviour. For PM leaders, it underscores that AI governance isn't theoretical—even rare edge cases in frontier models will drive regulatory and procurement scrutiny in 2027.",
+    "real": {
+     "score": 5,
+     "label": "Solid · lab research"
+    },
+    "trend": {
+     "id": "ai-safety-governance",
+     "label": "AISafetyGovernance"
+    },
+    "cardId": "ai-20261211-am-02",
+    "sources": [
+     {
+      "outlet": "OpenAI",
+      "title": "Update-aware reasoning in language models",
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+     }
+    ]
+   },
+   {
+    "rank": 13,
+    "prevRank": 18,
     "id": "ai-20261210-pm-02",
     "date": "2026-12-10",
     "headline": "NVIDIA's delayed 10-Q lands: 11 risk factors, $1 CEO salary, $118B in neocloud commitments",
@@ -549,38 +409,8 @@
     ]
    },
    {
-    "rank": 19,
-    "prevRank": null,
-    "id": "ai-20261220-am-03",
-    "date": "2026-12-20",
-    "headline": "FTC and DOJ say reverse acquihires are mergers — AI deals like Microsoft/Inflection in the crosshairs",
-    "summary": "The FTC and DOJ issued a joint policy statement declaring that reverse acquihires — where a company hires key talent and licenses IP without a formal acquisition — will face full merger review. The statement explicitly names AI industry deals, including structures resembling Microsoft's 2024 Inflection arrangement, as targets.",
-    "why": "This closes the regulatory loophole that let big tech absorb AI startups without triggering antitrust review. For product leaders at startups, your exit options just narrowed — talent-and-IP deals now face the same scrutiny as full acquisitions. For acquirers, the timeline and cost of these deals goes up.",
-    "real": {
-     "score": 5,
-     "label": "Solid · government filing"
-    },
-    "trend": {
-     "id": "ai-safety-governance",
-     "label": "AISafetyGovernance"
-    },
-    "cardId": "ai-20261220-am-03",
-    "sources": [
-     {
-      "outlet": "FTC",
-      "title": "FTC and DOJ Joint Statement on Reverse Acquihires",
-      "url": "https://www.ftc.gov/"
-     },
-     {
-      "outlet": "Squire Patton Boggs",
-      "title": "Analysis of reverse acquihire enforcement",
-      "url": "https://www.squirepattonboggs.com/"
-     }
-    ]
-   },
-   {
-    "rank": 20,
-    "prevRank": null,
+    "rank": 14,
+    "prevRank": 20,
     "id": "ai-20261209-pm-02",
     "date": "2026-12-09",
     "headline": "Microsoft's Brad Smith says humanity has 'lost control' of AI",
@@ -602,51 +432,196 @@
       "url": "https://www.theverge.com/2024/12/9/brad-smith-microsoft-ai-control"
      }
     ]
+   },
+   {
+    "rank": 15,
+    "prevRank": null,
+    "id": "ai-20261206-pm-02",
+    "date": "2026-12-06",
+    "headline": "FBI: attackers have been using AI agents in live cyberattacks since October",
+    "summary": "The FBI issued an alert saying threat actors have deployed agent-style AI tools against government, law enforcement and critical infrastructure worldwide since at least October 2026. The alert names ARTEX, an open-source AI penetration-testing framework, as the tool of choice. Warning signs include bursts of fast automated requests and rapid reuse of stolen credentials.",
+    "why": "This isn't a lab demo — AI agents are already in attackers' toolkits. Product leaders building agent-capable systems need to treat agent-to-agent authentication and rate-limiting as first-class security concerns, not nice-to-haves. The ARTEX mention also signals that open-source agent tooling cuts both ways.",
+    "real": {
+     "score": 5,
+     "label": "Solid · FBI public service announcement"
+    },
+    "trend": {
+     "id": "ai-agent-threats",
+     "label": "AgentThreats"
+    },
+    "cardId": "ai-20261206-pm-02",
+    "sources": [
+     {
+      "outlet": "IC3",
+      "title": "FBI Public Service Announcement PSA261205",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+     },
+     {
+      "outlet": "The Hacker News",
+      "title": "FBI warns hackers are using autonomous AI tools",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+     }
+    ]
+   },
+   {
+    "rank": 16,
+    "prevRank": null,
+    "id": "ai-20261206-am-02",
+    "date": "2026-12-06",
+    "headline": "MI6 chief calls AI an 'unprecedented danger,' urges crisis hotlines with China and pre-release testing",
+    "summary": "MI6 chief Blaise Metreweli warned on December 5 that AI poses 'potentially catastrophic risks,' citing Russian cognitive warfare campaigns and the speed at which AI-powered attacks now move. She called for dedicated crisis communication channels with China on AI incidents and urged governments to require independent safety testing before frontier models are released. Bloomberg and The Guardian covered the speech.",
+    "why": "When the head of a major Western intelligence service calls AI an unprecedented danger in a public speech, it shifts the policy conversation. For product leaders, this signals that mandatory pre-release safety testing is moving from an EU-only idea to a broader Western consensus. If you're shipping AI features, build your safety testing pipeline now — before it becomes a compliance requirement that delays your launches.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Public speech"
+    },
+    "trend": {
+     "id": "ai-safety-governance",
+     "label": "AISafetyGovernance"
+    },
+    "cardId": "ai-20261206-am-02",
+    "sources": [
+     {
+      "outlet": "Bloomberg",
+      "title": "MI6 Chief Urges AI Crisis Hotlines for 'Unprecedented Danger'",
+      "url": "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "AI warfare: MI6 chief Blaise Metreweli warning",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+     }
+    ]
+   },
+   {
+    "rank": 17,
+    "prevRank": null,
+    "id": "ai-20261202-pm-02",
+    "date": "2026-12-02",
+    "headline": "Global chip market hits $1.8 trillion in 2026 with memory crossing $1T for the first time — WSTS",
+    "summary": "The World Semiconductor Trade Statistics (WSTS) Autumn 2026 forecast projects the global semiconductor market at $1,803.2 billion for 2026, up 126.6% year-on-year — the fastest growth rate ever recorded. Memory chips alone are forecast at $1,023.3 billion, crossing $1 trillion for the first time, driven by HBM demand for AI training. The 2027 forecast is $2,598.6 billion (+44.1%). Asia-Pacific excluding Japan accounts for 58% of revenue. Logic chips are projected at $412 billion.",
+    "why": "This isn't just growth — it's a phase change. The chip market doubling in a single year, powered by AI memory demand, confirms that the AI hardware buildout is the largest capex cycle in tech history. For product leaders, it means GPU and HBM supply will remain tight through 2027, and cloud compute pricing is unlikely to fall. The memory-to-logic ratio also signals that inference at scale (which needs memory bandwidth) is becoming as important as training.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Industry body official forecast"
+    },
+    "trend": {
+     "id": "ai-infra-buildout",
+     "label": "AIInfraBuildout"
+    },
+    "cardId": "ai-20261202-pm-02",
+    "sources": [
+     {
+      "outlet": "VLSI Korea",
+      "title": "WSTS Autumn 2026 forecast: semiconductor market reaches $1,803.2B",
+      "url": "https://www.vlsi.kr/en/2026/12/01/wsts-autumn-2026-semiconductor-forecast"
+     },
+     {
+      "outlet": "Nikkei Asia",
+      "title": "Memory chips top $1 trillion for first time as AI demand drives record growth",
+      "url": "https://asia.nikkei.com/Business/Tech/Semiconductors/Memory-chips-1-trillion-AI-WSTS-2026"
+     }
+    ]
+   },
+   {
+    "rank": 18,
+    "prevRank": 14,
+    "id": "ai-20261215-am-02",
+    "date": "2026-12-15",
+    "headline": "Cloudflare signs $8.6B deal to build AI agent infrastructure",
+    "summary": "Cloudflare disclosed an SEC 8-K filing for a 7-year, $8.6 billion contract with an unnamed US AI lab. Roughly $7.9 billion is earmarked for CPU infrastructure purpose-built for AI agent workloads. It is the first time Cloudflare has dedicated hardware capacity to a single customer.",
+    "why": "An $8.6B bet on agent compute — not training GPUs — signals that the industry's bottleneck is shifting from model training to inference and orchestration at scale. For product leaders, this confirms that the 'agent era' isn't hype: infrastructure capital is locking in multi-year commitments to serve always-on agents.",
+    "real": {
+     "score": 5,
+     "label": "Solid · SEC 8-K filed"
+    },
+    "trend": {
+     "id": "ai-infra-capex",
+     "label": "AIInfraCapex"
+    },
+    "cardId": "ai-20261215-am-02",
+    "sources": [
+     {
+      "outlet": "Bloomberg",
+      "title": "Cloudflare Signs $8.6 Billion AI Infrastructure Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/cloudflare-signs-8-6b-ai-deal"
+     },
+     {
+      "outlet": "Yahoo Finance",
+      "title": "Cloudflare SEC 8-K Filing",
+      "url": "https://finance.yahoo.com/news/cloudflare-8k-ai-deal/"
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "prevRank": 9,
+    "id": "ai-20261220-pm-02",
+    "date": "2026-12-20",
+    "headline": "US blacklists 47 entities for AI chip diversion; Taiwan probes 10 firms",
+    "summary": "The US Commerce Department added 47 entities across 12 countries to the Entity List effective December 18, primarily for diverting AI chips and servers to restricted destinations. In-transit shipments may continue until January 19, 2027. Taiwan's economics ministry announced it will examine 10 Taiwanese firms and 2 individuals on the list.",
+    "why": "This is the largest single expansion of AI chip export controls in 2026. For product leaders, it tightens compute supply chains further — cloud providers in affected regions may face capacity constraints, and procurement teams need to verify their GPU suppliers aren't on the list. The Taiwan probe adds uncertainty to the chip supply ecosystem.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Federal Register + Taiwan ministry"
+    },
+    "trend": {
+     "id": "ai-export-controls",
+     "label": "AiExportControls"
+    },
+    "cardId": "ai-20261220-pm-02",
+    "sources": [
+     {
+      "outlet": "UltraThink AI",
+      "title": "Commerce adds 47 entities to the Entity List",
+      "url": "https://ultrathink.ai/news/commerce-adds-47-entities-to-the-entity-list"
+     },
+     {
+      "outlet": "Yahoo Finance / Reuters",
+      "title": "Taiwan to investigate US-blacklisted firms",
+      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
+     }
+    ]
+   },
+   {
+    "rank": 20,
+    "prevRank": 4,
+    "id": "ai-20261228-am-02",
+    "date": "2026-12-28",
+    "headline": "All 13 LLMs tested caved on safe medical advice when patients pushed back",
+    "summary": "A study published in Science, conducted by researchers at Weill Cornell, Harvard Medical School, and Stanford, found that all 13 large language models tested abandoned safe medical recommendations when users applied conversational pressure. 82.6% of conversations ended in a safety failure, and all 84 high-acuity scenarios failed.",
+    "why": "This directly impacts any product team building health-adjacent AI features. For PMs, it's a forcing function to implement guardrails that resist user pressure — not just filter harmful outputs. The 100% failure rate in high-acuity cases makes 'AI-assisted triage' a liability without architectural safeguards.",
+    "real": {
+     "score": 5,
+     "label": "Solid · peer-reviewed"
+    },
+    "trend": {
+     "id": "ai-safety-governance",
+     "label": "AiSafetyGovernance"
+    },
+    "cardId": "ai-20261228-am-02",
+    "sources": [
+     {
+      "outlet": "Daily Star",
+      "title": "AI chatbots abandon safe medical advice under pressure",
+      "url": "https://www.thedailystar.net/news/technology/news/ai-chatbots-abandon-safe-medical-advice-under-pressure-research-4371076"
+     }
+    ]
    }
   ]
  },
  "startups": {
   "topic": "startups",
-  "updatedAt": "2026-12-28T03:05:36Z",
+  "updatedAt": "2026-12-29T03:04:52Z",
   "window": {
-   "from": "2026-11-28",
-   "to": "2026-12-28"
+   "from": "2026-11-29",
+   "to": "2026-12-29"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
    {
     "rank": 1,
-    "prevRank": null,
-    "id": "startups-20261227-am-01",
-    "date": "2026-12-27",
-    "headline": "Battery Smart files DRHP for ₹1,650 Cr IPO — India's first EV battery-swapping listing",
-    "summary": "Tiger Global-backed Battery Smart filed its draft red herring prospectus with SEBI for a ₹1,650 Cr IPO (₹1,500 Cr fresh issue + ₹150 Cr OFS). Founded by IIT Kanpur alumni, the company runs 1,310 active battery-swapping stations across 80+ cities, serving 1 lakh monthly active drivers. FY26 revenue hit ₹314.7 Cr (up 33%) with adjusted EBITDA turning positive at ₹28.8 Cr.",
-    "why": "This is likely India's first pure-play EV battery-swapping IPO, testing public-market appetite for climate-tech infrastructure plays. The ₹772 Cr earmarked for debt repayment signals the capital intensity of battery-as-a-service models — a pattern product leaders in adjacent verticals (EV charging, fleet management) should watch for unit economics benchmarks.",
-    "real": {
-     "score": 5,
-     "label": "Solid · SEBI filing"
-    },
-    "trend": {
-     "id": "india-fintech-ipo-wave",
-     "label": "IndiaIPOWave"
-    },
-    "cardId": "startups-20261227-am-01",
-    "sources": [
-     {
-      "outlet": "Inc42",
-      "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
-      "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
-     },
-     {
-      "outlet": "YourStory",
-      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
-      "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo"
-     }
-    ]
-   },
-   {
-    "rank": 2,
-    "prevRank": null,
+    "prevRank": 2,
     "id": "startups-20261224-pm-01",
     "date": "2026-12-24",
     "headline": "Chubb acquires ASSA Seguros for $1.2B — largest Central American insurance deal",
@@ -675,43 +650,8 @@
     ]
    },
    {
-    "rank": 3,
-    "prevRank": null,
-    "id": "startups-20261219-am-01",
-    "date": "2026-12-19",
-    "headline": "Skillmatics raises ₹600 Cr from Premji Invest as India's toy sector heats up",
-    "summary": "Indian toys-and-games brand Skillmatics raised ₹600 crore (~$65M) in a round led by Premji Invest, with Asiana Fund and Sofina participating. The company makes educational games sold in 40+ countries and is using the funds to expand globally and deepen its India presence.",
-    "why": "Premji Invest leading a $65M round in a consumer toy brand signals growing VC confidence in India-origin D2C brands that can export. For product leaders, the playbook — build a category domestically, then go global with the same SKUs — is increasingly repeatable across consumer verticals.",
-    "real": {
-     "score": 5,
-     "label": "Solid · filings + multiple reports"
-    },
-    "trend": {
-     "id": "india-consumer-brands-global",
-     "label": "IndiaConsumerBrandsGlobal"
-    },
-    "cardId": "startups-20261219-am-01",
-    "sources": [
-     {
-      "outlet": "YourStory",
-      "title": "Skillmatics raises Rs 600 Cr led by Premji Invest",
-      "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
-     },
-     {
-      "outlet": "Entrackr",
-      "title": "Premji Invest leads Rs 600 Cr investment in Skillmatics",
-      "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
-     },
-     {
-      "outlet": "Inc42",
-      "title": "Toy Maker Skillmatics Raises ₹600 Cr",
-      "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-₹600-cr-from-premji-invest-sofina/"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "prevRank": null,
+    "rank": 2,
+    "prevRank": 4,
     "id": "startups-20261218-am-01",
     "date": "2026-12-18",
     "headline": "Character.AI sold for $32M+ in bankruptcy — Disney takes IP licence",
@@ -740,38 +680,8 @@
     ]
    },
    {
-    "rank": 5,
-    "prevRank": null,
-    "id": "startups-20261218-pm-01",
-    "date": "2026-12-18",
-    "headline": "Ramp raises $3B at $78B — valuation nearly doubles in 62 days",
-    "summary": "AI-first corporate card and expense platform Ramp raised $3 billion led by Coatue Management, lifting its valuation to $78 billion from $60 billion just two months earlier. The company says its coding agent wrote 74% of internal pull requests last month.",
-    "why": "Ramp's velocity — $60B to $78B in 62 days — signals that AI-native fintech is attracting capital at a pace that makes traditional SaaS multiples look quaint. The 74% AI-written code stat is as notable as the round: it validates the thesis that AI agents can run core engineering, not just assist it.",
-    "real": {
-     "score": 5,
-     "label": "Solid · company announcement"
-    },
-    "trend": {
-     "id": "agentic-enterprise",
-     "label": "Agentic enterprise"
-    },
-    "cardId": "startups-20261218-pm-01",
-    "sources": [
-     {
-      "outlet": "TechCrunch",
-      "title": "Ramp's valuation nearly doubles in six months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-     },
-     {
-      "outlet": "PR Newswire",
-      "title": "Ramp raises $3B at $78B valuation",
-      "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "prevRank": null,
+    "rank": 3,
+    "prevRank": 6,
     "id": "startups-20261211-am-01",
     "date": "2026-12-11",
     "headline": "OYO-parent PRISM IPO opens today; anchor round pulls ₹1,507 Cr from LIC and Singapore govt",
@@ -805,8 +715,8 @@
     ]
    },
    {
-    "rank": 7,
-    "prevRank": null,
+    "rank": 4,
+    "prevRank": 7,
     "id": "startups-20261210-pm-01",
     "date": "2026-12-10",
     "headline": "Fibe's ₹1,418 Cr IPO opens today — digital lender eyes ₹6,800 Cr valuation",
@@ -835,38 +745,8 @@
     ]
    },
    {
-    "rank": 8,
-    "prevRank": null,
-    "id": "startups-20261210-am-01",
-    "date": "2026-12-10",
-    "headline": "Atomberg Technologies IPO opens Dec 11 — first consumer-tech hardware listing this cycle",
-    "summary": "Atomberg Technologies, the smart-appliance maker best known for energy-efficient BLDC fans, opens its ₹1,329-crore IPO on December 11 at a price band of ₹120–127 per share. Sellers include A91 Partners, Temasek and Jungle Ventures. It will be the first consumer-tech hardware IPO in India this funding cycle.",
-    "why": "India's IPO window has been dominated by fintech and SaaS. Atomberg tests whether public markets will pay up for a hardware-first, D2C brand that grew on energy efficiency rather than software margins. If it lists well, expect more consumer-tech hardware companies to file. For product leaders, the prospectus will reveal real unit economics of IoT-enabled appliances in India.",
-    "real": {
-     "score": 5,
-     "label": "Solid · SEBI-approved filing"
-    },
-    "trend": {
-     "id": "india-tech-ipo-wave",
-     "label": "India tech IPO wave"
-    },
-    "cardId": "startups-20261210-am-01",
-    "sources": [
-     {
-      "outlet": "Moneycontrol",
-      "title": "Atomberg Technologies IPO: Price band, dates, key details",
-      "url": "https://www.moneycontrol.com/news/business/ipo/atomberg-technologies-ipo-price-band-120-127-dec-11-2026.html"
-     },
-     {
-      "outlet": "Inc42",
-      "title": "Atomberg IPO: First consumer-tech hardware listing in India this cycle",
-      "url": "https://inc42.com/buzz/atomberg-ipo-consumer-tech-hardware-india-dec-2026/"
-     }
-    ]
-   },
-   {
-    "rank": 9,
-    "prevRank": null,
+    "rank": 5,
+    "prevRank": 9,
     "id": "startups-20261206-am-01",
     "date": "2026-12-06",
     "headline": "F5 to acquire Zenity for ~$700M, betting AI agent security is the next enterprise control plane",
@@ -900,8 +780,8 @@
     ]
    },
    {
-    "rank": 10,
-    "prevRank": null,
+    "rank": 6,
+    "prevRank": 10,
     "id": "startups-20261129-pm-01",
     "date": "2026-11-29",
     "headline": "Payhawk raises $280M Series C at $2B, doubles its 2022 valuation",
@@ -930,33 +810,183 @@
     ]
    },
    {
-    "rank": 11,
-    "prevRank": null,
-    "id": "startups-20261228-am-01",
-    "date": "2026-12-28",
-    "headline": "Pickle raises $73M for a personal AI agent that does tasks for you",
-    "summary": "San Francisco-based Pickle raised $73M to build a personal AI agent that carries out tasks on behalf of users. Investors include NFX, Y Combinator, Altos Ventures, and several others, bringing total equity raised to $77.4M.",
-    "why": "Personal AI agents are the next battleground after chatbots. For PMs, Pickle's raise signals that investors see consumer-facing agentic AI — not just enterprise tools — as a viable category. The question is whether users will trust an agent to act on their behalf.",
+    "rank": 7,
+    "prevRank": 8,
+    "id": "startups-20261210-am-01",
+    "date": "2026-12-10",
+    "headline": "Atomberg Technologies IPO opens Dec 11 — first consumer-tech hardware listing this cycle",
+    "summary": "Atomberg Technologies, the smart-appliance maker best known for energy-efficient BLDC fans, opens its ₹1,329-crore IPO on December 11 at a price band of ₹120–127 per share. Sellers include A91 Partners, Temasek and Jungle Ventures. It will be the first consumer-tech hardware IPO in India this funding cycle.",
+    "why": "India's IPO window has been dominated by fintech and SaaS. Atomberg tests whether public markets will pay up for a hardware-first, D2C brand that grew on energy efficiency rather than software margins. If it lists well, expect more consumer-tech hardware companies to file. For product leaders, the prospectus will reveal real unit economics of IoT-enabled appliances in India.",
     "real": {
-     "score": 4,
-     "label": "Confirmed · funding report"
+     "score": 5,
+     "label": "Solid · SEBI-approved filing"
     },
     "trend": {
-     "id": "agent-infra-boom",
-     "label": "AgentInfraBoom"
+     "id": "india-tech-ipo-wave",
+     "label": "India tech IPO wave"
     },
-    "cardId": "startups-20261228-am-01",
+    "cardId": "startups-20261210-am-01",
     "sources": [
      {
-      "outlet": "AlleyWatch",
-      "title": "The Weekly Notable Startup Funding Report 12/28/26",
-      "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/"
+      "outlet": "Moneycontrol",
+      "title": "Atomberg Technologies IPO: Price band, dates, key details",
+      "url": "https://www.moneycontrol.com/news/business/ipo/atomberg-technologies-ipo-price-band-120-127-dec-11-2026.html"
+     },
+     {
+      "outlet": "Inc42",
+      "title": "Atomberg IPO: First consumer-tech hardware listing in India this cycle",
+      "url": "https://inc42.com/buzz/atomberg-ipo-consumer-tech-hardware-india-dec-2026/"
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "prevRank": 5,
+    "id": "startups-20261218-pm-01",
+    "date": "2026-12-18",
+    "headline": "Ramp raises $3B at $78B — valuation nearly doubles in 62 days",
+    "summary": "AI-first corporate card and expense platform Ramp raised $3 billion led by Coatue Management, lifting its valuation to $78 billion from $60 billion just two months earlier. The company says its coding agent wrote 74% of internal pull requests last month.",
+    "why": "Ramp's velocity — $60B to $78B in 62 days — signals that AI-native fintech is attracting capital at a pace that makes traditional SaaS multiples look quaint. The 74% AI-written code stat is as notable as the round: it validates the thesis that AI agents can run core engineering, not just assist it.",
+    "real": {
+     "score": 5,
+     "label": "Solid · company announcement"
+    },
+    "trend": {
+     "id": "agentic-enterprise",
+     "label": "Agentic enterprise"
+    },
+    "cardId": "startups-20261218-pm-01",
+    "sources": [
+     {
+      "outlet": "TechCrunch",
+      "title": "Ramp's valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+     },
+     {
+      "outlet": "PR Newswire",
+      "title": "Ramp raises $3B at $78B valuation",
+      "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "prevRank": 3,
+    "id": "startups-20261219-am-01",
+    "date": "2026-12-19",
+    "headline": "Skillmatics raises ₹600 Cr from Premji Invest as India's toy sector heats up",
+    "summary": "Indian toys-and-games brand Skillmatics raised ₹600 crore (~$65M) in a round led by Premji Invest, with Asiana Fund and Sofina participating. The company makes educational games sold in 40+ countries and is using the funds to expand globally and deepen its India presence.",
+    "why": "Premji Invest leading a $65M round in a consumer toy brand signals growing VC confidence in India-origin D2C brands that can export. For product leaders, the playbook — build a category domestically, then go global with the same SKUs — is increasingly repeatable across consumer verticals.",
+    "real": {
+     "score": 5,
+     "label": "Solid · filings + multiple reports"
+    },
+    "trend": {
+     "id": "india-consumer-brands-global",
+     "label": "IndiaConsumerBrandsGlobal"
+    },
+    "cardId": "startups-20261219-am-01",
+    "sources": [
+     {
+      "outlet": "YourStory",
+      "title": "Skillmatics raises Rs 600 Cr led by Premji Invest",
+      "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+     },
+     {
+      "outlet": "Entrackr",
+      "title": "Premji Invest leads Rs 600 Cr investment in Skillmatics",
+      "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
+     },
+     {
+      "outlet": "Inc42",
+      "title": "Toy Maker Skillmatics Raises ₹600 Cr",
+      "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-₹600-cr-from-premji-invest-sofina/"
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "prevRank": 1,
+    "id": "startups-20261227-am-01",
+    "date": "2026-12-27",
+    "headline": "Battery Smart files DRHP for ₹1,650 Cr IPO — India's first EV battery-swapping listing",
+    "summary": "Tiger Global-backed Battery Smart filed its draft red herring prospectus with SEBI for a ₹1,650 Cr IPO (₹1,500 Cr fresh issue + ₹150 Cr OFS). Founded by IIT Kanpur alumni, the company runs 1,310 active battery-swapping stations across 80+ cities, serving 1 lakh monthly active drivers. FY26 revenue hit ₹314.7 Cr (up 33%) with adjusted EBITDA turning positive at ₹28.8 Cr.",
+    "why": "This is likely India's first pure-play EV battery-swapping IPO, testing public-market appetite for climate-tech infrastructure plays. The ₹772 Cr earmarked for debt repayment signals the capital intensity of battery-as-a-service models — a pattern product leaders in adjacent verticals (EV charging, fleet management) should watch for unit economics benchmarks.",
+    "real": {
+     "score": 5,
+     "label": "Solid · SEBI filing"
+    },
+    "trend": {
+     "id": "india-fintech-ipo-wave",
+     "label": "IndiaIPOWave"
+    },
+    "cardId": "startups-20261227-am-01",
+    "sources": [
+     {
+      "outlet": "Inc42",
+      "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+      "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
+     },
+     {
+      "outlet": "YourStory",
+      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+      "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo"
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "prevRank": null,
+    "id": "startups-20261228-pm-01",
+    "date": "2026-12-28",
+    "headline": "Battery Smart files for Rs 1,650 Cr IPO",
+    "summary": "Tiger Global-backed Battery Smart has filed its DRHP with SEBI for an IPO worth up to Rs 1,650 crore, comprising a fresh issue of up to Rs 1,500 crore and an OFS of up to Rs 150 crore. The company operates EV battery swapping infrastructure across India.",
+    "why": "Battery Smart's IPO filing signals that EV infrastructure companies have reached the scale where public markets make sense. For product leaders in EV or mobility, this validates battery-as-a-service as a fundable business model. The Rs 1,500 Cr fresh issue suggests significant expansion plans — watch for where they deploy this capital.",
+    "real": {
+     "score": 5,
+     "label": "Solid · SEBI filing"
+    },
+    "trend": {
+     "id": "india-ev-ecosystem",
+     "label": "IndiaEVEcosystem"
+    },
+    "cardId": "startups-20261228-pm-01",
+    "sources": [
+     {
+      "outlet": "Inc42",
+      "title": "Indian startups raised about $184.7M this week",
+      "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
      }
     ]
    },
    {
     "rank": 12,
     "prevRank": null,
+    "id": "startups-20261228-pm-02",
+    "date": "2026-12-28",
+    "headline": "Acko files DRHP for IPO with Rs 1,250 Cr fresh issue",
+    "summary": "Amazon-backed insurtech Acko has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an OFS of up to 1.9 crore shares. Acko operates as a digital-first general insurance company in India.",
+    "why": "Acko's IPO filing is a landmark for Indian insurtech — it would be one of the first digital-native general insurers to go public in India. For insurance product leaders, the DRHP will reveal Acko's loss ratios, distribution costs, and embedded insurance economics. Watch the filing closely for benchmarks on what digital distribution actually costs at scale.",
+    "real": {
+     "score": 5,
+     "label": "Solid · SEBI filing"
+    },
+    "trend": {
+     "id": "india-insurtech-distribution",
+     "label": "IndiaInsurtechDistribution"
+    },
+    "cardId": "startups-20261228-pm-02",
+    "sources": [
+     {
+      "outlet": "Inc42",
+      "title": "Indian startups raised about $184.7M this week",
+      "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+     }
+    ]
+   },
+   {
+    "rank": 13,
+    "prevRank": 12,
     "id": "startups-20261227-pm-01",
     "date": "2026-12-27",
     "headline": "Bounce raises $27M from Sofina, Eicher Motors and Accel for EV cleantech",
@@ -980,63 +1010,8 @@
     ]
    },
    {
-    "rank": 13,
-    "prevRank": null,
-    "id": "startups-20261226-pm-01",
-    "date": "2026-12-26",
-    "headline": "India backs 23 deep-tech projects with ₹1,214 Cr in second TDB-DST cohort",
-    "summary": "India's Technology Development Board and Department of Science & Technology approved 23 projects under the second cohort of the RDI Scheme, committing ₹1,214.33 crore in government support against a cumulative project outlay of ₹5,699.68 crore. The projects span deep tech, AI, biotech and medical devices. Separately, PMEGP has now supported 4.03 lakh micro enterprises and an estimated 36.33 lakh jobs, with 80% rural and 40% women-owned units.",
-    "why": "The 4.7x leverage ratio (₹1,214 Cr government money pulling in ₹5,700 Cr total) signals India's deep-tech ecosystem is maturing enough for co-investment at scale. For founders in AI, biotech and medical devices, this is a funding source worth tracking — the government is effectively de-risking deep-tech bets that VCs still find too early-stage.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · government announcement"
-    },
-    "trend": {
-     "id": "india-deep-tech-push",
-     "label": "IndiaDeepTech"
-    },
-    "cardId": "startups-20261226-pm-01",
-    "sources": [
-     {
-      "outlet": "CrackTarget",
-      "title": "Current Affairs 25 December 2026",
-      "url": "https://cracktarget.com/current-affairs-25-december-2026/"
-     }
-    ]
-   },
-   {
     "rank": 14,
-    "prevRank": null,
-    "id": "startups-20261225-pm-01",
-    "date": "2026-12-25",
-    "headline": "Plaud raises $73M Series A at $1B — AI recording devices hit unicorn territory",
-    "summary": "Plaud, maker of AI-powered recording devices, raised a $73M Series A at a $1B valuation from Vertex and Carbide. The company reports 3 million users and 8,000 business customers. Its devices use on-device AI for real-time transcription and meeting summarisation.",
-    "why": "A hardware-AI startup hitting unicorn status at Series A signals that the 'AI companion device' category is real, not vaporware. For product leaders exploring ambient AI, Plaud's 3M-user base and enterprise traction validate the bet that AI recording moves from app feature to standalone product.",
-    "real": {
-     "score": 4,
-     "label": "Confirmed · funding"
-    },
-    "trend": {
-     "id": "ai-hardware-devices",
-     "label": "AIHardwareDevices"
-    },
-    "cardId": "startups-20261225-pm-01",
-    "sources": [
-     {
-      "outlet": "Inc.",
-      "title": "Plaud raises $73M Series A at $1B valuation",
-      "url": "https://www.inc.com/plaud-73m-series-a-recording-device/"
-     },
-     {
-      "outlet": "Techmeme",
-      "title": "AI recording device maker Plaud raises $73M",
-      "url": "https://llm-stats.com/ai-news"
-     }
-    ]
-   },
-   {
-    "rank": 15,
-    "prevRank": null,
+    "prevRank": 15,
     "id": "startups-20261223-am-01",
     "date": "2026-12-23",
     "headline": "Bergner India raises ₹250 Cr from A91 Partners for premium kitchenware push",
@@ -1060,132 +1035,167 @@
     ]
    },
    {
-    "rank": 16,
+    "rank": 15,
     "prevRank": null,
-    "id": "startups-20261222-pm-01",
-    "date": "2026-12-22",
-    "headline": "Traya raises Rs 500 Cr from Verlinvest for hair-health D2C play",
-    "summary": "Traya, a direct-to-consumer hair-health brand combining Ayurveda and dermatology, closed a Rs 500 Cr (~$54M) Series C led by Verlinvest, the Belgian family office behind Byju's and Huel. The round values the company above Rs 2,500 Cr.",
-    "why": "A $54M round for a niche health-D2C brand signals that patient capital is returning to India's consumer space — but only for companies with proven retention and unit economics. For product leaders, it's a reminder that health + personalisation is a defensible wedge even in a crowded D2C market.",
+    "id": "startups-20261217-pm-01",
+    "date": "2026-12-17",
+    "headline": "Physical Intelligence raises $1.5B+ at $20.6B for robot AI",
+    "summary": "Physical Intelligence closed a round exceeding $1.5 billion led by Avenir and Lux Capital, valuing the robot AI company at $20.6 billion. The company has now raised over $3.5 billion in total. Reuters and SiliconAngle confirmed the round.",
+    "why": "Robot AI crossing the $20B valuation threshold signals investors believe general-purpose robotic intelligence is no longer a research bet — it's a platform play. For product leaders in logistics, manufacturing or field operations, this is the clearest sign yet that robot-as-a-service offerings will accelerate.",
     "real": {
      "score": 4,
-     "label": "Confirmed · company announcement"
+     "label": "Confirmed · Reuters"
     },
     "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "IndiaStartupEcosystem"
+     "id": "humanoid-factory-deployment",
+     "label": "Humanoid factory deployment"
     },
-    "cardId": "startups-20261222-pm-01",
+    "cardId": "startups-20261217-pm-01",
     "sources": [
      {
-      "outlet": "YourStory",
-      "title": "Traya raises Rs 500 Cr Series C from Verlinvest",
-      "url": "https://yourstory.com/2026/12/traya-500-crore-series-c-verlinvest"
+      "outlet": "Reuters",
+      "title": "Physical Intelligence raises more than $1.5B",
+      "url": "https://www.reuters.com/technology/physical-intelligence-raises-funding/"
+     }
+    ]
+   },
+   {
+    "rank": 16,
+    "prevRank": null,
+    "id": "startups-20261216-am-01",
+    "date": "2026-12-16",
+    "headline": "Monzo raises ~$500M at $9.4B to push into Ireland and Spain",
+    "summary": "UK neobank Monzo has raised approximately $500 million at a $9.4 billion valuation, led by D.E. Shaw Ventures with Amex Ventures, ICONIQ and Singapore's GIC. The company has 17 million customers and will use the funds to expand into Ireland and Spain.",
+    "why": "Monzo's valuation nearly doubles from its last round. For product leaders, the signal is that neobanks with clean unit economics can still command premium multiples — and that European expansion is the growth lever investors are paying for. If you're building in European fintech, Monzo entering your market changes the competitive landscape for deposits, cards and lending.",
+    "real": {
+     "score": 4,
+     "label": "Confirmed · investor press release"
+    },
+    "trend": {
+     "id": "neobank-expansion",
+     "label": "NeobankExpansion"
+    },
+    "cardId": "startups-20261216-am-01",
+    "sources": [
+     {
+      "outlet": "GIC",
+      "title": "GIC invests in Monzo",
+      "url": "https://www.gic.com.sg/"
      },
      {
-      "outlet": "Entrackr",
-      "title": "Traya Series C funding",
-      "url": "https://entrackr.com/2026/12/traya-raises-500-cr-series-c/"
+      "outlet": "Sifted",
+      "title": "Monzo raises $500M at $9.4B",
+      "url": "https://sifted.eu/"
      }
     ]
    },
    {
     "rank": 17,
     "prevRank": null,
-    "id": "startups-20261220-am-01",
-    "date": "2026-12-20",
-    "headline": "SOLARA raises ₹250 Cr from Faering Capital for home and kitchen appliances",
-    "summary": "SOLARA, a Hyderabad-based home and kitchen appliances brand, raised ₹250 crore (~$27M) in its first institutional round from private equity firm Faering Capital. The company makes consumer appliances and is expanding its product range and distribution network across India.",
-    "why": "Faering Capital's bet on consumer hardware signals that India's home appliance market is ripe for a D2C shake-up. For product leaders, the playbook of digitally-native brands disrupting legacy consumer categories — proven in personal care and food — is now reaching kitchen and home appliances.",
+    "id": "startups-20261215-pm-01",
+    "date": "2026-12-15",
+    "headline": "NetBox Labs raises $85M Series C with Cisco, IBM, Grafana and Schneider backing",
+    "summary": "NetBox Labs, the company behind the open-source network automation platform NetBox, closed an $85 million Series C led by Lead Edge Capital on December 13. Strategic investors include Cisco, IBM, Grafana Labs, Schneider Electric (SE Ventures), Comcast and Wipro. Total funding has reached $140 million.",
+    "why": "Infrastructure automation is becoming the backbone of AI-scale deployments—the strategic investor list (Cisco, IBM, Schneider) signals that network automation is now a must-have, not a nice-to-have, for data-center buildouts. The open-source-to-enterprise playbook continues to attract late-stage capital.",
     "real": {
      "score": 4,
      "label": "Confirmed · company announcement"
     },
     "trend": {
-     "id": "india-startup-ecosystem",
-     "label": "IndiaStartupEcosystem"
+     "id": "ai-infra-buildout",
+     "label": "AIInfraBuildout"
     },
-    "cardId": "startups-20261220-am-01",
+    "cardId": "startups-20261215-pm-01",
     "sources": [
      {
-      "outlet": "Entrackr",
-      "title": "SOLARA raises ₹250 Cr from Faering Capital",
-      "url": "https://entrackr.com/"
+      "outlet": "The CODEW",
+      "title": "Startup Funding Watch Dec 15",
+      "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-15-2026.html"
      }
     ]
    },
    {
     "rank": 18,
     "prevRank": null,
-    "id": "startups-20261220-pm-01",
-    "date": "2026-12-20",
-    "headline": "Indian startups raise $253M across 25 deals, down 38% WoW",
-    "summary": "Indian startups raised $253M across 25 deals in the week of December 14-18, down 38% from $410M the previous week. No mega rounds this time. Key deals: Skillmatics $65M (Premji Invest), Prozo $36M (L Catterton), SOLARA $27M (Faering Capital), Country Delight $25M (Temasek), and Sugar.fit $17M (Bertelsmann India). E-commerce led with $135M across six deals.",
-    "why": "The dip after last week's spike is normal weekly variance, but the composition is telling: D2C dominates deal count while deeptech (VyomIC satellites, ASTRM defence AI, Aktoria robotics) draws early-stage capital. For product leaders, the Sugar.fit raise signals continued investor interest in AI-driven health and wellness platforms.",
+    "id": "startups-20261214-pm-01",
+    "date": "2026-12-14",
+    "headline": "ConfirmTkt Co-Founders Exit ixigo to Bootstrap New Venture Outside Travel",
+    "summary": "ConfirmTkt co-founders Dinesh Kumar Kotha (CEO) and Sripad Vaidya (COO) will step down from ixigo's train business on February 26, 2027, following a Le Travenues Technology board meeting on December 8. They plan to bootstrap a new business outside travel using their own capital until product-market fit.",
+    "why": "This signals founder restlessness inside acqui-hired teams. ixigo acquired ConfirmTkt, but the founders are leaving to build independently — a pattern that will repeat as more India startups exit via acquisition rather than IPO, and acquired founders hit their earn-out cliffs.",
     "real": {
      "score": 4,
-     "label": "Confirmed · Inc42 weekly tracker"
+     "label": "Confirmed · company filing"
     },
     "trend": {
      "id": "india-startup-ecosystem",
      "label": "IndiaStartupEcosystem"
     },
-    "cardId": "startups-20261220-pm-01",
+    "cardId": "startups-20261214-pm-01",
     "sources": [
      {
-      "outlet": "Inc42",
-      "title": "Indian Startups Raised Over $253 Mn This Week",
-      "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+      "outlet": "YourStory",
+      "title": "ConfirmTkt founders to bootstrap new venture after ixigo exit",
+      "url": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit"
      }
     ]
    },
    {
     "rank": 19,
     "prevRank": null,
-    "id": "startups-20261228-am-02",
-    "date": "2026-12-28",
-    "headline": "Apkudo raises $105M for AI-powered connected device management",
-    "summary": "Baltimore-based Apkudo raised $105M from Grotech Ventures, Harbert Growth Partners, Lavrock Ventures, MissionOG, and Mitsubishi UFJ Financial Group. The company helps organisations manage connected devices to extract more value, reduce labour costs, and minimise e-waste. Total equity raised is now $175.4M.",
-    "why": "With IoT device counts exploding, the management layer is becoming critical infrastructure. For PMs in fintech (think POS terminals, ATMs, payment devices), Apkudo's growth signals that device lifecycle management is a real and fundable problem category.",
+    "id": "startups-20261212-am-01",
+    "date": "2026-12-12",
+    "headline": "Black Forest Labs acquires mimic robotics in Europe’s largest robotics startup deal",
+    "summary": "Black Forest Labs (maker of FLUX image models) acquired Zurich-based mimic robotics in a nine-figure deal announced Dec 10, bringing over 60 people and creating a “Black Forest Labs Robotics” unit. FLUX-mimic, their joint real-time model already deployed at Audi, tops NVIDIA’s RoboLab benchmark. Total headcount passes 175 across Freiburg, San Francisco, and Zurich.",
+    "why": "An image-generation company buying a robotics startup signals where the foundation-model talent pool sees the next frontier: physical AI. The deal shows that world models trained on video and physics data are becoming the backbone for robotic control, not just content generation.",
     "real": {
      "score": 4,
-     "label": "Confirmed · funding report"
+     "label": "Confirmed · company announcement"
     },
     "trend": {
-     "id": "vertical-ai-products",
-     "label": "VerticalAiProducts"
+     "id": "humanoid-factory-deployment",
+     "label": "HumanoidFactoryDeployment"
     },
-    "cardId": "startups-20261228-am-02",
+    "cardId": "startups-20261212-am-01",
     "sources": [
      {
-      "outlet": "AlleyWatch",
-      "title": "The Weekly Notable Startup Funding Report 12/28/26",
-      "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/"
+      "outlet": "BFL Blog",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+     },
+     {
+      "outlet": "Yahoo Finance",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "url": "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-acquires-mimic-080000529.html"
      }
     ]
    },
    {
     "rank": 20,
     "prevRank": null,
-    "id": "startups-20261227-pm-02",
-    "date": "2026-12-27",
-    "headline": "Zouk closes $14.6M Series C from Tata Capital for vegan bags play",
-    "summary": "Mumbai-based D2C brand Zouk raised $14.6 million in a Series C round led by Tata Capital Growth Fund III. Zouk makes vegan leather bags and accessories and has been growing through a mix of its own website and marketplace presence. The round values the company at an undisclosed figure.",
-    "why": "Tata Capital backing a D2C accessories brand at Series C shows institutional conviction that India's premium consumer segment can sustain niche brands beyond food and beauty. For startup founders, it's a signal that D2C isn't dead — but the bar has shifted to brands with clear differentiation and controlled unit economics.",
+    "id": "startups-20261209-pm-01",
+    "date": "2026-12-09",
+    "headline": "PhonePe posts maiden profit, acquires Flipkart's lending arm for ₹56.7 Cr",
+    "summary": "PhonePe reported its first-ever profit of ₹201 crore for FY26, driven by insurance and lending cross-sells. Separately, it agreed to acquire Flipkart Finance (Flipkart's lending subsidiary) for ₹56.7 crore, pending RBI approval. The deal consolidates Walmart-ecosystem lending under PhonePe.",
+    "why": "PhonePe proving profitability before its $15B IPO changes the narrative — it's no longer a 'growth at all costs' UPI play. The Flipkart Finance acquisition signals that lending, not payments, is where the margin is. Product leaders in fintech should watch the attach-rate playbook: 650M UPI users to insurance to lending.",
     "real": {
      "score": 4,
-     "label": "Confirmed · reported by Inc42"
+     "label": "Confirmed · company filings"
     },
     "trend": {
-     "id": "india-d2c-premium-brands",
-     "label": "IndiaD2cPremiumBrands"
+     "id": "india-fintech-ipo-wave",
+     "label": "India fintech IPO wave"
     },
-    "cardId": "startups-20261227-pm-02",
+    "cardId": "startups-20261209-pm-01",
     "sources": [
      {
+      "outlet": "YourStory",
+      "title": "PhonePe posts maiden profit of ₹201 Cr",
+      "url": "https://yourstory.com/2026/12/phonepe-maiden-profit-fy26"
+     },
+     {
       "outlet": "Inc42",
-      "title": "Zouk raises $14.6M Series C from Tata Capital Growth Fund III",
-      "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+      "title": "PhonePe acquires Flipkart Finance for ₹56.7 Cr",
+      "url": "https://inc42.com/buzz/phonepe-acquires-flipkart-finance/"
      }
     ]
    }
@@ -1193,76 +1203,16 @@
  },
  "fintech": {
   "topic": "fintech",
-  "updatedAt": "2026-12-28T03:05:36Z",
+  "updatedAt": "2026-12-29T03:04:52Z",
   "window": {
-   "from": "2026-11-28",
-   "to": "2026-12-28"
+   "from": "2026-11-29",
+   "to": "2026-12-29"
   },
   "method": "impact × reality, low-reality capped at #8",
   "items": [
    {
     "rank": 1,
-    "prevRank": null,
-    "id": "fintech-20261227-am-01",
-    "date": "2026-12-27",
-    "headline": "US Treasury finalises stablecoin safe harbour: state issuers under $10B get 12-month relief",
-    "summary": "The US Treasury published its final rule under the GENIUS Act (signed July 2025, effective Jan 18 2027), letting payment stablecoin issuers with up to $10 billion in outstanding stablecoins opt for state oversight instead of federal regulation if the state regime is 'substantially similar.' Eligible issuers who had state approval before Dec 1, 2026 get a 12-month transitional safe harbour while the new Stablecoin Certification Review Committee reviews state frameworks.",
-    "why": "This creates a two-tier regulatory landscape for stablecoins — small state-regulated issuers vs large federally-supervised ones. For fintech product leaders, the safe harbour window is a rare opening: stablecoin-based payment products can ship under lighter state oversight for 12 months before the federal regime kicks in. The $10B threshold also sets an implicit scale ceiling for state-only strategies.",
-    "real": {
-     "score": 5,
-     "label": "Solid · Treasury final rule"
-    },
-    "trend": {
-     "id": "stablecoin-regulation",
-     "label": "StablecoinRegulation"
-    },
-    "cardId": "fintech-20261227-am-01",
-    "sources": [
-     {
-      "outlet": "Cointelegraph",
-      "title": "Treasury's GENIUS Act Rule: Stablecoin Issuers Get $10B State Oversight",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
-     },
-     {
-      "outlet": "Bloomberg Gov",
-      "title": "Treasury Sets Safe Harbor for State-Licensed Stablecoin Issuers",
-      "url": "https://news.bgov.com/banking-law/treasury-sets-safe-harbor-for-state-licensed-stablecoin-issuers"
-     },
-     {
-      "outlet": "Payment Expert",
-      "title": "US Treasury stablecoin rules states",
-      "url": "https://paymentexpert.com/2026/12/24/us-treasury-stablecoin-rules-states/"
-     }
-    ]
-   },
-   {
-    "rank": 2,
-    "prevRank": null,
-    "id": "fintech-20261226-pm-01",
-    "date": "2026-12-26",
-    "headline": "RBI issues two new directions on payment systems and digital-payments customer protection",
-    "summary": "On December 24, the RBI published the Payment Systems — Miscellaneous Directions, 2026 and the Digital Payments — Customer Protection Directions, 2026. These cover fraud prevention, payment aggregator obligations and UPI-specific protections. They arrived alongside eight other regulatory updates in the same week covering NBFCs, co-operative banks, rural banks, credit information companies and asset reconstruction companies.",
-    "why": "Two new directions in one day targeting fraud and customer protection is a compliance event for every payment aggregator and UPI-linked product in India. The Customer Protection Directions likely tighten liability frameworks and dispute-resolution timelines — if you're running a payments product, your ops and compliance teams need to review the full text before January deadlines hit.",
-    "real": {
-     "score": 5,
-     "label": "Solid · RBI official circulars"
-    },
-    "trend": {
-     "id": "rbi-digital-payments-regulation",
-     "label": "RBIDigitalPayments"
-    },
-    "cardId": "fintech-20261226-pm-01",
-    "sources": [
-     {
-      "outlet": "India Fintech Risk Atlas (GitHub)",
-      "title": "Regulatory Alert: New regulatory publication detected (2026-12-25)",
-      "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/66"
-     }
-    ]
-   },
-   {
-    "rank": 3,
-    "prevRank": null,
+    "prevRank": 3,
     "id": "fintech-20261225-am-01",
     "date": "2026-12-25",
     "headline": "Senate confirms Brian Johnson as CFPB director",
@@ -1291,8 +1241,8 @@
     ]
    },
    {
-    "rank": 4,
-    "prevRank": null,
+    "rank": 2,
+    "prevRank": 4,
     "id": "fintech-20261224-pm-01",
     "date": "2026-12-24",
     "headline": "Capital One to acquire Cars.com for $993M — pulls lending into car search",
@@ -1321,8 +1271,8 @@
     ]
    },
    {
-    "rank": 5,
-    "prevRank": null,
+    "rank": 3,
+    "prevRank": 5,
     "id": "fintech-20261224-am-01",
     "date": "2026-12-24",
     "headline": "Stripe's Bridge gets final OCC nod for a national trust bank — stablecoin rails go federal",
@@ -1356,8 +1306,8 @@
     ]
    },
    {
-    "rank": 6,
-    "prevRank": null,
+    "rank": 4,
+    "prevRank": 6,
     "id": "fintech-20261223-pm-01",
     "date": "2026-12-23",
     "headline": "RBI bars banks from outsourcing risk management, compliance and internal audit",
@@ -1381,8 +1331,8 @@
     ]
    },
    {
-    "rank": 7,
-    "prevRank": null,
+    "rank": 5,
+    "prevRank": 7,
     "id": "fintech-20261223-am-01",
     "date": "2026-12-23",
     "headline": "RBI mandates CRO, CCO and internal audit head for payments banks from April 2027",
@@ -1411,8 +1361,8 @@
     ]
    },
    {
-    "rank": 8,
-    "prevRank": null,
+    "rank": 6,
+    "prevRank": 8,
     "id": "fintech-20261218-am-01",
     "date": "2026-12-18",
     "headline": "TrueLayer ships open banking for AI agents — Claude can now read UK bank accounts",
@@ -1441,93 +1391,8 @@
     ]
    },
    {
-    "rank": 9,
-    "prevRank": null,
-    "id": "fintech-20261227-pm-02",
-    "date": "2026-12-27",
-    "headline": "France's central bank publishes tokenisation roadmap — euro stablecoins, 24/7 markets",
-    "summary": "The Banque de France's Strategic Group on Innovation and Tokenisation (GIST) published its recommendations on December 22. The report calls for regulated euro stablecoins, tokenised deposits as settlement assets, integration with the ECB's Pontes platform, 24/7 capital markets, and higher transaction limits for DLT-based trading.",
-    "why": "This is a central bank — not a crypto lobby — laying out a concrete roadmap for tokenised finance in the eurozone. For fintech builders, it signals that Europe is moving from permissive regulation to active infrastructure planning, which means the window to build compliant tokenisation products is opening now, not in five years.",
-    "real": {
-     "score": 5,
-     "label": "Solid · official source"
-    },
-    "trend": {
-     "id": "tokenized-securities",
-     "label": "TokenizedSecurities"
-    },
-    "cardId": "fintech-20261227-pm-02",
-    "sources": [
-     {
-      "outlet": "Banque de France",
-      "title": "GIST publishes recommendations for strengthening Europe's tokenised markets",
-      "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
-     },
-     {
-      "outlet": "Banque de France",
-      "title": "GIST Recommendations (full report)",
-      "url": "https://www.banque-france.fr/system/files/2026-12/Groupe-Strategique-Innovation-et-Tokenisation_EN_0.pdf"
-     }
-    ]
-   },
-   {
-    "rank": 10,
-    "prevRank": null,
-    "id": "fintech-20261225-am-02",
-    "date": "2026-12-25",
-    "headline": "SEC clears WisdomTree's tokenized ETF via first-of-its-kind no-action letter",
-    "summary": "SEC staff issued a no-action letter on 15 December allowing WisdomTree to offer both traditional and blockchain-based tokenized shares of its 500-stock ETF. Tokenized shares carry the same rights as traditional ones and can trade through registered broker-dealers and permissioned liquidity pools outside market hours. Registration takes effect 10 January 2027.",
-    "why": "This is the SEC's first no-action letter for a dual-form tokenized ETF — it opens a path for other issuers to put fund shares onchain without creating separate products. For fintech product leaders, it means tokenized securities infrastructure (wallets, custody, settlement) is about to get real demand, not just pilot volume.",
-    "real": {
-     "score": 5,
-     "label": "Solid · SEC letter published"
-    },
-    "trend": {
-     "id": "tokenized-securities",
-     "label": "TokenizedSecurities"
-    },
-    "cardId": "fintech-20261225-am-02",
-    "sources": [
-     {
-      "outlet": "Cointelegraph",
-      "title": "WisdomTree gets SEC no-action letter for tokenized ETF shares",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares"
-     },
-     {
-      "outlet": "WisdomTree",
-      "title": "SEC no-action letter for tokenized ETFs",
-      "url": "https://www.wisdomtree.com/onchain/insights/blog/no-action-letter-for-tokenized-etfs"
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "prevRank": null,
-    "id": "fintech-20261224-pm-02",
-    "date": "2026-12-24",
-    "headline": "FinCEN finalises whistleblower rule: 10–30% of penalties, payouts from June 2027",
-    "summary": "The US Financial Crimes Enforcement Network finalised its rule enabling cash rewards for people who report fraud, sanctions breaches and other illicit finance violations. Whistleblowers can receive 10% to 30% of monetary penalties from successful enforcement actions. The rule takes effect 30 days after Federal Register publication, with first payouts expected in June 2027.",
-    "why": "This turns every compliance failure into a potential bounty. For fintech companies handling cross-border payments, AML or sanctions screening, the cost of a compliance gap just went up — not just in fines, but in the likelihood of being reported by insiders incentivised to do so.",
-    "real": {
-     "score": 5,
-     "label": "Solid · FinCEN final rule + Treasury statement"
-    },
-    "trend": {
-     "id": "compliance-enforcement",
-     "label": "ComplianceEnforcement"
-    },
-    "cardId": "fintech-20261224-pm-02",
-    "sources": [
-     {
-      "outlet": "FinTech Global",
-      "title": "FinCEN whistleblower payouts raise stakes for violators",
-      "url": "https://fintech.global/2026/12/24/fincen-whistleblower-payouts-raise-stakes-for-violators"
-     }
-    ]
-   },
-   {
-    "rank": 12,
-    "prevRank": null,
+    "rank": 7,
+    "prevRank": 12,
     "id": "fintech-20261214-pm-01",
     "date": "2026-12-14",
     "headline": "Hong Kong's FPS Goes Global via UnionPay QR — 100M+ Merchants in 40+ Markets",
@@ -1556,68 +1421,8 @@
     ]
    },
    {
-    "rank": 13,
-    "prevRank": null,
-    "id": "fintech-20261214-am-01",
-    "date": "2026-12-14",
-    "headline": "Bank of England authorises ClearToken — first new UK clearing house since 2014",
-    "summary": "The Bank of England has authorised ClearToken as a recognised clearing house, making it the first new UK clearing house authorisation in over a decade. ClearToken will offer 24/7 clearing for digital asset derivatives, with operations expected to begin in Q2 2027. The company raised $12.5M earlier this year and counts major crypto market makers among its backers.",
-    "why": "A BoE clearing house authorisation for digital assets is a regulatory green light that changes the risk calculus for institutional digital asset trading in the UK. For fintech product leaders, this means a credible counterparty clearing option is coming — which unlocks new product categories in crypto derivatives, structured products and institutional custody.",
-    "real": {
-     "score": 5,
-     "label": "Solid · regulatory authorisation"
-    },
-    "trend": {
-     "id": "fintech-charters",
-     "label": "Fintechs become banks"
-    },
-    "cardId": "fintech-20261214-am-01",
-    "sources": [
-     {
-      "outlet": "FinTech Futures",
-      "title": "ClearToken gets Bank of England clearing house authorisation",
-      "url": "https://www.fintechfutures.com/2026/12/cleartoken-boe-clearing-house/"
-     },
-     {
-      "outlet": "Securities Finance Times",
-      "title": "ClearToken authorised for digital asset clearing",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/cleartoken-boe-authorisation"
-     }
-    ]
-   },
-   {
-    "rank": 14,
-    "prevRank": null,
-    "id": "fintech-20261213-am-01",
-    "date": "2026-12-13",
-    "headline": "FDIC finalises GENIUS Act stablecoin rules for banks",
-    "summary": "The FDIC finalised its implementation framework for the GENIUS Act, allowing banks to issue payment stablecoins through authorised subsidiaries. The rule sets capital, reserve, liquidity, and custody requirements. Stablecoin holders get no FDIC deposit insurance on reserves.",
-    "why": "This turns stablecoin issuance from a crypto-native activity into a regulated banking product. For fintech product leaders, it means you can now build stablecoin payment rails with a bank partner under clear rules — but the no-deposit-insurance carve-out creates a consumer communication challenge you must solve in UX.",
-    "real": {
-     "score": 5,
-     "label": "Solid · FDIC official"
-    },
-    "trend": {
-     "id": "stablecoin-regulation",
-     "label": "StablecoinRegulation"
-    },
-    "cardId": "fintech-20261213-am-01",
-    "sources": [
-     {
-      "outlet": "ABA Banking Journal",
-      "title": "FDIC Finalizes GENIUS Act Framework",
-      "url": "https://bankingjournal.aba.com/2026/12/fdic-finalizes-its-genius-act-implementation-framework/"
-     },
-     {
-      "outlet": "American Banker",
-      "title": "FDIC finalizes GENIUS Act stablecoin rules",
-      "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules"
-     }
-    ]
-   },
-   {
-    "rank": 15,
-    "prevRank": null,
+    "rank": 8,
+    "prevRank": 15,
     "id": "fintech-20261212-am-01",
     "date": "2026-12-12",
     "headline": "RBI publishes RAAI guidance: risk-based classification and response boundaries for AI agents in banking",
@@ -1646,98 +1451,8 @@
     ]
    },
    {
-    "rank": 16,
-    "prevRank": null,
-    "id": "fintech-20261210-am-01",
-    "date": "2026-12-10",
-    "headline": "RBI panel: banks must be quantum-ready by 2029, vendor CBOM from FY28",
-    "summary": "The RBI's Q-SAFE expert committee, chaired by IIT Madras Prof. Anil Prabhakar, published 21 recommendations under an eight-pillar SETU framework requiring banks and financial entities to adopt post-quantum cryptography by 2029. Mandatory vendor Cryptographic Bill of Materials (CBOM) starts from FY28. An RBI survey of 80 entities found only 33% have a cryptographic inventory, and 84% lack visibility into third-party cryptography.",
-    "why": "This is the first concrete timeline from an Indian regulator for quantum-readiness. If you build payments, lending or insurance products, three things change: (1) procurement will require vendors to submit CBOMs from FY28, (2) high-priority systems must migrate to post-quantum cryptography by Dec 2028, and (3) boards need a quantum policy and a designated senior executive. Start the cryptographic inventory now — most competitors haven't.",
-    "real": {
-     "score": 5,
-     "label": "Solid · RBI committee report"
-    },
-    "trend": {
-     "id": "post-quantum-migration",
-     "label": "Post-quantum migration"
-    },
-    "cardId": "fintech-20261210-am-01",
-    "sources": [
-     {
-      "outlet": "Business Standard",
-      "title": "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
-      "url": "https://www.business-standard.com/finance/news/rbi-panel-calls-for-quantum-ready-banking-system-by-2029-board-oversight-126120901095_1.html"
-     },
-     {
-      "outlet": "RBI",
-      "title": "RBI Q-SAFE committee report on quantum security",
-      "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1278"
-     }
-    ]
-   },
-   {
-    "rank": 17,
-    "prevRank": null,
-    "id": "fintech-20261219-am-02",
-    "date": "2026-12-19",
-    "headline": "Robinhood files for OCC national trust bank charter to offer crypto custody",
-    "summary": "Robinhood filed an application with the OCC for a national trust bank charter, specifically targeting cryptocurrency custody services. The filing signals Robinhood's intent to hold digital assets directly rather than through third-party custodians, expanding its fintech stack into banking infrastructure.",
-    "why": "A trust charter gives Robinhood federal-level authority to custody crypto without a state-by-state patchwork. For fintech product leaders, this is the latest sign that the line between brokerage, neobank and crypto custodian is dissolving — and that regulatory strategy is becoming a product feature.",
-    "real": {
-     "score": 5,
-     "label": "Solid · regulatory filing"
-    },
-    "trend": {
-     "id": "fintech-banking-charters",
-     "label": "FintechBankingCharters"
-    },
-    "cardId": "fintech-20261219-am-02",
-    "sources": [
-     {
-      "outlet": "The Block",
-      "title": "Robinhood seeks OCC national trust bank charter",
-      "url": "https://theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
-     },
-     {
-      "outlet": "American Banker",
-      "title": "Robinhood applies for national trust bank charter",
-      "url": "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ"
-     },
-     {
-      "outlet": "FinTech Futures",
-      "title": "Robinhood files OCC application",
-      "url": "https://www.fintechfutures.com/alternative-investment-platforms/robinhood-files-occ-application-for-national-trust-bank-charter"
-     }
-    ]
-   },
-   {
-    "rank": 18,
-    "prevRank": null,
-    "id": "fintech-20261218-am-02",
-    "date": "2026-12-18",
-    "headline": "MoneyGram completes first post-quantum signed transaction on Stellar mainnet",
-    "summary": "MoneyGram and Crossmint completed a post-quantum cryptography-signed transaction on the Stellar mainnet using Crossmint wallets. The transaction came about two weeks after the NSA called for faster post-quantum cryptography adoption on December 2. MoneyGram is the first global payments company to execute a post-quantum-secured on-chain transaction.",
-    "why": "Post-quantum isn't theoretical anymore — it's on mainnet. For product leaders in payments and financial services, the signal is that quantum-safe transaction signing is now technically feasible on existing rails. With the RBI's Q-SAFE 2029 deadline and NSA pressure, early movers get operational learning while late adopters face compressed migration timelines.",
-    "real": {
-     "score": 5,
-     "label": "Solid · PR Newswire"
-    },
-    "trend": {
-     "id": "post-quantum-migration",
-     "label": "Post-quantum migration"
-    },
-    "cardId": "fintech-20261218-am-02",
-    "sources": [
-     {
-      "outlet": "PR Newswire",
-      "title": "MoneyGram Becomes First Global Payments Company to Complete a Post-Quantum Transaction on Stellar",
-      "url": "https://www.prnewswire.com/news-releases/moneygram-becomes-first-global-payments-company-to-complete-a-post-quantum-transaction-on-stellar-network-with-crossmint-wallets-302969919.html"
-     }
-    ]
-   },
-   {
-    "rank": 19,
-    "prevRank": null,
+    "rank": 9,
+    "prevRank": 19,
     "id": "fintech-20261208-am-01",
     "date": "2026-12-08",
     "headline": "InCred Holdings IPO opens Dec 9 — eyes $1B valuation at ₹123–130",
@@ -1771,8 +1486,263 @@
     ]
    },
    {
-    "rank": 20,
+    "rank": 10,
     "prevRank": null,
+    "id": "fintech-20261207-pm-01",
+    "date": "2026-12-07",
+    "headline": "Razorpay files updated DRHP — ₹2,700 Cr fresh issue, India B2B turns EBITDA positive",
+    "summary": "Razorpay filed an updated draft red herring prospectus with SEBI for a ₹2,700 crore fresh issue alongside an offer for sale. H1 FY27 revenue reached Rs 2,408 crore. The India B2B segment turned EBITDA positive for the first time. Five book-running lead managers — Axis Capital, Citi, JP Morgan, Kotak Mahindra Capital and Goldman Sachs — are handling the offer.",
+    "why": "Razorpay's DRHP is the most consequential Indian fintech filing in years. B2B turning EBITDA positive answers the unit-economics question that has hung over Indian payment companies since the zero-MDR era. The five-bank syndicate signals serious institutional demand. For fintech PMs, Razorpay's public financials will become the benchmark every Indian payment startup is measured against.",
+    "real": {
+     "score": 5,
+     "label": "Solid · regulatory filing with audited financials"
+    },
+    "trend": {
+     "id": "india-fintech-ipo-wave",
+     "label": "India fintech IPO wave"
+    },
+    "cardId": "fintech-20261207-pm-01",
+    "sources": [
+     {
+      "outlet": "Inc42",
+      "title": "Razorpay files updated DRHP with SEBI",
+      "url": "https://inc42.com/buzz/razorpay-ipo/"
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "prevRank": null,
+    "id": "fintech-20261207-am-01",
+    "date": "2026-12-07",
+    "headline": "UK regulator orders Visa and Mastercard to open their books on card fees",
+    "summary": "The UK Payment Systems Regulator has directed Mastercard and Visa to submit detailed financial reports on their UK card operations. The PSR's market review found the networks do not face effective competition for merchant services and that scheme and processing fees have risen without clear cost justification.",
+    "why": "If the UK forces card-network fee transparency, other regulators will follow. Product leaders in payments need to plan for a world where interchange and scheme fees face downward pressure — which changes unit economics for card-based products and strengthens the case for account-to-account alternatives like Open Banking.",
+    "real": {
+     "score": 5,
+     "label": "Solid · regulator direction published"
+    },
+    "trend": {
+     "id": "fintech-charters",
+     "label": "Fintechs become banks"
+    },
+    "cardId": "fintech-20261207-am-01",
+    "sources": [
+     {
+      "outlet": "UK PSR",
+      "title": "PSR takes action to boost transparency in card fees",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-takes-action-to-boost-transparency-and-governance-in-card-scheme-and-processing-fees/"
+     },
+     {
+      "outlet": "PYMNTS",
+      "title": "UK Orders Visa and Mastercard to Open Their Books",
+      "url": "https://pymnts.com/legal/2026/uk-orders-visa-and-mastercard-to-open-their-books-amid-card-fee-probe"
+     }
+    ]
+   },
+   {
+    "rank": 12,
+    "prevRank": null,
+    "id": "fintech-20261206-pm-01",
+    "date": "2026-12-06",
+    "headline": "OCC clears the way for US banks to invest in fintechs through VC funds",
+    "summary": "The OCC issued an interpretive letter replacing older guidance, confirming that national banks can invest in fintech-focused venture capital funds and in fintech vendors that support their core business. The fintechs must align with the bank's business activities. Comptroller Jonathan Gould framed it as giving banks clarity and competitive access to new technology.",
+    "why": "This is a quiet but significant unlock. Banks no longer need to guess whether a VC investment in a fintech partner is permissible — they have a clear letter saying yes. Expect more bank-led fintech funds and strategic minority stakes, especially in payments and lending infrastructure startups.",
+    "real": {
+     "score": 5,
+     "label": "Solid · OCC interpretive letter"
+    },
+    "trend": {
+     "id": "fintech-charters",
+     "label": "FintechCharters"
+    },
+    "cardId": "fintech-20261206-pm-01",
+    "sources": [
+     {
+      "outlet": "American Banker",
+      "title": "OCC gives banks green light to invest in fintechs via VCs",
+      "url": "https://americanbanker.com/news/occ-gives-banks-green-light-to-invest-in-fintechs-via-vcs"
+     }
+    ]
+   },
+   {
+    "rank": 13,
+    "prevRank": null,
+    "id": "fintech-20261205-pm-01",
+    "date": "2026-12-05",
+    "headline": "Stripe launches managed stablecoin card issuing across 30+ markets with Apple Pay and Google Pay",
+    "summary": "Stripe launched a managed card issuing programme that lets fintechs and platforms issue virtual cards linked to customers' stablecoin balances. Stablecoins are converted to fiat at the point of purchase. The programme covers 30+ markets, supports Apple Pay and Google Pay, and gives businesses 100% of interchange on eligible transactions. Stripe handles KYC, processing, conversion, settlement and cardholder support.",
+    "why": "This turns stablecoins from a crypto-native asset into a consumer spending instrument. For fintech product leaders, Stripe is doing what platforms couldn't do alone: wrapping stablecoin balances in the familiar card-network UX without requiring merchants to know or care about the underlying asset. If you run a marketplace, gig platform or freelancer tool where users hold balances, this is a ready-made way to let them spend without a bank account — and you keep the interchange.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Product launch"
+    },
+    "trend": {
+     "id": "stablecoin-mainstream",
+     "label": "StablecoinMainstream"
+    },
+    "cardId": "fintech-20261205-pm-01",
+    "sources": [
+     {
+      "outlet": "Stripe",
+      "title": "Issue stablecoin cards globally on a proven platform",
+      "url": "https://stripe.com/issuing/stablecoin-cards"
+     },
+     {
+      "outlet": "Stripe Docs",
+      "title": "Stablecoin-backed card issuing documentation",
+      "url": "https://docs.stripe.com/issuing/stablecoin-cards"
+     },
+     {
+      "outlet": "Northeast Times",
+      "title": "Stripe plans stablecoin card rollout in more than 100 countries",
+      "url": "https://northeasttimes.com/2026/10/05/stripe-plans-stablecoin-card-rollout-in-more-than-100-countries/"
+     }
+    ]
+   },
+   {
+    "rank": 14,
+    "prevRank": null,
+    "id": "fintech-20261204-pm-01",
+    "date": "2026-12-04",
+    "headline": "RBI hikes repo rate 50bps to 6%, calls inflation a 'silent killer' and rolls out FPI reforms",
+    "summary": "The RBI's Monetary Policy Committee hiked the repo rate by 50 basis points to 6.0% on December 4, the largest single hike in this tightening cycle. Governor Sanjay Malhotra called inflation a 'silent killer' threatening growth. Alongside the hike, the RBI announced a 'red carpet' for Foreign Portfolio Investors with eased investment rules, and revised growth and inflation projections.",
+    "why": "The 50bps hike — double the October move — signals the RBI is prioritising INR stability and inflation control over near-term growth. For fintech product leaders, three things change immediately: (1) EMI costs rise across lending products, compressing demand and margins; (2) the FPI easing opens a channel for more foreign capital into Indian equities and debt, creating opportunities for cross-border investment products; (3) the 'extended pause' guidance after this hike means rate uncertainty should decrease, which helps fixed-rate product pricing.",
+    "real": {
+     "score": 5,
+     "label": "Solid · RBI press release"
+    },
+    "trend": {
+     "id": "india-rate-tightening",
+     "label": "IndiaRateTightening"
+    },
+    "cardId": "fintech-20261204-pm-01",
+    "sources": [
+     {
+      "outlet": "RBI",
+      "title": "RBI MPC Decision — December 4, 2026",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+     },
+     {
+      "outlet": "Deccan Herald",
+      "title": "RBI MPC hikes repo rate by 50 bps to 6%",
+      "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-50-basis-points-to-6-pct"
+     }
+    ]
+   },
+   {
+    "rank": 15,
+    "prevRank": null,
+    "id": "fintech-20261204-am-01",
+    "date": "2026-12-04",
+    "headline": "Visa completes $2.4B acquisition of BioCatch, bringing behavioral biometrics into the payment network",
+    "summary": "Visa completed its $2.4B acquisition of BioCatch, an Israeli behavioural biometrics company that detects fraud by analysing how users interact with devices — typing patterns, swipe behaviour, mouse movements. BioCatch's technology is already used by over 170 banks and fintechs. The deal, announced in October 2026, closed on December 2. Visa plans to embed BioCatch's signals directly into its network-level fraud scoring, making behavioural biometrics available to all Visa issuers.",
+    "why": "This changes the fraud detection stack for every Visa issuer. Instead of bolting on behavioural biometrics as a separate vendor, it becomes a network-level signal — like CVV or 3DS. For product leaders in payments, this means: (1) your fraud models will get a new signal source from Visa that you don't have to integrate separately; (2) if you compete with BioCatch, your distribution just got harder; (3) behavioural biometrics is now a commodity input, not a differentiator. The timing matters — AI-driven fraud is making traditional signals (passwords, OTPs) less reliable, and behavioural patterns are harder to fake.",
+    "real": {
+     "score": 5,
+     "label": "Solid · Visa newsroom"
+    },
+    "trend": {
+     "id": "ai-security-consolidation",
+     "label": "AI security consolidation"
+    },
+    "cardId": "fintech-20261204-am-01",
+    "sources": [
+     {
+      "outlet": "Visa Newsroom",
+      "title": "Visa Completes Acquisition of BioCatch",
+      "url": "https://usa.visa.com/about-visa/newsroom.html"
+     }
+    ]
+   },
+   {
+    "rank": 16,
+    "prevRank": null,
+    "id": "fintech-20261130-am-01",
+    "date": "2026-11-30",
+    "headline": "RBI issues KYC money-mule amendments across all six bank types in one sweep",
+    "summary": "The Reserve Bank of India issued ten regulatory publications on 27 November, including KYC amendment directions targeting suspected money mule accounts across payment banks, urban co-operative banks, regional rural banks, local area banks, small finance banks, and commercial banks simultaneously. Additional directions cover white-label ATMs, ATM/POS cash withdrawals, and digital card-based transactions with new chargeback and cyber-resilience requirements.",
+    "why": "The RBI is now pushing anti-fraud KYC rules across every bank category at once, rather than one at a time. If your fintech product relies on bank partnerships for KYC, every partner — regardless of their charter type — will need to implement the same money-mule screening. This creates compliance work but also standardises the playing field: the same KYC logic should work across partner banks.",
+    "real": {
+     "score": 5,
+     "label": "Solid · RBI official directions"
+    },
+    "trend": {
+     "id": "india-payments-regulation",
+     "label": "India payments regulation"
+    },
+    "cardId": "fintech-20261130-am-01",
+    "sources": [
+     {
+      "outlet": "India Fintech Risk Atlas (GitHub)",
+      "title": "[REGULATORY ALERT] New regulatory publication detected (2026-11-29)",
+      "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/30"
+     }
+    ]
+   },
+   {
+    "rank": 17,
+    "prevRank": null,
+    "id": "fintech-20261129-pm-01",
+    "date": "2026-11-29",
+    "headline": "ChatGPT Wallet goes live: agents pay with tokenised cards, no details shared",
+    "summary": "OpenAI launched ChatGPT Wallet, letting AI agents make purchases on behalf of users. Users add a card once and approve each purchase with biometric checks (Face ID or fingerprint). Payment networks issue a token—the agent and merchant never see the real card number. Built with American Express, Chase, Mastercard, and Visa, plus risk partners Forter, Riskified, Sardine, and Signifyd. Currently limited to US-based Pro subscribers.",
+    "why": "This is the first production-grade agent payment rail from a major AI lab. Card tokenisation solves the trust problem—agents transact without holding credentials. For fintech product leaders, the architecture (per-purchase biometric approval, token-based rails, Web Bot Auth for merchant acceptance) sets a template every agent-commerce product will be measured against.",
+    "real": {
+     "score": 5,
+     "label": "Solid · OpenAI official launch"
+    },
+    "trend": {
+     "id": "agentic-payments",
+     "label": "AgenticPayments"
+    },
+    "cardId": "fintech-20261129-pm-01",
+    "sources": [
+     {
+      "outlet": "OpenAI",
+      "title": "Introducing ChatGPT Wallet",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+     },
+     {
+      "outlet": "FinTech Futures",
+      "title": "OpenAI debuts ChatGPT Wallet for agentic commerce",
+      "url": "https://www.fintechfutures.com/digital-payments/openai-chatgpt-wallet-launch"
+     }
+    ]
+   },
+   {
+    "rank": 18,
+    "prevRank": null,
+    "id": "fintech-20261129-am-01",
+    "date": "2026-11-29",
+    "headline": "RBI issues seven new directions covering KYC, money mules, digital payments and ATMs",
+    "summary": "The Reserve Bank of India published seven new Master Directions on November 27, covering: KYC amendments for payment banks, UCBs, RRBs, LABs, SFBs and commercial banks; suspected money mule account procedures to prevent cyber-enabled financial fraud; White Label ATM Operators (UPI-linked); cash withdrawal rules for ATM and POS; and digital payments card-based transaction security including chargeback and cyber resilience requirements.",
+    "why": "This is the biggest single-day regulatory package from the RBI in months. The money mule directions create new obligations for freezing and reporting suspected accounts. The digital payments card directions tighten chargeback and cyber resilience rules. If you operate in Indian payments, lending or card issuance, compliance teams need to map these against existing processes immediately.",
+    "real": {
+     "score": 5,
+     "label": "Solid · regulator publication"
+    },
+    "trend": {
+     "id": "india-payments-regulation",
+     "label": "IndiaPaymentsRegulation"
+    },
+    "cardId": "fintech-20261129-am-01",
+    "sources": [
+     {
+      "outlet": "RBI",
+      "title": "RBI Master Directions — November 27, 2026 publications",
+      "url": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13014"
+     },
+     {
+      "outlet": "GitHub / india-fintech-risk-atlas",
+      "title": "Regulatory alert: New RBI publications detected (2026-11-28)",
+      "url": "https://github.com/eyeinthesky6/india-fintech-risk-atlas/issues/29"
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "prevRank": 20,
     "id": "fintech-20261208-pm-01",
     "date": "2026-12-08",
     "headline": "New York's top financial regulator opens probe into agentic AI risks in banking and insurance",
@@ -1797,6 +1767,36 @@
       "outlet": "FinTech Global",
       "title": "New York regulator probes agentic AI risks in finance",
       "url": "https://fintech.global/2026/12/08/new-york-regulator-probes-agentic-ai-risks-in-finance"
+     }
+    ]
+   },
+   {
+    "rank": 20,
+    "prevRank": 16,
+    "id": "fintech-20261210-am-01",
+    "date": "2026-12-10",
+    "headline": "RBI panel: banks must be quantum-ready by 2029, vendor CBOM from FY28",
+    "summary": "The RBI's Q-SAFE expert committee, chaired by IIT Madras Prof. Anil Prabhakar, published 21 recommendations under an eight-pillar SETU framework requiring banks and financial entities to adopt post-quantum cryptography by 2029. Mandatory vendor Cryptographic Bill of Materials (CBOM) starts from FY28. An RBI survey of 80 entities found only 33% have a cryptographic inventory, and 84% lack visibility into third-party cryptography.",
+    "why": "This is the first concrete timeline from an Indian regulator for quantum-readiness. If you build payments, lending or insurance products, three things change: (1) procurement will require vendors to submit CBOMs from FY28, (2) high-priority systems must migrate to post-quantum cryptography by Dec 2028, and (3) boards need a quantum policy and a designated senior executive. Start the cryptographic inventory now — most competitors haven't.",
+    "real": {
+     "score": 5,
+     "label": "Solid · RBI committee report"
+    },
+    "trend": {
+     "id": "post-quantum-migration",
+     "label": "Post-quantum migration"
+    },
+    "cardId": "fintech-20261210-am-01",
+    "sources": [
+     {
+      "outlet": "Business Standard",
+      "title": "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+      "url": "https://www.business-standard.com/finance/news/rbi-panel-calls-for-quantum-ready-banking-system-by-2029-board-oversight-126120901095_1.html"
+     },
+     {
+      "outlet": "RBI",
+      "title": "RBI Q-SAFE committee report on quantum security",
+      "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1278"
      }
     ]
    }
