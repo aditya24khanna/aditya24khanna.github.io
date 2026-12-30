@@ -1,0 +1,38 @@
+{
+ "tldr": "Wand AI acquired Quantillium, which standardises financial filings from 50,000+ listed companies across 58 countries, to feed structured company data directly into its AI agent platform for automated financial analysis.",
+ "context": "Wand AI, an enterprise AI agent platform, has acquired Quantillium to gain access to standardised financial filings from more than 50,000 listed companies across 58 countries. The acquisition price was not disclosed.\n\nQuantillium's core value proposition is turning messy, jurisdiction-specific financial filings into structured, comparable data. Different countries have different accounting standards (IFRS, US GAAP, local GAAP variants), different filing formats, and different disclosure requirements. Quantillium normalises all of this into a consistent schema that AI agents can consume programmatically.\n\nThis is part of a broader consolidation trend in the agentic finance stack. AI agent platforms are acquiring or building proprietary data moats because the quality of the agent's output depends on the quality of the data it can access. Generic LLM training data isn't sufficient for financial analysis \u2014 agents need real-time, structured, and authoritative financial data.\n\nThe deal positions Wand AI to compete in the financial due diligence, equity research, and compliance monitoring markets \u2014 all of which are being disrupted by AI agents that can process filings faster and more consistently than human analysts.\n\nThis follows other moves in the space: Rogo raised $400M at $3.75B for AI-powered financial research, and Reflexivity raised $52M for AI investment research. The data layer is becoming the competitive battleground.",
+ "numbers": [
+  {
+   "v": "50,000+",
+   "k": "Listed companies covered by Quantillium"
+  },
+  {
+   "v": "58",
+   "k": "Countries with standardised filing data"
+  },
+  {
+   "v": "Undisclosed",
+   "k": "Acquisition price"
+  }
+ ],
+ "whyPM": "In agentic finance, data quality is the moat \u2014 not the model. This acquisition signals that the race is on to lock up structured financial data before competitors do. If you're building in fintech, the question isn't whether AI agents will do financial analysis (they will), but whose data the agents will use.\n\nFor PMs at financial data providers, this is a competitive threat: AI agent platforms are vertically integrating by acquiring data assets. For PMs at banks or asset managers, this may become a procurement decision \u2014 do you build your own data normalisation layer or buy into an agent platform that bundles it?\n\nThe 58-country coverage is strategically significant. Cross-border financial analysis has always been painful because of jurisdiction-specific filing standards. If Wand's agents can compare a US 10-K with an Indian annual report and a Japanese yuho seamlessly, it removes a major friction point in global investment research.",
+ "bull": "Structured multi-jurisdiction financial data fed to AI agents could democratise equity research, giving smaller funds and individual investors access to analysis that only large institutions could previously afford.",
+ "bear": "If agent platforms lock up proprietary data sources through acquisitions, it could create new information asymmetries \u2014 the same problem that financial data standardisation was supposed to solve.",
+ "unknowns": [
+  "What is Wand AI's current revenue and customer base?",
+  "How does Quantillium's data freshness compare to Bloomberg or Refinitiv?",
+  "Will other agent platforms pursue similar data acquisitions?"
+ ],
+ "watch": [
+  "Competitive responses from established financial data providers (Bloomberg, Refinitiv, S&P Global)",
+  "Whether Wand AI opens the data to third-party agents or keeps it proprietary",
+  "Pricing models for agent-consumed financial data vs traditional terminal subscriptions"
+ ],
+ "deeper": [
+  {
+   "label": "TNW report",
+   "note": "Details on the Wand AI-Quantillium acquisition and its implications for AI agents in finance",
+   "url": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents"
+  }
+ ]
+}

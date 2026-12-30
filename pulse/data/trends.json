@@ -122,10 +122,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 23,
+  "mentions": 25,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-28T12:41:35.097371Z",
-  "summary": "AI safety standards, governance frameworks, and research into model safety failures.",
+  "lastSeen": "2026-12-30T12:49:06.686346Z",
+  "summary": "AI safety governance intensifying with congressional hearings, covert data collection backlash, and enterprise privacy tensions",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -149,7 +149,9 @@
    "ai-20261228-am-02",
    "ai-20261228-pm-03",
    "ai-20261228-pm-04",
-   "ai-20261228-pm-05"
+   "ai-20261228-pm-05",
+   "ai-20261230-pm-01",
+   "ai-20261230-pm-02"
   ]
  },
  {
@@ -173,10 +175,10 @@
   "topic": "fintech",
   "label": "Agentic payments",
   "status": "rising",
-  "mentions": 32,
+  "mentions": 34,
   "firstSeen": "2026-11-21T19:20:00Z",
-  "lastSeen": "2026-12-30T02:41:08.284972Z",
-  "summary": "Payment networks, processors and fintechs building infrastructure for AI agents to transact autonomously, including commission models and credential management.",
+  "lastSeen": "2026-12-30T12:49:06.686346Z",
+  "summary": "Agentic payments defined 2026 but reality check shows under 0.5% volume and unresolved trust/authorization gaps",
   "cardIds": [
    "fintech-20261121-pm-01",
    "fintech-20261126-am-01",
@@ -209,7 +211,9 @@
    "fintech-20261227-am-02",
    "fintech-20261228-am-02",
    "fintech-20261228-pm-03",
-   "ai-20261230-am-04"
+   "ai-20261230-am-04",
+   "fintech-20261230-pm-01",
+   "fintech-20261230-pm-02"
   ]
  },
  {
@@ -254,10 +258,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 19,
+  "mentions": 21,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-22T12:43:05.636942Z",
-  "summary": "Traya raises Rs 500 Cr Series C from Verlinvest for hair-health D2C play.",
+  "lastSeen": "2026-12-30T12:49:06.686346Z",
+  "summary": "India's startup ecosystem matures with flat funding, AI overtaking fintech, record IPOs, and deep-tech shutdowns",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -277,7 +281,9 @@
    "startups-20261220-am-02",
    "startups-20261220-pm-01",
    "startups-20261222-am-01",
-   "startups-20261222-pm-01"
+   "startups-20261222-pm-01",
+   "startups-20261230-pm-01",
+   "startups-20261230-pm-02"
   ]
  },
  {
@@ -1108,17 +1114,18 @@
   "topic": "ai",
   "label": "AI agent threats",
   "status": "rising",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-12-10T12:45:00Z",
-  "summary": "OpenAI turns Codex into coordinated vulnerability response tool, starting with NemesIIS .NET RCE flaw. AI-found vulnerabilities compress the discovery-to-exploitation timeline.",
+  "lastSeen": "2026-12-30T12:49:06.686346Z",
+  "summary": "AI-augmented cyberattacks reaching critical mass with first US state emergency declaration",
   "cardIds": [
    "startups-20261127-pm-02",
    "ai-20261128-am-04",
    "ai-20261205-am-03",
    "ai-20261206-am-03",
    "ai-20261206-pm-02",
-   "ai-20261210-pm-04"
+   "ai-20261210-pm-04",
+   "ai-20261230-pm-04"
   ]
  },
  {
@@ -1633,14 +1640,15 @@
   "id": "ai-enterprise-privacy",
   "topic": "ai",
   "label": "AI enterprise privacy",
-  "status": "new",
-  "mentions": 2,
+  "status": "rising",
+  "mentions": 3,
   "firstSeen": "2026-11-27T12:47:58Z",
-  "lastSeen": "2026-11-27T12:47:58Z",
-  "summary": "Enterprise AI privacy is moving from policy promises to cryptographic guarantees. OpenAI's Private Inference uses hardware enclaves so customers can verify what code handles their data, potentially unlocking regulated industries.",
+  "lastSeen": "2026-12-30T12:49:06.686346Z",
+  "summary": "Enterprise AI privacy tensions rising as vendors override ZDR commitments for safety monitoring",
   "cardIds": [
    "ai-20261127-pm-04",
-   "ai-20261203-pm-03"
+   "ai-20261203-pm-03",
+   "ai-20261230-pm-03"
   ]
  },
  {

@@ -1,0 +1,42 @@
+{
+ "tldr": "Payment Expert named 'agentic' its word of 2026, highlighting the gap between hype and reality: Meta's Muse agent was accused of trespassing by Amazon, Adyen reported agent transactions under 0.5% of Black Friday volume, and Microsoft data showed agents converting at 1 in 500 shop visits.",
+ "context": "Payment Expert's editorial selection of 'agentic' as its 2026 word of the year (following 'stablecoin' in 2025) captures both the excitement and the growing pains of AI agents in payments and commerce.\n\nThe year's defining incident was the confrontation between Meta and Amazon. Meta launched its Muse agent on September 8, and by September 20, Amazon displayed a pop-up warning that the agent was 'trespassing.' Amazon claimed Meta hadn't warned it, the agent didn't identify itself, and it appeared to store customers' login details. Meta denied that Muse ever sees passwords or card numbers.\n\nThe volume data tells a sobering story. Adyen, one of the world's largest payment processors, reported that agent-led payments accounted for under 0.5% of its Black Friday weekend volume. Microsoft Clarity data showed agents visiting retail sites by the million, but only about 1 in 500 visits resulted in a purchase \u2014 a 0.2% conversion rate.\n\nRegulators are responding. The UK's FCA issued a November statement on agentic AI requiring a named Senior Manager for every AI model and mandating that customers be told when an agent is acting for them. The US OCC placed autonomous payment agents in the top tier of its risk framework.\n\nThe editorial's core argument: banks can't see what the customer authorised or what spending limit they set for an agent, so agent-initiated payments need new authorisation transparency frameworks.",
+ "numbers": [
+  {
+   "v": "<0.5%",
+   "k": "Agent share of Adyen's Black Friday payment volume"
+  },
+  {
+   "v": "0.2%",
+   "k": "Agent-to-purchase conversion rate (Microsoft Clarity)"
+  },
+  {
+   "v": "Sep 8",
+   "k": "Meta Muse agent launch date"
+  },
+  {
+   "v": "Sep 20",
+   "k": "Amazon accused Muse of 'trespassing'"
+  }
+ ],
+ "whyPM": "The numbers don't lie: agent commerce is real but tiny. Under 0.5% of Adyen's Black Friday volume and 0.2% conversion rates mean agents are browsing, not buying. For fintech PMs, this creates a window \u2014 the infrastructure for agent payments needs to be built before volume arrives, and whoever builds the trust and authorisation layer wins.\n\nThe Meta-Amazon confrontation is the template for what's coming: agents operating on behalf of users will bump into platform boundaries, and the question of authorisation \u2014 who approved this transaction, up to what amount, under what constraints \u2014 is unsolved. This is a product opportunity for payment rails that can carry agent credentials and spending limits as first-class data.\n\nThe regulatory responses from the FCA and OCC signal that agent payments will be regulated, not left to market dynamics. For PMs building agent-ready payment products, compliance needs to be baked in from day one. The FCA's 'named Senior Manager' requirement is particularly noteworthy \u2014 it creates personal accountability for agent behavior in financial services.",
+ "bull": "Early infrastructure investment in agent-ready payment rails could create a defensible position as agent commerce scales from 0.5% to meaningful volume. The regulatory framework, while costly, provides clarity that reduces risk for first movers.",
+ "bear": "If agent conversion rates remain at 0.2%, the investment in agent-ready infrastructure may not pay off for years. The Meta-Amazon style confrontations could lead platforms to block agents entirely, fragmenting the commerce ecosystem.",
+ "unknowns": [
+  "What was the total dollar volume of agent-initiated payments in 2026?",
+  "How do agent conversion rates compare by product category?",
+  "Will Meta and Amazon reach an agreement on agent access, or will other platforms follow Amazon's block?"
+ ],
+ "watch": [
+  "Q1 2027 agent payment volumes across major processors",
+  "Resolution of the Meta Muse-Amazon dispute and any formal agreements",
+  "FCA and OCC rulemaking timelines for agent payment standards"
+ ],
+ "deeper": [
+  {
+   "label": "Payment Expert editorial",
+   "note": "Full 'Word of 2026' analysis covering Meta Muse, Adyen data, and regulatory responses",
+   "url": "https://paymentexpert.com/2026/12/30/agentic-payment-expert-word-of-2026/"
+  }
+ ]
+}

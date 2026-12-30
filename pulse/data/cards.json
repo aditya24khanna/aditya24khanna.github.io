@@ -19689,5 +19689,271 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261230-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261230-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "anthropic-removes-umber-finch-fingerprinting-claude-desktop-dec-2026",
+  "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
+  "what": "Anthropic removed a module called 'Umber Finch' from its Claude Desktop app after users discovered it was silently scanning device information. The company says fewer than 10% of personal-plan users were enrolled in the fraud-prevention test and that all collected data will be deleted.",
+  "why": "Trust infrastructure matters as much as model capability. When an AI company ships covert device fingerprinting \u2014 even for legitimate fraud prevention \u2014 the backlash erodes the enterprise trust needed for deeper integration. PMs building on third-party AI platforms should audit what data their vendor collects beyond the API contract.",
+  "tryThis": {
+   "text": "Audit your AI vendor agreements for data-collection clauses beyond API inputs/outputs. Add a 'vendor telemetry review' step to your security checklist."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 company statement",
+   "reason": "Anthropic publicly confirmed the removal and issued a statement about deleting collected data."
+  },
+  "sources": [
+   {
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   },
+   {
+    "title": "Anthropic apologizes for secretly collecting Claude users' device data",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261230-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261230-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "ai-ceos-openai-anthropic-february-2027-congressional-hearing-dec-2026",
+  "headline": "OpenAI, Anthropic and other AI CEOs called to testify before Congress in February",
+  "what": "Five major tech executives including leaders from OpenAI and Anthropic will testify before the US Congress in February 2027. Democrats are pushing for a wider legislative effort on AI governance, and the hearing aims to address safety standards, competition, and the pace of frontier model development.",
+  "why": "Congressional testimony shapes the regulatory runway for AI products. If hearings lead to binding safety standards or licensing requirements, every PM building AI features needs to plan for compliance overhead. The bipartisan interest signals that some form of AI regulation is likely in 2027 \u2014 the question is how prescriptive it gets.",
+  "tryThis": {
+   "text": "Map your AI product's compliance exposure: which features would be affected by mandatory safety testing, watermarking, or model registration requirements?"
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 multiple outlets",
+   "reason": "Reported by The Information, TechXplore and aienews.org. Specific names and date mentioned but official hearing schedule not independently confirmed."
+  },
+  "sources": [
+   {
+    "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing"
+   },
+   {
+    "title": "Five tech executives to testify before US Congress in February on AI",
+    "outlet": "TechXplore",
+    "url": "https://techxplore.com/news/2026-12-ai-ceos-congress-february.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261230-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261230-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "anthropic-zdr-limits-opus-5-6-30-day-data-retention-dec-2026",
+  "headline": "Anthropic keeps prompts 30 days even under Zero Data Retention agreements",
+  "what": "Anthropic now retains prompts and responses for up to 30 days by default for businesses using Claude Opus 5.6, even those with Zero Data Retention agreements. The company says the retention is needed to guard against abuse and policy violations on its most capable model.",
+  "why": "ZDR is a table-stakes requirement for regulated industries like finance and healthcare. If your enterprise AI vendor starts retaining data you thought was ephemeral, it changes your compliance posture overnight. PMs in regulated verticals should re-evaluate data processing agreements and check whether the new retention window triggers additional obligations under GDPR or sector-specific rules.",
+  "tryThis": {
+   "text": "Review your AI vendor's data retention terms for recent changes. If you're in a regulated sector, check whether a 30-day retention window triggers new compliance obligations."
+  },
+  "trend": {
+   "id": "ai-enterprise-privacy",
+   "label": "AiEnterprisePrivacy"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 trade outlet",
+   "reason": "Reported by The Decoder. Specific policy details cited but no official Anthropic policy document linked."
+  },
+  "sources": [
+   {
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-limits-zdr-claude-opus-5-6/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261230-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261230-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "wyoming-state-emergency-ai-assisted-cyberattacks-national-guard-dec-2026",
+  "headline": "Wyoming declares state of emergency after AI-assisted cyberattacks hit government",
+  "what": "Wyoming's governor declared a state of emergency after a series of AI-assisted cyberattacks targeted state government systems. The attacks compromised data on employees and the public, and the National Guard has been activated to assist with response and recovery.",
+  "why": "This is the first US state to declare an emergency specifically citing AI-assisted attacks. It signals that AI-powered cyber threats have crossed from theoretical to operational. For product leaders, this raises the bar on security architecture \u2014 especially for government-facing products \u2014 and may accelerate state-level AI security mandates.",
+  "tryThis": {
+   "text": "Review your product's threat model for AI-augmented attack vectors. If you serve government or enterprise clients, prepare for security questionnaires that now include AI-specific threat scenarios."
+  },
+  "trend": {
+   "id": "ai-agent-threats",
+   "label": "AiAgentThreats"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 governor declaration",
+   "reason": "Wyoming governor officially declared state of emergency. National Guard activation confirmed by TNW."
+  },
+  "sources": [
+   {
+    "title": "Wyoming declares a state of emergency after AI-assisted cyberattacks",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261230-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261230-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "entrackr-india-startup-funding-12-9b-2026-ai-overtakes-fintech-21-ipos",
+  "headline": "Indian startup funding stays flat at $12.9B in 2026 as AI overtakes fintech for the first time",
+  "what": "Entrackr's annual report shows Indian startups raised $12.9B across 1,161 deals in 2026, nearly flat versus $13B in 2025. AI emerged as the top sector at $3.12B (191 deals), overtaking fintech at $2.86B (113 deals). A record 21 startups went public, and ESOP buybacks surged to $223.2M from $65M in 2025.",
+  "why": "AI dethroning fintech as India's top-funded sector is a structural shift, not a blip. Bengaluru captured 56% of all funding ($7.25B). The IPO pipeline is maturing \u2014 21 listings including five fintechs \u2014 but deal volume dropped 7.3%, suggesting capital concentration in fewer, larger bets. For PMs at growth-stage companies, the message is clear: fundraising is flat, so unit economics and revenue traction matter more than growth narratives.",
+  "tryThis": {
+   "text": "Benchmark your startup's metrics against the Entrackr report's sector medians. Use the AI-vs-fintech funding shift to frame your next board deck or fundraise narrative."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 data report",
+   "reason": "Entrackr's annual compilation based on tracked deal data across 1,161 deals. Cross-referenced with Tracxn's earlier estimate of $11.9B."
+  },
+  "sources": [
+   {
+    "title": "Indian startup funding remains flat at $12.9B in 2026 as AI overtakes fintech; IPOs hit record 21",
+    "outlet": "Entrackr",
+    "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261230-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261230-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "minus-zero-india-self-driving-shuts-down-capital-exhaustion-dec-2026",
+  "headline": "India's self-driving pioneer Minus Zero shuts down after running out of capital",
+  "what": "Bengaluru-based Minus Zero, which spent five years building autonomous driving technology for Indian roads, has shut down after failing to raise follow-on funding. The startup had been developing camera-first self-driving systems designed for India's chaotic traffic conditions.",
+  "why": "Minus Zero's closure highlights the brutal capital requirements of deep-tech startups in India. Despite strong technical credentials, the company couldn't bridge the gap between demo-ready tech and commercial deployment. For PMs evaluating deep-tech partnerships or bets, this is a reminder that in capital-intensive domains, the fundraising runway matters as much as the technology.",
+  "tryThis": {
+   "text": "If you're integrating with or building on a deep-tech startup's platform, stress-test their financial runway. Add a 'vendor viability' check to your partnership evaluation framework."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 company statement",
+   "reason": "Reported by Analytics India Magazine based on company confirmation of shutdown."
+  },
+  "sources": [
+   {
+    "title": "India's Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
+    "outlet": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261230-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261230-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "wand-ai-acquires-quantillium-50k-company-filings-ai-agents-dec-2026",
+  "headline": "Wand AI acquires Quantillium to pipe 50,000 companies' filings into AI agents",
+  "what": "Wand AI has acquired Quantillium, a firm that standardises financial filings from more than 50,000 listed companies across 58 countries. The deal feeds structured company data directly into Wand's AI agent platform, enabling automated financial analysis and due diligence workflows.",
+  "why": "Structured financial data is the bottleneck for AI agents in finance. This acquisition signals that the agentic finance stack is verticalising \u2014 companies are buying their way into proprietary data moats rather than relying on generic LLM training data. For fintech PMs, the question is whether your data layer is agent-ready or whether a competitor's acquisition will lock you out of the agentic workflow.",
+  "tryThis": {
+   "text": "Audit whether your product's data is structured and accessible enough for AI agents. If you're in financial services, map which third-party data providers are being acquired by agent platforms."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 deal announced",
+   "reason": "Reported by The Next Web. Acquisition terms not disclosed but deal confirmed."
+  },
+  "sources": [
+   {
+    "title": "Wand AI buys Quantillium to feed company filings to its AI agents",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261230-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261230-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-30T12:49:06.686346Z",
+  "dedupeKey": "agentic-word-of-2026-payment-expert-meta-muse-adyen-volume-dec-2026",
+  "headline": "'Agentic' named word of 2026 by Payment Expert as agent commerce hits reality check",
+  "what": "Payment Expert crowned 'agentic' as its word of 2026, a year after 'stablecoin.' The editorial highlights key friction points: Meta's Muse agent was accused by Amazon of trespassing on its platform without warning, Adyen reported agent-led payments were under 0.5% of Black Friday volume, and Microsoft Clarity data showed agents visiting shops by the million but converting at just 1 in 500.",
+  "why": "The gap between agentic hype and actual transaction volume is stark \u2014 under 0.5% at Adyen and 0.2% conversion rates. The Meta-Amazon confrontation shows that agent-to-platform trust is unsolved: who authorised the transaction, what spending limit applies, and who is liable? For fintech PMs, this means agent-ready payment rails need authorisation transparency before they can scale.",
+  "tryThis": {
+   "text": "Quantify what percentage of your payment volume comes from AI agents today. Build a monitoring dashboard to track agent-initiated transactions separately from human ones."
+  },
+  "trend": {
+   "id": "agentic-payments",
+   "label": "AgenticPayments"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 editorial analysis",
+   "reason": "Payment Expert editorial with cited data points from Adyen and Microsoft Clarity. The Meta Muse-Amazon confrontation is the editor's account."
+  },
+  "sources": [
+   {
+    "title": "Agentic: Payment Expert's word of 2026",
+    "outlet": "Payment Expert",
+    "url": "https://paymentexpert.com/2026/12/30/agentic-payment-expert-word-of-2026/"
+   }
+  ],
+  "hasPager": true
  }
 ]

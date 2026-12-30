@@ -1,0 +1,38 @@
+{
+ "tldr": "Anthropic now retains prompts and responses for up to 30 days for businesses using Claude Opus 5.6, even under Zero Data Retention agreements. The company cites abuse prevention as the reason.",
+ "context": "Anthropic has updated its data retention policies for Claude Opus 5.6, its most capable model. Under the new terms, prompts and responses are retained for up to 30 days by default, even for businesses that have Zero Data Retention agreements in place.\n\nZero Data Retention has been a key selling point for AI companies targeting regulated industries. It promises that customer data processed through AI APIs is not stored after the response is generated. This change effectively creates a 30-day window where customer data persists on Anthropic's infrastructure.\n\nThe company justifies the retention as necessary to guard against abuse and policy violations on its most powerful model. As models become more capable, the potential for misuse increases, and AI companies face pressure to maintain audit trails.\n\nThis creates a tension between enterprise data privacy requirements and AI safety obligations. Regulated industries like banking, healthcare, and legal services often have strict rules about where data can be stored and for how long. A 30-day retention window may conflict with data localisation requirements in jurisdictions like the EU, India, or certain US states.\n\nThe change applies specifically to Opus 5.6, suggesting Anthropic sees a higher risk profile for its frontier model compared to Sonnet or Haiku, where ZDR presumably remains unchanged.",
+ "numbers": [
+  {
+   "v": "30 days",
+   "k": "New default retention period for Opus 5.6"
+  },
+  {
+   "v": "0 days",
+   "k": "Previous ZDR commitment"
+  },
+  {
+   "v": "Opus 5.6",
+   "k": "Only model affected (per reports)"
+  }
+ ],
+ "whyPM": "If you're a PM at a company using Claude's API for anything involving customer data \u2014 especially in finance, healthcare, or legal \u2014 this change likely invalidates assumptions in your data processing agreement. A 30-day retention window means customer queries are sitting on Anthropic's servers for a month, which may trigger GDPR Article 17 obligations, HIPAA requirements, or India's DPDP Act provisions.\n\nThe strategic question is whether this is an Anthropic-specific decision or the start of an industry trend. If all frontier AI providers start retaining data for safety monitoring, the 'zero retention' selling point disappears, and enterprises need to rearchitect their AI pipelines to handle this. Options include routing sensitive queries to smaller self-hosted models, anonymising inputs before hitting the API, or negotiating model-specific retention terms.\n\nFor PMs at AI companies: this is a product decision disguised as a policy change. It signals that model capability and data privacy are increasingly at odds, and product teams will need to build privacy-preserving safety mechanisms rather than relying on blanket retention.",
+ "bull": "If Anthropic's abuse monitoring catches genuine misuse, this could validate the approach and become an industry standard that actually reduces harm while maintaining enterprise trust.",
+ "bear": "Enterprise customers in regulated sectors may switch to self-hosted models or competitors that maintain true ZDR, fragmenting the market. The precedent of overriding contractual data commitments erodes trust across the industry.",
+ "unknowns": [
+  "Does this apply to all Opus 5.6 usage or only certain API tiers?",
+  "What specific abuse patterns prompted this change?",
+  "How will Anthropic handle data subject access requests during the 30-day window?"
+ ],
+ "watch": [
+  "Whether OpenAI, Google, or other providers follow with similar retention changes",
+  "Enterprise customer migration patterns away from Opus 5.6",
+  "Regulatory responses from EU DPAs or other data protection authorities"
+ ],
+ "deeper": [
+  {
+   "label": "The Decoder report",
+   "note": "Details on the ZDR policy change and Anthropic's justification",
+   "url": "https://the-decoder.com/anthropic-limits-zdr-claude-opus-5-6/"
+  }
+ ]
+}

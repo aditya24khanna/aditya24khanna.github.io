@@ -1,0 +1,38 @@
+{
+ "tldr": "Bengaluru-based Minus Zero, a five-year-old startup building autonomous driving technology for Indian roads, has shut down after failing to raise follow-on funding.",
+ "context": "Minus Zero was one of India's earliest startups focused on autonomous driving technology, specifically designed for the unique challenges of Indian road conditions \u2014 unpredictable traffic, unstructured roads, and mixed vehicle types.\n\nThe company took a camera-first approach to self-driving, aiming to build systems that could navigate Indian traffic without relying on expensive LiDAR sensors. This was a deliberate product decision to keep costs low enough for the Indian market.\n\nAfter five years of development, the startup ran out of capital. While the specific funding history isn't fully public, the shutdown appears to be a case of a deep-tech startup unable to bridge the gap between technical demonstration and commercial revenue.\n\nThis follows a broader pattern in India's EV and autonomous vehicle space. While EV funding hit $872.5M in 2026, autonomous driving has struggled to attract sustained capital in India. The regulatory framework for autonomous vehicles in India remains nascent compared to the US or China.\n\nGlobally, autonomous driving has consumed tens of billions of dollars, and even well-funded players like Waymo and Cruise have faced setbacks. For an Indian startup without that scale of capital, the runway challenge was always existential.",
+ "numbers": [
+  {
+   "v": "5 years",
+   "k": "Time Minus Zero spent building AV technology"
+  },
+  {
+   "v": "Bengaluru",
+   "k": "Headquarters city"
+  },
+  {
+   "v": "$872.5M",
+   "k": "Total Indian EV sector funding in 2026 (Entrackr)"
+  }
+ ],
+ "whyPM": "Minus Zero's shutdown is a lesson in the deep-tech funding valley of death. The company had a valid product thesis \u2014 camera-first autonomous driving for Indian roads is a genuinely differentiated approach. But the gap between 'this technology works in demos' and 'this generates revenue' required patient capital that the Indian ecosystem couldn't provide at scale.\n\nFor PMs evaluating deep-tech partnerships or integrations, this underscores the importance of vendor financial viability assessments. If your product depends on a deep-tech startup's platform, their runway is your risk. Build in contingency plans \u2014 alternative vendors, in-house fallbacks \u2014 especially for components where switching costs are high.\n\nMore broadly, this raises questions about which deep-tech verticals India's startup ecosystem can sustain. AI infrastructure (Neysa, Sarvam) is attracting massive rounds, but hardware-intensive plays like autonomous vehicles may need a different funding model \u2014 perhaps government-backed patient capital or corporate venture arms.",
+ "bull": "The underlying technology may live on through acqui-hires or IP sales. The failure could redirect capital and talent toward more commercially viable applications of computer vision in India's mobility sector.",
+ "bear": "Minus Zero's shutdown may discourage other entrepreneurs from tackling hard deep-tech problems in India, reinforcing the ecosystem's bias toward software and services plays.",
+ "unknowns": [
+  "Will any company acquire Minus Zero's technology or team?",
+  "What was the total funding raised before shutdown?",
+  "How far did the technology progress \u2014 was it road-tested beyond controlled environments?"
+ ],
+ "watch": [
+  "Whether other Indian AV startups face similar funding challenges",
+  "Government policy on autonomous vehicle testing frameworks in India",
+  "Acqui-hire announcements from larger mobility or AI companies"
+ ],
+ "deeper": [
+  {
+   "label": "Analytics India Magazine report",
+   "note": "Details on Minus Zero's shutdown after five years of building self-driving technology",
+   "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india"
+  }
+ ]
+}
