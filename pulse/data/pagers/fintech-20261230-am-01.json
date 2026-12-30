@@ -1,0 +1,49 @@
+{
+ "tldr": "SoFi Bank filed to create SoFi Stablecoins LLC and Paxos applied for a federal payment stablecoin issuer license with the OCC. The GENIUS Act, establishing the federal stablecoin regulatory framework, takes effect January 18, 2027.",
+ "context": "On December 29, disclosures revealed that two major financial services companies filed for OCC stablecoin licenses. SoFi Bank, the neobank with over 10 million members, filed to establish a subsidiary called SoFi Stablecoins LLC. Separately, Paxos, which already issues USDP and partners with PayPal on PYUSD, applied for a federal payment stablecoin issuer license.\n\nBoth filings position these companies to operate under the GENIUS Act framework, which takes effect on January 18, 2027. The Treasury issued final rules on December 23 that include transitional relief provisions, giving existing stablecoin issuers time to comply with the new federal requirements. State-level regimes will coexist with the federal framework.\n\nSoFi's move is particularly noteworthy because it bridges traditional neobanking with stablecoin issuance. A bank with FDIC-insured deposits, lending products, and investment accounts adding stablecoin issuance creates a fully integrated financial platform that spans fiat and crypto rails.\n\nThe filings come after Bridge received final OCC approval for a national trust bank charter on December 21 (following Stripe's acquisition of Bridge). This means at least three entities are now pursuing federal stablecoin infrastructure: Bridge/Stripe, SoFi, and Paxos.\n\nThe UK is also moving on stablecoin regulation: the Bank of England finalized stablecoin rules in December 2026, with the broader UK crypto regime launching October 25, 2027.",
+ "numbers": [
+  {
+   "v": "2",
+   "k": "New OCC stablecoin applications filed"
+  },
+  {
+   "v": "Jan 18, 2027",
+   "k": "GENIUS Act effective date"
+  },
+  {
+   "v": "10M+",
+   "k": "SoFi members"
+  },
+  {
+   "v": "3+",
+   "k": "Entities pursuing federal stablecoin licenses"
+  }
+ ],
+ "whyPM": "The stablecoin race is now a regulated infrastructure buildout, not a crypto experiment. SoFi's entry matters because it normalizes stablecoin issuance as a feature of mainstream banking, not a crypto-native activity. For fintech PMs, this means stablecoin settlement is about to become a standard option in B2B payment rails.\n\nThe practical implication: if you're building cross-border payment products, treasury management tools, or B2B settlement systems, stablecoins issued by federally regulated banks will be a viable (and potentially cheaper) alternative to SWIFT and correspondent banking within 12-18 months.\n\nThe competitive dynamic is also shifting. With Stripe/Bridge, SoFi, and Paxos all pursuing licenses, the stablecoin market is moving from a few crypto-native issuers (Circle, Tether) to a broader field that includes traditional banks. This competition should drive down costs and improve interoperability.",
+ "bull": "Federally regulated stablecoins become the default B2B settlement rail for US domestic and cross-border payments within 2 years, displacing significant ACH and wire volume. SoFi's consumer base drives mainstream stablecoin adoption.",
+ "bear": "Regulatory compliance costs make stablecoin issuance uneconomical for smaller players. The market consolidates around 2-3 dominant issuers, limiting the competitive benefits. Consumer adoption remains niche despite bank backing.",
+ "unknowns": [
+  "What will SoFi's stablecoin be called and what blockchain will it run on?",
+  "How will FDIC insurance interact with stablecoin reserves?",
+  "What are the OCC's approval timelines for these applications?",
+  "Will existing stablecoin issuers (Circle, Tether) also apply for federal licenses?"
+ ],
+ "watch": [
+  "OCC processing timelines for SoFi and Paxos applications",
+  "Whether major banks (JPMorgan, Goldman) file their own stablecoin applications",
+  "GENIUS Act implementation details and transitional compliance requirements",
+  "UK Bank of England stablecoin regime development for October 2027 launch"
+ ],
+ "deeper": [
+  {
+   "label": "SoFi and Paxos stablecoin GENIUS Act filings",
+   "note": "Detailed coverage of both OCC applications",
+   "url": "https://crypto.news/sofi-and-paxos-stablecoin-genius-act"
+  },
+  {
+   "label": "The CODEW Fintech Watch Dec 29",
+   "note": "Context on Bridge OCC approval and broader stablecoin landscape",
+   "url": "https://www.thecodew.com/2026/12/fintech-watch-december-29-2026.html"
+  }
+ ]
+}

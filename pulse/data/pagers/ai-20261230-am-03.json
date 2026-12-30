@@ -1,0 +1,44 @@
+{
+ "tldr": "AWS launched a preview of Bedrock Managed Agents for OpenAI, running the Codex agent harness as a fully managed service with durable sessions, IAM authentication, and customer-controlled tool execution inside AWS environments.",
+ "context": "Amazon Web Services announced a preview program that lets enterprises run OpenAI's Codex coding agent as a managed service within AWS Bedrock. The offering includes durable sessions (agents can persist state across interactions), standard IAM/SigV4 authentication, and a customer-controlled tool execution layer.\n\nThis is architecturally significant because it separates the agent runtime from the model provider. Enterprises can run OpenAI's agent in their own VPC with AWS security controls, rather than routing through OpenAI's infrastructure. The tool execution layer means that the agent's actions (file writes, API calls, deployments) happen inside the customer's environment.\n\nThe move reflects a broader trend of cloud providers becoming agent infrastructure platforms. Azure already runs OpenAI models natively, but AWS offering a managed runtime for a competitor's agent stack is a new dynamic. It suggests AWS views agent orchestration and security as more strategically valuable than model exclusivity.\n\nFor context, the enterprise agent market has been fragmented: companies typically self-host agent frameworks like LangChain or CrewAI, manage their own session state, and build custom security wrappers. A managed agent service from AWS reduces this operational overhead significantly.\n\nThe preview comes as multiple agent infrastructure companies (Pickle: $73M, Apkudo: $105M) have raised large rounds in December 2026, indicating strong investor conviction that agent infrastructure is the next platform layer.",
+ "numbers": [
+  {
+   "v": "Preview",
+   "k": "Current availability status"
+  },
+  {
+   "v": "IAM/SigV4",
+   "k": "Authentication standard used"
+  },
+  {
+   "v": "$73M+",
+   "k": "Recent agent infra funding (Pickle alone)"
+  },
+  {
+   "v": "3",
+   "k": "Major cloud providers now offering agent services"
+  }
+ ],
+ "whyPM": "This launch crystallizes a strategic question every product leader building with AI agents needs to answer: build your own agent runtime or buy a managed one? The answer increasingly favors managed services, especially when security, compliance, and session durability are requirements.\n\nThe more subtle signal is that model-agnostic agent infrastructure is becoming the competitive battleground. AWS isn't competing with OpenAI on model quality \u2014 it's competing on trust infrastructure: who controls the keys, where the data lives, and how agent actions are authorized. For PMs evaluating agent platforms, this is the right framing.\n\nThe customer-controlled tool execution model is particularly important for regulated industries. An AI agent that can write code, call APIs, and deploy changes needs the same access controls as a human engineer. Bedrock's approach of keeping tool execution inside the customer's environment is likely to become table stakes.",
+ "bull": "Bedrock Managed Agents becomes the default enterprise agent runtime, similar to how Lambda became the default for serverless. Multi-model agent architectures become standard, with orchestration decoupled from model providers.",
+ "bear": "The preview reveals significant limitations in latency, model switching, or tool execution that make self-hosted frameworks more practical. OpenAI launches its own enterprise agent platform that makes the AWS integration redundant.",
+ "unknowns": [
+  "What models beyond Codex will be supported as managed agents?",
+  "How does latency compare to self-hosted agent frameworks?",
+  "What is the pricing model \u2014 per session, per action, or per compute?",
+  "Will OpenAI provide the same level of agent harness updates to AWS as to its own platform?"
+ ],
+ "watch": [
+  "Enterprise adoption metrics when the preview moves to GA",
+  "Google Cloud and Azure responses with their own managed agent offerings",
+  "Whether other model providers (Anthropic, Mistral) join the Bedrock managed agent program",
+  "Security certifications (SOC2, FedRAMP) for the managed agent service"
+ ],
+ "deeper": [
+  {
+   "label": "AWS ML Blog: Bedrock Managed Agents for OpenAI",
+   "note": "Official announcement with technical architecture details",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
+  }
+ ]
+}

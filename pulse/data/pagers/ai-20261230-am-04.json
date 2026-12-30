@@ -1,0 +1,44 @@
+{
+ "tldr": "Stripe is testing a commission model where AI shopping agents earn up to 50% of transaction value from retailers. Refunds do not reverse the agent's commission, creating asymmetric incentives.",
+ "context": "Stripe is piloting a commission structure for AI shopping agents that could pay agents up to 50% of the transaction value. The commission is paid by the retailer, not the consumer, and notably, refunds do not trigger a commission clawback.\n\nThis model builds on Stripe's existing payments infrastructure and its December 2026 acquisition of Bridge (which received OCC national trust bank approval). By layering agent commissions on top of its payment rails, Stripe is positioning itself as the settlement layer for agentic commerce.\n\nThe 50% commission rate is dramatically higher than traditional affiliate marketing (typically 5-15% for digital products, 1-5% for physical goods). This premium reflects the perceived value of AI agents that can complete purchases autonomously \u2014 handling product research, comparison, and checkout without human intervention.\n\nThe no-clawback-on-refunds policy is the most controversial element. It creates a scenario where an agent is incentivized to maximize purchases regardless of satisfaction, since its commission is locked in even if the customer returns the product. This asymmetric incentive is likely to draw regulatory scrutiny.\n\nStripe's move comes as Visa and JCB are also building agentic commerce infrastructure, and Razorpay launched its Agentic Commerce Engine (ACE) for the Indian market. The payments industry is clearly converging on AI agents as the next distribution channel.",
+ "numbers": [
+  {
+   "v": "50%",
+   "k": "Max agent commission rate (testing)"
+  },
+  {
+   "v": "5-15%",
+   "k": "Traditional affiliate commission range"
+  },
+  {
+   "v": "0%",
+   "k": "Commission clawed back on refunds"
+  },
+  {
+   "v": "3+",
+   "k": "Major payment firms building agent commerce"
+  }
+ ],
+ "whyPM": "The economics here are potentially transformative and deeply problematic. A 50% commission rate means retailers are paying more for an AI agent sale than for most human sales channels. This only works if agents deliver dramatically higher conversion rates or customer lifetime value.\n\nThe refund loophole is a product design red flag. Any PM building a commerce product needs to model the abuse scenario: an agent programmatically purchases items to earn commission, knowing some percentage will be returned but the commission sticks. Without clawback, the incentive is to maximize gross transactions, not net revenue.\n\nFor PMs in payments and commerce, the strategic question is whether to build agent commission infrastructure now or wait for the market to standardize. Stripe's early mover advantage in this space could define the standard \u2014 similar to how its original API defined online payments.",
+ "bull": "AI agents prove their value by driving significantly higher conversion rates and basket sizes, justifying the premium commission. Retailers see net-positive ROI even at 50% commission because agents eliminate customer acquisition costs.",
+ "bear": "The no-clawback policy leads to rampant return fraud by agents gaming the system. Regulators step in to mandate commission clawback, destroying the economic model. Retailers revolt against 50% rates once the novelty wears off.",
+ "unknowns": [
+  "How many retailers are participating in the pilot?",
+  "What is the actual conversion rate difference between agent-driven and human-driven purchases?",
+  "Will Stripe add clawback provisions before full launch?",
+  "How will regulators in the US and EU classify agent commissions?"
+ ],
+ "watch": [
+  "Stripe's official announcement and terms when the pilot moves to GA",
+  "Retailer feedback on ROI at 50% commission rates",
+  "Visa and Mastercard responses with their own agent commission frameworks",
+  "FTC and EU regulatory statements on AI agent commerce practices"
+ ],
+ "deeper": [
+  {
+   "label": "RIO Rundown: AI News Dec 29",
+   "note": "Coverage of Stripe's agent commission testing",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai"
+  }
+ ]
+}
