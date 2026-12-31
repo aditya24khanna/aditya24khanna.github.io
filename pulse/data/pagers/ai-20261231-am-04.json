@@ -1,0 +1,46 @@
+{
+ "tldr": "NRG Energy signed a 15-year power purchase agreement with an unnamed hyperscaler for ~1 GW of AI data centre load. NRG plans a $3.2B, 1.2 GW gas plant in Texas, with first power by late 2029.",
+ "context": "NRG Energy disclosed the deal in an SEC filing (Form 8-K), making it one of the largest publicly confirmed power commitments for AI infrastructure. The 15-year term signals that the hyperscaler expects sustained demand through at least 2044.\n\nThe customer is unnamed, but the scale narrows the field to Microsoft, Google, Amazon, or Meta. For context, 1 GW can support approximately 100,000-200,000 high-density GPU servers.\n\nNRG's response — a $3.2B natural gas plant near Donie, Texas — highlights the tension between AI's energy hunger and clean energy goals. The surplus 200 MW would go to the ERCOT grid.\n\nThis follows a pattern: Microsoft's Three Mile Island restart, Amazon's nuclear power purchases, and Google's geothermal investments. AI data centres are the fastest-growing category of US electricity demand.\n\nNRG is also discussing a further 2.4 GW with the same customer, which would bring the total to 3.4 GW — roughly the output of three nuclear reactors.",
+ "numbers": [
+  {
+   "v": "1 GW",
+   "k": "initial power commitment"
+  },
+  {
+   "v": "$3.2B",
+   "k": "planned gas plant investment"
+  },
+  {
+   "v": "15 years",
+   "k": "PPA duration"
+  },
+  {
+   "v": "2.4 GW",
+   "k": "additional capacity under discussion"
+  },
+  {
+   "v": "Late 2029",
+   "k": "first unit expected"
+  }
+ ],
+ "whyPM": "AI infrastructure costs are increasingly dominated by energy, not chips. For PMs at companies that run large inference workloads, power cost and availability are strategic planning inputs alongside GPU allocation.\n\nThe 15-year PPA duration signals that hyperscalers see AI compute demand as a multi-decade trend. This should give product leaders confidence to build ambitious, compute-intensive features with long payback periods.\n\nThe natural gas choice signals that clean-energy AI infrastructure is not ready at scale. PMs positioning products as 'green AI' should be cautious about claims until the energy mix actually shifts.",
+ "bull": "Abundant, committed power supply eliminates energy as a bottleneck for AI scaling. Data centre capacity grows faster than expected, driving down cloud computing costs.",
+ "bear": "Natural gas lock-in creates ESG liability for hyperscalers. Energy costs become a larger share of AI product pricing if gas prices rise.",
+ "unknowns": [
+  "Which hyperscaler is the unnamed customer?",
+  "Will the ERCOT grid handle the additional load?",
+  "What is the carbon intensity vs renewable alternatives?"
+ ],
+ "watch": [
+  "NRG Q4 earnings for details on the hyperscaler identity",
+  "ERCOT grid capacity planning updates",
+  "Whether competitors announce similar-scale energy deals"
+ ],
+ "deeper": [
+  {
+   "label": "NRG Energy SEC 8-K filing",
+   "note": "Primary source for the power deal",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
+  }
+ ]
+}

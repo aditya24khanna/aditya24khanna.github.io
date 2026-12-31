@@ -1,0 +1,46 @@
+{
+ "tldr": "FOMC minutes showed near-unanimous support for further rate increases. The December hike brought the target to 4.00-4.25%, and futures price an 85% chance of another hike on Jan 27. Markets fell: S&P 500 down 0.84%, Nvidia down 2.5%.",
+ "context": "The Federal Reserve released minutes confirming that almost all participants view further rate increases as appropriate. The December hike was unanimous, moving the target to 4.00%-4.25%.\n\nFutures price approximately an 85% probability of another quarter-point hike at the January 27 FOMC meeting. The 10-year Treasury yield stood at about 5.06%.\n\nMarket reaction on December 30 was broadly negative: S&P 500 fell 0.84%, Dow dropped 0.98%, Nasdaq declined 0.83%. Nvidia fell 2.5%.\n\nHigher rates increase the cost of lending capital for neobanks, BNPL providers, and lending platforms. Insurance companies benefit from higher investment income but face higher claims costs.\n\nThis contrasts sharply with the rate-cutting expectations that dominated early 2026. The Fed's hawkish stance is driven by persistent inflation and a resilient labour market.",
+ "numbers": [
+  {
+   "v": "4.00-4.25%",
+   "k": "current fed funds target"
+  },
+  {
+   "v": "85%",
+   "k": "probability of Jan hike"
+  },
+  {
+   "v": "5.06%",
+   "k": "10-year Treasury yield"
+  },
+  {
+   "v": "-0.84%",
+   "k": "S&P 500 on Dec 30"
+  },
+  {
+   "v": "-2.5%",
+   "k": "Nvidia on Dec 30"
+  }
+ ],
+ "whyPM": "Higher-for-longer rates reshape fintech product economics. Lending costs rise, squeezing NIM. Insurance investment income improves but loss ratios may worsen. Fintech valuations compress.\n\nFor PMs in lending: model the impact of a 25bps January hike on your NIM and customer acquisition cost. For PMs in insurance: the investment income tailwind is real, but don't let it mask deteriorating loss ratios.\n\nThe Nvidia drop signals that the market sees tighter financial conditions as negative for AI capex.",
+ "bull": "Higher rates reward well-capitalised fintechs with strong deposit bases or insurance float. Weaker competitors exit.",
+ "bear": "Persistent rate hikes trigger a lending pullback, increase delinquencies, and compress fintech valuations further.",
+ "unknowns": [
+  "How high will the Fed go?",
+  "Will the January hike be the last?",
+  "How are delinquency rates trending across BNPL and digital lending?"
+ ],
+ "watch": [
+  "January 27 FOMC decision",
+  "Q4 earnings from neobanks and BNPL providers",
+  "Insurance company investment income vs loss ratio"
+ ],
+ "deeper": [
+  {
+   "label": "FOMC December minutes analysis",
+   "note": "Market reaction and rate path",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+  }
+ ]
+}

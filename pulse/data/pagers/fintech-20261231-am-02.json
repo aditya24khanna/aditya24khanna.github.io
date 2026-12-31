@@ -1,0 +1,42 @@
+{
+ "tldr": "AI-enabled attackers breached ERP and office-automation systems at 50+ Chinese payment firms, altering code to send unauthorised payment instructions to banks. At least one firm lost several million yuan.",
+ "context": "Caixin Global reported on December 28 that AI-enabled hackers successfully breached settlement accounts at more than 50 Chinese payment companies. The attack vector was novel: they entered through ERP and office-automation systems.\n\nOnce inside, they altered code to generate unauthorised payment instructions to banks. Because the instructions came from legitimate systems, they were processed as normal. At least one firm lost several million yuan.\n\nThe banks were not directly breached — the attack exploited the trust relationship between payment firms' internal systems and their banking partners.\n\nThe incident sits alongside other recent financial security breaches: the Coinbase Christmas Day exploit and a Maybank Singapore breach.\n\nThe Chinese government has been tightening payment security regulations, and this will likely accelerate requirements for code-signing and real-time anomaly detection.",
+ "numbers": [
+  {
+   "v": "50+",
+   "k": "payment firms breached"
+  },
+  {
+   "v": "Several million CNY",
+   "k": "loss at one firm"
+  },
+  {
+   "v": "Dec 28",
+   "k": "date reported"
+  },
+  {
+   "v": "0",
+   "k": "banks directly compromised"
+  }
+ ],
+ "whyPM": "This incident rewrites the fintech threat model. Most payment security focuses on APIs and authentication. These breaches show that back-office systems are primary attack vectors.\n\nFor PMs in payments and lending: audit every system that can initiate a payment instruction. If your ERP can trigger bank transfers, it needs the same security scrutiny as your payment gateway.\n\nThe AI element adds urgency. These weren't manual attacks — AI automated exploitation across 50+ firms simultaneously.",
+ "bull": "The incident drives rapid improvement in back-office security across payments. AI-powered security tools emerge to counter AI-powered attacks.",
+ "bear": "Copycat attacks spread to other markets. Regulators mandate expensive security upgrades that burden smaller payment firms.",
+ "unknowns": [
+  "What specific AI techniques were used?",
+  "Is the same threat actor behind all 50+ breaches?",
+  "Have similar attacks been attempted outside China?"
+ ],
+ "watch": [
+  "Chinese regulatory response",
+  "Similar attack patterns in India or Southeast Asia",
+  "AI security startup funding in Q1 2027"
+ ],
+ "deeper": [
+  {
+   "label": "Caixin Global report",
+   "note": "Primary source",
+   "url": "https://www.caixinglobal.com/2026-12-28/hackers-use-ai-to-breach-accounts-at-more-than-50-chinese-payment-providers-102519639.html"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "tldr": "The UK FCA surveyed 667 adults and found 30% of 18-24-year-olds have used a personal AI agent (16% overall). Half are uncomfortable with AI agents transferring money. The FCA warned against sharing banking credentials with agents.",
+ "context": "The UK Financial Conduct Authority published a consumer survey providing some of the first quantitative data on AI agent usage for financial tasks. Personal AI agent usage is substantial among young adults — 30% of 18-24-year-olds report having used one.\n\nTrust remains a major barrier. Fifty percent are uncomfortable letting an AI agent transfer money between their own accounts. For investment decisions, discomfort is likely higher.\n\nEighteen percent don't know what consumer protection applies if an agent's investment loses money.\n\nThe FCA repeated its warning against sharing banking credentials with AI agents — a practice some early agentic products require. This sets up a tension: consumers want AI to handle finances, but agents need account access the regulator discourages.\n\nThe survey comes as the UK, EU, and US grapple with how to regulate AI agents in financial services.",
+ "numbers": [
+  {
+   "v": "30%",
+   "k": "18-24s using AI agents"
+  },
+  {
+   "v": "16%",
+   "k": "all adults using AI agents"
+  },
+  {
+   "v": "50%",
+   "k": "uncomfortable with agent money transfers"
+  },
+  {
+   "v": "18%",
+   "k": "unaware of investment loss protections"
+  },
+  {
+   "v": "667",
+   "k": "survey respondents"
+  }
+ ],
+ "whyPM": "This survey is a roadmap for fintech PMs building agentic products. The demand signal is clear but the trust gap tells you the product challenge is consent and control design, not AI capability.\n\nThe winning approach: scoped API tokens with explicit per-action consent, transaction limits, and instant kill switches. Don't ask users to share banking credentials with an AI.\n\nThe 18% who don't understand protections point to a liability gap. If your product uses an AI agent to make investment decisions, you need clear terms on who bears the loss.",
+ "bull": "Early movers who solve the trust problem capture a generation of users who expect AI-first financial services.",
+ "bear": "A high-profile AI agent financial loss triggers regulatory crackdown. The FCA bans credential sharing, forcing a rebuild of existing agentic products.",
+ "unknowns": [
+  "What specific tasks are the 30% using AI agents for?",
+  "Will the FCA move from guidance to rules in 2027?",
+  "How do agent usage rates compare across UK, US, and India?"
+ ],
+ "watch": [
+  "FCA formal rulemaking on AI agents",
+  "Open Banking API extensions for agent-scoped access",
+  "India's RBI stance on AI agents interacting with UPI"
+ ],
+ "deeper": [
+  {
+   "label": "Behind Fintech Daily coverage",
+   "note": "Full survey findings",
+   "url": "https://behindfintech.substack.com/p/behind-fintech-daily-30-december"
+  }
+ ]
+}
