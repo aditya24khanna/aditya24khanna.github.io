@@ -1,0 +1,46 @@
+{
+ "tldr": "Five US agencies (NSA, ODNI, ONCD, CISA, NIST) issued a joint statement on 30 December naming which encryption algorithms are most vulnerable to quantum attacks and must be replaced first. NIST moved its cut-off for sub-384-bit elliptic curves to 31 December 2027 — eight years ahead of the original schedule.",
+ "context": "Post-quantum cryptography migration has been discussed for years, but this joint statement marks a qualitative shift: five agencies are now publicly naming which algorithms are most at risk and setting hard deadlines.\n\nThe 'most vulnerable' category includes the Digital Signature Algorithm (DSA), older Diffie-Hellman groups, and pairing-based cryptography. Pairing-based crypto is particularly significant because it underpins several blockchain protocols. The statement notes that most elliptic-curve cryptography (including P-256, used in passkeys and banking apps, and Ed25519, used in several blockchains) should be 'quickly transitioned.'\n\nThe NIST deadline acceleration is the headline number. Curves under 384 bits are now disallowed after 31 December 2027, eight years earlier than the previous timeline. While this technically applies only to US federal systems, the NIST standard is the global benchmark — most international financial institutions and technology companies follow NIST timelines.\n\nThe context is the recent series of AI-assisted cryptanalysis discoveries. Both Anthropic and OpenAI disclosed that unreleased frontier models independently found mathematical weaknesses in standard internet cryptography. The five agencies are essentially acknowledging that the quantum threat timeline may be shorter than previously estimated, and that AI is accelerating cryptanalytic capabilities.\n\nNo agency says any algorithm is currently broken. The urgency is preventive: encrypted data captured today can be decrypted retroactively once quantum computers mature, a scenario called 'harvest now, decrypt later.'",
+ "numbers": [
+  {
+   "v": "5",
+   "k": "Agencies in joint statement"
+  },
+  {
+   "v": "384-bit",
+   "k": "New minimum ECC curve size"
+  },
+  {
+   "v": "Dec 2027",
+   "k": "NIST disallow deadline"
+  },
+  {
+   "v": "8 yrs",
+   "k": "Deadline moved up"
+  },
+  {
+   "v": "P-256",
+   "k": "Banking/passkey curve flagged"
+  }
+ ],
+ "whyPM": "This is a mandatory migration for every fintech with US-facing operations, and a strong signal for everyone else. The P-256 flag matters most: passkeys (the FIDO2 standard that Apple, Google, and Microsoft are pushing as the password replacement) use P-256 by default. If NIST disallows sub-384-bit curves by end of 2027, the entire passkey ecosystem needs to migrate or introduce hybrid schemes.\n\nFor Indian fintechs, the RBI's own QSafe quantum-readiness programme (CBOM by FY28) aligns with this timeline. PMs should assume that RBI will follow NIST's accelerated schedule, not the original one.\n\nThe practical PM action is a cryptographic inventory. Most product teams do not know which key sizes and algorithms their payment stack, identity system, and API authentication use — they rely on whatever the cloud provider or library defaults to. An 8-year acceleration means these defaults will be non-compliant sooner than anyone budgeted for. The cost of migration is primarily engineering time, and the earlier you start, the more you can spread it across releases rather than doing a forced cutover.",
+ "bull": "Early movers on post-quantum migration build a compliance moat and attract security-conscious enterprise customers. The deadline forces industry-wide infrastructure modernisation.",
+ "bear": "The 2027 deadline proves too aggressive for the ecosystem. Libraries, HSMs, and payment networks cannot ship post-quantum support in time, leading to extensions, waivers, and fragmented compliance.",
+ "unknowns": [
+  "Will NIST grant extensions for systems that cannot migrate by 2027?",
+  "How quickly will passkey implementations adopt post-quantum curves?",
+  "Will the RBI formally align with NIST's accelerated timeline?"
+ ],
+ "watch": [
+  "NIST post-quantum standard final publications",
+  "Cloud provider announcements on PQC-ready key management",
+  "RBI QSafe programme updates and timeline alignment"
+ ],
+ "deeper": [
+  {
+   "label": "Payment Expert analysis",
+   "note": "Detailed breakdown of which algorithms are affected",
+   "url": "https://paymentexpert.com/2026/12/31/nsa-cryptography-alert-banks-crypto"
+  }
+ ]
+}

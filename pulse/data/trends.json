@@ -123,10 +123,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 26,
+  "mentions": 27,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2026-12-31T02:53:45.292359Z",
-  "summary": "Industry and regulatory push for AI safety standards, containment mechanisms, and governance frameworks.",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "summary": "Regulation, standards, and governance frameworks for AI systems",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -153,7 +153,8 @@
    "ai-20261228-pm-05",
    "ai-20261230-pm-01",
    "ai-20261230-pm-02",
-   "ai-20261231-am-03"
+   "ai-20261231-am-03",
+   "ai-20261231-pm-02"
   ]
  },
  {
@@ -261,10 +262,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 22,
+  "mentions": 24,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-31T02:53:45.292359Z",
-  "summary": "Funding flows, IPO pipeline, and deal activity across Indian startups.",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "summary": "Indian startup funding, exits, and ecosystem dynamics",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -287,7 +288,9 @@
    "startups-20261222-pm-01",
    "startups-20261230-pm-01",
    "startups-20261230-pm-02",
-   "startups-20261231-am-02"
+   "startups-20261231-am-02",
+   "startups-20261231-pm-01",
+   "startups-20261231-pm-02"
   ]
  },
  {
@@ -1090,13 +1093,14 @@
   "id": "india-fintech-regulation",
   "topic": "fintech",
   "label": "IndiaFintechRegulation",
-  "status": "new",
-  "mentions": 1,
+  "status": "rising",
+  "mentions": 2,
   "firstSeen": "2026-12-11T02:50:00Z",
-  "lastSeen": "2026-12-11T02:50:00Z",
-  "summary": "RBI tightening fintech regulation—lending rate transparency, APR disclosure mandates, digital lending compliance.",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "summary": "RBI regulations, circulars, and supervisory actions affecting fintech",
   "cardIds": [
-   "fintech-20261211-am-01"
+   "fintech-20261211-am-01",
+   "fintech-20261231-pm-01"
   ]
  },
  {
@@ -3153,5 +3157,53 @@
    "fintech-20261231-am-02"
   ],
   "summary": "AI-augmented cyberattacks targeting financial infrastructure, payment systems, and enterprise back-office systems."
+ },
+ {
+  "id": "ai-drug-discovery",
+  "label": "AiDrugDiscovery",
+  "mentions": 1,
+  "firstSeen": "2026-12-31T12:40:52.647191Z",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "status": "new",
+  "summary": "AI models for drug discovery and therapeutic screening",
+  "cardIds": [
+   "ai-20261231-pm-01"
+  ]
+ },
+ {
+  "id": "ai-workforce-adoption",
+  "label": "AiWorkforceAdoption",
+  "mentions": 1,
+  "firstSeen": "2026-12-31T12:40:52.647191Z",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "status": "new",
+  "summary": "AI adoption patterns across the global workforce",
+  "cardIds": [
+   "ai-20261231-pm-03"
+  ]
+ },
+ {
+  "id": "ai-decision-models",
+  "label": "AiDecisionModels",
+  "mentions": 1,
+  "firstSeen": "2026-12-31T12:40:52.647191Z",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "status": "new",
+  "summary": "Models optimised for structured decision outputs rather than text generation",
+  "cardIds": [
+   "ai-20261231-pm-04"
+  ]
+ },
+ {
+  "id": "post-quantum-cryptography",
+  "label": "PostQuantumCryptography",
+  "mentions": 1,
+  "firstSeen": "2026-12-31T12:40:52.647191Z",
+  "lastSeen": "2026-12-31T12:40:52.647191Z",
+  "status": "new",
+  "summary": "Post-quantum cryptography migration, standards, and deadlines",
+  "cardIds": [
+   "fintech-20261231-pm-02"
+  ]
  }
 ]

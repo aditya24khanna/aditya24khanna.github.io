@@ -1,0 +1,46 @@
+{
+ "tldr": "Google's AI & Economy ATLAS report analysed 60 million AI interactions across 151 countries. AI is used in jobs covering 90% of global employment, young adults adopt at 2x the rate of older adults, and 9 in 10 conversations happen outside work.",
+ "context": "The ATLAS report is Google's most comprehensive study of AI adoption patterns. By analysing 60 million de-identified interactions, it provides a population-level view of how AI is actually used — not what surveys say people do, but what they actually do.\n\nThe 90%-of-employment finding is striking but needs context. It means AI is being used by people in occupations that collectively represent 90% of global jobs — not that 90% of workers use AI. A single developer using AI for coding counts the entire software development occupation toward that figure.\n\nThe age gap is more actionable. Young adults adopting at twice the rate means AI-native UX expectations are being set by the under-30 cohort. Products designed for older adoption curves risk feeling clunky to the fastest-growing user segment.\n\nThe 9-in-10 non-work finding challenges the enterprise-focused narrative. Most AI use is personal — homework help, creative projects, travel planning, health questions. This suggests consumer AI products have a larger addressable market than enterprise ones, despite enterprise AI getting more venture funding.\n\nThe geographic spread across 151 countries confirms that AI adoption is global, not concentrated in the US and Europe. India, Southeast Asia, and Latin America are significant adoption markets.",
+ "numbers": [
+  {
+   "v": "60M",
+   "k": "De-identified interactions analysed"
+  },
+  {
+   "v": "151",
+   "k": "Countries covered"
+  },
+  {
+   "v": "90%",
+   "k": "Global employment with AI use"
+  },
+  {
+   "v": "2x",
+   "k": "Youth vs. older adult adoption rate"
+  },
+  {
+   "v": "9 in 10",
+   "k": "Non-work AI conversations"
+  }
+ ],
+ "whyPM": "The report's main implication for PMs is that AI integration is table stakes, not a differentiator. If 90% of occupations already touch AI, your users are arriving with AI habits and expectations. The question is not whether to add AI to your product but how to avoid being the tool that makes users context-switch away to ChatGPT.\n\nThe youth adoption gap means your product's AI UX is being benchmarked against whatever 20-somethings are using. If your enterprise product's AI feels like a bolted-on chatbot while users' personal AI tools feel native, adoption will stall.\n\nThe non-work dominance is a signal for consumer PMs: there is massive unserved demand for AI in personal contexts — financial planning, health, education, creative work — that enterprise-focused AI companies are not addressing.",
+ "bull": "AI becomes the default interface layer for all digital products. Companies that integrate AI deeply capture outsized share as users consolidate around AI-native tools.",
+ "bear": "AI-usage data is skewed by power users. The 90% figure masks thin penetration in most occupations, and the real adoption curve is slower than the report suggests.",
+ "unknowns": [
+  "What percentage of workers in each occupation are actually using AI, not just the occupation as a whole?",
+  "How does AI usage depth vary across countries and income levels?",
+  "Will the youth-adult gap narrow as older workers adopt, or widen as AI-native tools evolve faster?"
+ ],
+ "watch": [
+  "Enterprise AI adoption metrics from workplace surveys",
+  "Consumer AI product launches targeting non-work use cases",
+  "Regional AI adoption data from other large-scale studies"
+ ],
+ "deeper": [
+  {
+   "label": "Google AI December 2026 roundup",
+   "note": "Links to the full ATLAS report",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  }
+ ]
+}

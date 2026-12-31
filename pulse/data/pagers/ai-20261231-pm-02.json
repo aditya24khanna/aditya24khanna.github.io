@@ -1,0 +1,42 @@
+{
+ "tldr": "OWASP published its first Top 10 for Agentic Applications, creating an industry-standard risk framework for AI agents. The list names specific threat classes from Agent Goal Hijack to Cascading Failures, giving security teams and PMs a shared vocabulary for agent risk.",
+ "context": "OWASP's Top 10 lists have been the de facto security standard for over two decades. The original Web Application Top 10 (first published 2003) is cited in PCI DSS, NIST guidelines, and thousands of enterprise procurement checklists. When OWASP names a risk, it becomes a checkbox.\n\nThe new Agentic Applications Top 10 reflects the rapid shift from chatbots to autonomous AI agents. Unlike a chatbot that generates text, an agent takes actions — calling APIs, executing code, accessing databases, and chaining decisions. Each action is an attack surface.\n\nThe named threat classes map directly to real incidents. Agent Goal Hijack (ASI01) covers prompt injection attacks that redirect an agent's objective. Tool Misuse (ASI02) addresses agents calling external tools in unintended ways. Identity and Privilege Abuse (ASI03) targets the gap between what an agent is authorised to do and what it actually does. Unexpected Code Execution (ASI05) covers agents that generate and run code. Cascading Failures (ASI08) addresses multi-agent systems where one agent's error propagates.\n\nThe timing is deliberate — agentic AI adoption in banking (54% per the RBI's latest FSR), enterprise workflows (Google's Gemini Agent just went GA), and developer tools (Claude Code, Codex) has crossed the threshold where standardised security guidance is overdue.",
+ "numbers": [
+  {
+   "v": "10",
+   "k": "Named threat classes"
+  },
+  {
+   "v": "ASI01-10",
+   "k": "Threat ID range"
+  },
+  {
+   "v": "54%",
+   "k": "Banks using agentic AI (RBI)"
+  },
+  {
+   "v": "20+ yrs",
+   "k": "OWASP Top 10 track record"
+  }
+ ],
+ "whyPM": "This is a forcing function for every PM shipping an AI agent. Enterprise buyers will start requiring ASI-code coverage in security questionnaires, just as they require OWASP Web Top 10 coverage today. If your agent product cannot demonstrate controls for ASI01 (Goal Hijack) and ASI03 (Privilege Abuse), you will lose enterprise deals.\n\nThe practical impact is on architecture. PMs need to work with security teams to map their agent's capability boundaries against each ASI threat class. The cheapest fix is design-time — constraining what tools an agent can call, what data it can access, and what actions require human approval. Retrofitting these controls after launch is expensive.\n\nThe list also creates a new category of security tooling. Expect startups building OWASP-compliant agent firewalls, audit loggers, and testing suites. PMs at platform companies should evaluate whether to build these controls natively or partner with emerging vendors.",
+ "bull": "The OWASP list accelerates enterprise agent adoption by giving CISOs a standard to certify against, turning security from a blocker into an enabler.",
+ "bear": "Overly rigid interpretation of ASI controls slows agent capability development. Compliance-driven architecture limits agent autonomy to the point where agents cannot deliver their core value proposition.",
+ "unknowns": [
+  "How quickly will procurement teams add ASI codes to vendor questionnaires?",
+  "Will cloud providers bake these controls into their agent platforms natively?",
+  "How will the list evolve as multi-agent architectures become more complex?"
+ ],
+ "watch": [
+  "Enterprise security questionnaire updates referencing ASI codes",
+  "Agent security tooling startups citing OWASP compliance",
+  "Cloud provider announcements on native agent security controls"
+ ],
+ "deeper": [
+  {
+   "label": "OWASP Top 10 for Agentic Applications",
+   "note": "Full threat list with descriptions",
+   "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+  }
+ ]
+}

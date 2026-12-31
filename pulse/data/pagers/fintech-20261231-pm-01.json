@@ -1,0 +1,54 @@
+{
+ "tldr": "The RBI's December 2026 Financial Stability Report shows bank NPAs at a low of 1.6%, but flags gold loan growth at 51.3%, rising consumption gold borrowing, and that 70% of surveyed banks have detected AI-assisted attack attempts. 54% of banks now use agentic AI.",
+ "context": "The Reserve Bank of India's half-yearly Financial Stability Report is the most authoritative assessment of systemic risk in India's financial system. The December 2026 edition, released on 30 December, paints a mixed picture: bank balance sheets are the strongest in years, but new risks are emerging fast.\n\nOn the positive side, the gross NPA ratio fell from 1.8% (March 2026) to 1.6% (September 2026), the lowest in over a decade. The slippage ratio was just 0.5% for the half-year, and the system-wide CRAR of 17.6% is well above the 9% minimum. Even under the most adverse stress-test scenario, only one of 46 tested banks would fall below the minimum CRAR of 9% by March 2028.\n\nThe gold loan warning is the standout risk. Gold loans grew 51.3% in a year and now make up 7.7% of bank and NBFC credit. More concerning, consumption loans rose from 31.3% to 44.9% of gold lending between June 2024 and June 2026. People are borrowing against gold not for business but for consumption — a sign of financial stress in certain segments.\n\nNBFC gold loan NPAs reached 2.1%, an order of magnitude higher than banks (0.1-0.3%). The RBI has responded with new rules: commercial banks can offer a maximum 12-month bullet-repayment gold loan for consumption, and must assess repayment capacity in detail above ₹2.5 lakh.\n\nThe AI findings are from a survey of 18 banks and 8 NBFCs. The 88% GenAI adoption rate is not surprising, but 54% using agentic AI — agents that take actions, not just answer questions — is notably high for a regulated sector. The 70% detecting AI-assisted attacks suggests the threat landscape is evolving in step with adoption.",
+ "numbers": [
+  {
+   "v": "1.6%",
+   "k": "Gross NPA ratio (Sep 2026)"
+  },
+  {
+   "v": "17.6%",
+   "k": "System CRAR"
+  },
+  {
+   "v": "51.3%",
+   "k": "Gold loan YoY growth"
+  },
+  {
+   "v": "44.9%",
+   "k": "Consumption share of gold loans"
+  },
+  {
+   "v": "88%",
+   "k": "Banks using generative AI"
+  },
+  {
+   "v": "54%",
+   "k": "Banks using agentic AI"
+  },
+  {
+   "v": "~70%",
+   "k": "Detected AI-assisted attacks"
+  }
+ ],
+ "whyPM": "Three product implications for fintech PMs.\n\nFirst, gold loan risk is an insurance and lending product signal. If 44.9% of gold borrowing is consumption-driven, some of these borrowers are one missed payment away from losing their collateral. Products that offer refinancing alternatives, insurance against gold price drops, or consumption-loan consolidation have a growing addressable market.\n\nSecond, the agentic AI adoption rate at 54% means RBI supervision rules for AI agents are coming — the report explicitly recommends board-approved policies covering all AI models, including third-party ones. PMs building agentic features for banking clients should design for auditability and human-in-the-loop controls now, before they become mandated.\n\nThird, 70% detecting AI-assisted attacks means your fraud-detection models are fighting other models. Static rule-based fraud systems will fall behind. PMs owning fraud or security need to invest in adversarial-AI-aware defences.",
+ "bull": "RBI's proactive stance on AI governance creates a regulatory moat for Indian fintechs that comply early, making them preferred partners for global banks entering India.",
+ "bear": "Gold loan stress triggers localised NBFC defaults. The consumption-borrowing trend accelerates, and the RBI is forced to cap gold loan growth, hurting a profitable product line for many fintechs.",
+ "unknowns": [
+  "Will the RBI issue binding directions on agentic AI in banking, or stay with guidance?",
+  "How concentrated is gold loan risk — is it spread across many NBFCs or concentrated in a few?",
+  "What specific AI-assisted attack vectors are banks detecting?"
+ ],
+ "watch": [
+  "RBI circular on AI governance in banking (expected H1 2027)",
+  "NBFC gold loan NPA trends in Q1 2027",
+  "AI-security vendor announcements targeting Indian banks"
+ ],
+ "deeper": [
+  {
+   "label": "RBI Financial Stability Report",
+   "note": "Summary of key findings and data",
+   "url": "https://visionias.in/current-affairs/news-today/2026-12-31/economy/rbi-financial-stability-report-december-2026"
+  }
+ ]
+}

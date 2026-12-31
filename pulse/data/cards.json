@@ -20278,5 +20278,261 @@
    }
   ],
   "hasPager": true
+ },
+ {
+  "id": "ai-20261231-pm-01",
+  "topic": "ai",
+  "batch": "ai-20261231-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "deepmind-cellgemma-drug-discovery-car-t-therapy-dec-2026",
+  "headline": "Google DeepMind open-sources CellGemma for drug discovery",
+  "what": "Google DeepMind released CellGemma, an open model that predicts how human cells react to candidate medicines. In lab-verified work with academic partners, the model helped identify drugs that make resistant tumour cells responsive to CAR T immunotherapy.",
+  "why": "Open drug-discovery models compress pharma R&D timelines from years to weeks. For healthtech PMs, CellGemma signals that AI-led therapeutic screening is moving from internal lab tools to public infrastructure — expect partner-API plays and regulatory questions around AI-discovered compounds.",
+  "tryThis": {
+   "text": "Map which steps in your product's approval or compliance pipeline could use an AI pre-screening layer, then estimate the cycle-time saving."
+  },
+  "trend": {
+   "id": "ai-drug-discovery",
+   "label": "AiDrugDiscovery"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Google blog + academic validation",
+   "reason": "Announced on Google's official blog with stated lab validation by academic partners."
+  },
+  "sources": [
+   {
+    "title": "Google AI Updates December 2026",
+    "outlet": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261231-pm-02",
+  "topic": "ai",
+  "batch": "ai-20261231-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "owasp-top-10-agentic-applications-2026",
+  "headline": "OWASP publishes Top 10 risks for agentic AI applications",
+  "what": "OWASP's GenAI project released its first Top 10 for Agentic Applications, naming threat classes including Agent Goal Hijack (ASI01), Tool Misuse (ASI02), Identity and Privilege Abuse (ASI03), Unexpected Code Execution (ASI05), and Cascading Failures (ASI08).",
+  "why": "Every PM shipping an AI agent now has an industry-consensus risk list to build against. This standardises security reviews the way OWASP's web Top 10 did for traditional apps — expect enterprise buyers to start citing these ASI codes in procurement checklists.",
+  "tryThis": {
+   "text": "Audit your agent's architecture against the ASI01-ASI10 list and flag which controls you already have versus which need building."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · OWASP official publication",
+   "reason": "Published on the official OWASP GenAI project site."
+  },
+  "sources": [
+   {
+    "title": "OWASP Top 10 for Agentic Applications 2026",
+    "outlet": "OWASP",
+    "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261231-pm-03",
+  "topic": "ai",
+  "batch": "ai-20261231-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "google-ai-economy-atlas-60m-interactions-151-countries-dec-2026",
+  "headline": "Google ATLAS report: AI used in jobs covering 90% of global employment",
+  "what": "Google's AI & Economy ATLAS report analysed 60 million de-identified AI interactions across 151 countries. Key findings: young adults adopt AI at twice the rate of older adults, AI is used in occupations covering 90% of global employment, and nine in ten conversations happen outside work.",
+  "why": "The 90%-of-jobs figure shifts AI from a niche productivity tool to a default work layer. PMs building for enterprise should assume users already have AI habits — the design challenge is integration, not evangelism.",
+  "tryThis": {
+   "text": "Survey your power users on which AI tools they already use alongside your product, then identify the highest-overlap workflow for a native integration."
+  },
+  "trend": {
+   "id": "ai-workforce-adoption",
+   "label": "AiWorkforceAdoption"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Google first-party research",
+   "reason": "Published as a Google research report with stated methodology and sample size."
+  },
+  "sources": [
+   {
+    "title": "Google AI Updates December 2026",
+    "outlet": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20261231-pm-04",
+  "topic": "ai",
+  "batch": "ai-20261231-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "google-gemini-decision-2-calibrated-probability-model-dec-2026",
+  "headline": "Google ships Gemini Decision 2 — a model that outputs probability scores",
+  "what": "Google launched Gemini Decision 2, a model that outputs calibrated probability scores for yes/no, multiple-choice, and rubric questions instead of written answers. It improves 13 points on the Artificial Analysis Decision Index and is priced at $0.10 per million input tokens with no output-token fees.",
+  "why": "A probability-output model at $0.10/M tokens is an order-of-magnitude cheaper than parsing confidence from text generation. For PMs running risk scoring, underwriting, or triage systems, Decision 2 collapses the LLM-to-score pipeline into a single call.",
+  "tryThis": {
+   "text": "Identify one binary-decision step in your product pipeline — fraud check, eligibility gate, content moderation — and prototype it with Decision 2's probability endpoint."
+  },
+  "trend": {
+   "id": "ai-decision-models",
+   "label": "AiDecisionModels"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Google first-party announcement",
+   "reason": "Announced with pricing on Google's official AI blog."
+  },
+  "sources": [
+   {
+    "title": "Google AI Updates December 2026",
+    "outlet": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261231-pm-01",
+  "topic": "startups",
+  "batch": "startups-20261231-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "bengaluru-retains-startup-funding-crown-2026-5-2bn-349-deals",
+  "headline": "Bengaluru takes $5.2 Bn in 2026 — nearly half of India's startup funding",
+  "what": "Bengaluru raised $5.2 Bn across 349 deals in 2026, up 31% from 2025 and 46.6% of India's total $11.1 Bn. Delhi NCR fell 16% to $1.82 Bn and Mumbai fell 3% to $1.79 Bn. Mumbai led on IPOs with nine new-age tech listings worth ₹11,757 Cr. Indian startup funding overall climbed 8% from $10.2 Bn in 2025.",
+  "why": "Bengaluru's 31% jump against falling numbers in Delhi NCR and Mumbai means talent and capital gravity is concentrating, not dispersing. Founders choosing their base and investors sizing regional bets should note the gap is widening, not narrowing.",
+  "tryThis": {
+   "text": "If you're hiring for a new team, benchmark comp and time-to-fill across Bengaluru vs. Delhi NCR — the funding gap may already be showing up in talent competition."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Inc42 annual report data",
+   "reason": "Based on Inc42's Annual Indian Tech & Startup Trends Report 2026 with deal-level data."
+  },
+  "sources": [
+   {
+    "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20261231-pm-02",
+  "topic": "startups",
+  "batch": "startups-20261231-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "ecommerce-tops-deal-count-funding-drops-18-yoy-2026",
+  "headline": "Indian ecommerce leads deal count in 2026, but funding drops 18%",
+  "what": "Ecommerce startups raised $1.53 Bn across 238 deals through December 2026. Funding fell 18% from $1.87 Bn in 2025, while deal count rose 16% from 206 — the highest of any sector. The median round fell from $3 Mn to $2.2 Mn, and D2C brands took 84% of funding.",
+  "why": "More deals at lower ticket sizes means investors are spreading smaller bets rather than backing breakout rounds. The D2C concentration at 84% signals that marketplace and logistics plays are struggling to raise, while brand-led models remain fundable at smaller cheques.",
+  "tryThis": {
+   "text": "Review your sector's median round size trend — if it's falling, your fundraise strategy should factor in longer timelines and tighter milestones between rounds."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed · Inc42 annual report data",
+   "reason": "Based on Inc42's Annual Indian Tech & Startup Trends Report 2026 with sector-level breakdowns."
+  },
+  "sources": [
+   {
+    "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261231-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20261231-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "rbi-financial-stability-report-dec-2026-npa-gold-loans-ai",
+  "headline": "RBI FSR flags gold loan risk and AI-assisted attacks on banks",
+  "what": "The RBI's December 2026 Financial Stability Report shows gross NPA ratio fell to 1.6% and CRAR stood at 17.6%. Gold loans grew 51.3% in a year, with consumption loans rising from 31.3% to 44.9% of gold lending. Among surveyed banks and NBFCs, 88% use generative AI, 54% use agentic AI, and ~70% reported detecting AI-assisted attack attempts.",
+  "why": "Gold loan growth at 51% is a red flag for insurance and lending PMs — consumption-driven gold borrowing signals stress in personal finance segments. The 70% AI-attack detection rate means cybersecurity is no longer optional for fintech product roadmaps. And the agentic AI adoption at 54% suggests RBI supervision rules for AI agents are imminent.",
+  "tryThis": {
+   "text": "Cross-check your fraud-detection pipeline against the RBI's recommendation of board-approved policies covering all AI models, including third-party ones — upcoming compliance may require this."
+  },
+  "trend": {
+   "id": "india-fintech-regulation",
+   "label": "IndiaFintechRegulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · RBI official report",
+   "reason": "Based on the RBI's half-yearly Financial Stability Report released 30 December 2026."
+  },
+  "sources": [
+   {
+    "title": "RBI Financial Stability Report December 2026",
+    "outlet": "VisionIAS (summary)",
+    "url": "https://visionias.in/current-affairs/news-today/2026-12-31/economy/rbi-financial-stability-report-december-2026"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20261231-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20261231-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2026-12-31T12:40:52.647191Z",
+  "dedupeKey": "nsa-five-agency-post-quantum-priority-algorithms-dec-2026",
+  "headline": "Five US agencies name which encryption to replace first — NIST moves deadline 8 years up",
+  "what": "NSA, ODNI, ONCD, CISA, and NIST issued a joint statement on 30 December naming the most vulnerable algorithms: Digital Signature Algorithm, older Diffie-Hellman groups, and pairing-based cryptography (used in some blockchains). NIST moved its deadline to disallow curves under 384 bits to 31 December 2027 — eight years earlier than planned.",
+  "why": "An 8-year deadline acceleration from NIST is rare and signals real urgency. Payment firms using P-256 (passkeys, banking apps) and blockchain projects on Ed25519 now have 12 months to plan migration. PMs at fintechs with US-facing operations should start scoping post-quantum migration immediately.",
+  "tryThis": {
+   "text": "Inventory every cryptographic library and key size in your payment or identity stack against the NIST CNSA 2.0 list — flag anything under 384-bit ECC for migration planning."
+  },
+  "trend": {
+   "id": "post-quantum-cryptography",
+   "label": "PostQuantumCryptography"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid · Five US federal agencies joint statement",
+   "reason": "Joint statement from NSA, ODNI, ONCD, CISA, and NIST issued 30 December 2026."
+  },
+  "sources": [
+   {
+    "title": "NSA names cryptography payments firms should replace first",
+    "outlet": "Payment Expert",
+    "url": "https://paymentexpert.com/2026/12/31/nsa-cryptography-alert-banks-crypto"
+   }
+  ],
+  "hasPager": true
  }
 ]

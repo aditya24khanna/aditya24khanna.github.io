@@ -1,0 +1,42 @@
+{
+ "tldr": "Google launched Gemini Decision 2, a model that outputs calibrated probability scores instead of text answers. It costs $0.10 per million input tokens with no output fees — an order of magnitude cheaper than parsing confidence from text generation models.",
+ "context": "Most AI products that need a yes/no or scored answer today use a workaround: they prompt a text-generation model, then parse the response for a confidence signal. This is expensive (you pay for output tokens you throw away), unreliable (parsing natural language for structured data introduces errors), and slow (generating text takes longer than outputting a number).\n\nGemini Decision 2 removes this workaround. The model directly outputs calibrated probability scores for yes/no questions, multiple-choice selections, and rubric-graded assessments. 'Calibrated' means the confidence scores are statistically meaningful — a 70% confidence genuinely corresponds to being right ~70% of the time.\n\nThe 13-point improvement on the Artificial Analysis Decision Index puts it at the top of its class. But the pricing is the real story: $0.10 per million input tokens with zero output-token fees. For comparison, GPT-4 class models typically cost $2.50-10 per million input tokens for text generation.\n\nThe no-output-fee pricing is structurally important. Decision models that output a single probability score do not need output-token pricing — there is essentially one token of output. Google is pricing to the cost structure, which makes Decision 2 viable for high-volume, low-margin use cases like content moderation, fraud screening, and lead scoring.",
+ "numbers": [
+  {
+   "v": "$0.10",
+   "k": "Per million input tokens"
+  },
+  {
+   "v": "$0",
+   "k": "Output token cost"
+  },
+  {
+   "v": "+13 pts",
+   "k": "Decision Index improvement"
+  },
+  {
+   "v": "3 types",
+   "k": "Yes/no, multiple choice, rubric"
+  }
+ ],
+ "whyPM": "Decision 2 is a category creator. It opens up use cases where text-generation models were too expensive or too unreliable for binary/scored decisions at scale. Think of every workflow that currently uses a rules engine or heuristic because an LLM call was too expensive per decision: fraud checks on every transaction, content moderation on every upload, eligibility screening on every application.\n\nAt $0.10/M input tokens, a fintech processing 10 million loan applications a year could run each through a Decision 2 risk screen for under $10 total. That is cheaper than the engineer-hours to maintain a rule-based system.\n\nThe PM play is to identify which binary-decision bottlenecks in your product pipeline are currently handled by rules, heuristics, or manual review, and test whether Decision 2 matches or exceeds their accuracy at a fraction of the cost. The model's calibrated outputs also enable better threshold-setting — you can tune your false-positive vs. false-negative rate with actual statistical confidence.",
+ "bull": "Decision 2 replaces rule-based scoring engines across fintech, adtech, and moderation, creating a new 'decision-as-a-service' market worth billions.",
+ "bear": "Calibration claims do not hold up in production on domain-specific data. Teams that swap out tested rule engines for Decision 2 discover edge-case failures that cost more than the savings.",
+ "unknowns": [
+  "How well does calibration hold on domain-specific data outside Google's benchmarks?",
+  "Will competitors (OpenAI, Anthropic) release equivalent decision models?",
+  "What is the latency profile for high-volume, low-latency use cases like fraud screening?"
+ ],
+ "watch": [
+  "Decision 2 adoption in fintech and adtech for scoring workloads",
+  "Competitor model launches targeting structured-output decision tasks",
+  "Real-world calibration benchmarks from independent evaluators"
+ ],
+ "deeper": [
+  {
+   "label": "Google AI December 2026 roundup",
+   "note": "Decision 2 pricing and benchmarks",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  }
+ ]
+}

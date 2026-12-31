@@ -1,0 +1,42 @@
+{
+ "tldr": "Google DeepMind open-sourced CellGemma, a model that predicts cellular responses to drug candidates. In lab-verified studies, it helped find drugs that make resistant tumour cells responsive to CAR T immunotherapy — a breakthrough in AI-driven therapeutic discovery.",
+ "context": "Drug discovery traditionally takes 10-15 years and costs over $2 billion per approved drug, with a 90% failure rate in clinical trials. The bottleneck is screening: testing thousands of compounds against human cells to find ones that work without fatal side effects.\n\nCellGemma is built to compress this screening step. It takes a candidate molecule and a cell type as inputs and predicts the cell's response — whether the drug will be effective, toxic, or neutral. The model was trained on large-scale cellular perturbation datasets and validated in wet-lab experiments with academic partners.\n\nThe CAR T therapy application is particularly significant. CAR T is a form of immunotherapy where a patient's own T cells are engineered to attack cancer. Some tumours develop resistance to this treatment. CellGemma helped identify existing drugs that can reverse this resistance, potentially making CAR T effective for patients who currently have no options.\n\nBy releasing the model as open-source, Google is following the same playbook as AlphaFold — democratising a capability that was previously locked inside pharma R&D labs. MedGemma 2, also released this month, has already crossed 10 million downloads.\n\nThe move positions Google as the infrastructure provider for AI-driven biotech, complementing its cloud and TPU offerings with purpose-built biomedical models.",
+ "numbers": [
+  {
+   "v": "10M+",
+   "k": "MedGemma downloads"
+  },
+  {
+   "v": "$2B+",
+   "k": "Avg cost per approved drug"
+  },
+  {
+   "v": "90%",
+   "k": "Clinical trial failure rate"
+  },
+  {
+   "v": "Open",
+   "k": "CellGemma license"
+  }
+ ],
+ "whyPM": "For product leaders in healthtech or biotech, CellGemma is not just a research tool — it is a potential platform primitive. The open-source license means startups can build screening products on top of it without licensing fees, similar to how companies built on top of AlphaFold.\n\nThe PM angle is about pipeline compression. If your product involves any form of biological screening, testing, or matching (not just drug discovery — think personalised nutrition, cosmetics safety, or agricultural biotech), models like CellGemma could replace months of lab work with hours of compute.\n\nThe risk is validation. Lab-verified is not clinically validated. Any PM building on CellGemma needs to budget for wet-lab confirmation of model predictions and navigate the regulatory uncertainty around AI-discovered compounds. The FDA has not yet established a clear pathway for drugs where AI did the primary screening.",
+ "bull": "CellGemma accelerates drug discovery timelines by 10x, spawning a wave of AI-first biotech startups. Google captures the biotech cloud market by offering end-to-end discovery infrastructure.",
+ "bear": "Open-source biomedical models face regulatory backlash after a CellGemma-suggested compound fails in trials. Pharma incumbents lobby for AI-discovery disclosure requirements that slow adoption.",
+ "unknowns": [
+  "How does CellGemma's accuracy compare to existing pharma screening tools?",
+  "What regulatory pathway applies to AI-discovered drug candidates?",
+  "Will pharma companies adopt open models or build proprietary ones?"
+ ],
+ "watch": [
+  "FDA guidance on AI-discovered compounds",
+  "CellGemma adoption metrics and community contributions",
+  "Pharma partnership announcements citing the model"
+ ],
+ "deeper": [
+  {
+   "label": "Google AI December 2026 roundup",
+   "note": "Official announcement with CellGemma details",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  }
+ ]
+}
