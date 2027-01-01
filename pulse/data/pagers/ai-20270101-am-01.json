@@ -1,0 +1,60 @@
+{
+ "tldr": "New York's RAISE Act takes effect today, requiring frontier AI developers (models trained above 10^26 FLOP) to publish transparency reports, file quarterly catastrophic-risk assessments, and report safety incidents within 72 hours. Large developers with >$500M revenue face the strictest obligations. Penalties run up to $3M per violation.",
+ "context": "The RAISE Act was originally signed by Governor Hochul in December 2025, with a final chapter amendment signed in March 2026. It is the second US state law (after California's TFAIA) to directly regulate frontier AI model development.\n\nThe law creates a new office within the NY Department of Financial Services to oversee compliance. A 'frontier model' is defined as one trained using computing power exceeding 10^26 integer or floating-point operations \u2014 a threshold matching California's TFAIA.\n\nKey obligations include publishing a frontier AI framework on the developer's website, transparency reports before model deployment, 72-hour incident reporting to DFS (24 hours where imminent risk of death exists), and biennial disclosure statements listing owners of 5% or more.\n\n'Catastrophic risk' is defined as foreseeable risk of death or serious injury to more than 50 people, or >$1B in damage from a single incident. This definition will shape how labs document and communicate model risks.\n\nThe 72-hour incident window is notably tighter than California's TFAIA, which allows 15 days \u2014 a significant operational difference for labs operating in both states.",
+ "numbers": [
+  {
+   "v": "10^26",
+   "k": "FLOP threshold for 'frontier model'"
+  },
+  {
+   "v": "$500M",
+   "k": "Revenue threshold for 'large frontier developer'"
+  },
+  {
+   "v": "72 hrs",
+   "k": "Safety incident reporting deadline"
+  },
+  {
+   "v": "$3M",
+   "k": "Maximum civil penalty per subsequent violation"
+  },
+  {
+   "v": "50+",
+   "k": "People at risk to trigger 'catastrophic risk' definition"
+  },
+  {
+   "v": "$1B",
+   "k": "Damage threshold for catastrophic risk"
+  }
+ ],
+ "whyPM": "For product leaders at companies using frontier models, the RAISE Act creates a new compliance layer in the vendor evaluation process. Before integrating or upgrading a frontier model, you need to verify your provider has published the required transparency report \u2014 effectively making model compliance a procurement criterion.\n\nThe 72-hour incident reporting window has direct implications for incident response playbooks. If your product surfaces a model misbehaviour that qualifies as a 'critical safety incident,' your upstream provider must report it within 72 hours. This means product teams need clear escalation paths to their model provider's compliance team.\n\nThe law also signals where regulation is heading. The DFS office must publish annual reports starting January 2028, using anonymised incident data \u2014 which will create a public dataset of frontier model failures. Smart product leaders will use this data to benchmark their own model risk posture.",
+ "bull": "The transparency requirements create a 'nutrition label' for frontier models, making it easier for product teams to evaluate model safety without relying solely on vendor marketing. The clear legal framework reduces regulatory uncertainty that was slowing enterprise AI adoption in New York.",
+ "bear": "The 72-hour reporting window is operationally burdensome and may cause labs to over-classify incidents conservatively, slowing model updates. Smaller labs near the threshold may relocate operations to avoid New York jurisdiction, reducing competition.",
+ "unknowns": [
+  "How will the DFS office define and enforce the 72-hour reporting window in practice?",
+  "Will the 10^26 FLOP threshold keep pace with compute efficiency gains?",
+  "How will dual-state compliance (NY 72 hours vs. California 15 days) work for labs operating in both?"
+ ],
+ "watch": [
+  "DFS rulemaking announcements and enforcement guidance expected in H1 2027",
+  "First transparency reports from OpenAI, Anthropic, Google, and Meta",
+  "Potential federal preemption legislation that could override state-level AI laws"
+ ],
+ "deeper": [
+  {
+   "label": "Wiley Law Alert",
+   "note": "Detailed breakdown of RAISE Act requirements and thresholds",
+   "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+  },
+  {
+   "label": "Davis Polk Analysis",
+   "note": "Comparison with California TFAIA and federal proposals",
+   "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education"
+  },
+  {
+   "label": "DWT Blog",
+   "note": "April 2026 amendments analysis",
+   "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/04/ny-overhauls-frontier-ai-transparency-law"
+  }
+ ]
+}

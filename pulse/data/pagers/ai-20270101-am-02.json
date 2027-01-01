@@ -1,0 +1,52 @@
+{
+ "tldr": "Colorado's SB 26-189 replaces the original Colorado AI Act with a narrower ADMT (automated decision-making technology) framework, effective today. It drops the duty of reasonable care and mandatory impact assessments, adds sector carve-outs, and voids vendor indemnification clauses for discriminatory acts.",
+ "context": "The original Colorado AI Act (SB 24-205) faced significant pushback. A December 2025 Trump executive order called it 'excessive state regulation,' and a major AI developer sued over it in April 2026, with DOJ intervening in support of the challenge.\n\nGovernor Polis signed SB 26-189 on May 14, 2026, repealing and reenacting the original. The new law shifts from 'high-risk artificial intelligence systems' to 'automated decision-making technology' (ADMT), defined as technology that 'materially influences' consequential decisions.\n\nConsequential decisions cover education, employment, housing, financial services, insurance, healthcare, and essential government services. While the ADMT definition is broader than the original (it doesn't require inference), the compliance obligations are lighter.\n\nKey carve-outs exempt HIPAA-covered entities (non-employment uses), Colorado-regulated insurers, ECOA/FCRA-compliant creditors, and FDA-regulated medical devices. The AG-only enforcement with a 60-day cure period (until Jan 2030) provides a soft landing.",
+ "numbers": [
+  {
+   "v": "60 days",
+   "k": "Cure period for violations"
+  },
+  {
+   "v": "3 years",
+   "k": "Minimum record-keeping period"
+  },
+  {
+   "v": "Jan 2030",
+   "k": "Cure right expiry date"
+  },
+  {
+   "v": "7",
+   "k": "Sectors covered as 'consequential decisions'"
+  }
+ ],
+ "whyPM": "The shift from 'reasonable care' to 'notice and record-keeping' is a pragmatic recalibration. Product leaders in insurance and financial services get more predictable compliance obligations instead of an open-ended duty of care that was difficult to operationalise.\n\nThe voiding of vendor indemnification clauses is the sleeper provision. If your AI vendor contract says they'll indemnify you for discriminatory outcomes, that clause is now void in Colorado. Product teams need to review their vendor agreements immediately and build their own testing frameworks for bias detection.\n\nThe sector carve-outs are a double-edged sword. Insurers operating under Colorado rules (Section 10-3-1104.9) are deemed compliant, which reduces compliance burden but also means no additional protections for consumers beyond existing insurance regulations.",
+ "bull": "The lighter-touch approach creates a workable compliance model that other states may follow. The cure period gives companies time to fix problems without immediate penalties, encouraging voluntary compliance rather than regulatory avoidance.",
+ "bear": "The ADMT definition is potentially broader than the original, creating uncertainty about which systems are covered. The voiding of indemnification clauses could make AI vendors reluctant to serve Colorado customers.",
+ "unknowns": [
+  "How will the AG interpret 'materially influences' for borderline ADMT use cases?",
+  "Will the pending federal lawsuit against the original SB 205 be dropped or redirected at SB 189?",
+  "How will the AG's rules on post-adverse-outcome disclosures (due by Jan 1, 2027) shape compliance?"
+ ],
+ "watch": [
+  "Colorado AG enforcement guidance and rulemaking on disclosures",
+  "Whether other states adopt the ADMT framing vs. the original high-risk AI approach",
+  "Vendor contract renegotiations in response to the indemnification clause voiding"
+ ],
+ "deeper": [
+  {
+   "label": "Holland & Knight Alert",
+   "note": "Detailed comparison of SB 189 vs. SB 205",
+   "url": "https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189"
+  },
+  {
+   "label": "DLA Piper Analysis",
+   "note": "Why Colorado pulled back on AI regulation",
+   "url": "https://www.dlapiper.com/en-us/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation"
+  },
+  {
+   "label": "Goodwin Alert",
+   "note": "Compliance implications for AI developers and deployers",
+   "url": "https://www.goodwinlaw.com/en/insights/publications/2026/06/alerts-technology-fs-colorado-enacts-law-repealing-replacing-landmark-ai-act"
+  }
+ ]
+}

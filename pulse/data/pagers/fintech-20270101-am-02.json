@@ -1,0 +1,48 @@
+{
+ "tldr": "The OCC's final rule implementing the GENIUS Act becomes effective on January 18, 2027, creating the first comprehensive US federal framework for payment stablecoin issuance. It covers reserve assets, redemption, risk management, audits, and capital backstop requirements. BSA/AML rules will follow in a separate rulemaking with Treasury.",
+ "context": "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) was signed into law in 2025. The OCC issued its final implementing rule on October 21, 2026, after a proposal in February and public comment period.\n\nThe rule applies to payment stablecoin issuers under OCC jurisdiction: national bank subsidiaries, federal savings associations, federally approved nonbank issuers, state-qualified issuers transitioning to the federal framework, foreign issuers, and certain custody activities.\n\nKey areas covered include reserve asset requirements, redemption procedures, risk management frameworks, audit and reporting obligations, custody standards, application procedures, foreign issuer supervision, and a capital and operational backstop.\n\nThe BSA/AML and sanctions compliance rules are being developed separately by FinCEN and OFAC, who proposed them in April 2026. This creates a two-track compliance situation.\n\nThe OCC has not yet announced when it will start accepting applications and waiver requests.",
+ "numbers": [
+  {
+   "v": "Jan 18, 2027",
+   "k": "OCC rule effective date"
+  },
+  {
+   "v": "Oct 21, 2026",
+   "k": "Final rule issued"
+  },
+  {
+   "v": "2",
+   "k": "Separate rulemaking tracks (OCC prudential + FinCEN AML)"
+  }
+ ],
+ "whyPM": "This is the starting gun for legitimate stablecoin-based payment products in the US. Product leaders at fintechs considering stablecoin payment rails now have regulatory clarity on the prudential side \u2014 reserve requirements, capital backstops, and redemption procedures are defined.\n\nThe split between OCC (prudential) and FinCEN (AML) rules is the key implementation risk. Full compliance requires satisfying both, but the AML rules aren't final yet. Product teams should map their compliance readiness against the OCC requirements and monitor the FinCEN timeline separately.\n\nThe inclusion of foreign issuers under OCC supervision is significant for cross-border payment products. It creates a federal pathway for stablecoin-based remittances and trade settlement.",
+ "bull": "A clear federal framework removes the patchwork of state-level interpretations and gives institutional players confidence to enter the stablecoin market. Banks like SoFi and fintechs like Paxos that have already applied for OCC approval get first-mover advantage.",
+ "bear": "The two-track rulemaking (OCC + FinCEN) creates compliance uncertainty until AML rules are finalised. The application timeline is unclear \u2014 the OCC hasn't said when it will start accepting applications, creating a regulatory bottleneck.",
+ "unknowns": [
+  "When will the OCC begin accepting stablecoin issuer applications?",
+  "What specific reserve asset ratios and redemption timelines does the final rule require?",
+  "When will FinCEN finalise the BSA/AML rules for stablecoin issuers?"
+ ],
+ "watch": [
+  "OCC application window announcement",
+  "FinCEN final AML rule for stablecoin issuers (expected H1 2027)",
+  "SoFi and Paxos application progress as early filers"
+ ],
+ "deeper": [
+  {
+   "label": "Decrypt: OCC Final Rule",
+   "note": "Overview of the OCC's GENIUS Act implementation",
+   "url": "https://decrypt.co/381502/occ-finalizes-genius-act-stablecoin-rules-ahead-of-january-deadline"
+  },
+  {
+   "label": "The Block: OCC Rule Details",
+   "note": "First analysis of the implementing rule",
+   "url": "https://theblock.co/news/regulation/2026-10-21-occ-final-rule-implementing-trump-signed-genius-act-421470"
+  },
+  {
+   "label": "MoFo: OCC Proposed Rule Analysis",
+   "note": "Detailed legal analysis of the proposal",
+   "url": "https://www.mofo.com/resources/insights/260306-summary-and-analysis-of-the-occ-s-proposed-rule"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "tldr": "Non-euro EU payment service providers must be able to receive euro instant credit transfers from January 9, 2027, under the EU Instant Payments Regulation. By July 2027, they must also send instant payments and support Verification of Payee. Pricing must match regular credit transfers \u2014 no premium for speed.",
+ "context": "The EU Instant Payments Regulation (Regulation 2024/886) creates a single-speed euro payments layer across the entire EU, including non-eurozone member states. The regulation was published in the Official Journal in 2024 and is being implemented in phases.\n\nEurozone PSPs already had to comply with earlier deadlines. The January 9, 2027 deadline targets non-euro EU countries \u2014 Poland, Hungary, Czech Republic, Romania, Sweden, Denmark, and others \u2014 requiring them to receive euro instant credit transfers.\n\nBy July 9, 2027, non-euro PSPs must also be able to send instant payments in euro (initially within business hours) and support Verification of Payee (VoP) \u2014 a fraud-prevention mechanism that checks the payee's name against the account before execution.\n\nBy June 9, 2028, non-euro banks must send instant payments outside business hours too, completing the 24/7/365 coverage.\n\nThe pricing requirement is critical: instant payments cannot cost more than regular credit transfers. This removes the economic argument for legacy batch processing.",
+ "numbers": [
+  {
+   "v": "Jan 9, 2027",
+   "k": "Non-euro PSPs must receive instant euro transfers"
+  },
+  {
+   "v": "Jul 9, 2027",
+   "k": "Non-euro PSPs must send + support VoP"
+  },
+  {
+   "v": "Jun 9, 2028",
+   "k": "Non-euro banks: send outside business hours"
+  },
+  {
+   "v": "6+",
+   "k": "Non-euro EU countries affected"
+  }
+ ],
+ "whyPM": "This creates a unified instant payments layer across the EU, eliminating the processing-time advantage that fintech payment aggregators exploited in non-euro markets. Cross-border e-commerce platforms selling into Poland, Hungary, Romania, and other markets should expect faster settlement.\n\nThe pricing requirement \u2014 instant payments cannot cost more than regular transfers \u2014 is the real disruption. It removes the economic case for legacy batch processing and forces PSPs to absorb the infrastructure cost of instant payments. Product leaders at payment platforms need to update their reconciliation and settlement systems to handle instant confirmations.\n\nVerification of Payee (due July 2027) will significantly reduce authorised push payment fraud in these markets \u2014 a product feature that payment platforms should build into their UX.",
+ "bull": "A single-speed euro payments layer accelerates cross-border commerce and reduces settlement risk. VoP will cut fraud rates and build consumer confidence in instant payments across the EU.",
+ "bear": "The infrastructure cost of supporting instant payments at regular-transfer pricing may squeeze margins for smaller PSPs in non-euro markets. The phased timeline creates a period where some corridors are instant and others aren't, adding complexity.",
+ "unknowns": [
+  "How many non-euro PSPs are technically ready to receive instant euro transfers by Jan 9?",
+  "Will the pricing mandate lead to consolidation among smaller PSPs that can't absorb the cost?",
+  "How will VoP work across different national identity verification systems?"
+ ],
+ "watch": [
+  "Non-euro PSP readiness reports from national central banks in Q1 2027",
+  "ECB monitoring of instant payment adoption rates in non-euro countries",
+  "Impact on fintech cross-border payment pricing in affected markets"
+ ],
+ "deeper": [
+  {
+   "label": "Worldline: Non-Euro Area Impact",
+   "note": "Detailed analysis of IPR deadlines for non-eurozone countries",
+   "url": "https://worldline.com/en/home/main-navigation/resources/blogs/2025/instant-payments-regulation-a-key-development-for-non-eurozone-eu-countries"
+  },
+  {
+   "label": "ECB: Instant Payments Regulation",
+   "note": "Official ECB page on IPR implementation",
+   "url": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.er.html"
+  },
+  {
+   "label": "Bird & Bird: IPR Overview",
+   "note": "Legal analysis of the regulation's requirements",
+   "url": "https://www.twobirds.com/en/insights/2024/global/instant-payments-regulation"
+  }
+ ]
+}

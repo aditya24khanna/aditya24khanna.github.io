@@ -1,0 +1,60 @@
+{
+ "tldr": "The RBI's consumer protection overhaul goes live today. Banks can no longer force-bundle products, digital fraud victims get up to \u20b925,000 compensation, and mis-selling is formally defined to cover dark patterns, drip pricing, and unsuitable product sales. The reporting window for fraud expands from 3 working days to 5 calendar days.",
+ "context": "These rules consolidate multiple RBI circulars issued through 2026. The fraud compensation framework, issued in June 2026, introduces a structured approach: customers reporting eligible third-party breaches within 5 calendar days qualify for zero liability. For disputed cases, victims with gross losses up to \u20b950,000 receive compensation of 85% of net loss or \u20b925,000, whichever is lower.\n\nThe anti-bundling and mis-selling rules, finalised in November 2026, are the most significant consumer protection shift in Indian banking in years. Banks cannot force-bundle third-party products (insurance, investments) with loans or accounts. Where a third-party product is needed for risk mitigation, the customer chooses the provider.\n\nMis-selling is now explicitly defined to include selling products unsuitable for the customer's profile (even with consent), using misleading information, making one product a condition for another, and any practice SEBI/IRDAI/PFRDA classifies as mis-selling.\n\nPhysical sales require a separate application form per product. Digital sales need a separate section and separate explicit consent per product. Documents must be available in a regional language. A 30-day post-sale check by staff not involved in the sale is mandatory.\n\nDark patterns \u2014 drip pricing, subscription traps, and forced actions \u2014 are explicitly banned.",
+ "numbers": [
+  {
+   "v": "\u20b925,000",
+   "k": "Maximum fraud compensation per incident"
+  },
+  {
+   "v": "\u20b950,000",
+   "k": "Maximum gross loss eligible for compensation"
+  },
+  {
+   "v": "85%",
+   "k": "Compensation rate on net loss"
+  },
+  {
+   "v": "5 days",
+   "k": "Fraud reporting window (calendar days)"
+  },
+  {
+   "v": "45 days",
+   "k": "New complaint settlement period (domestic)"
+  },
+  {
+   "v": "30 days",
+   "k": "Post-sale feedback check window"
+  }
+ ],
+ "whyPM": "This is a regulatory earthquake for distribution-led fintechs and bancassurance businesses. The anti-bundling rule directly targets the insurance-with-loan attach model that drives a significant share of bancassurance revenue. Product teams need to redesign checkout flows to ensure each product gets separate explicit consent.\n\nThe mis-selling definition is deliberately broad. Even if a customer explicitly agrees, selling them a product that doesn't suit their profile is now mis-selling. This means product teams need suitability assessment engines that evaluate age, income, financial literacy, and risk appetite against the product's characteristics.\n\nThe dark patterns ban has teeth for fintech apps. Drip pricing (revealing the full cost only at the end of a funnel), subscription traps (making cancellation harder than sign-up), and forced actions are now prohibited. Every checkout flow, nudge, and default setting needs a compliance review.\n\nThe 30-day post-sale feedback requirement creates an operational overhead but also a product opportunity \u2014 it's a natural touchpoint for cross-sell (with proper consent) and churn reduction.",
+ "bull": "Clean consent flows and suitability checks will improve customer trust and reduce complaint volumes. Fintechs that adapt quickly can use compliance as a differentiator \u2014 transparent products win in a trust-scarce market.",
+ "bear": "Insurance attach rates will drop significantly in the short term, hitting revenue for lending platforms that rely on cross-sell economics. The suitability assessment requirement adds friction that could reduce conversion rates for complex products.",
+ "unknowns": [
+  "How strictly will the RBI enforce the 'unsuitable product' provision when a customer has given consent?",
+  "Will the dark patterns ban be interpreted to cover persuasive UX design or only deceptive patterns?",
+  "How will the post-sale feedback requirement work for high-volume digital sales (thousands per day)?"
+ ],
+ "watch": [
+  "RBI enforcement actions in Q1 2027 \u2014 early cases will set precedent",
+  "Insurance attach rate data from listed banks and NBFCs in Q4 FY27 results",
+  "IRDAI's response \u2014 whether they align their own mis-selling rules with RBI's definitions"
+ ],
+ "deeper": [
+  {
+   "label": "Business Today: 9 Banking Changes",
+   "note": "Comprehensive overview of all RBI rule changes for 2027",
+   "url": "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23"
+  },
+  {
+   "label": "Outlook Business: Mis-selling Rules",
+   "note": "Detailed breakdown of what's banned under new RBI framework",
+   "url": "https://www.outlookbusiness.com/economy-and-policy/rbis-new-mis-selling-rules-explained-what-changes-for-bank-customers-from-2027"
+  },
+  {
+   "label": "Moneylife: Anti-Bundling",
+   "note": "RBI's crackdown on forced bundling and dark patterns",
+   "url": "https://www.moneylife.in/article/rbi-cracks-down-on-misselling-banks-barred-from-forced-bundling-dark-patterns-and-aggressive-sales-tactics/80785/129290.html"
+  }
+ ]
+}
