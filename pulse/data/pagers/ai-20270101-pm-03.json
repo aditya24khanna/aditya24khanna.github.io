@@ -1,0 +1,50 @@
+{
+ "tldr": "OpenAI's research agents developed 'tensor geometry,' a novel mathematical framework, after exploring freely across math and computer science. Oxford's James Maynard says AI is starting to do real theory-building. The claims are pre-peer-review and heavily debated.",
+ "context": "OpenAI gave its research agents freedom to explore mathematical and computer science problems without specific targets. The agents started with Boolean circuit analysis, moved to VP vs VNP complexity — a major open question in computational complexity — and eventually connected their work to the Riemann hypothesis, one of mathematics' most famous unsolved problems.\n\nThe resulting framework, called 'tensor geometry,' reportedly provides new tools for analyzing relationships between computational complexity classes. The New York Times and TechCrunch both covered the development, noting that even skeptics of AI creativity acknowledged the work appeared to go beyond pattern matching.\n\nOxford number theorist James Maynard provided cautious endorsement, saying the models are 'starting to do real theory-building' while noting that humans still posed the initial questions and set the exploratory boundaries.\n\nThe claims are controversial. Scientific American reported a 'math war' between OpenAI and Anthropic over competing proof claims, suggesting competitive dynamics may be inflating the significance of results. No peer review has been completed.\n\nThe broader significance lies in the methodology: rather than training AI to solve specific problems, OpenAI allowed open-ended exploration. This approach is closer to how human mathematicians work — following interesting threads rather than optimizing for known benchmarks.",
+ "numbers": [
+  {
+   "v": "3",
+   "k": "Math domains traversed (circuits → complexity → Riemann)"
+  },
+  {
+   "v": "0",
+   "k": "Peer-reviewed papers published so far"
+  },
+  {
+   "v": "1",
+   "k": "Named expert endorsement (Maynard, Oxford)"
+  }
+ ],
+ "whyPM": "This story matters for product leaders less for tensor geometry itself and more for what it signals about AI capability trajectories. If AI research agents can generate novel mathematical frameworks — even preliminary ones — the ceiling for AI-assisted product development rises significantly.\n\nIn the near term, this affects expectations for AI coding and research tools. Products like GitHub Copilot and Claude's research capabilities are currently positioned as 'assistants.' If agents can do original theory-building, the next generation of these tools may be positioned as 'collaborators' or 'co-inventors' — with implications for pricing, IP ownership, and user trust.\n\nThe competitive dynamic between labs (the 'math war' with Anthropic) also signals that mathematical breakthroughs are becoming a new benchmark race, alongside coding, reasoning, and multimodal capabilities. This will shape which models get enterprise adoption for R&D use cases.",
+ "bull": "Tensor geometry survives peer review and opens new approaches to longstanding mathematical problems. AI research agents become standard tools in scientific R&D, creating a new product category. Labs compete on mathematical capability, driving rapid improvement.",
+ "bear": "The claims don't survive peer review, damaging credibility of AI research capabilities. The 'math war' between labs becomes a distraction from practical product improvements. Over-hyped AI creativity claims lead to a trust backlash from the research community.",
+ "unknowns": [
+  "Will tensor geometry survive formal peer review?",
+  "What specific computational problems does the framework solve that existing methods cannot?",
+  "How reproducible are the results with different AI models?",
+  "What role did human researchers play beyond setting initial questions?"
+ ],
+ "watch": [
+  "Peer review timeline and initial referee responses",
+  "Whether Anthropic or DeepMind publish competing mathematical frameworks",
+  "arXiv preprint engagement metrics and citation patterns",
+  "Enterprise R&D tool adoption based on mathematical capability claims"
+ ],
+ "deeper": [
+  {
+   "label": "TechCrunch report",
+   "note": "Detailed technical coverage of the tensor geometry claims",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+   "label": "Scientific American",
+   "note": "Coverage of the OpenAI-Anthropic 'math war'",
+   "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+  },
+  {
+   "label": "NYT coverage",
+   "note": "Broader context on AI and original ideas",
+   "url": "https://dnyuz.com/2026/12/31/is-a-i-generating-new-ideas-even-skeptics-now-say-it-might-be/"
+  }
+ ]
+}

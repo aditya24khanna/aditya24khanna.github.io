@@ -1,0 +1,54 @@
+{
+ "tldr": "RBI's new loan recovery directions went live Jan 1: all recovery calls must be recorded and borrowers informed, agents need IIBF certification (one-year grace period for existing agents), and calls/visits are restricted to 8am-7pm with advance written notice required.",
+ "context": "The Reserve Bank of India's revised loan recovery directions represent the most significant overhaul of collections practices in years. They apply to all banks and NBFCs operating in India, covering both in-house recovery teams and outsourced recovery agents.\n\nThe key provisions are: all recovery calls must be recorded, and the borrower must be informed that recording is in progress. Call recordings must be retained for at least six months. Recovery calls and physical visits are restricted to 8am-7pm unless the borrower explicitly requests a different window.\n\nRecovery agents must hold certification from the Indian Institute of Banking and Finance (IIBF). Existing agents who lack certification have a one-year grace period to comply. Banks must publish updated lists of their recovery agencies and remain accountable for their agents' conduct.\n\nBefore the first physical visit to a borrower, written notice must be sent at least one day in advance. This creates a documentation trail and gives borrowers time to prepare or seek legal advice.\n\nThese rules build on the RBI's broader consumer protection push that also includes anti-bundling provisions (banks can't force insurance or mutual fund purchases with loans) and the digital fraud compensation framework. Together, they signal a regulator that is aggressively tilting the power balance toward consumers and borrowers.",
+ "numbers": [
+  {
+   "v": "8am–7pm",
+   "k": "Permitted recovery call/visit window"
+  },
+  {
+   "v": "6 months",
+   "k": "Call recording retention period"
+  },
+  {
+   "v": "1 day",
+   "k": "Advance written notice before first visit"
+  },
+  {
+   "v": "1 year",
+   "k": "Grace period for existing agents to get IIBF certification"
+  }
+ ],
+ "whyPM": "For product leaders in lending, these rules require a product redesign of the collections workflow, not just a policy update. The call-recording requirement means building or buying recording infrastructure, integrating it with your CRM, and establishing retention and retrieval processes for the six-month minimum.\n\nThe time-window restriction (8am-7pm) requires scheduling logic that accounts for borrower time zones across India. The advance-notice requirement for physical visits means building a notification and documentation system that can prove compliance.\n\nThe IIBF certification requirement is the most operationally complex change. If you use outsourced recovery agents — as most lenders do — you need to audit their certification status, track the one-year compliance deadline, and potentially switch vendors if they can't certify in time.\n\nThe upside: these rules should reduce customer complaints and escalations, which are expensive in both direct cost and brand damage. Treat this as an opportunity to differentiate on collections experience.",
+ "bull": "Compliance reduces customer complaints and escalations, lowering the total cost of collections despite higher operational overhead. Better-trained, certified agents improve recovery rates. The rules create a moat for tech-enabled lenders who can automate compliance.",
+ "bear": "Compliance costs disproportionately burden smaller NBFCs and fintechs. The one-year grace period is too short for the industry to certify enough agents. Borrowers exploit the time-window and notice requirements to delay legitimate recovery.",
+ "unknowns": [
+  "How many existing recovery agents currently lack IIBF certification?",
+  "What is the IIBF's capacity to certify agents within the one-year window?",
+  "How will the RBI enforce call-recording compliance?",
+  "Will the rules apply to digital-only recovery (automated messages, app notifications)?"
+ ],
+ "watch": [
+  "IIBF certification enrollment numbers in Q1 2027",
+  "Customer complaint volumes at banking ombudsman post-implementation",
+  "Whether NBFCs consolidate recovery operations or exit collections",
+  "Technology vendors offering compliance-ready recovery platforms"
+ ],
+ "deeper": [
+  {
+   "label": "The Print coverage",
+   "note": "Overview of Jan 1 RBI rule changes for borrowers",
+   "url": "https://theprint.in/economy/new-rbi-rules-from-jan-1-key-changes-for-bank-customers-and-borrowers/3141436/"
+  },
+  {
+   "label": "Sanskriti IAS summary",
+   "note": "Ten major Jan 2027 rule changes including recovery rules",
+   "url": "https://www.sanskritiias.com/current-affairs/new-rules-from-january-2027-10-major-changes-in-banking-upi-lpg-credit-cards-and-more"
+  },
+  {
+   "label": "Business Today on RBI changes",
+   "note": "Seven RBI rule changes coming in 2027",
+   "url": "https://www.businesstoday.in/personal-finance/banking/story/safer-digital-payments-faster-refunds-7-rbi-rule-changes-coming-in-2027-that-affect-your-money-576099-2026-12-29"
+  }
+ ]
+}

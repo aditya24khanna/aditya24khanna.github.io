@@ -1,0 +1,49 @@
+{
+ "tldr": "California's AI provenance rules took effect Jan 1, requiring platforms to flag AI-generated photos and videos, model hosts to ensure compliance, and — from 2028 — camera and phone makers to embed provenance marks by default. Penalties are $5,000 per violation.",
+ "context": "California's AI watermarking law is the most comprehensive content-provenance mandate in the United States. It operates in three phases, each targeting a different layer of the AI content pipeline.\n\nPhase 1 (effective January 1, 2027): Large social media, search, and file-sharing platforms must check uploaded photos and videos for provenance metadata (such as C2PA standards) and disclose to users when content was flagged as AI-generated. This applies to platforms above a size threshold, though the exact threshold is defined by user count and revenue.\n\nPhase 2 (also effective January 1, 2027): Websites and applications offering downloadable generative AI models must not knowingly provide California residents with systems that lack the required disclosure mechanisms. This targets model marketplaces and open-source distribution platforms.\n\nPhase 3 (effective 2028): Cameras and phones manufactured for sale in California must embed provenance marks by default, creating an end-to-end chain from capture to distribution.\n\nPenalties are $5,000 per violation, which could add up quickly for platforms processing millions of uploads daily. The law does not preempt federal regulation, meaning companies may face overlapping requirements if Congress acts.",
+ "numbers": [
+  {
+   "v": "$5,000",
+   "k": "Penalty per violation"
+  },
+  {
+   "v": "3",
+   "k": "Phases (platforms, model hosts, hardware)"
+  },
+  {
+   "v": "Jan 1, 2027",
+   "k": "Phases 1 & 2 effective"
+  },
+  {
+   "v": "2028",
+   "k": "Phase 3 (hardware) effective"
+  }
+ ],
+ "whyPM": "This law creates immediate work for three types of product teams. Platform teams need to integrate provenance-checking into upload pipelines — this means C2PA metadata parsing, user-facing disclosure UI, and exception handling for content without metadata. The $5,000-per-violation penalty makes false negatives expensive.\n\nAI model teams distributing through marketplaces or direct downloads need to ensure their outputs carry disclosure metadata. This affects model packaging, API response headers, and documentation.\n\nLonger term, the 2028 hardware mandate will reshape camera SDKs and phone imaging pipelines. Product teams building on these platforms should plan for provenance metadata becoming a standard field in image and video objects, not an optional extension.",
+ "bull": "California's phased approach becomes the de facto national standard, simplifying compliance. C2PA adoption accelerates, creating a universal provenance layer. Consumer trust in digital content improves, benefiting platforms and creators.",
+ "bear": "Compliance costs disproportionately burden smaller platforms and open-source projects. Bad actors strip metadata, making the system unreliable. Other states pass conflicting requirements, creating a patchwork.",
+ "unknowns": [
+  "How will platforms handle content with stripped or missing metadata?",
+  "Will the law be challenged on First Amendment grounds?",
+  "How will open-source model distribution comply?",
+  "What happens when AI-generated content is re-captured by a camera (laundering)?"
+ ],
+ "watch": [
+  "First enforcement actions and penalty assessments",
+  "Platform implementation timelines (Meta, Google, TikTok)",
+  "C2PA adoption metrics and interoperability progress",
+  "Other states introducing similar or conflicting legislation"
+ ],
+ "deeper": [
+  {
+   "label": "Fstoppers coverage",
+   "note": "Detailed breakdown of platform obligations",
+   "url": "https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345"
+  },
+  {
+   "label": "New AI laws overview",
+   "note": "Newsweek list of major AI laws effective Jan 1, 2027",
+   "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+  }
+ ]
+}
