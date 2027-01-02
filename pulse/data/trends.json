@@ -125,10 +125,10 @@
   "topic": "ai",
   "label": "AI safety governance",
   "status": "rising",
-  "mentions": 31,
+  "mentions": 33,
   "firstSeen": "2026-12-01T02:50:00Z",
-  "lastSeen": "2027-01-01T12:43:36Z",
-  "summary": "NY RAISE Act and Colorado SB 26-189 take effect Jan 1, 2027; Google adds cryptanalysis guardrails to Gemini.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "US political pressure for AI pause meets China's comprehensive draft AI law \u2014 two major jurisdictions tightening simultaneously.",
   "cardIds": [
    "ai-20261201-am-01",
    "ai-20261205-pm-04",
@@ -160,7 +160,9 @@
    "ai-20270101-am-01",
    "ai-20270101-am-02",
    "ai-20270101-am-04",
-   "ai-20270101-pm-01"
+   "ai-20270101-pm-01",
+   "ai-20270102-pm-01",
+   "ai-20270102-pm-02"
   ]
  },
  {
@@ -269,10 +271,10 @@
   "topic": "startups",
   "label": "India startup ecosystem",
   "status": "rising",
-  "mentions": 29,
+  "mentions": 31,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2027-01-02T02:47:13.688331Z",
-  "summary": "US startup funding hits $618.5B record while India SaaS slumps 60% to $520M; Zepto continues pre-IPO rounds amid quick-commerce valuation recalibration.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "Holiday funding lull hits 93% but 2027 outlook projects $12.1B with AI overtaking fintech as top sector.",
   "cardIds": [
    "startups-20261128-am-02",
    "startups-20261129-pm-02",
@@ -302,7 +304,9 @@
    "startups-20270101-am-02",
    "startups-20270102-am-01",
    "startups-20270102-am-02",
-   "startups-20270102-am-03"
+   "startups-20270102-am-03",
+   "startups-20270102-pm-01",
+   "startups-20270102-pm-03"
   ]
  },
  {
@@ -798,10 +802,10 @@
   "topic": "ai",
   "label": "AI does frontier maths",
   "status": "rising",
-  "mentions": 9,
+  "mentions": 10,
   "firstSeen": "2026-11-21T17:35:00Z",
-  "lastSeen": "2026-12-28T02:42:42.047228+00:00",
-  "summary": "AI models tackling frontier mathematical problems, including Millennium Prize conjectures and formal proofs.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "OpenAI's machine-generated math papers claim a counterexample to cosmic censorship, pushing AI research agents toward contribution-grade output.",
   "cardIds": [
    "ai-20261121-pm-01",
    "ai-20261127-pm-02",
@@ -811,7 +815,8 @@
    "ai-20261209-pm-01",
    "ai-20261211-am-03",
    "ai-20261213-pm-01",
-   "ai-20261228-am-01"
+   "ai-20261228-am-01",
+   "ai-20270102-pm-04"
   ]
  },
  {
@@ -819,10 +824,10 @@
   "topic": "fintech",
   "label": "India fintech IPO wave",
   "status": "rising",
-  "mentions": 9,
+  "mentions": 10,
   "firstSeen": "2026-12-07T12:48:05Z",
-  "lastSeen": "2026-12-27T02:41:52.369448Z",
-  "summary": "India's tech and fintech IPO pipeline growing \u2014 Battery Smart, Acko, Scripbox all filing DRHPs in December 2026.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "MoveInSync and FarEye DRHP filings expand India's startup IPO pipeline, with Inc42 projecting 18-20 IPOs in 2027.",
   "cardIds": [
    "fintech-20261207-pm-01",
    "fintech-20261208-am-01",
@@ -832,7 +837,8 @@
    "startups-20261213-pm-01",
    "startups-20261221-pm-01",
    "fintech-20261222-pm-02",
-   "startups-20261227-am-01"
+   "startups-20261227-am-01",
+   "startups-20270102-pm-02"
   ]
  },
  {
@@ -1040,17 +1046,18 @@
  {
   "id": "ai-consumer-regulation",
   "label": "AIConsumerRegulation",
-  "mentions": 4,
+  "mentions": 5,
   "firstSeen": "2026-12-06T12:49:00.935289Z",
-  "lastSeen": "2026-12-21T12:48:12Z",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
   "cardIds": [
    "ai-20261206-pm-05",
    "ai-20261209-pm-05",
    "fintech-20261212-am-02",
-   "ai-20261221-pm-04"
+   "ai-20261221-pm-04",
+   "ai-20270102-pm-05"
   ],
   "status": "rising",
-  "summary": "Safety testing, recalls and regulatory action on AI-powered consumer products"
+  "summary": "Illinois joins the patchwork of state-level frontier AI regulation with mandatory developer disclosure requirements."
  },
  {
   "id": "agent-commerce",
@@ -1107,13 +1114,14 @@
   "topic": "fintech",
   "label": "IndiaFintechRegulation",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-11T02:50:00Z",
-  "lastSeen": "2026-12-31T12:40:52.647191Z",
-  "summary": "RBI regulations, circulars, and supervisory actions affecting fintech",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "CRED's full Newtap Finance acquisition signals consumer fintechs deepening into regulated financial services.",
   "cardIds": [
    "fintech-20261211-am-01",
-   "fintech-20261231-pm-01"
+   "fintech-20261231-pm-01",
+   "fintech-20270102-pm-02"
   ]
  },
  {
@@ -1284,18 +1292,19 @@
  {
   "id": "open-weight-enterprise-ai",
   "label": "OpenWeightEnterpriseAI",
-  "mentions": 6,
+  "mentions": 7,
   "firstSeen": "2026-12-01T12:51:02Z",
-  "lastSeen": "2026-12-22T12:43:05.636942Z",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
   "status": "rising",
-  "summary": "Prime Intellect ships INTELLECT-4, a 284B MIT-licensed MoE agent model that tops DeepSeek R1 on 13/14 benchmarks.",
+  "summary": "Arcee's 426B-parameter model trained in 19 days shows frontier-scale open models getting cheaper and faster to produce.",
   "cardIds": [
    "ai-20261201-pm-01",
    "ai-20261203-am-02",
    "ai-20261203-am-04",
    "ai-20261208-am-04",
    "ai-20261218-am-01",
-   "ai-20261222-pm-02"
+   "ai-20261222-pm-02",
+   "ai-20270102-pm-03"
   ]
  },
  {
@@ -1430,16 +1439,17 @@
   "topic": "fintech",
   "label": "India payments regulation",
   "status": "rising",
-  "mentions": 5,
+  "mentions": 6,
   "firstSeen": "2026-11-28T02:52:44Z",
-  "lastSeen": "2026-12-05T02:52:00Z",
-  "summary": "NPCI likely to defer UPI 30% market cap deadline again amid unresolved MDR uncertainty, keeping PhonePe and Google Pay above the cap while the payments economics debate continues.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "NPCI extends UPI market-share cap again as December hits record 2,585 crore transactions.",
   "cardIds": [
    "fintech-20261128-am-02",
    "fintech-20261129-am-01",
    "fintech-20261130-am-01",
    "fintech-20261202-am-01",
-   "fintech-20261205-am-02"
+   "fintech-20261205-am-02",
+   "fintech-20270102-pm-03"
   ]
  },
  {
@@ -2821,13 +2831,14 @@
   "id": "rbi-digital-payments-regulation",
   "label": "RBIDigitalPayments",
   "status": "rising",
-  "mentions": 2,
+  "mentions": 3,
   "firstSeen": "2026-12-26T12:42:55.491690Z",
-  "lastSeen": "2026-12-28T12:41:35.097371Z",
-  "summary": "RBI regulatory directions covering digital payment systems, fraud prevention and customer protection.",
+  "lastSeen": "2027-01-02T12:38:10.760658Z",
+  "summary": "New RBI rules reshape fraud compensation, transaction alerts, and recovery agent operations from January 1.",
   "cardIds": [
    "fintech-20261226-pm-01",
-   "fintech-20261228-pm-01"
+   "fintech-20261228-pm-01",
+   "fintech-20270102-pm-01"
   ]
  },
  {

@@ -1,0 +1,38 @@
+{
+ "tldr": "Illinois' AI Safety Measures Act took effect Jan 1, requiring frontier AI developers operating in the state to file disclosure statements. Framework duties start in 2028 with annual third-party audits to follow, making Illinois the second state after California to regulate frontier AI directly.",
+ "context": "The AI Safety Measures Act (SB 315, Public Act 104-0538) creates a tiered compliance timeline for frontier AI developers. The January 1, 2027 deadline requires only a disclosure statement \u2014 essentially, telling the state what you're building and how it's being deployed.\n\nThe heavier obligations come later: framework duties in 2028 and mandatory third-party audits after that. This gives companies time to prepare, but also creates a regulatory ratchet that tightens over three years.\n\nIllinois is notable because it's not a tech hub in the way California is, yet it's imposing frontier-AI-specific regulation. This suggests the regulatory impulse is spreading beyond the states where AI companies are headquartered.\n\nThe patchwork problem is real. California, Illinois, and potentially New York (whose version is reported to take effect in 2027) each have different requirements. For companies deploying frontier models nationally, compliance means tracking multiple state-level obligations with different timelines and thresholds.\n\nThe 'frontier developer' threshold is critical and not fully defined in public reporting. Whether a company qualifies depends on model size, compute used, and deployment scale \u2014 parameters that different states may define differently.",
+ "numbers": [
+  {
+   "v": "Jan 1, 2027",
+   "k": "Disclosure requirement effective date"
+  },
+  {
+   "v": "2028",
+   "k": "Framework duties start"
+  },
+  {
+   "v": "2",
+   "k": "US states with frontier AI laws (CA, IL)"
+  }
+ ],
+ "whyPM": "State-level AI regulation is creating compliance complexity that will eventually force a federal framework \u2014 but until then, PMs at companies deploying AI nationally need to track a growing list of state requirements.\n\nThe disclosure requirement is light, but it's the camel's nose in the tent. The 2028 framework duties and subsequent audit requirements will have real operational impact. PMs should start building compliance infrastructure now rather than scrambling when the heavier obligations arrive.\n\nFor product leaders at startups, the 'frontier developer' threshold matters most. If your model or deployment scale puts you above the threshold, you need legal review. If you're below it, you should still track where the line is drawn, because it will likely move.",
+ "bull": "State-level regulation accelerates a pragmatic federal framework that preempts the patchwork, giving companies one set of rules to follow. The Illinois disclosure requirements prove lightweight and informative for policymakers.",
+ "bear": "More states pile on with varying requirements, creating a compliance nightmare. The 2028 framework duties prove onerous and the audit requirements add significant cost, particularly for mid-size AI companies.",
+ "unknowns": [
+  "How does Illinois define 'frontier developer' thresholds?",
+  "Will a federal framework preempt state laws before 2028 framework duties kick in?",
+  "How many companies will the disclosure requirement actually cover?"
+ ],
+ "watch": [
+  "Other states introducing similar bills",
+  "Federal AI legislation progress",
+  "First disclosure filings and any enforcement actions"
+ ],
+ "deeper": [
+  {
+   "label": "Illinois AI Safety Measures Act",
+   "note": "Official state page on the law",
+   "url": "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html"
+  }
+ ]
+}

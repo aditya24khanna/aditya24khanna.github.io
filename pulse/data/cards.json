@@ -1,5 +1,367 @@
 [
  {
+  "id": "ai-20270102-pm-01",
+  "topic": "ai",
+  "batch": "ai-20270102-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "jeffries-calls-pause-advanced-ai-development-jan-2027",
+  "headline": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+  "what": "In a Financial Times interview published Jan 1, House Speaker Hakeem Jeffries said developers should slow down and pause advanced AI models until safety can be assured. He also flagged concerns about an AI bubble in financial markets.",
+  "why": "A pause call from the third-highest-ranking US elected official changes the legislative risk calculus for every AI-dependent product. PMs shipping AI features should scenario-plan for potential federal speed limits on frontier model access.",
+  "tryThis": {
+   "text": "Map which of your AI features depend on frontier model APIs and draft a fallback plan if access is restricted or delayed by regulation."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 FT interview",
+   "reason": "Direct quotes from the Financial Times interview, corroborated by Reuters."
+  },
+  "sources": [
+   {
+    "title": "Incoming US House Speaker Jeffries calls for pause on advanced AI",
+    "outlet": "Reuters via Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20270102-pm-02",
+  "topic": "ai",
+  "batch": "ai-20270102-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "china-draft-ai-law-81-articles-extreme-risk-provisions-dec-2026",
+  "headline": "China publishes 81-article draft AI law with system-destruction powers",
+  "what": "China released a comprehensive draft AI law on Dec 31 covering 81 articles. Article 52 addresses 'extreme risks' including autonomous cyberattacks and CBRN proliferation. Maximum fine is 10 million yuan (~$1.49M), and in the gravest cases officials may order an AI system suspended or destroyed.",
+  "why": "This is China's first comprehensive AI statute (vs. prior sector rules). PMs building AI products for global markets now face a second major regulatory regime alongside the EU AI Act, with potentially harsher enforcement including system destruction orders.",
+  "tryThis": {
+   "text": "Review whether your AI product touches Chinese users or data, and flag Article 52's extreme-risk provisions for your legal team's cross-border compliance audit."
+  },
+  "trend": {
+   "id": "ai-safety-governance",
+   "label": "AiSafetyGovernance"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 government release",
+   "reason": "Official draft released by the Chinese government, open for public comment until Jan 29."
+  },
+  "sources": [
+   {
+    "title": "China AI law draft: full text, fines, countermeasures",
+    "outlet": "TNW",
+    "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20270102-pm-03",
+  "topic": "ai",
+  "batch": "ai-20270102-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "arcee-neo-flash-base-426b-open-weight-524k-context-jan-2027",
+  "headline": "Arcee ships Neo-Flash-Base: 426B-parameter open model trained in 19 days",
+  "what": "On Jan 1, Arcee AI released Neo-Flash-Base, an open-weight base model with 426B total parameters (~7B active via mixture-of-experts) and a 524K-token context window, trained on 18T tokens in 19 days. It uses a novel architecture that re-runs 24 middle layers three times.",
+  "why": "A 426B model trained in under three weeks by a small lab signals that frontier-scale training is getting cheaper and faster. PMs evaluating build-vs-buy for AI features should note the shrinking moat around large-context, high-parameter models.",
+  "tryThis": {
+   "text": "Benchmark Neo-Flash-Base against your current model on a representative task to see if a 524K-context open model changes your hosting cost equation."
+  },
+  "trend": {
+   "id": "open-weight-enterprise-ai",
+   "label": "OpenWeightEnterpriseAi"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 vendor claim",
+   "reason": "Arcee's own benchmarks; no independent verification yet. Architecture details published but performance claims are self-reported."
+  },
+  "sources": [
+   {
+    "title": "Arcee releases 426B-parameter Neo-Flash open base model trained in 19 days",
+    "outlet": "MLQ",
+    "url": "https://mlq.ai/news/arcee-releases-426b-parameter-neo-flash-open-base-model-trained-in-19-days/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20270102-pm-04",
+  "topic": "ai",
+  "batch": "ai-20270102-pm",
+  "kind": "news",
+  "order": 4,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "openai-55-math-manuscripts-cosmic-censorship-counterexample-dec-2026",
+  "headline": "OpenAI publishes 55 machine-written math papers, one claims to break cosmic censorship",
+  "what": "On Dec 31, OpenAI added 55 machine-generated manuscripts to its math repository. One 732-page paper claims a counterexample to Penrose's cosmic censorship conjecture using vacuum gravitational waves. OpenAI says a Lean proof checker verified the main results, but the review status is listed as unchecked.",
+  "why": "If verified, this would be the first machine-originated result to settle a major open conjecture in physics. For AI PMs, it's a signal that autonomous research agents are approaching contribution-grade output in hard domains \u2014 raising the bar for what 'AI-assisted' means in your roadmap.",
+  "tryThis": {
+   "text": "Watch for independent verification of the cosmic censorship claim \u2014 it will be a bellwether for how seriously to treat AI-generated research in your own domain."
+  },
+  "trend": {
+   "id": "ai-frontier-maths",
+   "label": "AiFrontierMaths"
+  },
+  "real": {
+   "score": 2,
+   "label": "Claim \u00b7 unverified",
+   "reason": "Lean-verified per OpenAI but no outside relativist has confirmed. Paper counts conflict across sources (55 vs 722 vs 821)."
+  },
+  "sources": [
+   {
+    "title": "OpenAI publishes 55 papers including cosmic censorship and Navier-Stokes claims",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "ai-20270102-pm-05",
+  "topic": "ai",
+  "batch": "ai-20270102-pm",
+  "kind": "news",
+  "order": 5,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "illinois-frontier-ai-disclosure-requirement-jan-1-2027",
+  "headline": "Illinois frontier AI disclosure law takes effect",
+  "what": "Illinois' AI Safety Measures Act (SB 315) went live on Jan 1, requiring large frontier AI developers operating in the state to file a current disclosure statement. Frontier framework duties start in 2028, with annual third-party audits to follow.",
+  "why": "Illinois joins California in active frontier-AI regulation, creating a patchwork of state-level disclosure requirements. PMs at companies deploying frontier models need to track which states require what \u2014 compliance overhead that may accelerate calls for a federal framework.",
+  "tryThis": {
+   "text": "Check with your legal team whether your AI product's deployment footprint triggers Illinois' frontier-developer thresholds, and add the 2028 framework duties to your compliance calendar."
+  },
+  "trend": {
+   "id": "ai-consumer-regulation",
+   "label": "AiConsumerRegulation"
+  },
+  "real": {
+   "score": 5,
+   "label": "Solid \u00b7 statute effective",
+   "reason": "Public Act 104-0538 is published law, effective January 1, 2027."
+  },
+  "sources": [
+   {
+    "title": "AI Safety Measures Act",
+    "outlet": "Illinois Emergency Management Agency",
+    "url": "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20270102-pm-01",
+  "topic": "startups",
+  "batch": "startups-20270102-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "india-startup-funding-12m-holiday-week-93pct-drop-jan-2027",
+  "headline": "India startup funding drops 93% to $12.1M in holiday-week lull",
+  "what": "Indian startups raised just $12.1M across 5 deals from Dec 28 to Jan 1, down 93.4% from $184.7M the prior week. UNMANND (defence tech) led with a $5M Accel-backed seed round taking 41% of the week's total. Bharatsure acquired Mellow Care, and CRED received RBI approval to fully acquire Newtap Finance.",
+  "why": "The holiday dip is seasonal, but the concentration \u2014 one seed round making up 41% of the week \u2014 highlights how thin India's funding pipeline gets outside marquee rounds. PMs at startups raising should note the M&A activity (Bharatsure, CRED) as an alternative liquidity signal.",
+  "tryThis": {
+   "text": "If you're planning a raise, avoid the Dec 25\u2013Jan 5 dead zone \u2014 use this window to prep materials so you're ready when deal flow resumes mid-January."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 aggregated data",
+   "reason": "ChipDispatch and Inc42 data; note Scoopearth reports a different total ($74.58M) for an overlapping period, so tallies are not reconciled."
+  },
+  "sources": [
+   {
+    "title": "Indian Startup Funding Falls 93% To $12.1 Mn In Holiday-Week Lull",
+    "outlet": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/indian-startup-funding-falls-93-to-12-1-mn-in-holiday-week-lull"
+   },
+   {
+    "title": "Indian startup funding recorded $74.58 million amid deals, M&A, and IPO filings",
+    "outlet": "Scoopearth",
+    "url": "https://scoopearth.com/indian-startup-funding-recorded-74-58-million-amid-deals-ma-and-ipo-filings/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20270102-pm-02",
+  "topic": "startups",
+  "batch": "startups-20270102-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "moveinsync-fareye-drhp-ipo-filings-jan-2027",
+  "headline": "MoveInSync and FarEye file DRHPs, joining India's IPO queue",
+  "what": "Employee transport platform MoveInSync and logistics SaaS company FarEye both filed Draft Red Herring Prospectuses with SEBI. MoveInSync also acquired MTAP Technologies. Inc42 projects 18-20 startup IPOs in 2027, with Razorpay potentially listing as early as February.",
+  "why": "Two B2B SaaS companies filing simultaneously signals that India's IPO window for tech startups is widening beyond consumer brands. For product leaders, the IPO pipeline creates both exit pressure (boards want growth metrics) and talent competition as newly-liquid employees shop around.",
+  "tryThis": {
+   "text": "Track the DRHP disclosures from MoveInSync and FarEye for their unit economics \u2014 they'll set benchmarks for what public-market investors expect from B2B SaaS in India."
+  },
+  "trend": {
+   "id": "india-fintech-ipo-wave",
+   "label": "IndiaFintechIpoWave"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 SEBI filings",
+   "reason": "DRHP filings are public regulatory documents with SEBI."
+  },
+  "sources": [
+   {
+    "title": "Indian startup funding recorded $74.58 million amid deals, M&A, and IPO filings",
+    "outlet": "Scoopearth",
+    "url": "https://scoopearth.com/indian-startup-funding-recorded-74-58-million-amid-deals-ma-and-ipo-filings/"
+   },
+   {
+    "title": "What 2027 holds for India's startups and digital economy",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "startups-20270102-pm-03",
+  "topic": "startups",
+  "batch": "startups-20270102-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "inc42-india-startup-outlook-2027-12b-ai-overtakes-fintech",
+  "headline": "Inc42: India startup funding to hit $12.1B in 2027 as AI overtakes fintech",
+  "what": "Inc42's 2027 outlook projects Indian startup funding will grow 9% to $12.1B, with AI overtaking fintech as the most-funded sector. AI startups raised $2.19B in 2026. The report also notes Sarvam aims to launch a trillion-parameter sovereign AI model by February 2027.",
+  "why": "The AI-overtakes-fintech shift matters for resource allocation: if you're a fintech PM competing for engineering talent, you're now up against AI-native startups that can offer equity in a hotter sector. Sarvam's trillion-parameter play signals India's sovereign AI ambitions are real.",
+  "tryThis": {
+   "text": "Audit your team's AI capabilities against the emerging India AI talent market \u2014 consider whether co-building with an India-based AI lab could be faster than hiring."
+  },
+  "trend": {
+   "id": "india-startup-ecosystem",
+   "label": "IndiaStartupEcosystem"
+  },
+  "real": {
+   "score": 3,
+   "label": "Credible \u00b7 industry report",
+   "reason": "Inc42 analysis based on their funding tracker; projections are editorial estimates, not confirmed figures."
+  },
+  "sources": [
+   {
+    "title": "The Climb To $1 Tn: What 2027 Holds For India's Startups And Digital Economy",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20270102-pm-01",
+  "topic": "fintech",
+  "batch": "fintech-20270102-pm",
+  "kind": "news",
+  "order": 1,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "rbi-jan-2027-fraud-compensation-25k-sms-500-recovery-agent-rules",
+  "headline": "RBI's Jan 1 rules: fraud comp up to \u20b925K, SMS alerts only above \u20b9500",
+  "what": "Multiple RBI rule changes took effect Jan 1: banks must now compensate fraud victims up to \u20b925,000 if reported within five days, SMS transaction alerts are required only for amounts above \u20b9500, and recovery agents can only contact defaulters between 8 AM and 7 PM.",
+  "why": "The \u20b9500 SMS threshold creates a silent zone for small-ticket fraud \u2014 PMs in payments and lending need to rethink in-app notification strategies to fill the gap. The recovery agent time window affects collections ops and will push lenders toward digital-first recovery workflows.",
+  "tryThis": {
+   "text": "Audit your app's transaction notification logic \u2014 if you rely on bank SMS for amounts under \u20b9500, you now need an in-app push notification fallback."
+  },
+  "trend": {
+   "id": "rbi-digital-payments-regulation",
+   "label": "RbiDigitalPaymentsRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 RBI circular",
+   "reason": "RBI circulars are published regulatory changes; effective dates are enforceable."
+  },
+  "sources": [
+   {
+    "title": "New Banking, UPI and Card Rules From 1 January 2027",
+    "outlet": "ClickPe",
+    "url": "https://clickpe.ai/blog/new-money-rules-january-2027"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20270102-pm-02",
+  "topic": "fintech",
+  "batch": "fintech-20270102-pm",
+  "kind": "news",
+  "order": 2,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "cred-rbi-approval-newtap-finance-full-acquisition-jan-2027",
+  "headline": "CRED gets RBI nod to fully acquire Newtap Finance",
+  "what": "CRED received RBI approval to buy the remaining stake in Newtap Finance, its NBFC subsidiary. This consolidates CRED's lending stack under full ownership, following its broader push into credit products beyond its original credit-card payments franchise.",
+  "why": "Full NBFC ownership gives CRED direct balance-sheet control over its lending book \u2014 a meaningful upgrade from the co-lending model. For fintech PMs, this signals that India's top consumer fintechs are verticalizing deeper into regulated financial services rather than staying as distribution layers.",
+  "tryThis": {
+   "text": "Watch CRED's next product moves post-acquisition \u2014 full NBFC control typically unlocks personal loans, BNPL, and potentially insurance distribution."
+  },
+  "trend": {
+   "id": "india-fintech-regulation",
+   "label": "IndiaFintechRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 RBI approval",
+   "reason": "RBI approvals are formal regulatory actions; reported by Inc42 and Chip Dispatch."
+  },
+  "sources": [
+   {
+    "title": "Indian Startup Funding Falls 93% To $12.1 Mn In Holiday-Week Lull",
+    "outlet": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/indian-startup-funding-falls-93-to-12-1-mn-in-holiday-week-lull"
+   }
+  ],
+  "hasPager": true
+ },
+ {
+  "id": "fintech-20270102-pm-03",
+  "topic": "fintech",
+  "batch": "fintech-20270102-pm",
+  "kind": "news",
+  "order": 3,
+  "publishedAt": "2027-01-02T12:38:10.760658Z",
+  "dedupeKey": "npci-upi-market-share-cap-extension-dec-2585cr-record-jan-2027",
+  "headline": "NPCI extends UPI market-share cap deadline as December hits 2,585 Cr transactions",
+  "what": "NPCI has extended the UPI market-share cap deadline again, giving dominant players like PhonePe and Google Pay more time to comply with the 30% volume limit. Meanwhile, December 2026 UPI transactions hit a record 2,585 crore, reinforcing UPI's dominance in India's payments stack.",
+  "why": "Every cap extension is a de facto endorsement of the duopoly, but the clock is ticking. PMs at UPI apps outside the top two should treat each extension as borrowed time \u2014 build differentiated features now, because when the cap eventually bites, redistribution will be messy.",
+  "tryThis": {
+   "text": "If your product integrates UPI, model what a hard 30% cap enforcement would mean for your checkout success rates if your primary PSP is PhonePe or GPay."
+  },
+  "trend": {
+   "id": "india-payments-regulation",
+   "label": "IndiaPaymentsRegulation"
+  },
+  "real": {
+   "score": 4,
+   "label": "Confirmed \u00b7 NPCI action",
+   "reason": "NPCI regulatory action and transaction data reported by Inc42."
+  },
+  "sources": [
+   {
+    "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+    "outlet": "Inc42",
+    "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/"
+   }
+  ],
+  "hasPager": true
+ },
+ {
   "id": "ai-20261227-pm-01",
   "topic": "ai",
   "batch": "ai-20261227-pm",

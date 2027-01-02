@@ -1,0 +1,42 @@
+{
+ "tldr": "Multiple RBI rule changes took effect January 1: banks must compensate fraud victims up to \u20b925,000 if reported within five days, SMS transaction alerts are required only for amounts above \u20b9500, and recovery agents can only contact defaulters between 8 AM and 7 PM.",
+ "context": "The \u20b925,000 fraud compensation rule is a significant consumer protection measure. Previously, liability for unauthorized transactions was determined case-by-case. The five-day reporting window and \u20b925,000 cap give consumers a clear framework.\n\nThe \u20b9500 SMS threshold is the most operationally impactful change. Banks are no longer required to send SMS alerts for transactions below \u20b9500. The intent is to reduce SMS costs for banks on micro-transactions, but it creates a notification gap that could be exploited by fraudsters making multiple sub-\u20b9500 transactions.\n\nThe recovery agent hours restriction (8 AM to 7 PM only) codifies practices that some lenders already followed voluntarily. For fintech lenders with aggressive collections operations, this limits the window for voice-based recovery and will push more collection activity toward digital channels.\n\nThese rules apply to all banks and financial institutions regulated by the RBI, which means fintechs operating through banking partners (most lending fintechs) are also affected indirectly.\n\nThe timing \u2014 January 1 \u2014 means these are already in effect. Products that relied on bank SMS for low-value transaction notifications need immediate attention.",
+ "numbers": [
+  {
+   "v": "\u20b925,000",
+   "k": "Maximum fraud compensation"
+  },
+  {
+   "v": "5 days",
+   "k": "Fraud reporting window"
+  },
+  {
+   "v": "\u20b9500",
+   "k": "Threshold for SMS alerts"
+  },
+  {
+   "v": "8AM-7PM",
+   "k": "Recovery agent contact window"
+  }
+ ],
+ "whyPM": "The \u20b9500 SMS threshold creates an immediate product gap. If your app relies on bank SMS for transaction confirmations or fraud detection on small amounts, you need an in-app push notification fallback today, not next sprint.\n\nFor lending PMs, the recovery agent hours restriction is a push toward automated, digital-first collection workflows. SMS and email-based reminders, in-app nudges, and AI-driven outreach become more important when voice-based recovery is limited to 11 hours.\n\nThe \u20b925,000 fraud compensation with a five-day window also changes how you should design your fraud reporting flow. Make it dead simple for users to report unauthorized transactions within five days \u2014 your customer support load will increase, but liability shifts to the bank.",
+ "bull": "The \u20b9500 SMS threshold accelerates in-app notification adoption, improving engagement metrics for fintech apps. The recovery agent hours rule drives healthy innovation in digital collections, reducing complaint rates.",
+ "bear": "Sub-\u20b9500 fraud increases as criminals exploit the SMS gap before fintechs can build in-app alternatives. The recovery agent hours restriction reduces collection efficiency, increasing NPAs for digital lenders.",
+ "unknowns": [
+  "How quickly will banks implement the \u20b9500 SMS cutoff vs. continuing SMS for all transactions voluntarily?",
+  "Will the fraud compensation rule increase moral hazard?",
+  "How will small finance banks and fintechs adapt their collections operations?"
+ ],
+ "watch": [
+  "Sub-\u20b9500 transaction fraud rates in Q1 2027",
+  "Fintech apps adding in-app transaction notifications",
+  "NBFC collection efficiency metrics post-rule change"
+ ],
+ "deeper": [
+  {
+   "label": "ClickPe: New money rules January 2027",
+   "note": "Summary of all RBI changes effective Jan 1",
+   "url": "https://clickpe.ai/blog/new-money-rules-january-2027"
+  }
+ ]
+}

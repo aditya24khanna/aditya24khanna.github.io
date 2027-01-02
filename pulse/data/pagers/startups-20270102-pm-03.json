@@ -1,0 +1,42 @@
+{
+ "tldr": "Inc42's 2027 outlook projects Indian startup funding will grow 9% to $12.1 billion, with AI overtaking fintech as the most-funded sector. AI startups raised $2.19B in 2026, and sovereign AI lab Sarvam aims to launch a trillion-parameter model by February 2027.",
+ "context": "India's startup funding grew 8% to $11.1B in 2026, a modest recovery from the 2023-2024 funding winter. Inc42's 9% growth projection for 2027 suggests steady-state recovery rather than a return to the 2021-2022 boom.\n\nThe AI-overtakes-fintech shift is the structural story. Fintech has been India's most-funded sector for nearly a decade, driven by UPI adoption, digital lending, and insurance. AI surpassing it would mark a generational shift in where India's startup capital flows.\n\nAI startups raised $2.19B in 2026 in India, which is meaningful but still small compared to US AI funding ($400B+ in 2026). The gap suggests either underinvestment relative to talent availability or that India's AI startups are earlier-stage and less capital-intensive.\n\nSarvam's trillion-parameter sovereign AI model plan is ambitious. For context, only a handful of organizations globally have trained models at that scale. If Sarvam succeeds, India would join the US, China, and the UAE in having domestically developed frontier-scale models.\n\nOther projections in the report: the RBI raised the repo rate to 6% (50bp hike in December), and DPDP Act core obligations start in May 2027. Both have implications for fintech and data-intensive startups.",
+ "numbers": [
+  {
+   "v": "$12.1B",
+   "k": "Projected 2027 India startup funding"
+  },
+  {
+   "v": "+9%",
+   "k": "Year-over-year growth projected"
+  },
+  {
+   "v": "$2.19B",
+   "k": "AI startup funding in 2026"
+  },
+  {
+   "v": "1T",
+   "k": "Parameters in Sarvam's planned model"
+  }
+ ],
+ "whyPM": "The AI-overtakes-fintech narrative has direct implications for resource allocation. If you're a fintech PM competing for engineering talent, you're now up against AI-native startups that can offer equity in a hotter sector with potentially higher valuations. Your hiring pitch needs to emphasize the problems you're solving, not just comp.\n\nSarvam's trillion-parameter play is a product-strategy signal. A domestically trained model could offer advantages for India-specific use cases (language, regulatory context, cultural nuance) that global models struggle with. PMs should evaluate whether sovereign AI models could serve their India-market products better than OpenAI or Anthropic APIs.\n\nThe DPDP Act obligations starting May 2027 are a sleeper issue. Any product collecting user data in India needs to have its compliance infrastructure ready by then \u2014 and that includes how you handle data in AI training and inference pipelines.",
+ "bull": "India's AI sector growth accelerates past the 9% projection as global AI companies set up India R&D hubs, attracted by talent availability and lower costs. Sarvam's model launch catalyzes a wave of India-specific AI applications.",
+ "bear": "AI funding growth is concentrated in a few large rounds, masking thin early-stage activity. Sarvam's model launch is delayed or underwhelms on benchmarks, and India remains dependent on imported AI models.",
+ "unknowns": [
+  "Will the AI-overtakes-fintech shift happen in H1 or H2 2027?",
+  "Can Sarvam actually train a trillion-parameter model with available compute?",
+  "How will the DPDP Act affect AI startups' data strategies?"
+ ],
+ "watch": [
+  "Q1 2027 funding data to see if the AI shift is materializing",
+  "Sarvam's model launch timeline and benchmark results",
+  "DPDP Act implementation guidance from MEITY"
+ ],
+ "deeper": [
+  {
+   "label": "Inc42: India 2027 outlook",
+   "note": "Full 2027 projections and sector analysis",
+   "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/"
+  }
+ ]
+}

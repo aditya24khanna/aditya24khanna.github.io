@@ -1,0 +1,38 @@
+{
+ "tldr": "China released an 81-article draft AI law on Dec 31 that covers extreme risks including autonomous cyberattacks and CBRN proliferation. Officials can order AI systems suspended or destroyed in the gravest cases, with fines up to 10 million yuan.",
+ "context": "This is China's first attempt at a comprehensive AI statute, moving beyond the patchwork of sector-specific rules (deep synthesis provisions, generative AI measures, algorithm recommendations) that have governed AI development since 2022.\n\nThe draft's Article 52 on 'extreme risks' is the most consequential provision. It names specific threat categories \u2014 highly autonomous cyberattacks, loss of control, and CBRN proliferation \u2014 and gives officials the power to order a system suspended or destroyed. This is a harder enforcement mechanism than anything in the EU AI Act.\n\nThe maximum fine of 10 million yuan (~$1.49M) is surprisingly low for major tech companies, but the system-destruction power is the real teeth. For companies operating in China, the risk isn't the fine \u2014 it's having your AI system ordered shut down.\n\nPublic comments close Jan 29, 2027, and the effective date is blank, suggesting this won't become law for months. But the draft signals China's regulatory direction clearly: comprehensive coverage, category-based risk assessment, and severe enforcement powers.\n\nFor global AI companies, this creates a second major regulatory regime alongside the EU AI Act. Companies building AI products for Chinese markets need to assess compliance well before the law takes effect.",
+ "numbers": [
+  {
+   "v": "81",
+   "k": "Articles in the draft law"
+  },
+  {
+   "v": "\u00a510M",
+   "k": "Maximum fine (~$1.49M)"
+  },
+  {
+   "v": "Jan 29",
+   "k": "Comment period deadline"
+  }
+ ],
+ "whyPM": "If your AI product touches Chinese users or data \u2014 even indirectly through API customers \u2014 this draft law is a compliance planning trigger. The system-destruction power means non-compliance isn't just a fine; it's an existential risk for your product in that market.\n\nThe product-leadership angle is about market architecture. China, the EU, and potentially the US are building different regulatory frameworks. PMs need to think about 'regulatory portability' \u2014 can your AI product's safety features satisfy multiple jurisdictions simultaneously, or do you need region-specific builds?\n\nThe comment period (closing Jan 29) is also an opportunity. If your company operates in China, your legal team should be preparing comments on provisions that affect your product. Early engagement shapes final rules.",
+ "bull": "The comment period and blank effective date suggest significant revision is likely. The final law may be more pragmatic than the draft, especially given China's strategic interest in maintaining AI competitiveness. Companies that engage early in the comment process can shape the outcome.",
+ "bear": "China fast-tracks the law with minimal changes after the comment period, creating a compliance cliff for foreign AI companies. The system-destruction provision is used against a foreign-built AI system, setting a precedent that chills global AI market entry.",
+ "unknowns": [
+  "How will 'extreme risk' thresholds be defined in practice?",
+  "Will the law apply to AI systems developed outside China but used by Chinese customers?",
+  "What's the timeline from draft to enforcement?"
+ ],
+ "watch": [
+  "Comment submissions from major AI companies",
+  "Any revisions published after the Jan 29 deadline",
+  "How China's existing AI regulators interpret the draft in the interim"
+ ],
+ "deeper": [
+  {
+   "label": "TNW: China AI law draft full text",
+   "note": "English-language coverage of the draft provisions",
+   "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures"
+  }
+ ]
+}
