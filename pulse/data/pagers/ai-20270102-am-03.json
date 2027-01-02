@@ -1,0 +1,53 @@
+{
+ "tldr": "SpaceXAI's Grok 4.8, a 1.8-trillion-parameter looped transformer, is in closed beta within SpaceX and Tesla. An internal benchmark reportedly scores 56.8 on the Artificial Analysis Intelligence Index \u2014 a major jump from Grok 4.7's 34.4 but still trailing Anthropic (65.0) and OpenAI's top models.",
+ "context": "Grok 4.8 represents SpaceXAI's latest attempt to close the gap with frontier AI labs. The model uses a 'looped' architecture \u2014 a different approach from the standard dense or mixture-of-experts designs used by competitors. The original plan was a 1.7T unlooped model, but SpaceXAI pivoted to a looped design after it 'far outperformed' the original in internal testing.\n\nThe benchmark context is important. The Artificial Analysis Intelligence Index v5.1.1 scores models across four equal-weight pillars: Knowledge Work, Coding, Science, and General Knowledge. At 56.8, Grok 4.8 sits between Claude Opus 5.5 (55.1) and Claude Sonnet 5.6 (59.3) \u2014 competitive with the upper tier but not frontier.\n\nKey caveat: the 56.8 score comes from an internal RL checkpoint chart, not a live public evaluation on Artificial Analysis. SpaceXAI hasn't released any official benchmarks, pricing, or API access. The score is 'directional' until a public endpoint ships.\n\nThe iteration speed is notable: SpaceXAI released Grok 4.5 in July 2026, 4.6 shortly after, 4.7 in September, and now 4.8 is in beta by year-end. That's four model generations in six months, compared to Anthropic's roughly quarterly cadence.",
+ "numbers": [
+  {
+   "v": "1.8T",
+   "k": "Parameters"
+  },
+  {
+   "v": "56.8",
+   "k": "AA Index Score (Internal)"
+  },
+  {
+   "v": "34.4",
+   "k": "Grok 4.7 Score"
+  },
+  {
+   "v": "65.0",
+   "k": "Claude Opus 5.6 Score"
+  },
+  {
+   "v": "4",
+   "k": "Model Generations in 6 Months"
+  }
+ ],
+ "whyPM": "For PMs evaluating LLM providers, Grok 4.8 doesn't change any decisions today \u2014 it's not publicly available, and the scores are unofficial. But the velocity matters.\n\nSpaceXAI's rapid iteration cycle (4 major versions in 6 months) suggests they're optimizing for learning speed over launch polish. This is a different strategic approach from Anthropic's 'ship when it's safe' model. If SpaceXAI maintains this pace, they could reach frontier performance by mid-2027.\n\nThe product implication: don't build your AI architecture around a single provider's API. The competitive dynamics are too fluid. Abstract your LLM calls behind an evaluation layer that lets you swap providers based on task-specific performance, not just brand loyalty.",
+ "bull": "If the looped architecture delivers the claimed efficiency gains at scale, SpaceXAI could offer frontier performance at significantly lower inference costs \u2014 a genuine competitive wedge for price-sensitive enterprise use cases.",
+ "bear": "Internal benchmarks notoriously overstate production performance. The gap between a curated RL checkpoint and a reliably served public model is often 5-10 points on composite benchmarks. Grok 4.8 in production might score closer to 50.",
+ "unknowns": [
+  "When will Grok 4.8 be available via public API?",
+  "What pricing will SpaceXAI set relative to Grok 4.7's $2/$6 per million tokens?",
+  "How does the looped architecture handle long-context and agentic workloads?",
+  "Is the 3.6T looped pretraining run (mentioned separately) Grok 5 or a different project?"
+ ],
+ "watch": [
+  "SpaceXAI API announcements for Grok 4.8 public access",
+  "Artificial Analysis official listing of Grok 4.8",
+  "Enterprise partnerships and Cursor integration performance",
+  "Grok 5 training progress and timeline"
+ ],
+ "deeper": [
+  {
+   "label": "Grok 4.8 Benchmark Analysis",
+   "note": "AI-assisted technical analysis of leaked scores",
+   "url": "https://dev.to/zly/grok-48-benchmarks-568-artificial-analysis-score-specs-1i2e"
+  },
+  {
+   "label": "TIKR Coverage",
+   "note": "1.8T looped model details and Anthropic comparison",
+   "url": "https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned"
+  }
+ ]
+}
